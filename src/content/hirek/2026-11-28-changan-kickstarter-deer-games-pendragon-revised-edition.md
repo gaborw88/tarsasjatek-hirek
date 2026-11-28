@@ -2,22 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "70 ezer euró, sosem szállított Kickstarter-kiadás: a Chang'an kártyajáték négyéves kálváriája"
-description: "Az olasz Deer Games 2022-ben több mint 70 ezer eurót gyűjtött a Chang'an című kártyajátékra, de a támogatói kiadás sosem készült el. A játék végül 2026-ban, egy másik kiadónál, átdolgozva jelent meg."
+description: Az olasz Deer Games 2022-ben több mint 70 ezer eurót gyűjtött a Chang'an című kártyajátékra, de a támogatói kiadás sosem készült el. A játék végül 2026-ban, egy másik kiadónál, átdolgozva jelent meg.
 date: 2026-11-28T18:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Közösségi finanszírozás", "Kickstarter"]
-jatekok: ["Chang'an #351849"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Közösségi finanszírozás
+  - Kickstarter
+jatekok:
+  - "Chang'an #351849"
 imageSuggestion: "A hír egy kudarcba fulladt kampányról szól, ezért a játék promóciós képét nem javaslom (az a játék reklámjának hatna); a kiadói termékoldalak ráadásul nem voltak megnyithatók. Kép nélkül is rendben van; ha mégis kell, az átdolgozott kiadás dobozképét az Arcane Wonders sajtóosztályától lehet kérni (Kép: Arcane Wonders)."
 sources:
   - name: "Brettspiel-News.de – Daniel Krause: Crowdfunding-Horror: Chang'an – 70.409 Euro eingesammelt, die Kickstarter-Ausgabe kam nie"
-    url: "https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16576-crowdfunding-horror-chang-an-70-409-euro-eingesammelt-die-kickstarter-ausgabe-kam-nie"
+    url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16576-crowdfunding-horror-chang-an-70-409-euro-eingesammelt-die-kickstarter-ausgabe-kam-nie
   - name: "Opinionated Gamers – Dale Yu: Review of Chang'an (a 2026-os kiadás adatai)"
-    url: "https://opinionatedgamers.com/2026/10/30/dale-yu-review-of-changan/"
-  - name: "Tarsasjatekok.com – Chang'an adatlap"
-    url: "https://tarsasjatekok.com/tarsasjatek/chang-an-2022"
+    url: https://opinionatedgamers.com/2026/10/30/dale-yu-review-of-changan/
+  - name: Tarsasjatekok.com – Chang'an adatlap
+    url: https://tarsasjatekok.com/tarsasjatek/chang-an-2022
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 23:04
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A német Brettspiel-News.de „Crowdfunding-Horror” sorozatának legújabb része egy olyan kártyajáték történetét járja körül, amelynek eredeti támogatói kiadása sosem készült el, a játék mégis megjelent – csak éppen négy évvel később, egy másik kiadónál.
