@@ -25,6 +25,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 23:04
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Chang'an: a BGG szerint nincs magyar kiadása (BGG #351849)"
 ---
 
 A német Brettspiel-News.de „Crowdfunding-Horror” sorozatának legújabb része egy olyan kártyajáték történetét járja körül, amelynek eredeti támogatói kiadása sosem készült el, a játék mégis megjelent – csak éppen négy évvel később, egy másik kiadónál.
