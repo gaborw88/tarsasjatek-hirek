@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "The Werewolves of Miller's Hollow → Vérfarkasok Miller&#039;s Hollow-ban (Gémklub, 2018; BGG #25821)"
 ---
 
 Ritkán fordul elő, hogy egy asztali játék a televíziós szakma egyik legrangosabb díjának jelöltjei között bukkanjon fel. Idén ez történt: a nemzetközi Emmy-díj nem forgatókönyv alapján készült szórakoztató műsorok kategóriájában (Non-Scripted Entertainment) jelölést kapott a francia **Loups-Garous** második évada. A műsor a 2001-es francia partijáték, a Philippe des Pallières és Hervé Marly által kitalált **Les Loups-Garous de Thiercelieux** (angolul The Werewolves of Miller's Hollow) szabályaira épül.

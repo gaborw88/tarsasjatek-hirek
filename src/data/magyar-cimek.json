@@ -1745,6 +1745,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "The Werewolves of Miller's Hollow #25821": {
+    "id": "25821",
+    "nev": "The Werewolves of Miller&#039;s Hollow",
+    "tipus": "boardgame",
+    "ev": 2001,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2018,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Vérfarkasok Miller&#039;s Hollow-ban"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
   "The White Castle": {
     "id": "371942",
     "nev": "The White Castle",
