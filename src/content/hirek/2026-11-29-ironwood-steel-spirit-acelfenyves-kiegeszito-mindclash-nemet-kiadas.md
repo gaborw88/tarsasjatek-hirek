@@ -30,6 +30,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 23:04
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Ironwood → Acélfenyves (Reflexshop, 2025; BGG #407343)
+  Ironwood: Steel & Spirit: a BGG szerint nincs magyar kiadása (BGG #475303)
 ---
 
 Megérkezett a német boltokba az **Ironwood: Steel & Spirit**, a magyar **Mindclash Games** kétszemélyes aszimmetrikus játékának első nagy kiegészítője. Az alapjáték, az **Ironwood (magyarul: Acélfenyves)** 2024-ben jelent meg angolul, magyarul 2025-ben adta ki a Mindclash. A kiegészítő német változatát (*Stahl und Geist*) a **Wonderbow Games** gondozza, 25 eurós áron, a francia kiadást a Super Meeple jelentette be.

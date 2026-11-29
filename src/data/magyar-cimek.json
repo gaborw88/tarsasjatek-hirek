@@ -1229,6 +1229,41 @@
     "biztos": false,
     "ellenorizve": "2026-11-20"
   },
+  "Ironwood #407343": {
+    "id": "407343",
+    "nev": "Ironwood",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Acélfenyves"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
+  "Ironwood: Steel & Spirit #475303": {
+    "id": "475303",
+    "nev": "Ironwood: Steel & Spirit",
+    "tipus": "boardgameexpansion",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
   "LAND&SEA Tactical Miniatures Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
