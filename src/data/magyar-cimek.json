@@ -1742,6 +1742,52 @@
     "biztos": true,
     "ellenorizve": "2026-11-24"
   },
+  "Terraforming Mars: Amazonis & Vastitas": {
+    "id": "406001",
+    "nev": "Terraforming Mars: Amazonis & Vastitas",
+    "tipus": "boardgameexpansion",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A Mars terraformálása: Amazonis & Vastitas"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
+  "Terraforming Mars: Utopia & Cimmeria": {
+    "id": "428511",
+    "nev": "Terraforming Mars: Utopia & Cimmeria",
+    "tipus": "boardgameexpansion",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A Mars terraformálása: Utopia & Cimmeria"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
   "The Danes": {
     "id": "450923",
     "nev": "The Danes",
@@ -1980,6 +2026,31 @@
   "Tunnels & Trolls": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-19"
+  },
+  "Unmatched Adventures: Teenage Mutant Ninja Turtles #425276": {
+    "id": "425276",
+    "nev": "Unmatched Adventures: Teenage Mutant Ninja Turtles",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
+  "Unmatched: Bruce Lee vs. Muhammad Ali": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-11-29"
   },
   "Unstoppable": {
     "id": "420498",

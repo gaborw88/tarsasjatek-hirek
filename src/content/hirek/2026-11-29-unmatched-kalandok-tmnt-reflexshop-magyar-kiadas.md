@@ -30,6 +30,12 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Unmatched Adventures: Teenage Mutant Ninja Turtles → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #425276)
+  Unmatched: Bruce Lee vs. Muhammad Ali: nem található a BGG-n – nézd meg kézzel
+  Terraforming Mars → A Mars terraformálása (FryxGames, Reflexshop, 2017; BGG #167791)
+  Terraforming Mars: Utopia & Cimmeria → A Mars terraformálása: Utopia & Cimmeria (Reflexshop, 2026; BGG #428511)
+  Terraforming Mars: Amazonis & Vastitas → A Mars terraformálása: Amazonis & Vastitas (Reflexshop, 2026; BGG #406001)
 ---
 
 Magyarul is boltokba került az Unmatched-sorozat kooperatív Tini Nindzsa Teknőcök-doboza: a Reflexshop „hamarosan érkező” listáján már raktáron lévőként szerepel az **Unmatched Adventures: Teenage Mutant Ninja Turtles** magyar kiadása, amelyet a kiadó *Unmatched Kalandok: TMNT* néven forgalmaz. A doboz listaára 29 990 forint, a cikk írásakor a Reflexshop webáruházában kedvezménnyel 27 990 forintért kínálták.
