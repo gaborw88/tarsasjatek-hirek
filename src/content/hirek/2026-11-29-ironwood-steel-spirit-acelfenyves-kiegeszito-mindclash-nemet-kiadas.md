@@ -1,0 +1,39 @@
+---
+published: false
+approved: false
+chiefApproved: false
+status: "⏳ tervezet"
+title: "Sínek, lámpások, gólemek: boltokba ér a magyar Mindclash Acélfenyves-kiegészítője"
+description: "A Mindclash Games kétszemélyes játéka, az Ironwood (magyarul: Acélfenyves) első nagy kiegészítője, a Steel & Spirit német kiadásban is megjelent: két külön is használható modul hoz új egységeket és 30 új különleges kártyát."
+date: 2026-11-29T17:00:00+01:00
+type: gyujtott
+author: "Szerkesztőség"
+tags: ["Magyar fejlesztés", "Mindclash Games", "Kiegészítő", "Wonderbow Games"]
+jatekok: ["Ironwood #407343", "Ironwood: Steel & Spirit #475303"]
+image: ""
+imageSuggestion: "Hivatalos dobozkép (német kiadás) a Wonderbow Games termékoldaláról: https://wonderbowgames.com/cdn/shop/files/Ironwood_Stahl_und_Geist_Box_DE_CopyrightWonderbow.jpg?v=1785234395&width=1500 (termékoldal: https://wonderbowgames.com/products/ironwood-steel-and-spirit) – javasolt forrásmegjelölés: Kép: Wonderbow Games / Mindclash Games"
+sources:
+  - name: "Wonderbow Games – Ironwood: Steel & Spirit (German Edition), termékoldal"
+    url: "https://wonderbowgames.com/products/ironwood-steel-and-spirit"
+  - name: "Brettspiel-News.de – Ironwood: Stahl und Geist – Schienen für die Ironclad, Laternen für den Wald"
+    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/neuerscheinungen/16579-ironwood-stahl-und-geist-schienen-f-r-die-ironclad-laternen-f-r-den-wald"
+  - name: "Mr Board Games – Ironwood: Steel & Spirit Expansion Announced for October"
+    url: "https://mr-boardgames.com/en/news/ironwood-steel-spirit-expansion-announced-for-october/"
+  - name: "tarsasjatekok.com – Acélfenyves adatlap"
+    url: "https://tarsasjatekok.com/tarsasjatek/ironwood-2024"
+---
+
+Megérkezett a német boltokba az **Ironwood: Steel & Spirit**, a magyar **Mindclash Games** kétszemélyes aszimmetrikus játékának első nagy kiegészítője. Az alapjáték, az **Ironwood (magyarul: Acélfenyves)** 2024-ben jelent meg angolul, magyarul 2025-ben adta ki a Mindclash. A kiegészítő német változatát (*Stahl und Geist*) a **Wonderbow Games** gondozza, 25 eurós áron, a francia kiadást a Super Meeple jelentette be.
+
+## Két modul, külön vagy együtt
+
+Az Ironwoodban két frakció küzd egymással: a gépeket építő Ironclad kovácsműhelyeket akar emelni, az erdőt védő Woodwalkerek totemeket gyűjtenek. Aki elsőként szerzi meg a harmadik műhelyt, illetve totemet, azonnal nyer. A kiegészítő két modulja az alapjátékhoz külön-külön vagy együtt is hozzáadható:
+
+- **Railways & Lanterns:** az Ironclad sínekkel köti össze a településeket, a Woodwalkerek lámpásokkal töltik fel a varázserejüket. A modul 30 új különleges akciókártyát is hoz.
+- **Constructs & Primals:** mindkét oldal négy-négy új, saját képességű egységet kap. Az Ironclad gépi konstrukciókat, a Woodwalkerek a négy őselemet megtestesítő lényeket.
+
+## Magyar alkotók
+
+A játékot a francia **Maël Brunet** és **Julien Chaput** tervezte, az illusztrációk egyik alkotója a magyar **Farkas Villő** (Qistina Khalidah mellett). A Wonderbow stáblistája szerint a kiegészítő egyszemélyes módját a magyar **Turczi Dávid** és Xavi Bordes Aymerich jegyzi.
+
+A kiegészítő a Mr Board Games szerint októberre volt meghirdetve. A Brettspiel-News beszámolója szerint a Mindclash standjánál már az essen SPIEL-en is árulták, és az alapjátékkal ellentétben nem közösségi finanszírozásból, hanem egyenesen a kereskedelembe került. A **Steel & Spirit kiegészítő** magyar nyelvű kiadásáról egyelőre nem találtunk információt.
