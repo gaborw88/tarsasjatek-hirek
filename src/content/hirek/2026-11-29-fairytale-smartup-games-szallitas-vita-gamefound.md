@@ -23,6 +23,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 19:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Fairytale: a BGG szerint nincs magyar kiadása (BGG #439745)"
 ---
 
 Ellentmondásos hírek érkeznek a **Fairytale** nevű dungeon crawler körül, amely a görögországi Szalonikiben működő SmartUp Games első játéka. A kiadó szerint a játék eljutott a támogatókhoz, a német Brettspiel-News.de-nek nyilatkozó támogatók szerint azonban a csomagok nagy része még meg sem indult.

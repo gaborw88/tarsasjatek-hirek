@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 19:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Compile: Main 2 → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Compile: Gold / Compile: Unidad principal 02 / Kontroll 2.0 (BGG #440606)
+  Compile: Main 1 → Kód: Ovládni kyberprostor (Gémklub, 2025; BGG #406652)
 ---
 
 Magyarul is kapható Michael Yang kétszemélyes kártyajátékának folytatása, a **Compile: Main 2 (magyarul: Kontroll 2.0)**. A Gémklub kiadásában megjelent játék a kiadó webáruházában és budapesti üzleteiben is raktáron van, ára 8590 forint.

@@ -611,6 +611,54 @@
     "biztos": true,
     "ellenorizve": "2026-11-25"
   },
+  "Compile: Main 1": {
+    "id": "406652",
+    "nev": "Compile: Main 1",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Kód: Ovládni kyberprostor"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
+  "Compile: Main 2": {
+    "id": "440606",
+    "nev": "Compile: Main 2",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Compile: Gold",
+      "Compile: Unidad principal 02",
+      "Kontroll 2.0"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
   "Condottiere": {
     "id": "112",
     "nev": "Condottiere",
@@ -871,6 +919,18 @@
     "egyebNevek": [],
     "biztos": false,
     "ellenorizve": "2026-11-20"
+  },
+  "Fairytale #439745": {
+    "id": "439745",
+    "nev": "Fairytale",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
   },
   "Flamecraft": {
     "id": "336986",
