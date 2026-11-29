@@ -2,23 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Trencadís-mozaik és három pillér: magyarul is megjelent a Gaudí a Reflexshopnál"
 description: "Boltokba került a Devir idei Gaudí-társasjátékának magyar kiadása: a Reflexshop gondozásában megjelent lapkalerakós stratégiai játékban a katalán építész segítőiként építünk mozaikokat, és csak a leggyengébb két pontszámunk számít."
 date: 2026-11-29T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Reflexshop", "Devir"]
-jatekok: ["Gaudí #457557"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Reflexshop
+  - Devir
+jatekok:
+  - "Gaudí #457557"
 image: ""
 imageSuggestion: "Hivatalos dobozkép a Reflexshop termékoldaláról: https://reflexshop.hu/img/51636/DEGARS/0x0,r,1792665698/DEGARS.webp (termékoldal: https://reflexshop.hu/Gaudi) – javasolt forrásmegjelölés: Kép: Reflexshop / Devir"
 sources:
-  - name: "Reflexshop – Gaudí társasjáték (termékoldal)"
-    url: "https://reflexshop.hu/Gaudi"
-  - name: "Zatu – This new board game wants you to think like Gaudí"
-    url: "https://zatu.com/blogs/news/this-new-board-game-wants-you-to-think-like-gaudi"
-  - name: "tarsasjatekok.com – Gaudí adatlap"
-    url: "https://tarsasjatekok.com/tarsasjatek/gaudi-2026"
+  - name: Reflexshop – Gaudí társasjáték (termékoldal)
+    url: https://reflexshop.hu/Gaudi
+  - name: Zatu – This new board game wants you to think like Gaudí
+    url: https://zatu.com/blogs/news/this-new-board-game-wants-you-to-think-like-gaudi
+  - name: tarsasjatekok.com – Gaudí adatlap
+    url: https://tarsasjatekok.com/tarsasjatek/gaudi-2026
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 11:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyarul is kapható a **Gaudí**, a spanyol Devir idei stratégiai játéka, amely Antoni Gaudí építészetéről szól. A magyar kiadást a **Reflexshop** jelentette meg; a kiadó webáruháza szerint a játék már raktáron van, listaára 12 990 forint (jelenleg 12 490 forintos akciós áron kínálják).
