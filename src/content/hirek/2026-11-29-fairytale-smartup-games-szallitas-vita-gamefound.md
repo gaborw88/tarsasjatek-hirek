@@ -2,20 +2,27 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Kiszállították, vagy mégsem? Vita a félmillió eurós Fairytale-kampány teljesítéséről"
-description: "A görög SmartUp Games bejelentette, hogy a Fairytale nevű dungeon crawler eljutott a támogatókhoz, a közleményt azonban egy nappal később szűkebbre írta át. A támogatók szerint a játékok nagy része még nem érkezett meg."
+status: ⏳ tervezet
+title: Kiszállították, vagy mégsem? Vita a félmillió eurós Fairytale-kampány teljesítéséről
+description: A görög SmartUp Games bejelentette, hogy a Fairytale nevű dungeon crawler eljutott a támogatókhoz, a közleményt azonban egy nappal később szűkebbre írta át. A támogatók szerint a játékok nagy része még nem érkezett meg.
 date: 2026-11-29T19:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gamefound", "SmartUp Games"]
-jatekok: ["Fairytale #439745"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gamefound
+  - SmartUp Games
+jatekok:
+  - "Fairytale #439745"
 imageSuggestion: "Hivatalos sajtókép nem találtam. A kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/smartup/fairytale) a SmartUp Games által feltöltött képek használhatók – javasolt forrásmegjelölés: Kép: SmartUp Games. Kép nélkül is rendben van."
 sources:
   - name: "Brettspiel-News.de – Fairytale: SmartUp Games meldet Auslieferung in Europa, aber wo sind die Spiele?"
-    url: "https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16583-fairytale-smartup-games-meldet-auslieferung-in-europa-aber-wo-sind-die-spiele"
+    url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16583-fairytale-smartup-games-meldet-auslieferung-in-europa-aber-wo-sind-die-spiele
   - name: "Gamefound – Fairytale: Fairytale Board Game Fulfillment Update (37. frissítés)"
-    url: "https://gamefound.com/en/projects/smartup/fairytale/updates/37"
+    url: https://gamefound.com/en/projects/smartup/fairytale/updates/37
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 19:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Ellentmondásos hírek érkeznek a **Fairytale** nevű dungeon crawler körül, amely a görögországi Szalonikiben működő SmartUp Games első játéka. A kiadó szerint a játék eljutott a támogatókhoz, a német Brettspiel-News.de-nek nyilatkozó támogatók szerint azonban a csomagok nagy része még meg sem indult.

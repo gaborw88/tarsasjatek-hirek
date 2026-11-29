@@ -2,20 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Öntudatra ébredt mesterséges intelligenciák párbaja: magyarul is kapható a Kontroll 2.0"
 description: "A Gémklub kiadásában magyarul is megjelent Michael Yang kétszemélyes kártyajátékának második része, a Compile: Main 2. A Kontroll 2.0 önállóan is játszható, de keverhető az első résszel."
 date: 2026-11-29T19:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Gémklub", "Kártyajáték", "Kétszemélyes játékok"]
-jatekok: ["Compile: Main 2", "Compile: Main 1"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Gémklub
+  - Kártyajáték
+  - Kétszemélyes játékok
+jatekok:
+  - "Compile: Main 2"
+  - "Compile: Main 1"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P19712_1.jpg?lastmod=1791807359.1788504975 (termékoldal: https://www.gemklub.hu/kontroll-20-15343) – javasolt forrásmegjelölés: Kép: Gémklub"
 sources:
-  - name: "Gémklub – Kontroll 2.0 (termékoldal)"
-    url: "https://www.gemklub.hu/kontroll-20-15343"
-  - name: "Tarsasjatekok.com – Kontroll 2.0 (adatlap)"
-    url: "https://tarsasjatekok.com/tarsasjatek/compile-main-2-2025"
+  - name: Gémklub – Kontroll 2.0 (termékoldal)
+    url: https://www.gemklub.hu/kontroll-20-15343
+  - name: Tarsasjatekok.com – Kontroll 2.0 (adatlap)
+    url: https://tarsasjatekok.com/tarsasjatek/compile-main-2-2025
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 19:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyarul is kapható Michael Yang kétszemélyes kártyajátékának folytatása, a **Compile: Main 2 (magyarul: Kontroll 2.0)**. A Gémklub kiadásában megjelent játék a kiadó webáruházában és budapesti üzleteiben is raktáron van, ára 8590 forint.
