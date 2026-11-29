@@ -2,22 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Megérkeztek a Tini Nindzsa Teknőcök: magyarul is kapható az Unmatched kooperatív TMNT-doboza"
 description: "Raktárra került a Reflexshopnál az Unmatched Adventures: Teenage Mutant Ninja Turtles magyar kiadása, amelyben a négy teknőc együtt száll szembe Zúzóval és társaival. Mellette több Mars terraformálása-kiegészítő is megjelent."
 date: 2026-11-29T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Reflexshop", "Unmatched", "Restoration Games"]
-jatekok: ["Unmatched Adventures: Teenage Mutant Ninja Turtles #425276", "Unmatched: Bruce Lee vs. Muhammad Ali", "Terraforming Mars", "Terraforming Mars: Utopia & Cimmeria", "Terraforming Mars: Amazonis & Vastitas"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Reflexshop
+  - Unmatched
+  - Restoration Games
+jatekok:
+  - "Unmatched Adventures: Teenage Mutant Ninja Turtles #425276"
+  - "Unmatched: Bruce Lee vs. Muhammad Ali"
+  - Terraforming Mars
+  - "Terraforming Mars: Utopia & Cimmeria"
+  - "Terraforming Mars: Amazonis & Vastitas"
 imageSuggestion: "Hivatalos dobozkép a kiadó bejelentésében: https://restorationgames.com/wp-content/uploads/2026/01/TMNT-Box-Cover-Manhole-5-1024x683.jpeg – javasolt forrásmegjelölés: Kép: Restoration Games. (Ez az angol doboz; magyar dobozképet a Reflexshoptól lehet kérni.)"
 sources:
-  - name: "Reflexshop – Hamarosan érkező társasjátékok"
-    url: "https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo"
+  - name: Reflexshop – Hamarosan érkező társasjátékok
+    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
   - name: "Restoration Games – Unmatched Adventures: Teenage Mutant Ninja Turtles Available Now!"
-    url: "https://restorationgames.com/unmatched-adventures-teenage-mutant-ninja-turtles-available/"
+    url: https://restorationgames.com/unmatched-adventures-teenage-mutant-ninja-turtles-available/
   - name: "The Dice Tower – Unmatched Adventures: Teenage Mutant Ninja Turtles (adatlap)"
-    url: "https://dicetower.com/board-game/425276"
+    url: https://dicetower.com/board-game/425276
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 15:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyarul is boltokba került az Unmatched-sorozat kooperatív Tini Nindzsa Teknőcök-doboza: a Reflexshop „hamarosan érkező” listáján már raktáron lévőként szerepel az **Unmatched Adventures: Teenage Mutant Ninja Turtles** magyar kiadása, amelyet a kiadó *Unmatched Kalandok: TMNT* néven forgalmaz. A doboz listaára 29 990 forint, a cikk írásakor a Reflexshop webáruházában kedvezménnyel 27 990 forintért kínálták.
