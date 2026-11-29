@@ -973,6 +973,27 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Gaudí #457557": {
+    "id": "457557",
+    "nev": "Gaudí",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-29"
+  },
   "Gibberers": {
     "id": "380109",
     "nev": "Gibberers: The Word Game of Language Invention and Civilization Development",

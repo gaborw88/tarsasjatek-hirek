@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Gaudí → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #457557)"
 ---
 
 Magyarul is kapható a **Gaudí**, a spanyol Devir idei stratégiai játéka, amely Antoni Gaudí építészetéről szól. A magyar kiadást a **Reflexshop** jelentette meg; a kiadó webáruháza szerint a játék már raktáron van, listaára 12 990 forint (jelenleg 12 490 forintos akciós áron kínálják).
