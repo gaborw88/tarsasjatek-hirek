@@ -1,10 +1,14 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Paul császár ellen szövetkeznek a játékosok: magyarul is jön a Dűne: Impérium – Összeesküvés"
-description: "A Dire Wolf új Dűne: Impérium-kiegészítője angolul az év végén kerül a boltokba, a Reflexshop pedig 2027-re ígéri a magyar kiadást. Az újdonság egy egy-mindenki ellen játékmód, hat új vezető és portyák."
+approved: true
+chiefApproved: true
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 27. 15:02
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Paul császár ellen szövetkeznek a játékosok: magyarul is jön a Dűne: Impérium – Összeesküvés'
+description: 'A Dire Wolf új Dűne: Impérium-kiegészítője angolul az év végén kerül a boltokba, a Reflexshop pedig 2027-re ígéri a magyar kiadást. Az újdonság egy egy-mindenki ellen játékmód, hat új vezető és portyák.'
 date: 2026-11-27T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -14,26 +18,27 @@ tags:
   - Dire Wolf
   - Kiadói hírek
 jatekok:
-  - "Dune: Imperium"
-  - "Dune: Imperium – Conspiracy"
-  - "Dune: Imperium – Uprising"
-imageSuggestion: "Hivatalos dobozkép a Dire Wolf termékoldalán (https://direwolfdigital.com/dune-imperium-conspiracy/): https://d19y2ttatozxjp.cloudfront.net/assets/conspiracy/BoxRender.webp – javasolt forrásmegjelölés: Kép: Dire Wolf"
-sources:
-  - name: "Dire Wolf – Dune: Imperium Conspiracy (termékoldal)"
-    url: https://direwolfdigital.com/dune-imperium-conspiracy/
-  - name: "Dire Wolf – Dune: Imperium Conspiracy – Overthrow Mode"
-    url: https://news.direwolfdigital.com/dune-imperium-conspiracy-overthrow-mode/
-  - name: "Asmodee Canada – Dune: Imperium – Conspiracy (termékoldal)"
-    url: https://shop.asmodee.ca/en/dwd01024
-  - name: Reflexshop – Hamarosan érkező társasjátékok
-    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 27. 15:02
-approvedBy: ""
-chiefApprovedBy: ""
+  - 'Dune: Imperium'
+  - 'Dune: Imperium – Conspiracy'
+  - 'Dune: Imperium – Uprising'
 magyarCimek: |-
   Dune: Imperium → Dűne: Impérium (Dire Wolf, Reflexshop, 2022; BGG #316554)
   Dune: Imperium – Conspiracy → Dűne: Impérium – Összeesküvés (Reflexshop, 2026; BGG #472822)
   Dune: Imperium – Uprising → Dűne: Impérium – Felkelés (Reflexshop, 2024; BGG #397598)
+youtube: ''
+image: /images/uploads/pasted-image-1795815305299.png
+imageAlt: ''
+imageCredit: 'Kép: Dire Wolf'
+imageSuggestion: 'Hivatalos dobozkép a Dire Wolf termékoldalán (https://direwolfdigital.com/dune-imperium-conspiracy/): https://d19y2ttatozxjp.cloudfront.net/assets/conspiracy/BoxRender.webp – javasolt forrásmegjelölés: Kép: Dire Wolf'
+sources:
+  - name: 'Dire Wolf – Dune: Imperium Conspiracy (termékoldal)'
+    url: https://direwolfdigital.com/dune-imperium-conspiracy/
+  - name: 'Dire Wolf – Dune: Imperium Conspiracy – Overthrow Mode'
+    url: https://news.direwolfdigital.com/dune-imperium-conspiracy-overthrow-mode/
+  - name: 'Asmodee Canada – Dune: Imperium – Conspiracy (termékoldal)'
+    url: https://shop.asmodee.ca/en/dwd01024
+  - name: Reflexshop – Hamarosan érkező társasjátékok
+    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
 ---
 
 Újabb kiegészítőt kap a **Dune: Imperium** (magyarul: *Dűne: Impérium*), és a magyar játékosoknak sem kell sokat várniuk rá. A Dire Wolf angol nyelvű **Conspiracy** kiegészítőjét októberben lehetett először előrendelni, a forgalmazók pedig 2026 utolsó negyedévére jelzik a boltokba kerülését. A Reflexshop „Hamarosan érkező” listáján már szerepel a magyar változat ***Dűne: Impérium – Összeesküvés*** címen, 2027-es megjelenéssel. Árat a magyar kiadó még nem közölt.
