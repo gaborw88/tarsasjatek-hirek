@@ -26,6 +26,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 19:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Die Baumeister von Köln: a BGG szerint nincs magyar kiadása (BGG #350779)
+  Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)
+  Catan → Catan: Základní hra (Piatnik Distribution, KOSMOS, 2005, 2011, 2015; BGG #13)
+  Carcassonne → VAN MAGYAR KIADÁS (Hans im Glück, Piatnik Distribution, 2000, 2015, 2017), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Carcassonne da viaggio / Carcassonne de voyage / Carcassonne Jubilee Edition / Carcassonne: Plus / Carcassonne: Reiseditie / Domínio de Carcassonne / Reise-Carcassonne / Travel Carcassonne / קרקסון / كاركاسون (BGG #822)
 ---
 
 Középkori műkincsek között, egy román kori templom falai alatt lehet társasozni december 3-án Kölnben. A középkori művészetnek szentelt Museum Schnütgen második alkalommal rendezi meg a Boardgame-Nacht (társasjátékos éjszaka) nevű estjét, ahol több mint száz középkori témájú társasjáték várja a látogatókat – a szervezők sajtóközleményét a Brettspiel-News.de ismertette.

@@ -202,6 +202,31 @@
     "biztos": true,
     "ellenorizve": "2026-11-20"
   },
+  "Blood on the Clocktower": {
+    "id": "240980",
+    "nev": "Blood on the Clocktower",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "A-Z kiadó",
+          "The Pandemonium Institute"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Krvavá Hodina Odbila",
+      "Véres óratorony"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
+  },
   "Blood Rage": {
     "id": "170216",
     "nev": "Blood Rage",
@@ -452,6 +477,57 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-20"
+  },
+  "Carcassonne": {
+    "id": "822",
+    "nev": "Carcassonne",
+    "tipus": "boardgame",
+    "ev": 2000,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian first edition 2000",
+        "kiadok": [
+          "Hans im Glück",
+          "Piatnik Distribution"
+        ],
+        "ev": 2000,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian second edition 2015",
+        "kiadok": [
+          "Hans im Glück",
+          "Piatnik Distribution"
+        ],
+        "ev": 2015,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian third edition 2017",
+        "kiadok": [
+          "Hans im Glück",
+          "Piatnik Distribution"
+        ],
+        "ev": 2017,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Carcassonne da viaggio",
+      "Carcassonne de voyage",
+      "Carcassonne Jubilee Edition",
+      "Carcassonne: Plus",
+      "Carcassonne: Reiseditie",
+      "Domínio de Carcassonne",
+      "Reise-Carcassonne",
+      "Travel Carcassonne",
+      "קרקסון",
+      "كاركاسون"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
   },
   "Cascadia": {
     "id": "295947",
@@ -715,6 +791,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-28"
   },
+  "Die Baumeister von Köln": {
+    "id": "350779",
+    "nev": "The Master Builders of Cologne",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
+  },
   "Die magische Bibliothek": {
     "id": "479467",
     "nev": "Magical Library",
@@ -931,6 +1019,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-29"
+  },
+  "Faraway": {
+    "id": "385761",
+    "nev": "Faraway",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2024,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Vándortáj"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
   },
   "Flamecraft": {
     "id": "336986",
@@ -1229,6 +1340,18 @@
     "biztos": false,
     "ellenorizve": "2026-11-20"
   },
+  "Hues and Cues": {
+    "id": "302520",
+    "nev": "Hues and Cues",
+    "tipus": "boardgame",
+    "ev": 2020,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
+  },
   "Ironwood #407343": {
     "id": "407343",
     "nev": "Ironwood",
@@ -1490,6 +1613,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Never Have I Ever": {
+    "id": "193841",
+    "nev": "Never Have I Ever: Expansion Pack One",
+    "tipus": "boardgameexpansion",
+    "ev": 2016,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-11-30"
   },
   "New York City": {
     "id": "346645",

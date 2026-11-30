@@ -28,6 +28,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 19:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Hues and Cues: a BGG szerint nincs magyar kiadása (BGG #302520)
+  Faraway → Vándortáj (Reflexshop, 2024; BGG #385761)
+  Never Have I Ever: a BGG szerint nincs magyar kiadása (BGG #193841, bizonytalan találat – ellenőrizd, jó játék-e)
 ---
 
 Újabb, 2027-re várt magyar kiadásokkal bővült a Reflexshop „hamarosan érkező” listája. A kiadó egyelőre csak a címeket és a várható megjelenési évet tette közzé: árat, pontos dátumot és részletes leírást egyik újdonsághoz sem közölt, és mindegyik termék egyelőre „nem rendelhető” állapotú.
