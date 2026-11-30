@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 15:04
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Greenwood → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #469383)"
 ---
 
 Nem sokkal a német boltpremier után már magyarul is kapható a **Greenwood**, az idei Spiel Essen egyik legtöbbet emlegetett újdonsága. A **Feuerland Spiele** nagy stratégiai játékának magyar kiadását a **Gémklub** készítette el: a kiadó webáruházában és mindhárom budapesti boltjában (Corvin, Fény utca, Sugár) is készleten van, az ára **29 990 forint**. A játék más hazai webáruházak (például a GameWiz) novemberi újdonságai között is szerepel.
