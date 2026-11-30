@@ -1,8 +1,12 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
+approved: true
+chiefApproved: true
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 27. 23:04
+approvedBy: ''
+chiefApprovedBy: ''
 title: Egy tízéves japán kockajáték és egy tábla nélküli autóverseny lett a SPIEL látogatóinak kedvence
 description: A német Fairplay magazin Scoutaktion-szavazásán az essi vásár közönsége a Nokosu Dice-t és a Vroomot értékelte a legjobbra. A Greenwood a második lett a kenner–expert listán, a Vroomot 2027-ben a Gémklub adja ki magyarul.
 date: 2026-11-27T15:00:00+01:00
@@ -13,25 +17,14 @@ tags:
   - Essen Spiel
   - Fairplay
 jatekok:
-  - "Nokosu Dice #294693"
-  - "Greenwood #469383"
+  - 'Nokosu Dice #294693'
+  - 'Greenwood #469383'
   - Gibberers
   - Tea & Rum
   - Vantage
-  - "Vroom #461381"
+  - 'Vroom #461381'
   - Die magische Bibliothek
   - Space Lab
-imageSuggestion: "Hivatalos sajtókép nem került elő: a Pegasus Spiele Nokosu Dice-termékoldalát és a Fairplay Scoutaktion oldalát nem sikerült ellenőrizni. Javaslat: a Nokosu Dice dobozképe a Pegasus Spiele termékoldaláról (Kép: Pegasus Spiele), vagy a Vroom dobozképe a Gémklub bejelentéséből (Kép: Gémklub). Kép nélkül is rendben van."
-sources:
-  - name: Board Game Beat (W. Eric Martin) – Memorials for Jack Kittridge and Ken St. Andre (a Fairplay végeredményéről is)
-    url: https://www.wericmartin.com/memorials-for-jack-kittridge-and-ken-st-andre/
-  - name: Abenteuer Brettspiele – Die Top 10 der besten Kenner- und Expertenspiele der SPIEL 2026 Besucher
-    url: https://www.abenteuer-brettspiele.de/brettspiel-news/top-10-besten-kenner-expertenspiele-spiel-2026
-  - name: Abenteuer Brettspiele – Die Top 10 der besten Familienspiele der SPIEL 2026 Besucher
-    url: https://www.abenteuer-brettspiele.de/brettspiel-news/top-10-besten-familienspiele-spiel-2026
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 27. 23:04
-approvedBy: ""
-chiefApprovedBy: ""
 magyarCimek: |-
   Nokosu Dice: a BGG szerint nincs magyar kiadása (BGG #294693)
   Greenwood → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #469383)
@@ -41,6 +34,18 @@ magyarCimek: |-
   Vroom: a BGG szerint nincs magyar kiadása (BGG #461381)
   Die magische Bibliothek: a BGG szerint nincs magyar kiadása (BGG #479467)
   Space Lab → Vesmírná laborka (Reflexshop, 2026; BGG #449974)
+youtube: ''
+image: /images/uploads/pasted-image-1796029488775.png
+imageAlt: ''
+imageCredit: 'Kép: Gémklub'
+imageSuggestion: 'Hivatalos sajtókép nem került elő: a Pegasus Spiele Nokosu Dice-termékoldalát és a Fairplay Scoutaktion oldalát nem sikerült ellenőrizni. Javaslat: a Nokosu Dice dobozképe a Pegasus Spiele termékoldaláról (Kép: Pegasus Spiele), vagy a Vroom dobozképe a Gémklub bejelentéséből (Kép: Gémklub). Kép nélkül is rendben van.'
+sources:
+  - name: Board Game Beat (W. Eric Martin) – Memorials for Jack Kittridge and Ken St. Andre (a Fairplay végeredményéről is)
+    url: https://www.wericmartin.com/memorials-for-jack-kittridge-and-ken-st-andre/
+  - name: Abenteuer Brettspiele – Die Top 10 der besten Kenner- und Expertenspiele der SPIEL 2026 Besucher
+    url: https://www.abenteuer-brettspiele.de/brettspiel-news/top-10-besten-kenner-expertenspiele-spiel-2026
+  - name: Abenteuer Brettspiele – Die Top 10 der besten Familienspiele der SPIEL 2026 Besucher
+    url: https://www.abenteuer-brettspiele.de/brettspiel-news/top-10-besten-familienspiele-spiel-2026
 ---
 
 Az essi SPIEL nemcsak a kiadók, hanem a közönség véleményéről is szól. A német Fairplay társasjátékos magazin évek óta szervezi a vásáron a **Scoutaktiont**: a látogatók „felderítőként” regisztrálnak, és az általuk kipróbált újdonságokat egytől ötig pontozzák. A beérkezett értékelések átlagából két rangsor születik, egy a kenner- és expertjátékokról, egy pedig a családi és gyerekjátékokról. Az idei, októberi vásár listáit a Fairplay közzétette, W. Eric Martin amerikai szakújságíró pedig a napokban végleges eredményként hívta fel rájuk a figyelmet.
