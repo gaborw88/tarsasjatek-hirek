@@ -2,23 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Bázisépítés a Hold déli pólusán: magyarul is kapható a Shackleton Holdbázis"
-description: "A Vagabund Kiadó gondozásában megjelent Fabio Lopiano és Nestore Mangone 2024-es stratégiai játéka, a Shackleton Base magyar kiadása; a hazai boltok novemberi újdonságai között már készleten van."
+description: A Vagabund Kiadó gondozásában megjelent Fabio Lopiano és Nestore Mangone 2024-es stratégiai játéka, a Shackleton Base magyar kiadása; a hazai boltok novemberi újdonságai között már készleten van.
 date: 2026-11-30T19:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Vagabund Kiadó", "Sorry We Are French", "Shackleton Base"]
-jatekok: ["Shackleton Base: A Journey to the Moon #408180"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Vagabund Kiadó
+  - Sorry We Are French
+  - Shackleton Base
+jatekok:
+  - "Shackleton Base: A Journey to the Moon #408180"
 image: ""
 imageSuggestion: "Hivatalos dobozkép (az eredeti kiadásé) a forgalmazó Gigamic termékoldaláról: https://en.gigamic.com/3275-large_default/shackleton-base.jpg (termékoldal: https://en.gigamic.com/expert-games/1201-shackleton-base.html) – javasolt forrásmegjelölés: Kép: Sorry We Are French / Gigamic. A magyar doboz képe a Vagabund Kiadó termékoldalán lehet (https://jojatekjoaron.hu/termek/shackleton-holdbazis/), ezt a futás során nem sikerült megnyitni – ha ott van, inkább azt érdemes használni (Kép: Vagabund Kiadó)."
 sources:
-  - name: "Vagabund Kiadó webshop – Shackleton Holdbázis (magyar kiadás)"
-    url: "https://jojatekjoaron.hu/termek/shackleton-holdbazis/"
-  - name: "Gigamic – Shackleton Base (termékoldal)"
-    url: "https://en.gigamic.com/expert-games/1201-shackleton-base.html"
+  - name: Vagabund Kiadó webshop – Shackleton Holdbázis (magyar kiadás)
+    url: https://jojatekjoaron.hu/termek/shackleton-holdbazis/
+  - name: Gigamic – Shackleton Base (termékoldal)
+    url: https://en.gigamic.com/expert-games/1201-shackleton-base.html
   - name: "GameWiz – November: újdonságok"
-    url: "https://www.gamewiz.hu/ujdonsagok-170/november-428"
+    url: https://www.gamewiz.hu/ujdonsagok-170/november-428
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 23:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyar nyelven is megjelent a **Shackleton Base: A Journey to the Moon (magyarul: Shackleton Holdbázis)**, a két olasz tervező, **Fabio Lopiano** és **Nestore Mangone** 2024-es stratégiai játéka. A hazai kiadást a **Vagabund Kiadó** készítette el, és a játék már a boltokban van: a GameWiz webáruháza például a novemberi újdonságai között, készleten, **24 490 forintért** kínálja. A kiadó saját webáruházában „magyar kiadás” megjelöléssel szerepel.
