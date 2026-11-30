@@ -1,12 +1,12 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 27. 23:04
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-11-30T09:05:31.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 10:05
+approvedBy: Weszprémy Gábor · 2026. 11. 30. 10:05
+chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 10:05
 title: Egy tízéves japán kockajáték és egy tábla nélküli autóverseny lett a SPIEL látogatóinak kedvence
 description: A német Fairplay magazin Scoutaktion-szavazásán az essi vásár közönsége a Nokosu Dice-t és a Vroomot értékelte a legjobbra. A Greenwood a második lett a kenner–expert listán, a Vroomot 2027-ben a Gémklub adja ki magyarul.
 date: 2026-11-27T15:00:00+01:00
@@ -17,12 +17,12 @@ tags:
   - Essen Spiel
   - Fairplay
 jatekok:
-  - 'Nokosu Dice #294693'
-  - 'Greenwood #469383'
+  - "Nokosu Dice #294693"
+  - "Greenwood #469383"
   - Gibberers
   - Tea & Rum
   - Vantage
-  - 'Vroom #461381'
+  - "Vroom #461381"
   - Die magische Bibliothek
   - Space Lab
 magyarCimek: |-
@@ -34,11 +34,11 @@ magyarCimek: |-
   Vroom: a BGG szerint nincs magyar kiadása (BGG #461381)
   Die magische Bibliothek: a BGG szerint nincs magyar kiadása (BGG #479467)
   Space Lab → Vesmírná laborka (Reflexshop, 2026; BGG #449974)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796029488775.png
-imageAlt: ''
-imageCredit: 'Kép: Gémklub'
-imageSuggestion: 'Hivatalos sajtókép nem került elő: a Pegasus Spiele Nokosu Dice-termékoldalát és a Fairplay Scoutaktion oldalát nem sikerült ellenőrizni. Javaslat: a Nokosu Dice dobozképe a Pegasus Spiele termékoldaláról (Kép: Pegasus Spiele), vagy a Vroom dobozképe a Gémklub bejelentéséből (Kép: Gémklub). Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Gémklub"
+imageSuggestion: "Hivatalos sajtókép nem került elő: a Pegasus Spiele Nokosu Dice-termékoldalát és a Fairplay Scoutaktion oldalát nem sikerült ellenőrizni. Javaslat: a Nokosu Dice dobozképe a Pegasus Spiele termékoldaláról (Kép: Pegasus Spiele), vagy a Vroom dobozképe a Gémklub bejelentéséből (Kép: Gémklub). Kép nélkül is rendben van."
 sources:
   - name: Board Game Beat (W. Eric Martin) – Memorials for Jack Kittridge and Ken St. Andre (a Fairplay végeredményéről is)
     url: https://www.wericmartin.com/memorials-for-jack-kittridge-and-ken-st-andre/
