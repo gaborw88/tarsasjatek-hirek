@@ -29,6 +29,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 07:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Scoundrels: a BGG szerint nincs magyar kiadása (BGG #465820)
+  Lands of Evershade: a BGG szerint nincs magyar kiadása (BGG #415848)
+  S.T.A.L.K.E.R. The Board Game → S.T.A.L.K.E.R.: A társasjáték (Delta Vision Publishing, 2026; BGG #381246)
 ---
 
 A lengyel **Awaken Realms** kedden, december 1-jén indítja a Gamefoundon új nagy dobozos játékának, a **Scoundrels**-nek a közösségi finanszírozási kampányát. A visszaszámláló a Backseat Gamer szerint brit idő szerint 17 órára mutat, ami magyar idő szerint 18 óra. Az érdeklődés jelentős: november 26-án csaknem 25 ezren követték a kampány előzetes oldalát.

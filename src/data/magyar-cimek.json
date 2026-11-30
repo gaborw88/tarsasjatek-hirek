@@ -1268,6 +1268,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
   },
+  "Lands of Evershade #415848": {
+    "id": "415848",
+    "nev": "Lands of Evershade",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
+  },
   "Legends of Andor #127398": {
     "id": "127398",
     "nev": "Legends of Andor",
@@ -1667,6 +1679,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-28"
   },
+  "S.T.A.L.K.E.R. The Board Game #381246": {
+    "id": "381246",
+    "nev": "S.T.A.L.K.E.R. The Board Game",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "S.T.A.L.K.E.R.: A társasjáték"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
+  },
   "Schadenfreude": {
     "id": "324711",
     "nev": "Schadenfreude",
@@ -1689,6 +1724,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Scoundrels": {
+    "id": "465820",
+    "nev": "Scoundrels",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
   },
   "Space Lab": {
     "id": "449974",
