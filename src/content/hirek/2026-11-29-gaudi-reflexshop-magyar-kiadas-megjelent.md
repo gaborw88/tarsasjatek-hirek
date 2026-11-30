@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 11:01
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Trencadís-mozaik és három pillér: magyarul is megjelent a Gaudí a Reflexshopnál'
-description: 'Boltokba került a Devir idei Gaudí-társasjátékának magyar kiadása: a Reflexshop gondozásában megjelent lapkalerakós stratégiai játékban a katalán építész segítőiként építünk mozaikokat, és csak a leggyengébb két pontszámunk számít.'
+published: true
+publishedAt: 2026-11-30T21:32:42.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 22:32
+approvedBy: Weszprémy Gábor · 2026. 11. 30. 22:32
+chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 22:32
+title: "Trencadís-mozaik és három pillér: magyarul is megjelent a Gaudí a Reflexshopnál"
+description: "Boltokba került a Devir idei Gaudí-társasjátékának magyar kiadása: a Reflexshop gondozásában megjelent lapkalerakós stratégiai játékban a katalán építész segítőiként építünk mozaikokat, és csak a leggyengébb két pontszámunk számít."
 date: 2026-11-29T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -18,13 +18,13 @@ tags:
   - Reflexshop
   - Devir
 jatekok:
-  - 'Gaudí #457557'
-magyarCimek: 'Gaudí → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #457557)'
-youtube: ''
+  - "Gaudí #457557"
+magyarCimek: "Gaudí → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #457557)"
+youtube: ""
 image: /images/uploads/pasted-image-1796074337788.png
-imageAlt: ''
-imageCredit: 'Kép: Reflexshop / Devir'
-imageSuggestion: 'Hivatalos dobozkép a Reflexshop termékoldaláról: https://reflexshop.hu/img/51636/DEGARS/0x0,r,1792665698/DEGARS.webp (termékoldal: https://reflexshop.hu/Gaudi) – javasolt forrásmegjelölés: Kép: Reflexshop / Devir'
+imageAlt: ""
+imageCredit: "Kép: Reflexshop / Devir"
+imageSuggestion: "Hivatalos dobozkép a Reflexshop termékoldaláról: https://reflexshop.hu/img/51636/DEGARS/0x0,r,1792665698/DEGARS.webp (termékoldal: https://reflexshop.hu/Gaudi) – javasolt forrásmegjelölés: Kép: Reflexshop / Devir"
 sources:
   - name: Reflexshop – Gaudí társasjáték (termékoldal)
     url: https://reflexshop.hu/Gaudi
