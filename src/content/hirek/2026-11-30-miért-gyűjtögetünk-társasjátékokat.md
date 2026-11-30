@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 11. 30. 17:47"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: ''
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-11-30T16:47:49.000Z
+lastEditedBy: ""
+approvedBy: ""
+chiefApprovedBy: ""
 title: Miért gyűjtögetünk társasjátékokat?
-description: 'A társasjátékosok egyik örök dilemmája: miért veszünk újabb és újabb játékokat, amikor a polcaink már rég megteltek, és a meglévő gyűjteményünk egy részét még ki sem próbáltuk? Az újdonságok iránti kíváncsiság, a gyűjtés öröme és a kimaradástól való félelem (FOMO) mind szerepet játszhatnak ebben. De vajon tényleg baj, ha több játékunk van, mint amennyivel valaha játszani fogunk? Spenjam, a DOBJektív vendégszerzője, személyes hangvételű, önironikus glosszájában járja körül a kérdést – miközben a cikk végére maga sem tud ellenállni egy újabb előrendelésnek.'
+description: "A társasjátékosok egyik örök dilemmája: miért veszünk újabb és újabb játékokat, amikor a polcaink már rég megteltek, és a meglévő gyűjteményünk egy részét még ki sem próbáltuk? Az újdonságok iránti kíváncsiság, a gyűjtés öröme és a kimaradástól való félelem (FOMO) mind szerepet játszhatnak ebben. De vajon tényleg baj, ha több játékunk van, mint amennyivel valaha játszani fogunk? Spenjam, a DOBJektív vendégszerzője, személyes hangvételű, önironikus glosszájában járja körül a kérdést – miközben a cikk végére maga sem tud ellenállni egy újabb előrendelésnek."
 date: 2026.11.30 15:24
 type: sajat
 author: Spenjam
@@ -17,12 +17,12 @@ tags:
   - Vendégvélemény
   - FOMO
 jatekok: []
-magyarCimek: ''
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: ''
+magyarCimek: ""
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: ""
 sources: []
 ---
 
