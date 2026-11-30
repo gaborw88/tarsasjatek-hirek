@@ -9,6 +9,9 @@
 //  - Ha egy ellenőrzött (nem megbízható) szerkesztő egy már jóváhagyott cikk
 //    szövegét módosítja, a cikk újra főszerkesztői jóváhagyásra kerül.
 //  - Rögzíti: ki szerkesztette utoljára, ki hagyta jóvá – időponttal együtt.
+//  - Késleltetett megjelenés: ha egyszerre több cikk kap jóváhagyást, egymás után,
+//    óránként kerülnek ki (sorban állás). Az „azonnal” kapcsolóval egy fontos hír
+//    a sort megelőzve, rögtön megjelenik.
 // =====================================================================
 import { execSync } from 'node:child_process';
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
@@ -45,8 +48,16 @@ function loadEditors(text) {
   return map;
 }
 
-const STATUS = { draft: '⏳ tervezet', waiting: '👀 főszerkesztőre vár', live: '✅ megjelent' };
-const statusOf = (d) => (d.approved ? (d.chiefApproved ? STATUS.live : STATUS.waiting) : STATUS.draft);
+const GAP_MS = 60 * 60 * 1000; // két cikk megjelenése között legalább ennyi idő telik el (1 óra)
+const NOW = Date.now();
+const STATUS = { draft: '⏳ tervezet', waiting: '👀 főszerkesztőre vár', live: '✅ megjelent', queued: '🕒 időzítve' };
+const statusOf = (d) => {
+  if (!d.approved) return STATUS.draft;
+  if (!d.chiefApproved) return STATUS.waiting;
+  const at = d.publishedAt ? new Date(d.publishedAt).getTime() : 0;
+  return at > NOW ? `${STATUS.queued} – megjelenik: ${hhmm(at)}` : STATUS.live;
+};
+const hhmm = (t) => new Intl.DateTimeFormat('hu-HU', { timeZone: 'Europe/Budapest', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).format(new Date(t));
 
 // --- Mely fájlok változtak, és ki módosította őket utoljára? -----------------
 const hasBefore = BEFORE && !ZERO.test(BEFORE) && tryShow(BEFORE, 'package.json') !== null;
@@ -102,6 +113,7 @@ for (const [file, who] of lastAuthor) {
 }
 
 // --- 2. Cikkek -----------------------------------------------------------------
+const items = []; // az újonnan megjelenő cikkek sorba állításához előbb mindent feldolgozunk
 for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   const file = `${DIR}/${f}`;
   const cur = parseMd(readFileSync(file, 'utf8'));
@@ -160,16 +172,33 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   }
 
   d.published = !!(d.approved && d.chiefApproved);
-  d.status = statusOf(d);
-  // A megjelenés (jóváhagyás) időpontja – az RSS-csatorna és a Facebook-posztolás ehhez igazodik
-  if (d.published && !d.publishedAt) {
-    // A mentés (commit) időpontja – így két egyszerre futó feldolgozás ugyanazt az eredményt adja
-    d.publishedAt = new Date(lastAuthor.has(file) ? (lastTime.get(file) || Date.now()) : d.date).toISOString();
-  }
   if (!d.published && 'publishedAt' in d) delete d.publishedAt;
+  if (!d.published && d.azonnal) d.azonnal = false; // a kapcsoló visszaáll, ha a cikk visszakerül tervezetbe
+  // A mentés (commit) időpontja – így két egyszerre futó feldolgozás ugyanazt az eredményt adja
+  const when = new Date(lastAuthor.has(file) ? (lastTime.get(file) || NOW) : d.date).getTime();
+  // Már időzített cikknél utólag bekapcsolták az „azonnal” kapcsolót -> most rögtön kimegy
+  if (d.published && d.publishedAt && d.azonnal && lastAuthor.has(file) && new Date(d.publishedAt).getTime() > when) {
+    d.publishedAt = new Date(when).toISOString();
+  }
+  items.push({ f, file, d, body: cur.body, before, when });
+}
 
+// --- 3. Sorba állítás: az újonnan jóváhagyott cikkek óránként egymás után jelennek meg ---
+const queued = () => items.filter((x) => x.d.published && x.d.publishedAt && !x.d.azonnal)
+  .map((x) => new Date(x.d.publishedAt).getTime());
+const fresh = items.filter((x) => x.d.published && !x.d.publishedAt)
+  .sort((a, b) => a.when - b.when || a.f.localeCompare(b.f));
+for (const x of fresh) {
+  if (x.d.azonnal) { x.d.publishedAt = new Date(x.when).toISOString(); continue; }
+  // a legkésőbbi (már megjelent vagy sorban álló) cikk után legalább 1 órával
+  const last = Math.max(0, ...queued());
+  x.d.publishedAt = new Date(Math.max(x.when, last + GAP_MS)).toISOString();
+}
+
+for (const { f, file, d, body, before } of items) {
+  d.status = statusOf(d);
   if (JSON.stringify(d) !== before) {
-    writeMd(file, d, cur.body);
+    writeMd(file, d, body);
     changedSomething = true;
     console.log(`${f}: ${d.status}`);
   }

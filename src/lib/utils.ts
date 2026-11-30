@@ -3,10 +3,15 @@ import { existsSync } from 'node:fs';
 
 export type Article = CollectionEntry<'hirek'>;
 
+/** Jóváhagyott, és a megjelenés (sorban állás utáni) időpontja már elérkezett. */
+export function isLive(data: { published?: boolean; publishedAt?: Date }): boolean {
+  return !!data.published && (!data.publishedAt || data.publishedAt.getTime() <= Date.now());
+}
+
 /** Csak a jóváhagyott cikkek, legújabb elöl. Fejlesztői előnézetben a tervezetek is látszanak. */
 export async function getPublished(): Promise<Article[]> {
   const showDrafts = import.meta.env.DEV;
-  const all = await getCollection('hirek', ({ data }) => showDrafts || data.published);
+  const all = await getCollection('hirek', ({ data }) => showDrafts || isLive(data));
   return all.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 

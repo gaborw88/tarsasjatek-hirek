@@ -1,0 +1,92 @@
+# Időzített (sorban álló) cikkek kitétele: 15 percenként megnézi, sorra került-e egy cikk,
+# és ha igen, újraépíti az oldalt. Külön fut, hogy ne szorítsa ki a mentések utáni közzétételt.
+name: Időzített cikkek
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: idozitett
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Van esedékes cikk?
+        id: check
+        run: |
+          out=$(node scripts/idozitett-esedekes.mjs); echo "$out"
+          echo "$out" | grep -q ESEDEKES && echo "run=true" >> "$GITHUB_OUTPUT" || echo "run=false" >> "$GITHUB_OUTPUT"
+      - if: steps.check.outputs.run == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          check-latest: true
+          cache: npm
+      - if: steps.check.outputs.run == 'true'
+        run: npm ci
+      # Csak az állapotot frissíti (időzítve -> megjelent); a mentést a sikeres kitétel után végezzük
+      - if: steps.check.outputs.run == 'true'
+        env:
+          BEFORE: ${{ github.sha }}
+          AFTER: ${{ github.sha }}
+        run: node scripts/jovahagyas.mjs
+      - if: steps.check.outputs.run == 'true'
+        run: npm run build
+        env:
+          SITE_URL: https://dobjektiv.hu
+          BASE_PATH: /
+      - if: steps.check.outputs.run == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # Csak sikeres kitétel után írjuk át az állapotot – különben 15 perc múlva újra próbálkozik
+  allapot:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            out=$(BEFORE=HEAD AFTER=HEAD node scripts/jovahagyas.mjs); echo "$out"
+            echo "$out" | grep -q VALTOZOTT || exit 0
+            git add -A src/content/hirek
+            git commit -q -m "Időzített cikk megjelent" || exit 0
+            git push -q origin HEAD:main && exit 0
+            sleep 3
+          done

@@ -24,6 +24,9 @@ collections:
       - label: "👀 Főszerkesztőre vár"
         field: status
         pattern: "főszerkesztőre"
+      - label: "🕒 Időzítve (sorban áll)"
+        field: status
+        pattern: "időzítve"
       - label: "✅ Megjelent"
         field: status
         pattern: "megjelent"
@@ -55,11 +58,17 @@ collections:
         label: "👑 Főszerkesztő: jóváhagyom"
         widget: boolean
         default: false
+      - name: azonnal
+        label: "⚡ Azonnali megjelenés (fontos hír)"
+        widget: boolean
+        default: false
+        hint: "Alapból kikapcsolva: a jóváhagyott cikkek sorban, egymás után óránként jelennek meg. Ha bekapcsolod, ez a cikk a sort megelőzve rögtön kikerül (időzített cikknél is)."
       - name: published
         widget: hidden
         default: false
       - name: publishedAt
-        label: "Jóváhagyás dátuma"
+        label: "Megjelenés időpontja"
+        hint: "Jóváhagyás után a rendszer tölti ki. Ha több cikk vár, óránként jön a következő."
         widget: datetime
         date_format: "YYYY.MM.DD"
         time_format: "HH:mm"

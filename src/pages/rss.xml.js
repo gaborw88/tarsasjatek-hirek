@@ -1,9 +1,10 @@
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import { SITE } from '../site.config';
+import { isLive } from '../lib/utils';
 
 export async function GET(context) {
-  const items = (await getCollection('hirek', ({ data }) => data.published))
+  const items = (await getCollection('hirek', ({ data }) => isLive(data)))
     .sort((a, b) => (b.data.publishedAt ?? b.data.date).valueOf() - (a.data.publishedAt ?? a.data.date).valueOf())
     .slice(0, 50);
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
