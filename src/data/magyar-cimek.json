@@ -1884,6 +1884,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "Shackleton Base: A Journey to the Moon #408180": {
+    "id": "408180",
+    "nev": "Shackleton Base: A Journey to the Moon",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Vagabund"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Shackleton Holdbázis: A kráter árnyékában"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
+  },
   "Space Lab": {
     "id": "449974",
     "nev": "Space Lab",

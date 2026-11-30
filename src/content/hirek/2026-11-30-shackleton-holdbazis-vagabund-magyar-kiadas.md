@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 23:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Shackleton Base: A Journey to the Moon → Shackleton Holdbázis: A kráter árnyékában (Vagabund, 2026; BGG #408180)"
 ---
 
 Magyar nyelven is megjelent a **Shackleton Base: A Journey to the Moon (magyarul: Shackleton Holdbázis)**, a két olasz tervező, **Fabio Lopiano** és **Nestore Mangone** 2024-es stratégiai játéka. A hazai kiadást a **Vagabund Kiadó** készítette el, és a játék már a boltokban van: a GameWiz webáruháza például a novemberi újdonságai között, készleten, **24 490 forintért** kínálja. A kiadó saját webáruházában „magyar kiadás” megjelöléssel szerepel.
