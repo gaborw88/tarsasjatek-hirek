@@ -2,23 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Druidák ellen, éjszakai rajtaütésekkel: magyarul is megjelent a Greenwood"
 description: "Megérkezett a boltokba a Feuerland Spiele idei esseni slágerének magyar kiadása: a Gémklub gondozásában megjelent Greenwood 29 990 forintért kapható."
 date: 2026-11-30T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Gémklub", "Feuerland Spiele", "Greenwood"]
-jatekok: ["Greenwood #469383"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Gémklub
+  - Feuerland Spiele
+  - Greenwood
+jatekok:
+  - "Greenwood #469383"
 image: ""
 imageSuggestion: "Hivatalos dobozkép a Gémklub termékoldaláról: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P24722_1.jpg (termékoldal: https://www.gemklub.hu/greenwood-16340) – javasolt forrásmegjelölés: Kép: Gémklub"
 sources:
-  - name: "Gémklub – Greenwood társasjáték (termékoldal)"
-    url: "https://www.gemklub.hu/greenwood-16340"
+  - name: Gémklub – Greenwood társasjáték (termékoldal)
+    url: https://www.gemklub.hu/greenwood-16340
   - name: "Gémklub – Új megjelenés: Greenwood"
-    url: "https://www.gemklub.hu/uj-megjelenes-greenwood-2740"
+    url: https://www.gemklub.hu/uj-megjelenes-greenwood-2740
   - name: "GameWiz – November: újdonságok"
-    url: "https://www.gamewiz.hu/ujdonsagok-170/november-428"
+    url: https://www.gamewiz.hu/ujdonsagok-170/november-428
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 15:04
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Nem sokkal a német boltpremier után már magyarul is kapható a **Greenwood**, az idei Spiel Essen egyik legtöbbet emlegetett újdonsága. A **Feuerland Spiele** nagy stratégiai játékának magyar kiadását a **Gémklub** készítette el: a kiadó webáruházában és mindhárom budapesti boltjában (Corvin, Fény utca, Sugár) is készleten van, az ára **29 990 forint**. A játék más hazai webáruházak (például a GameWiz) novemberi újdonságai között is szerepel.
