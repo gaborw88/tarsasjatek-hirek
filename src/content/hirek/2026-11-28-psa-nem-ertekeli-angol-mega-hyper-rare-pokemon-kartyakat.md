@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 11. 30. 15:47"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 14:56
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Fakul az aranyfólia: a PSA nem értékeli tovább az angol nyelvű Mega Hyper Rare Pokémon-kártyákat'
+published: true
+publishedAt: 2026-11-30T14:47:49.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 14:49
+approvedBy: Weszprémy Gábor · 2026. 11. 30. 14:49
+chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 14:49
+title: "Fakul az aranyfólia: a PSA nem értékeli tovább az angol nyelvű Mega Hyper Rare Pokémon-kártyákat"
 description: A világ legnagyobb kártyaértékelő cége gyártási hibára hivatkozva leállította az arany színű angol Mega Hyper Rare Pokémon-lapok osztályozását. A japán változatokat továbbra is fogadja.
 date: 2026-11-28T15:00:00+01:00
 type: gyujtott
@@ -19,13 +19,13 @@ tags:
   - Pokémon
   - Kártyaértékelés
 jatekok:
-  - 'Pokémon Trading Card Game #2165'
-magyarCimek: 'Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)'
-youtube: ''
+  - "Pokémon Trading Card Game #2165"
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
+youtube: ""
 image: /images/uploads/pasted-image-1794343922719.png
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs: a PSA bejelentése mellett nincs letölthető sajtóanyag, a hírportálok képei pedig nem használhatók. Kép nélkül is rendben van; ha mégis kell, a PSA logója az arculati oldalukról, vagy kérj képet a The Pokémon Company sajtóosztályától.'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Iparági hír, hivatalos sajtókép nincs: a PSA bejelentése mellett nincs letölthető sajtóanyag, a hírportálok képei pedig nem használhatók. Kép nélkül is rendben van; ha mégis kell, a PSA logója az arculati oldalukról, vagy kérj képet a The Pokémon Company sajtóosztályától."
 sources:
   - name: PSA – PSA Stops Grading English Mega Hyper Rare Pokémon Cards
     url: https://www.psacard.com/articles/articleview/15794/psa-stops-grading-english-mega-hyper-rare-pokemon-cards
