@@ -2,24 +2,33 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Tolvajbanda a hősök helyett: kedden indul az Awaken Realms új lopakodós kalandjátéka, a Scoundrels"
-description: "December 1-jén, magyar idő szerint 18 órakor nyílik a Gamefoundon a Scoundrels kampánya. A lengyel Awaken Realms kooperatív játékában egy tolvajbanda tagjaiként kell őrök mellett elosonni és nagy rablásokat végrehajtani."
+description: December 1-jén, magyar idő szerint 18 órakor nyílik a Gamefoundon a Scoundrels kampánya. A lengyel Awaken Realms kooperatív játékában egy tolvajbanda tagjaiként kell őrök mellett elosonni és nagy rablásokat végrehajtani.
 date: 2026-11-30T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gamefound", "Awaken Realms"]
-jatekok: ["Scoundrels", "Lands of Evershade #415848", "S.T.A.L.K.E.R. The Board Game #381246"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gamefound
+  - Awaken Realms
+jatekok:
+  - Scoundrels
+  - "Lands of Evershade #415848"
+  - "S.T.A.L.K.E.R. The Board Game #381246"
 imageSuggestion: "Hivatalos sajtókép nem találtam. A kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/awaken-realms/scoundrels) az Awaken Realms által feltöltött képek használhatók – javasolt forrásmegjelölés: Kép: Awaken Realms. Szerkesztő ellenőrizze a felhasználási jogot."
 sources:
-  - name: "Backseat Gamer – Scoundrels Brings Awaken Realms' Heist Crawler to Gamefound 1 Dec"
-    url: "https://www.backseatgamer.com/news/scoundrels-brings-awaken-realms-heist-crawler-to-gamefound-1-dec"
-  - name: "Backseat Gamer – Awaken Realms' Scoundrels Is a Co-op Stealth Heist Crawler"
-    url: "https://www.backseatgamer.com/news/awaken-realms-scoundrels-is-a-co-op-stealth-heist-crawler"
-  - name: "Brettspielbox – Brettspiel Crowdfunding News 48/26"
-    url: "https://brettspielbox.de/brettspiel-crowdfunding-news-48-26/"
-  - name: "Gamefound – Scoundrels by Awaken Realms (kampányoldal)"
-    url: "https://gamefound.com/en/projects/awaken-realms/scoundrels"
+  - name: Backseat Gamer – Scoundrels Brings Awaken Realms' Heist Crawler to Gamefound 1 Dec
+    url: https://www.backseatgamer.com/news/scoundrels-brings-awaken-realms-heist-crawler-to-gamefound-1-dec
+  - name: Backseat Gamer – Awaken Realms' Scoundrels Is a Co-op Stealth Heist Crawler
+    url: https://www.backseatgamer.com/news/awaken-realms-scoundrels-is-a-co-op-stealth-heist-crawler
+  - name: Brettspielbox – Brettspiel Crowdfunding News 48/26
+    url: https://brettspielbox.de/brettspiel-crowdfunding-news-48-26/
+  - name: Gamefound – Scoundrels by Awaken Realms (kampányoldal)
+    url: https://gamefound.com/en/projects/awaken-realms/scoundrels
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 07:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A lengyel **Awaken Realms** kedden, december 1-jén indítja a Gamefoundon új nagy dobozos játékának, a **Scoundrels**-nek a közösségi finanszírozási kampányát. A visszaszámláló a Backseat Gamer szerint brit idő szerint 17 órára mutat, ami magyar idő szerint 18 óra. Az érdeklődés jelentős: november 26-án csaknem 25 ezren követték a kampány előzetes oldalát.
