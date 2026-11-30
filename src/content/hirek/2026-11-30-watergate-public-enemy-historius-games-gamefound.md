@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Nixon után Al Capone: új kiadást kap a Watergate, és mellé érkezik Matthias Cramer gengszteres párbajjátéka"
-description: "A francia Historius Games a Gamefoundon gyűjt a díjnyertes kétszemélyes Watergate új kiadására és Matthias Cramer új játékára, a szesztilalom kori Chicagóban játszódó Public Enemyre. A kampány november végén még nem érte el a célját."
+description: A francia Historius Games a Gamefoundon gyűjt a díjnyertes kétszemélyes Watergate új kiadására és Matthias Cramer új játékára, a szesztilalom kori Chicagóban játszódó Public Enemyre. A kampány november végén még nem érte el a célját.
 date: 2026-11-30T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gamefound", "Historius Games", "Kétszemélyes játékok"]
-jatekok: ["Watergate #274364", "Public Enemy"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gamefound
+  - Historius Games
+  - Kétszemélyes játékok
+jatekok:
+  - "Watergate #274364"
+  - Public Enemy
 imageSuggestion: "A kiadó saját Gamefound-kampányoldalának fő képe (a Historius Games töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/13412/c324873f-649d-4251-87b3-6b1c391225bd.jpg – javasolt forrásmegjelölés: Kép: Historius Games"
 sources:
-  - name: "Backseat Gamer – Watergate Returns on Gamefound With Al Capone Duel Public Enemy"
-    url: "https://www.backseatgamer.com/news/watergate-returns-on-gamefound-with-al-capone-duel-public-enemy"
-  - name: "Brettspielbox – Brettspiel Crowdfunding News 48/26"
-    url: "https://brettspielbox.de/brettspiel-crowdfunding-news-48-26/"
-  - name: "Gamefound – Watergate & Public Enemy by Historius Games (kampányoldal)"
-    url: "https://gamefound.com/en/projects/francois-gilles-ricard/watergate-public-enemy"
+  - name: Backseat Gamer – Watergate Returns on Gamefound With Al Capone Duel Public Enemy
+    url: https://www.backseatgamer.com/news/watergate-returns-on-gamefound-with-al-capone-duel-public-enemy
+  - name: Brettspielbox – Brettspiel Crowdfunding News 48/26
+    url: https://brettspielbox.de/brettspiel-crowdfunding-news-48-26/
+  - name: Gamefound – Watergate & Public Enemy by Historius Games (kampányoldal)
+    url: https://gamefound.com/en/projects/francois-gilles-ricard/watergate-public-enemy
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 10:58
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A német Matthias Cramer 2019-es kétszemélyes kártyajátéka, a **Watergate** (magyarul: A Watergate-ügy) az elmúlt évek egyik legelismertebb párbajjátéka: abban az évben elnyerte a BoardGameGeek közönségdíjának, a Golden Geeknek a legjobb kétszemélyes játéknak járó kategóriáját. A játékban az egyik fél Nixon elnök kormányát, a másik a botrányt feltáró újságírókat irányítja. Most a francia **Historius Games** új kiadásban hozza vissza, és ugyanabban a Gamefound-kampányban mutatja be Cramer új játékát is.
