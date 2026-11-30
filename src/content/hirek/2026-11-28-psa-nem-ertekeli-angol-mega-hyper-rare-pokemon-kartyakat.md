@@ -1,9 +1,14 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Fakul az aranyfólia: a PSA nem értékeli tovább az angol nyelvű Mega Hyper Rare Pokémon-kártyákat"
+approved: true
+chiefApproved: true
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 14:56
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Fakul az aranyfólia: a PSA nem értékeli tovább az angol nyelvű Mega Hyper Rare Pokémon-kártyákat'
 description: A világ legnagyobb kártyaértékelő cége gyártási hibára hivatkozva leállította az arany színű angol Mega Hyper Rare Pokémon-lapok osztályozását. A japán változatokat továbbra is fogadja.
 date: 2026-11-28T15:00:00+01:00
 type: gyujtott
@@ -14,8 +19,13 @@ tags:
   - Pokémon
   - Kártyaértékelés
 jatekok:
-  - "Pokémon Trading Card Game #2165"
-imageSuggestion: "Iparági hír, hivatalos sajtókép nincs: a PSA bejelentése mellett nincs letölthető sajtóanyag, a hírportálok képei pedig nem használhatók. Kép nélkül is rendben van; ha mégis kell, a PSA logója az arculati oldalukról, vagy kérj képet a The Pokémon Company sajtóosztályától."
+  - 'Pokémon Trading Card Game #2165'
+magyarCimek: 'Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)'
+youtube: ''
+image: /images/uploads/pasted-image-1794343922719.png
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs: a PSA bejelentése mellett nincs letölthető sajtóanyag, a hírportálok képei pedig nem használhatók. Kép nélkül is rendben van; ha mégis kell, a PSA logója az arculati oldalukról, vagy kérj képet a The Pokémon Company sajtóosztályától.'
 sources:
   - name: PSA – PSA Stops Grading English Mega Hyper Rare Pokémon Cards
     url: https://www.psacard.com/articles/articleview/15794/psa-stops-grading-english-mega-hyper-rare-pokemon-cards
@@ -25,10 +35,6 @@ sources:
     url: https://screenrant.com/pokemon-tcg-card-ban-mega-hyper-rare/
   - name: Backseat Gamer – PSA Stops Grading Gold Mega Hyper Rare Pokémon Cards
     url: https://www.backseatgamer.com/news/psa-stops-grading-gold-mega-hyper-rare-pokmon-cards
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 14:56
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
 ---
 
 A gyűjtőpiac egyik legkeresettebb lapjai kerültek bajba: az amerikai PSA, a világ legnagyobb gyűjtőikártya-értékelő (grading) cége november 25-én bejelentette, hogy azonnali hatállyal nem fogad több angol nyelvű Mega Hyper Rare Pokémon-kártyát. Ezek a Pokémon Trading Card Game 2025-ben indult Mega Evolution korszakának arany színű, legritkább lapjai.
