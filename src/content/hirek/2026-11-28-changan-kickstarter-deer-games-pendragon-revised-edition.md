@@ -1,13 +1,13 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 11. 30. 16:47"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 23:04
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-11-30T15:47:49.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 14:59
+approvedBy: Weszprémy Gábor · 2026. 11. 30. 14:59
+chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 14:59
 title: "70 ezer euró, sosem szállított Kickstarter-kiadás: a Chang'an négyéves kálváriája"
 description: Az olasz Deer Games 2022-ben több mint 70 ezer eurót gyűjtött a Chang'an című játékra, de a támogatói kiadás sosem készült el. A játék végül 2026-ban, egy másik kiadónál, átdolgozva jelent meg.
 date: 2026-11-28T18:00:00+01:00
@@ -20,11 +20,11 @@ tags:
 jatekok:
   - "Chang'an #351849"
 magyarCimek: "Chang'an: a BGG szerint nincs magyar kiadása (BGG #351849)"
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796047150070.png
-imageAlt: ''
-imageCredit: 'Kép: Arcane Wonders'
-imageSuggestion: 'A hír egy kudarcba fulladt kampányról szól, ezért a játék promóciós képét nem javaslom (az a játék reklámjának hatna); a kiadói termékoldalak ráadásul nem voltak megnyithatók. Kép nélkül is rendben van; ha mégis kell, az átdolgozott kiadás dobozképét az Arcane Wonders sajtóosztályától lehet kérni (Kép: Arcane Wonders).'
+imageAlt: ""
+imageCredit: "Kép: Arcane Wonders"
+imageSuggestion: "A hír egy kudarcba fulladt kampányról szól, ezért a játék promóciós képét nem javaslom (az a játék reklámjának hatna); a kiadói termékoldalak ráadásul nem voltak megnyithatók. Kép nélkül is rendben van; ha mégis kell, az átdolgozott kiadás dobozképét az Arcane Wonders sajtóosztályától lehet kérni (Kép: Arcane Wonders)."
 sources:
   - name: "Brettspiel-News.de – Daniel Krause: Crowdfunding-Horror: Chang'an – 70.409 Euro eingesammelt, die Kickstarter-Ausgabe kam nie"
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16576-crowdfunding-horror-chang-an-70-409-euro-eingesammelt-die-kickstarter-ausgabe-kam-nie
