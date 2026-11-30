@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 11. 30. 11:05"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 07:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Bútorok a költöztetőautóban, igényes lakótársak: 2027-ben magyarul is jön a Rooms & Roomies'
+published: true
+publishedAt: 2026-11-30T10:05:31.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 10:25
+approvedBy: Weszprémy Gábor · 2026. 11. 30. 10:25
+chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 10:25
+title: "Bútorok a költöztetőautóban, igényes lakótársak: 2027-ben magyarul is jön a Rooms & Roomies"
 description: A Gémklub bejelentette, hogy 2027-ben magyarul is megjelenik a Rooms & Roomies, a Deep Print Games idei esseni újdonsága, amelyben a játékosok bútorokat vásárolnak, bepakolják őket egy kartonból épített költöztetőautóba, majd berendezik közös albérletüket.
 date: 2026-11-28T13:00:00+01:00
 type: gyujtott
@@ -20,15 +20,15 @@ tags:
   - Pegasus Spiele
   - Essen Spiel
 jatekok:
-  - 'Rooms & Roomies #473557'
-magyarCimek: 'Rooms & Roomies: a BGG szerint nincs magyar kiadása (BGG #473557)'
-youtube: ''
+  - "Rooms & Roomies #473557"
+magyarCimek: "Rooms & Roomies: a BGG szerint nincs magyar kiadása (BGG #473557)"
+youtube: ""
 image: /images/uploads/pasted-image-1796030689288.png
-imageAlt: ''
-imageCredit: 'Kép: Pegasus Spiele / Deep Print Games'
-imageSuggestion: 'Hivatalos sajtókép a Pegasus Spiele sajtóközleményéből: https://news.pegasus.de/wp-content/uploads/2026/11/pegasus-spiele-rooms-roomies-en.webp (a közlemény: https://news.pegasus.de/en/rooms-roomies-en/) – javasolt forrásmegjelölés: Kép: Pegasus Spiele / Deep Print Games. Ez az angol kiadás képe; a magyar dobozképet a Gémklubtól lehet kérni.'
+imageAlt: ""
+imageCredit: "Kép: Pegasus Spiele / Deep Print Games"
+imageSuggestion: "Hivatalos sajtókép a Pegasus Spiele sajtóközleményéből: https://news.pegasus.de/wp-content/uploads/2026/11/pegasus-spiele-rooms-roomies-en.webp (a közlemény: https://news.pegasus.de/en/rooms-roomies-en/) – javasolt forrásmegjelölés: Kép: Pegasus Spiele / Deep Print Games. Ez az angol kiadás képe; a magyar dobozképet a Gémklubtól lehet kérni."
 sources:
-  - name: 'Gémklub – Új megjelenés: Rooms and Roomies (hírek)'
+  - name: "Gémklub – Új megjelenés: Rooms and Roomies (hírek)"
     url: https://www.gemklub.hu/hirek
   - name: Pegasus Spiele – Make your Dream Home a reality (sajtóközlemény a Rooms & Roomies-ról)
     url: https://news.pegasus.de/en/rooms-roomies-en/
