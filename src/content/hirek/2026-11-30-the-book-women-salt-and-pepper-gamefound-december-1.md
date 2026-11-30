@@ -25,6 +25,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 10:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "The Book Women: a BGG szerint nincs magyar kiadása (BGG #474888)"
 ---
 
 A gazdasági világválság idején az Egyesült Államok New Deal-programjának egyik különös kezdeményezése volt a lovas könyvtárak hálózata: a Kentucky állambeli Appalache-hegység eldugott településeire többnyire nők vitték el lóháton vagy öszvérháton a könyveket és folyóiratokat. Ennek a történelmi epizódnak állít emléket a spanyol **Salt & Pepper Games** új játéka, a **The Book Women**, amelynek Gamefound-kampánya december 1-jén indul.

@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 10:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Watergate → A Watergate-ügy (Gémklub, 2021; BGG #274364)
+  Public Enemy: a BGG szerint nincs magyar kiadása (BGG #484037)
 ---
 
 A német Matthias Cramer 2019-es kétszemélyes kártyajátéka, a **Watergate** (magyarul: A Watergate-ügy) az elmúlt évek egyik legelismertebb párbajjátéka: abban az évben elnyerte a BoardGameGeek közönségdíjának, a Golden Geeknek a legjobb kétszemélyes játéknak járó kategóriáját. A játékban az egyik fél Nixon elnök kormányát, a másik a botrányt feltáró újságírókat irányítja. Most a francia **Historius Games** új kiadásban hozza vissza, és ugyanabban a Gamefound-kampányban mutatja be Cramer új játékát is.

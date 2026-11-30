@@ -1606,6 +1606,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-22"
   },
+  "Public Enemy": {
+    "id": "484037",
+    "nev": "Public Enemy",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
+  },
   "Queso": {
     "id": "483608",
     "nev": "Queso",
@@ -1929,6 +1941,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-29"
+  },
+  "The Book Women": {
+    "id": "474888",
+    "nev": "The Book Women",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
   },
   "The Danes": {
     "id": "450923",
@@ -2262,6 +2286,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-24"
+  },
+  "Watergate #274364": {
+    "id": "274364",
+    "nev": "Watergate",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A Watergate-ügy"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-11-30"
   },
   "What Do You Meme?": {
     "id": "226610",
