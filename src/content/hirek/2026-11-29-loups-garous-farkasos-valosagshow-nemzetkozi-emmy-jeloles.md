@@ -1,13 +1,13 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 11. 30. 23:32"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 07:03
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-11-30T22:32:42.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 22:38
+approvedBy: Weszprémy Gábor · 2026. 11. 30. 22:38
+chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 22:38
 title: Emmy-jelölésig jutott a vérfarkasos kártyajátékból készült francia valóságshow
 description: A Les Loups-Garous de Thiercelieux című partijáték alapján készült francia tévéműsor második évadát a nemzetközi Emmy-díjra jelölték. A díjat végül egy brit dokumentumsorozat kapta, de egy társasjátékos formátum ritkán jut el idáig.
 date: 2026-11-29T15:00:00+01:00
@@ -21,15 +21,15 @@ tags:
 jatekok:
   - "The Werewolves of Miller's Hollow #25821"
 magyarCimek: "The Werewolves of Miller's Hollow → Vérfarkasok Miller&#039;s Hollow-ban (Gémklub, 2018; BGG #25821)"
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796074613607.png
-imageAlt: ''
-imageCredit: 'Kép: Zygomatic / Asmodee'
-imageSuggestion: 'Hivatalos dobozkép a kiadó (Zygomatic / Asmodee) termékoldalán: https://store.asmodee.com/products/the-werewolves-of-millers-hollow – javasolt forrásmegjelölés: Kép: Zygomatic / Asmodee. A tévéműsor képeit ne használd, azokhoz a gyártó engedélye kellene.'
+imageAlt: ""
+imageCredit: "Kép: Zygomatic / Asmodee"
+imageSuggestion: "Hivatalos dobozkép a kiadó (Zygomatic / Asmodee) termékoldalán: https://store.asmodee.com/products/the-werewolves-of-millers-hollow – javasolt forrásmegjelölés: Kép: Zygomatic / Asmodee. A tévéműsor képeit ne használd, azokhoz a gyártó engedélye kellene."
 sources:
-  - name: 'Brettspiel-News.de – Werwölfe beim Emmy: TV-Show nach dem Düsterwald-Kartenspiel nominiert'
+  - name: "Brettspiel-News.de – Werwölfe beim Emmy: TV-Show nach dem Düsterwald-Kartenspiel nominiert"
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16577-werw-lfe-beim-emmy-tv-show-nach-dem-d-sterwald-kartenspiel-nominiert
-  - name: 'Variety India – International Emmy Awards 2026: Full Winners List'
+  - name: "Variety India – International Emmy Awards 2026: Full Winners List"
     url: https://varietyindia.com/international-emmy-awards-2026-vir-das-real-kashmir-football-club-miss-out-full-winners-list/
   - name: Wikipedia – International Emmy Award for Best Non-Scripted Entertainment
     url: https://en.wikipedia.org/wiki/International_Emmy_Award_for_Best_Non-Scripted_Entertainment
