@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 28. 10:58
-approvedBy: ''
-chiefApprovedBy: ''
-title: '30 éves a Bohnanza, 15 éves Andor: jubileumi kiadásokkal indítja 2027-et az AMIGO és a KOSMOS'
+published: true
+publishedAt: 2026-11-30T13:47:49.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 14:47
+approvedBy: Weszprémy Gábor · 2026. 11. 30. 14:47
+chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 14:47
+title: "30 éves a Bohnanza, 15 éves Andor: jubileumi kiadásokkal indítja 2027-et az AMIGO és a KOSMOS"
 description: Felújított Bohnanza, új Knizia-kártyajáték és két Andor legendái-kiegészítő is szerepel a két német kiadó 2027 eleji újdonságai között.
 date: 2026-11-28T15:00:00+01:00
 type: gyujtott
@@ -20,8 +20,8 @@ tags:
   - Bohnanza
   - Andor legendái
 jatekok:
-  - 'Bohnanza #11'
-  - 'Legends of Andor #127398'
+  - "Bohnanza #11"
+  - "Legends of Andor #127398"
   - Devil's Darling
   - Cat Approved
   - Lumare
@@ -35,11 +35,11 @@ magyarCimek: |-
   Lumare: nem található a BGG-n – nézd meg kézzel
   Golden Five: a BGG szerint nincs magyar kiadása (BGG #113803, bizonytalan találat – ellenőrizd, jó játék-e)
   Not Your Grandma's Bingo → A forgandó Fortuna (Reflexshop, 2027; BGG #457158, bizonytalan találat – ellenőrizd, jó játék-e)
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos sajtókép még nincs: az AMIGO és a KOSMOS a 2027-es újdonságok részleteit és képeit januárra, a nürnbergi Spielwarenmesse elé ígéri, a Board Game Beat cikkében látható képek nem javasolhatók. Javaslat: január elején az amigo-spiele.de és a kosmos.de termékoldalán érdemes dobozképet keresni (Kép: AMIGO / Kép: KOSMOS) – addig kép nélkül is rendben van.'
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos sajtókép még nincs: az AMIGO és a KOSMOS a 2027-es újdonságok részleteit és képeit januárra, a nürnbergi Spielwarenmesse elé ígéri, a Board Game Beat cikkében látható képek nem javasolhatók. Javaslat: január elején az amigo-spiele.de és a kosmos.de termékoldalán érdemes dobozképet keresni (Kép: AMIGO / Kép: KOSMOS) – addig kép nélkül is rendben van."
 sources:
   - name: Board Game Beat (W. Eric Martin) – More Early 2027 Releases from AMIGO and KOSMOS
     url: https://www.wericmartin.com/more-early-2027-releases-from-amigo-and-kosmos/
