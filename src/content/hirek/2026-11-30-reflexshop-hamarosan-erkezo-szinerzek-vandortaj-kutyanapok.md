@@ -2,22 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Színkitalálós partijáték, kutyák és macskák: új 2027-es címek a Reflexshop érkező listáján"
-description: "Magyarul jön a Hues and Cues Színérzék címmel, és a 2027-re várt újdonságok közé került a Kutyanapok, a Macskanapok és az Én még sohasem partijáték. Készül a Vándortáj újabb kiegészítője is."
+description: Magyarul jön a Hues and Cues Színérzék címmel, és a 2027-re várt újdonságok közé került a Kutyanapok, a Macskanapok és az Én még sohasem partijáték. Készül a Vándortáj újabb kiegészítője is.
 date: 2026-11-30T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Reflexshop", "Vándortáj", "Partijátékok"]
-jatekok: ["Hues and Cues", "Faraway", "Never Have I Ever"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Reflexshop
+  - Vándortáj
+  - Partijátékok
+jatekok:
+  - Hues and Cues
+  - Faraway
+  - Never Have I Ever
 imageSuggestion: "A Reflexshop új termékoldalain még csak helyőrző kép van, hivatalos magyar dobozkép nincs. Az alapjáték magyar dobozképe a kiadói termékoldalon: https://reflexshop.hu/img/51636/BLAFARS/0x0,r,1752920789/BLAFARS.webp – javasolt forrásmegjelölés: Kép: Reflexshop / Catch Up Games. Más megoldás: kérj képet a Reflexshoptól, vagy kép nélkül is rendben van."
 sources:
-  - name: "Reflexshop – Hamarosan érkező társasjátékok"
-    url: "https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo"
-  - name: "The Op – Hues and Cues"
-    url: "https://theop.games/products/hues-and-cues"
-  - name: "Reflexshop – Vándortáj"
-    url: "https://reflexshop.hu/vandortaj"
+  - name: Reflexshop – Hamarosan érkező társasjátékok
+    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
+  - name: The Op – Hues and Cues
+    url: https://theop.games/products/hues-and-cues
+  - name: Reflexshop – Vándortáj
+    url: https://reflexshop.hu/vandortaj
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 19:05
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb, 2027-re várt magyar kiadásokkal bővült a Reflexshop „hamarosan érkező” listája. A kiadó egyelőre csak a címeket és a várható megjelenési évet tette közzé: árat, pontos dátumot és részletes leírást egyik újdonsághoz sem közölt, és mindegyik termék egyelőre „nem rendelhető” állapotú.

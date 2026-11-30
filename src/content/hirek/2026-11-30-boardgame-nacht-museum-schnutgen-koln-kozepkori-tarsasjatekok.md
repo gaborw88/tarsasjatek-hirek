@@ -2,20 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Társasjátékest egy román kori templomban: több mint száz középkori témájú játékkal vár a kölni Museum Schnütgen"
 description: "December 3-án másodszor rendezik meg a Boardgame-Nachtot a kölni középkori művészeti múzeumban: ingyenes belépés, előadások, tárlatvezetés és kiadói standok várják a látogatókat."
 date: 2026-11-30T16:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Rendezvények", "Németország", "Társasjáték és kultúra"]
-jatekok: ["Die Baumeister von Köln", "Blood on the Clocktower", "Catan", "Carcassonne"]
+author: Szerkesztőség
+tags:
+  - Rendezvények
+  - Németország
+  - Társasjáték és kultúra
+jatekok:
+  - Die Baumeister von Köln
+  - Blood on the Clocktower
+  - Catan
+  - Carcassonne
 imageSuggestion: "Hivatalos sajtóképet nem találtam (a múzeum és az Asmodee rendezvényoldalát ebben a futásban nem sikerült megnyitni). Megoldás: a múzeum rendezvényoldalán (https://www.museum-schnuetgen.de/angebote/boardgame-nacht) érdemes megnézni, van-e sajtóképe vagy plakátja (forrásmegjelölés: Kép: Museum Schnütgen), vagy kérj képet a szervezőktől. Kép nélkül is rendben van."
 sources:
   - name: "Brettspiel-News.de – Boardgame-Nacht im Museum Schnütgen: Über 100 Mittelalterspiele in Köln"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16589-boardgame-nacht-im-museum-schn-tgen-ber-100-mittelalterspiele-in-k-ln"
-  - name: "Museum Schnütgen – Boardgame-Nacht (a rendezvény hivatalos oldala)"
-    url: "https://www.museum-schnuetgen.de/angebote/boardgame-nacht"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16589-boardgame-nacht-im-museum-schn-tgen-ber-100-mittelalterspiele-in-k-ln
+  - name: Museum Schnütgen – Boardgame-Nacht (a rendezvény hivatalos oldala)
+    url: https://www.museum-schnuetgen.de/angebote/boardgame-nacht
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 19:05
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Középkori műkincsek között, egy román kori templom falai alatt lehet társasozni december 3-án Kölnben. A középkori művészetnek szentelt Museum Schnütgen második alkalommal rendezi meg a Boardgame-Nacht (társasjátékos éjszaka) nevű estjét, ahol több mint száz középkori témájú társasjáték várja a látogatókat – a szervezők sajtóközleményét a Brettspiel-News.de ismertette.
