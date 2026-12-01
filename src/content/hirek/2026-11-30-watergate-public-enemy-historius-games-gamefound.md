@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 01. 18:14"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 10:58
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Nixon után Al Capone: új kiadást kap a Watergate, és mellé érkezik Matthias Cramer gengszteres párbajjátéka'
+published: true
+publishedAt: 2026-12-01T17:14:56.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 01. 16:50
+approvedBy: Weszprémy Gábor · 2026. 12. 01. 16:50
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 01. 16:50
+title: "Nixon után Al Capone: új kiadást kap a Watergate, és mellé érkezik Matthias Cramer gengszteres párbajjátéka"
 description: A francia Historius Games a Gamefoundon gyűjt a díjnyertes kétszemélyes Watergate új kiadására és Matthias Cramer új játékára, a szesztilalom kori Chicagóban játszódó Public Enemyre. A kampány november végén még nem érte el a célját.
 date: 2026-11-30T15:00:00+01:00
 type: gyujtott
@@ -19,16 +19,16 @@ tags:
   - Historius Games
   - Kétszemélyes játékok
 jatekok:
-  - 'Watergate #274364'
+  - "Watergate #274364"
   - Public Enemy
 magyarCimek: |-
   Watergate → A Watergate-ügy (Gémklub, 2021; BGG #274364)
   Public Enemy: a BGG szerint nincs magyar kiadása (BGG #484037)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796140099536.png
-imageAlt: ''
-imageCredit: 'Kép: Historius Games'
-imageSuggestion: 'A kiadó saját Gamefound-kampányoldalának fő képe (a Historius Games töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/13412/c324873f-649d-4251-87b3-6b1c391225bd.jpg – javasolt forrásmegjelölés: Kép: Historius Games'
+imageAlt: ""
+imageCredit: "Kép: Historius Games"
+imageSuggestion: "A kiadó saját Gamefound-kampányoldalának fő képe (a Historius Games töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/13412/c324873f-649d-4251-87b3-6b1c391225bd.jpg – javasolt forrásmegjelölés: Kép: Historius Games"
 sources:
   - name: Backseat Gamer – Watergate Returns on Gamefound With Al Capone Duel Public Enemy
     url: https://www.backseatgamer.com/news/watergate-returns-on-gamefound-with-al-capone-duel-public-enemy
