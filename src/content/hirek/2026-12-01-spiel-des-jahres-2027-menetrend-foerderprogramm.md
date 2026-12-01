@@ -2,21 +2,26 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Május 25-én jönnek a jelöltek, július 11-én az eredmény: megvan a Spiel des Jahres 2027 menetrendje"
-description: "A német Spiel des Jahres egyesület közzétette a 2027-es díjszezon fontos dátumait, és február végéig várja a pályázatokat a társasjátékot kulturális értékként népszerűsítő projektektől."
+description: A német Spiel des Jahres egyesület közzétette a 2027-es díjszezon fontos dátumait, és február végéig várja a pályázatokat a társasjátékot kulturális értékként népszerűsítő projektektől.
 date: 2026-12-01T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Díjak", "Spiel des Jahres"]
+author: Szerkesztőség
+tags:
+  - Díjak
+  - Spiel des Jahres
 sources:
-  - name: "Spiel des Jahres – Termine"
-    url: "https://www.spiel-des-jahres.de/termine/"
-  - name: "Spiel des Jahres – Förderprogramm"
-    url: "https://www.spiel-des-jahres.de/foerderprogramm/"
-  - name: "Brettspielbox – Brettspiel News 49/2026"
-    url: "https://brettspielbox.de/brettspielbox-brettspiel-news-49-2026/"
+  - name: Spiel des Jahres – Termine
+    url: https://www.spiel-des-jahres.de/termine/
+  - name: Spiel des Jahres – Förderprogramm
+    url: https://www.spiel-des-jahres.de/foerderprogramm/
+  - name: Brettspielbox – Brettspiel News 49/2026
+    url: https://brettspielbox.de/brettspielbox-brettspiel-news-49-2026/
 imageSuggestion: "Hivatalos logó a Spiel des Jahres sajtóoldaláról (Presseservice): https://www.spiel-des-jahres.de/wp-content/uploads/2023/05/DreierLogoSDJ-1.png – javasolt forrásmegjelölés: Kép: Spiel des Jahres e.V. (A logó felhasználási feltételeit az oldal nem részletezi; kétség esetén a presse@spiel-des-jahres.de címen lehet engedélyt kérni. Kép nélkül is rendben van.)"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 06:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A világ talán legismertebb társasjátékos elismerését odaítélő német Spiel des Jahres egyesület honlapján már olvasható a 2027-es díjszezon menetrendje. Eszerint **2027. május 25-én, kedden** hozzák nyilvánosságra mindhárom kategória – a Spiel des Jahres (az év játéka), a Kennerspiel des Jahres (az év haladóknak szóló játéka) és a Kinderspiel des Jahres (az év gyerekjátéka) – ajánlott és jelölt játékainak listáját.
