@@ -1007,6 +1007,52 @@
     "biztos": true,
     "ellenorizve": "2026-11-20"
   },
+  "Everdell": {
+    "id": "199792",
+    "nev": "Everdell",
+    "tipus": "boardgame",
+    "ev": 2018,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2019,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Everdell: Az Örökfa Árnyékában"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
+  },
+  "Everdell Emerland #455843": {
+    "id": "455843",
+    "nev": "Everdell Emerland",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Everdell: Smaragdföld"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
+  },
   "EXIT: Das Spiel – Fourth Wing: Das erste Jahr": {
     "id": "475427",
     "nev": "EXIT: Das Spiel – Fourth Wing: Das erste Jahr",

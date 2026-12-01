@@ -29,6 +29,9 @@ imageSuggestion: "Hivatalos dobozkép a kiadói partner termékoldaláról: http
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Everdell Emerland → Everdell: Smaragdföld (Gémklub, 2026; BGG #455843)
+  Everdell → Everdell: Az Örökfa Árnyékában (Gémklub, 2019; BGG #199792)
 ---
 
 Magyar nyelven is boltokba került az **Everdell Emerland**, amely a hazai kiadásban **Everdell: Smaragdföld** címet kapta. A játék a Gémklub forgalmazásában jelent meg, több hazai webáruház már raktárról kínálja, nagyjából 19 500–20 500 forintos áron.
