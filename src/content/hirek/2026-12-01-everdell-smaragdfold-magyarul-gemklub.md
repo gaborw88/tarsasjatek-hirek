@@ -2,24 +2,33 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Városépítés a dzsungelben, expedíció az elveszett városba: magyarul is kapható az Everdell: Smaragdföld"
 description: "A Gémklub forgalmazásában magyarul is megjelent az Everdell világában játszódó önálló játék, az Emerland: a tervezőpáros ezúttal az esőerdőbe küldi a kis állatokat."
 date: 2026-12-01T18:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Gémklub", "Everdell", "Starling Games"]
-jatekok: ["Everdell Emerland #455843", "Everdell"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Gémklub
+  - Everdell
+  - Starling Games
+jatekok:
+  - "Everdell Emerland #455843"
+  - Everdell
 sources:
   - name: "tarsasjatekok.com – Everdell: Smaragdföld adatlap"
-    url: "https://tarsasjatekok.com/tarsasjatek/everdell-smaragdfold-2026"
-  - name: "Kockamanó – Everdell – Smaragdföld (Gémklub)"
-    url: "https://kockamano.hu/jatek/everdell--smaragdfold-gmsta10020"
-  - name: "ICv2 – Tycoon Games Announces New 'Everdell' Game"
-    url: "https://icv2.com/articles/news/view/60727/tycoon-games-announces-new-everdell-game"
-  - name: "Matagot – Everdell Emerland"
-    url: "https://www.matagot.com/en/family-games/1132-everdell-emerland.html"
+    url: https://tarsasjatekok.com/tarsasjatek/everdell-smaragdfold-2026
+  - name: Kockamanó – Everdell – Smaragdföld (Gémklub)
+    url: https://kockamano.hu/jatek/everdell--smaragdfold-gmsta10020
+  - name: ICv2 – Tycoon Games Announces New 'Everdell' Game
+    url: https://icv2.com/articles/news/view/60727/tycoon-games-announces-new-everdell-game
+  - name: Matagot – Everdell Emerland
+    url: https://www.matagot.com/en/family-games/1132-everdell-emerland.html
 imageSuggestion: "Hivatalos dobozkép a kiadói partner termékoldaláról: https://www.matagot.com/3283-large_default/everdell-emerland.jpg – ez a francia kiadás doboza; a magyar dobozképet a Gémklub termékoldaláról (https://www.gemklub.hu/everdell-smaragdfold-15501) érdemes letölteni, azt a futás nem tudta megnyitni. Javasolt forrásmegjelölés: Kép: Gémklub / Starling Games"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 22:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyar nyelven is boltokba került az **Everdell Emerland**, amely a hazai kiadásban **Everdell: Smaragdföld** címet kapta. A játék a Gémklub forgalmazásában jelent meg, több hazai webáruház már raktárról kínálja, nagyjából 19 500–20 500 forintos áron.
