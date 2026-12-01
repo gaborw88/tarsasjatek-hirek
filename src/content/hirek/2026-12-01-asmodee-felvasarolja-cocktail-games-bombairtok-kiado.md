@@ -1,0 +1,31 @@
+---
+published: false
+approved: false
+chiefApproved: false
+status: "⏳ tervezet"
+title: "Az Asmodee-hoz kerül a Bombairtók francia kiadója, a Cocktail Games"
+description: "Felvásárolja az Asmodee a Bomb Busters, a Trio és a Top Ten kiadóját. A hatfős francia stúdió évi mintegy 10 millió eurós forgalmat bonyolít; a vételárat nem hozták nyilvánosságra."
+date: 2026-12-01T15:00:00+01:00
+type: gyujtott
+author: "Szerkesztőség"
+tags: ["Iparági hírek", "Asmodee", "Cocktail Games", "Felvásárlás", "Bomb Busters"]
+jatekok: ["Bomb Busters #413246", "Trio", "Top Ten", "Time's Up!"]
+sources:
+  - name: "Asmodee – Cocktail Games, publisher of Bomb Busters, Trio, Top Ten, joins long-time partner asmodee (sajtóközlemény, Inderes)"
+    url: "https://www.inderes.fi/en/releases/cocktail-games-publisher-of-bomb-busters-trio-top-ten-joins-long-time-partner-asmodee"
+  - name: "Brettspielbox – Brettspiel News: asmodee übernimmt Cocktail Games"
+    url: "https://brettspielbox.de/brettspiel-news-asmodee-cocktail-games/"
+imageSuggestion: "Hivatalos sajtókép az Asmodee közleménye mellől: https://storage.mfn.se/2b59fb99-bb80-44b7-bd1c-6c751753f4e2/asmodee-welcomes-cocktail-games.jpg – javasolt forrásmegjelölés: Kép: Asmodee"
+---
+
+Az Asmodee december 1-jén bejelentette, hogy megvásárolja a francia Cocktail Games kiadót. A stúdió nevéhez fűződik többek között a 2025-ben Spiel des Jahres-díjat nyert kooperatív kábelvágós játék, a Bomb Busters (magyarul: Bombairtók), valamint a Trio és a Top Ten című partijáték. A vételárat a felek nem hozták nyilvánosságra, a céget az alapító családja adta el.
+
+## Kicsi cég, nagy slágerek
+
+A Cocktail Gamest Matthieu d'Epenoux alapította 2001-ben; a kiadó hosszú ideje főként külföldi, különösen japán játékokat keres és hoz el az európai közönségnek. A cég mindössze hat embert foglalkoztat, a 2025 júliusa és 2026 júniusa közötti üzleti évben mégis nagyjából 10 millió euró árbevételt ért el, az Asmodee átlagánál jobb jövedelmezőséggel. Mivel az Asmodee már az alapítás óta forgalmazza a Cocktail Games játékait Franciaországban, később pedig más piacokon is, a kiadó bevételének mintegy 40 százaléka eddig is megjelent a csoport forgalmában.
+
+Az alapító idén júniusban hunyt el; a család közlése szerint a tárgyalások még vele kezdődtek. Thomas Koegler, az Asmodee vezérigazgatója úttörőként méltatta d'Epenoux-t, és kiemelte: „A Cocktail Games és az asmodee több mint 25 éve partnerek.” A közlemény szerint a stúdió megőrzi alkotói arculatát és vállalkozói szemléletét, közben pedig hozzáfér az Asmodee erőforrásaihoz és világméretű forgalmazói hálózatához.
+
+## Sorozatban vásárol az Asmodee
+
+Az ügylet az Asmodee idei felvásárlási sorozatába illeszkedik: a csoport korábban megvette az ATM Gaminget és megszerezte a Time's Up! partijáték jogait is, a mostani lépést pedig a közösségi, társasági játékok erősítéseként indokolja. Hogy a Bombairtók nemzetközi kiadásait érinti-e a változás (Németországban például a Pegasus Spiele adja ki, magyarul a Reflexshop), arról a bejelentés nem szól.
