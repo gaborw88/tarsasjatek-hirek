@@ -1449,6 +1449,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-28"
   },
+  "Lords of Vegas": {
+    "id": "375769",
+    "nev": "Lords of Vegas",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
+  },
   "Love Potion Factory": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"

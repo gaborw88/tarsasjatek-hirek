@@ -24,6 +24,7 @@ imageSuggestion: "Hivatalos kiadói kép: https://lonesharkgames.com/wp-content/
 approvedBy: ""
 chiefApprovedBy: ""
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 19:02
+magyarCimek: "Lords of Vegas: a BGG szerint nincs magyar kiadása (BGG #375769)"
 ---
 
 Újra a boltok polcaira kerül a Lords of Vegas, James Ernest és Mike Selinker 2010-es kaszinóépítős stratégiai játéka. Az ICv2 december 1-jei beszámolója szerint a játék új kiadását a **Medium Brow Games** adja ki, és 2027-ben juttatja el a kereskedelmi forgalomba.
