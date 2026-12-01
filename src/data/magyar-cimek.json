@@ -2249,6 +2249,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Time's Up!": {
+    "id": "1353",
+    "nev": "Time&#039;s Up!",
+    "tipus": "boardgame",
+    "ev": 1999,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-01"
+  },
   "Tokaido": {
     "id": "123540",
     "nev": "Tokaido",
@@ -2331,6 +2343,31 @@
     "biztos": true,
     "ellenorizve": "2026-11-25"
   },
+  "Top Ten": {
+    "id": "300905",
+    "nev": "Top Ten",
+    "tipus": "boardgame",
+    "ev": 2020,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Cocktail Games",
+          "Reflexshop"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Masomenos",
+      "Top 10"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
+  },
   "Trinket Trove": {
     "id": "436931",
     "nev": "Trinket Trove",
@@ -2342,6 +2379,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Trio": {
+    "id": "352515",
+    "nev": "Trio",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "nana",
+      "טריו"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
   },
   "Trucks Full of People": {
     "hiba": "nincs találat",

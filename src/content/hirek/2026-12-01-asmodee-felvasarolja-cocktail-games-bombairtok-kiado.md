@@ -28,6 +28,11 @@ imageSuggestion: "Hivatalos sajtókép az Asmodee közleménye mellől: https://
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 11:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Bomb Busters → Bombairtók (Reflexshop, 2025; BGG #413246)
+  Trio → VAN MAGYAR KIADÁS (Reflexshop, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: nana / טריו (BGG #352515)
+  Top Ten → VAN MAGYAR KIADÁS (Cocktail Games, Reflexshop, 2021), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Masomenos / Top 10 (BGG #300905)
+  Time's Up!: a BGG szerint nincs magyar kiadása (BGG #1353, bizonytalan találat – ellenőrizd, jó játék-e)
 ---
 
 Az Asmodee december 1-jén bejelentette, hogy megvásárolja a francia Cocktail Games kiadót. A stúdió nevéhez fűződik többek között a 2025-ben Spiel des Jahres-díjat nyert kooperatív kábelvágós játék, a Bomb Busters (magyarul: Bombairtók), valamint a Trio és a Top Ten című partijáték. A vételárat a felek nem hozták nyilvánosságra, a céget az alapító családja adta el.
