@@ -1,10 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Öntudatra ébredt mesterséges intelligenciák párbaja: magyarul is kapható a Kontroll 2.0"
-description: "A Gémklub kiadásában magyarul is megjelent Michael Yang kétszemélyes kártyajátékának második része, a Compile: Main 2. A Kontroll 2.0 önállóan is játszható, de keverhető az első résszel."
+approved: true
+chiefApproved: true
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 19:02
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Öntudatra ébredt mesterséges intelligenciák párbaja: magyarul is kapható a Kontroll 2.0'
+description: 'A Gémklub kiadásában magyarul is megjelent Michael Yang kétszemélyes kártyajátékának második része, a Compile: Main 2. A Kontroll 2.0 önállóan is játszható, de keverhető az első résszel.'
 date: 2026-11-29T19:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -14,20 +19,21 @@ tags:
   - Kártyajáték
   - Kétszemélyes játékok
 jatekok:
-  - "Compile: Main 2"
-  - "Compile: Main 1"
-imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P19712_1.jpg?lastmod=1791807359.1788504975 (termékoldal: https://www.gemklub.hu/kontroll-20-15343) – javasolt forrásmegjelölés: Kép: Gémklub"
+  - 'Compile: Main 2'
+  - 'Compile: Main 1'
+magyarCimek: |-
+  Compile: Main 2 → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Compile: Gold / Compile: Unidad principal 02 / Kontroll 2.0 (BGG #440606)
+  Compile: Main 1 → Kód: Ovládni kyberprostor (Gémklub, 2025; BGG #406652)
+youtube: ''
+image: /images/uploads/pasted-image-1796118466792.png
+imageAlt: ''
+imageCredit: 'Kép: Gémklub'
+imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldalán: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P19712_1.jpg?lastmod=1791807359.1788504975 (termékoldal: https://www.gemklub.hu/kontroll-20-15343) – javasolt forrásmegjelölés: Kép: Gémklub'
 sources:
   - name: Gémklub – Kontroll 2.0 (termékoldal)
     url: https://www.gemklub.hu/kontroll-20-15343
   - name: Tarsasjatekok.com – Kontroll 2.0 (adatlap)
     url: https://tarsasjatekok.com/tarsasjatek/compile-main-2-2025
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 19:02
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Compile: Main 2 → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Compile: Gold / Compile: Unidad principal 02 / Kontroll 2.0 (BGG #440606)
-  Compile: Main 1 → Kód: Ovládni kyberprostor (Gémklub, 2025; BGG #406652)
 ---
 
 Magyarul is kapható Michael Yang kétszemélyes kártyajátékának folytatása, a **Compile: Main 2 (magyarul: Kontroll 2.0)**. A Gémklub kiadásában megjelent játék a kiadó webáruházában és budapesti üzleteiben is raktáron van, ára 8590 forint.
@@ -41,5 +47,3 @@ A játék 14 éven felülieknek szól, egy parti a kiadó szerint körülbelül 
 ## Önállóan vagy az első résszel
 
 A sárga dobozos Kontroll 2.0 szintén a Gémklubnál megjelent, lila dobozos Kontroll folytatása. A kiadó szerint 12 új protokollt tartalmaz, és önálló játékként is működik, de aki az első részt is beszerezte, a két doboz protokolljait össze is keverheti.
-
-A játékot a tarsasjatekok.com is bemutatta a héten.
