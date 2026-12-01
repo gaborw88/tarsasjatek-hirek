@@ -2,22 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Felnő a gyümölcsöskert: Michael Menzel családi játékot készít a HABA klasszikusából, jön az Obstgarten 1875"
 description: "A HABA 40 éves gyerekjátéka, az Obstgarten kooperatív családi játékként tér vissza: a Michael Menzel által tervezett és illusztrált Obstgarten 1875 februárban, a nürnbergi játékvásáron mutatkozik be hivatalosan."
 date: 2026-12-01T17:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "HABA", "Michael Menzel", "Spielwarenmesse"]
-jatekok: ["Obstgarten 1875", "Orchard #5770", "Die Legenden von Andor"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - HABA
+  - Michael Menzel
+  - Spielwarenmesse
+jatekok:
+  - Obstgarten 1875
+  - "Orchard #5770"
+  - Die Legenden von Andor
 sources:
-  - name: "toys-kids.de – Haba bringt mit „Obstgarten 1875“ den Spieleklassiker an den Familientisch"
-    url: "https://www.toys-kids.de/2026/11/27/haba-bringt-mit-obstgarten-1875-den-spieleklassiker-an-den-familientisch"
-  - name: "spielwiese.at – Obstgarten wird mit Michael Menzel bei Haba erwachsen"
-    url: "https://spielwiese.at/spielenachrichten/obstgarten-wird-mit-michael-menzel-bei-haba-erwachsen"
-  - name: "spielwiese.at – Die neuen Spiele 2027 bei Haba"
-    url: "https://spielwiese.at/spielenachrichten/die-neuen-spiele-2027-bei-haba"
+  - name: toys-kids.de – Haba bringt mit „Obstgarten 1875“ den Spieleklassiker an den Familientisch
+    url: https://www.toys-kids.de/2026/11/27/haba-bringt-mit-obstgarten-1875-den-spieleklassiker-an-den-familientisch
+  - name: spielwiese.at – Obstgarten wird mit Michael Menzel bei Haba erwachsen
+    url: https://spielwiese.at/spielenachrichten/obstgarten-wird-mit-michael-menzel-bei-haba-erwachsen
+  - name: spielwiese.at – Die neuen Spiele 2027 bei Haba
+    url: https://spielwiese.at/spielenachrichten/die-neuen-spiele-2027-bei-haba
 imageSuggestion: "Hivatalos sajtókép egyelőre nem található: a játéknak még nincs termékoldala a haba-play.com-on, a hírt közlő oldalak saját fotókat vagy forrás nélküli képet használnak. Javaslat: kérj képet a HABA sajtóosztályától, vagy a februári Spielwarenmesse után nézd meg a HABA termékoldalát (Kép: HABA). Kép nélkül is rendben van."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 15:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az 1986-ban megjelent **Obstgarten** (angolul *Orchard*) a HABA egyik legismertebb gyerekjátéka: a kicsik közösen próbálják leszüretelni a gyümölcsfákat, mielőtt a holló kirakósa elkészülne. A német kiadó most a felnőttebb korosztálynak is elkészítette a saját változatát: az **Obstgarten 1875** önálló, kooperatív családi játék lesz, amelyet a Die Legenden von Andor (magyarul: Andor legendái) alkotójaként ismert **Michael Menzel** tervezett és rajzolt meg. A játékfejlesztést Matthias Karl végezte.
