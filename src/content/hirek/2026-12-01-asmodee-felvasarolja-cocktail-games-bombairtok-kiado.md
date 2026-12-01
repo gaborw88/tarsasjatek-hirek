@@ -2,20 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Az Asmodee-hoz kerül a Bombairtók francia kiadója, a Cocktail Games"
-description: "Felvásárolja az Asmodee a Bomb Busters, a Trio és a Top Ten kiadóját. A hatfős francia stúdió évi mintegy 10 millió eurós forgalmat bonyolít; a vételárat nem hozták nyilvánosságra."
+status: ⏳ tervezet
+title: Az Asmodee-hoz kerül a Bombairtók francia kiadója, a Cocktail Games
+description: Felvásárolja az Asmodee a Bomb Busters, a Trio és a Top Ten kiadóját. A hatfős francia stúdió évi mintegy 10 millió eurós forgalmat bonyolít; a vételárat nem hozták nyilvánosságra.
 date: 2026-12-01T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Asmodee", "Cocktail Games", "Felvásárlás", "Bomb Busters"]
-jatekok: ["Bomb Busters #413246", "Trio", "Top Ten", "Time's Up!"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Asmodee
+  - Cocktail Games
+  - Felvásárlás
+  - Bomb Busters
+jatekok:
+  - "Bomb Busters #413246"
+  - Trio
+  - Top Ten
+  - Time's Up!
 sources:
-  - name: "Asmodee – Cocktail Games, publisher of Bomb Busters, Trio, Top Ten, joins long-time partner asmodee (sajtóközlemény, Inderes)"
-    url: "https://www.inderes.fi/en/releases/cocktail-games-publisher-of-bomb-busters-trio-top-ten-joins-long-time-partner-asmodee"
+  - name: Asmodee – Cocktail Games, publisher of Bomb Busters, Trio, Top Ten, joins long-time partner asmodee (sajtóközlemény, Inderes)
+    url: https://www.inderes.fi/en/releases/cocktail-games-publisher-of-bomb-busters-trio-top-ten-joins-long-time-partner-asmodee
   - name: "Brettspielbox – Brettspiel News: asmodee übernimmt Cocktail Games"
-    url: "https://brettspielbox.de/brettspiel-news-asmodee-cocktail-games/"
+    url: https://brettspielbox.de/brettspiel-news-asmodee-cocktail-games/
 imageSuggestion: "Hivatalos sajtókép az Asmodee közleménye mellől: https://storage.mfn.se/2b59fb99-bb80-44b7-bd1c-6c751753f4e2/asmodee-welcomes-cocktail-games.jpg – javasolt forrásmegjelölés: Kép: Asmodee"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 11:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az Asmodee december 1-jén bejelentette, hogy megvásárolja a francia Cocktail Games kiadót. A stúdió nevéhez fűződik többek között a 2025-ben Spiel des Jahres-díjat nyert kooperatív kábelvágós játék, a Bomb Busters (magyarul: Bombairtók), valamint a Trio és a Top Ten című partijáték. A vételárat a felek nem hozták nyilvánosságra, a céget az alapító családja adta el.
