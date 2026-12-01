@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 01. 10:43"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 23:04
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Sínek, lámpások, gólemek: boltokba ér a magyar Mindclash Acélfenyves-kiegészítője'
-description: 'A Mindclash Games kétszemélyes játéka, az Ironwood (magyarul: Acélfenyves) első nagy kiegészítője, a Steel & Spirit német kiadásban is megjelent: két külön is használható modul hoz új egységeket és 30 új különleges kártyát.'
+published: true
+publishedAt: 2026-12-01T09:43:08.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 01. 09:45
+approvedBy: Weszprémy Gábor · 2026. 12. 01. 09:45
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 01. 09:45
+title: "Sínek, lámpások, gólemek: boltokba ér a magyar Mindclash Acélfenyves-kiegészítője"
+description: "A Mindclash Games kétszemélyes játéka, az Ironwood (magyarul: Acélfenyves) első nagy kiegészítője, a Steel & Spirit német kiadásban is megjelent: két külön is használható modul hoz új egységeket és 30 új különleges kártyát."
 date: 2026-11-29T17:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,22 +19,22 @@ tags:
   - Kiegészítő
   - Wonderbow Games
 jatekok:
-  - 'Ironwood #407343'
-  - 'Ironwood: Steel & Spirit #475303'
+  - "Ironwood #407343"
+  - "Ironwood: Steel & Spirit #475303"
 magyarCimek: |-
   Ironwood → Acélfenyves (Reflexshop, 2025; BGG #407343)
   Ironwood: Steel & Spirit: a BGG szerint nincs magyar kiadása (BGG #475303)
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos dobozkép (német kiadás) a Wonderbow Games termékoldaláról: https://wonderbowgames.com/cdn/shop/files/Ironwood_Stahl_und_Geist_Box_DE_CopyrightWonderbow.jpg?v=1785234395&width=1500 (termékoldal: https://wonderbowgames.com/products/ironwood-steel-and-spirit) – javasolt forrásmegjelölés: Kép: Wonderbow Games / Mindclash Games'
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos dobozkép (német kiadás) a Wonderbow Games termékoldaláról: https://wonderbowgames.com/cdn/shop/files/Ironwood_Stahl_und_Geist_Box_DE_CopyrightWonderbow.jpg?v=1785234395&width=1500 (termékoldal: https://wonderbowgames.com/products/ironwood-steel-and-spirit) – javasolt forrásmegjelölés: Kép: Wonderbow Games / Mindclash Games"
 sources:
-  - name: 'Wonderbow Games – Ironwood: Steel & Spirit (German Edition), termékoldal'
+  - name: "Wonderbow Games – Ironwood: Steel & Spirit (German Edition), termékoldal"
     url: https://wonderbowgames.com/products/ironwood-steel-and-spirit
-  - name: 'Brettspiel-News.de – Ironwood: Stahl und Geist – Schienen für die Ironclad, Laternen für den Wald'
+  - name: "Brettspiel-News.de – Ironwood: Stahl und Geist – Schienen für die Ironclad, Laternen für den Wald"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/neuerscheinungen/16579-ironwood-stahl-und-geist-schienen-f-r-die-ironclad-laternen-f-r-den-wald
-  - name: 'Mr Board Games – Ironwood: Steel & Spirit Expansion Announced for October'
+  - name: "Mr Board Games – Ironwood: Steel & Spirit Expansion Announced for October"
     url: https://mr-boardgames.com/en/news/ironwood-steel-spirit-expansion-announced-for-october/
   - name: tarsasjatekok.com – Acélfenyves adatlap
     url: https://tarsasjatekok.com/tarsasjatek/ironwood-2024
