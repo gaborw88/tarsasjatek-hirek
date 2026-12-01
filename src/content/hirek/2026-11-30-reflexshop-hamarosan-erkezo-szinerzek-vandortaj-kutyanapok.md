@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 01. 17:14"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 19:05
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Színkitalálós partijáték, kutyák és macskák: új 2027-es címek a Reflexshop érkező listáján'
+published: true
+publishedAt: 2026-12-01T16:14:56.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 01. 16:27
+approvedBy: Weszprémy Gábor · 2026. 12. 01. 16:27
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 01. 16:27
+title: "Színkitalálós partijáték, kutyák és macskák: új 2027-es címek a Reflexshop érkező listáján"
 description: Magyarul jön a Hues and Cues Színérzék címmel, és a 2027-re várt újdonságok közé került a Kutyanapok, a Macskanapok és az Én még sohasem partijáték. Készül a Vándortáj újabb kiegészítője is.
 date: 2026-11-30T15:00:00+01:00
 type: gyujtott
@@ -26,11 +26,11 @@ magyarCimek: |-
   Hues and Cues: a BGG szerint nincs magyar kiadása (BGG #302520)
   Faraway → Vándortáj (Reflexshop, 2024; BGG #385761)
   Never Have I Ever: a BGG szerint nincs magyar kiadása (BGG #193841, bizonytalan találat – ellenőrizd, jó játék-e)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796138759165.png
-imageAlt: ''
-imageCredit: 'Kép: Reflexshop / Catch Up Games'
-imageSuggestion: 'A Reflexshop új termékoldalain még csak helyőrző kép van, hivatalos magyar dobozkép nincs. Az alapjáték magyar dobozképe a kiadói termékoldalon: https://reflexshop.hu/img/51636/BLAFARS/0x0,r,1752920789/BLAFARS.webp – javasolt forrásmegjelölés: Kép: Reflexshop / Catch Up Games. Más megoldás: kérj képet a Reflexshoptól, vagy kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Reflexshop / Catch Up Games"
+imageSuggestion: "A Reflexshop új termékoldalain még csak helyőrző kép van, hivatalos magyar dobozkép nincs. Az alapjáték magyar dobozképe a kiadói termékoldalon: https://reflexshop.hu/img/51636/BLAFARS/0x0,r,1752920789/BLAFARS.webp – javasolt forrásmegjelölés: Kép: Reflexshop / Catch Up Games. Más megoldás: kérj képet a Reflexshoptól, vagy kép nélkül is rendben van."
 sources:
   - name: Reflexshop – Hamarosan érkező társasjátékok
     url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
