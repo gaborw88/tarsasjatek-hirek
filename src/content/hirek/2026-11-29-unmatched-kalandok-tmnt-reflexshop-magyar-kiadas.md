@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 01. 09:43"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 29. 15:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Megérkeztek a Tini Nindzsa Teknőcök: magyarul is kapható az Unmatched kooperatív TMNT-doboza'
-description: 'Raktárra került a Reflexshopnál az Unmatched Adventures: Teenage Mutant Ninja Turtles magyar kiadása, amelyben a négy teknőc együtt száll szembe Zúzóval és társaival. Mellette több Mars terraformálása-kiegészítő is megjelent.'
+published: true
+publishedAt: 2026-12-01T08:43:08.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 01. 08:46
+approvedBy: Weszprémy Gábor · 2026. 12. 01. 08:46
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 01. 08:46
+title: "Megérkeztek a Tini Nindzsa Teknőcök: magyarul is kapható az Unmatched kooperatív TMNT-doboza"
+description: "Raktárra került a Reflexshopnál az Unmatched Adventures: Teenage Mutant Ninja Turtles magyar kiadása, amelyben a négy teknőc együtt száll szembe Zúzóval és társaival. Mellette több Mars terraformálása-kiegészítő is megjelent."
 date: 2026-11-29T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,28 +19,28 @@ tags:
   - Unmatched
   - Restoration Games
 jatekok:
-  - 'Unmatched Adventures: Teenage Mutant Ninja Turtles #425276'
-  - 'Unmatched: Bruce Lee vs. Muhammad Ali'
+  - "Unmatched Adventures: Teenage Mutant Ninja Turtles #425276"
+  - "Unmatched: Bruce Lee vs. Muhammad Ali"
   - Terraforming Mars
-  - 'Terraforming Mars: Utopia & Cimmeria'
-  - 'Terraforming Mars: Amazonis & Vastitas'
+  - "Terraforming Mars: Utopia & Cimmeria"
+  - "Terraforming Mars: Amazonis & Vastitas"
 magyarCimek: |-
   Unmatched Adventures: Teenage Mutant Ninja Turtles → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #425276)
   Unmatched: Bruce Lee vs. Muhammad Ali: nem található a BGG-n – nézd meg kézzel
   Terraforming Mars → A Mars terraformálása (FryxGames, Reflexshop, 2017; BGG #167791)
   Terraforming Mars: Utopia & Cimmeria → A Mars terraformálása: Utopia & Cimmeria (Reflexshop, 2026; BGG #428511)
   Terraforming Mars: Amazonis & Vastitas → A Mars terraformálása: Amazonis & Vastitas (Reflexshop, 2026; BGG #406001)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796111103415.png
-imageAlt: ''
-imageCredit: 'Kép: Reflexshop'
-imageSuggestion: 'Hivatalos dobozkép a kiadó bejelentésében: https://restorationgames.com/wp-content/uploads/2026/01/TMNT-Box-Cover-Manhole-5-1024x683.jpeg – javasolt forrásmegjelölés: Kép: Restoration Games. (Ez az angol doboz; magyar dobozképet a Reflexshoptól lehet kérni.)'
+imageAlt: ""
+imageCredit: "Kép: Reflexshop"
+imageSuggestion: "Hivatalos dobozkép a kiadó bejelentésében: https://restorationgames.com/wp-content/uploads/2026/01/TMNT-Box-Cover-Manhole-5-1024x683.jpeg – javasolt forrásmegjelölés: Kép: Restoration Games. (Ez az angol doboz; magyar dobozképet a Reflexshoptól lehet kérni.)"
 sources:
   - name: Reflexshop – Hamarosan érkező társasjátékok
     url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
-  - name: 'Restoration Games – Unmatched Adventures: Teenage Mutant Ninja Turtles Available Now!'
+  - name: "Restoration Games – Unmatched Adventures: Teenage Mutant Ninja Turtles Available Now!"
     url: https://restorationgames.com/unmatched-adventures-teenage-mutant-ninja-turtles-available/
-  - name: 'The Dice Tower – Unmatched Adventures: Teenage Mutant Ninja Turtles (adatlap)'
+  - name: "The Dice Tower – Unmatched Adventures: Teenage Mutant Ninja Turtles (adatlap)"
     url: https://dicetower.com/board-game/425276
 ---
 
