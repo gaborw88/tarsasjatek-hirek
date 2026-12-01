@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 06:57
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Május 25-én jönnek a jelöltek, július 11-én az eredmény: megvan a Spiel des Jahres 2027 menetrendje'
+published: true
+publishedAt: 2026-12-01T07:43:08.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 01. 08:43
+approvedBy: Weszprémy Gábor · 2026. 12. 01. 08:43
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 01. 08:43
+title: "Május 25-én jönnek a jelöltek, július 11-én az eredmény: megvan a Spiel des Jahres 2027 menetrendje"
 description: A német Spiel des Jahres egyesület közzétette a 2027-es díjszezon fontos dátumait, és február végéig várja a pályázatokat a társasjátékot kulturális értékként népszerűsítő projektektől.
 date: 2026-12-01T13:00:00+01:00
 type: gyujtott
@@ -17,12 +17,12 @@ tags:
   - Díjak
   - Spiel des Jahres
 jatekok: []
-magyarCimek: ''
-youtube: ''
+magyarCimek: ""
+youtube: ""
 image: /images/uploads/pasted-image-1796110917660.png
-imageAlt: ''
-imageCredit: 'Kép: Spiel des Jahres e.V.'
-imageSuggestion: 'Hivatalos logó a Spiel des Jahres sajtóoldaláról (Presseservice): https://www.spiel-des-jahres.de/wp-content/uploads/2023/05/DreierLogoSDJ-1.png – javasolt forrásmegjelölés: Kép: Spiel des Jahres e.V. (A logó felhasználási feltételeit az oldal nem részletezi; kétség esetén a presse@spiel-des-jahres.de címen lehet engedélyt kérni. Kép nélkül is rendben van.)'
+imageAlt: ""
+imageCredit: "Kép: Spiel des Jahres e.V."
+imageSuggestion: "Hivatalos logó a Spiel des Jahres sajtóoldaláról (Presseservice): https://www.spiel-des-jahres.de/wp-content/uploads/2023/05/DreierLogoSDJ-1.png – javasolt forrásmegjelölés: Kép: Spiel des Jahres e.V. (A logó felhasználási feltételeit az oldal nem részletezi; kétség esetén a presse@spiel-des-jahres.de címen lehet engedélyt kérni. Kép nélkül is rendben van.)"
 sources:
   - name: Spiel des Jahres – Termine
     url: https://www.spiel-des-jahres.de/termine/
