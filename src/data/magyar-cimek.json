@@ -803,6 +803,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "Die Legenden von Andor": {
+    "id": "127398",
+    "nev": "Legends of Andor",
+    "tipus": "boardgame",
+    "ev": 2012,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Piatnik Distribution"
+        ],
+        "ev": 2012,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Andor legendái"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
+  },
   "Die magische Bibliothek": {
     "id": "479467",
     "nev": "Magical Library",
@@ -1673,6 +1696,18 @@
     "biztos": false,
     "ellenorizve": "2026-11-28"
   },
+  "Obstgarten 1875": {
+    "id": "483330",
+    "nev": "Obstgarten 1875",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
+  },
   "OkEros": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
@@ -1688,6 +1723,45 @@
     "egyebNevek": [],
     "biztos": false,
     "ellenorizve": "2026-11-20"
+  },
+  "Orchard #5770": {
+    "id": "5770",
+    "nev": "Orchard",
+    "tipus": "boardgame",
+    "ev": 1986,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Multilingual 25th anniversary edition",
+        "kiadok": [
+          "HABA"
+        ],
+        "ev": 2011,
+        "tobbnyelvu": true
+      },
+      {
+        "nev": "Multilingual edition 2020",
+        "kiadok": [
+          "HABA"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": true
+      },
+      {
+        "nev": "Multilingual edition with QR Code",
+        "kiadok": [
+          "HABA"
+        ],
+        "ev": null,
+        "tobbnyelvu": true
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Gyümölcsöskert"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-01"
   },
   "Origins of Light: A Final Fantasy Board Game #479062": {
     "id": "479062",

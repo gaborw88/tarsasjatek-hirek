@@ -28,6 +28,10 @@ imageSuggestion: "Hivatalos sajtókép egyelőre nem található: a játéknak m
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Obstgarten 1875: a BGG szerint nincs magyar kiadása (BGG #483330)
+  Orchard → Gyümölcsöskert (HABA, 2011, 2020, többnyelvű dobozban; BGG #5770)
+  Die Legenden von Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)
 ---
 
 Az 1986-ban megjelent **Obstgarten** (angolul *Orchard*) a HABA egyik legismertebb gyerekjátéka: a kicsik közösen próbálják leszüretelni a gyümölcsfákat, mielőtt a holló kirakósa elkészülne. A német kiadó most a felnőttebb korosztálynak is elkészítette a saját változatát: az **Obstgarten 1875** önálló, kooperatív családi játék lesz, amelyet a Die Legenden von Andor (magyarul: Andor legendái) alkotójaként ismert **Michael Menzel** tervezett és rajzolt meg. A játékfejlesztést Matthias Karl végezte.
