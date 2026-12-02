@@ -9,55 +9,103 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <div id="kereso"></div>
     <noscript><p>A kereséshez engedélyezd a JavaScriptet a böngésződben.</p></noscript>
   </div>
-  <link rel="stylesheet" href={`${base}pagefind/pagefind-ui.css`} />
-  <script is:inline src={`${base}pagefind/pagefind-ui.js`}></script>
   <script is:inline define:vars={{ base }}>
-    window.addEventListener('DOMContentLoaded', () => {
-      if (!window.PagefindUI) {
-        document.getElementById('kereso').innerHTML = '<p class="meta">A kereső csak a közzétett oldalon működik.</p>';
-        return;
+    // Saját találati lista: elöl azok a cikkek, amelyek a keresett szóhoz a legjobban illenek
+    // (cím, gyakori említés), és a hasonlóan jól illők között a frissebbek.
+    const PER_PAGE = 10, RERANK = 40, HALF_LIFE_DAYS = 120;
+    const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    const fmt = (iso) => { try { return new Intl.DateTimeFormat('hu-HU', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(iso)); } catch { return ''; } };
+    window.addEventListener('DOMContentLoaded', async () => {
+      const box = document.getElementById('kereso');
+      let pf;
+      try { pf = await import(`${base}pagefind/pagefind.js`); }
+      catch { box.innerHTML = '<p class="meta">A kereső csak a közzétett oldalon működik.</p>'; return; }
+      box.innerHTML = `<div class="pagefind-ui"><form class="pagefind-ui__form" role="search">
+        <input class="pagefind-ui__search-input" type="text" placeholder="Keresés a cikkekben…" aria-label="Keresés a cikkekben" autocomplete="off">
+        <button type="button" class="pagefind-ui__search-clear" hidden>Törlés</button>
+        <div class="pagefind-ui__drawer"><p class="pagefind-ui__message" aria-live="polite"></p>
+        <ol class="pagefind-ui__results"></ol>
+        <button type="button" class="pagefind-ui__button" hidden>További találatok</button></div></form></div>`;
+      const input = box.querySelector('input'), msg = box.querySelector('.pagefind-ui__message'),
+        list = box.querySelector('ol'), more = box.querySelector('.pagefind-ui__button'), clear = box.querySelector('.pagefind-ui__search-clear');
+      box.querySelector('form').addEventListener('submit', (e) => e.preventDefault());
+      let ordered = [], shown = 0, run = 0;
+
+      const card = (d) => `<li class="pagefind-ui__result"><div class="pagefind-ui__result-inner">
+        <p class="pagefind-ui__result-title"><a class="pagefind-ui__result-link" href="${esc(d.url)}">${esc(d.meta?.title)}</a></p>
+        ${d.meta?.ido ? `<p class="pagefind-ui__result-date">${fmt(d.meta.ido)}</p>` : ''}
+        <p class="pagefind-ui__result-excerpt">${d.excerpt || ''}</p></div></li>`;
+
+      async function showMore() {
+        const slice = ordered.slice(shown, shown + PER_PAGE);
+        const datas = await Promise.all(slice.map((r) => r.data ? r.data : r.res.data()));
+        list.insertAdjacentHTML('beforeend', datas.map(card).join(''));
+        shown += slice.length;
+        more.hidden = shown >= ordered.length;
       }
-      const ui = new PagefindUI({
-        element: '#kereso',
-        bundlePath: `${base}pagefind/`,
-        showSubResults: false,
-        // a frissebb cikkek elöl (a cikk dátuma szerint)
-        sort: { ido: 'desc' },
-        showImages: false,
-        resetStyles: false,
-        translations: {
-          placeholder: 'Keresés a cikkekben…',
-          clear_search: 'Törlés',
-          load_more: 'További találatok',
-          search_label: 'Keresés a cikkekben',
-          zero_results: 'Nincs találat erre: [SEARCH_TERM]',
-          many_results: '[COUNT] találat erre: [SEARCH_TERM]',
-          one_result: '1 találat erre: [SEARCH_TERM]',
-          searching: 'Keresés: [SEARCH_TERM]…',
-        },
-      });
+
+      async function search(q) {
+        const my = ++run;
+        clear.hidden = !q;
+        list.innerHTML = ''; more.hidden = true; ordered = []; shown = 0;
+        if (!q.trim()) { msg.textContent = ''; return; }
+        msg.textContent = `Keresés: ${q}…`;
+        const s = await pf.debouncedSearch(q, {}, 250);
+        if (s === null || my !== run) return;
+        const res = s.results;
+        if (!res.length) { msg.textContent = `Nincs találat erre: ${q}`; return; }
+        // Az első RERANK találatot (illeszkedés szerint) újrarangsoroljuk: illeszkedés × frissesség
+        const top = await Promise.all(res.slice(0, RERANK).map(async (r) => ({ res: r, data: await r.data() })));
+        if (my !== run) return;
+        const max = Math.max(...top.map((x) => x.res.score)) || 1, now = Date.now();
+        for (const x of top) {
+          const age = Math.max(0, (now - new Date(x.data.meta?.ido || 0).getTime()) / 864e5);
+          const fresh = Math.pow(0.5, age / HALF_LIFE_DAYS);
+          x.rank = (x.res.score / max) * (0.7 + 0.3 * fresh);
+        }
+        top.sort((a, b) => b.rank - a.rank);
+        ordered = [...top, ...res.slice(RERANK).map((r) => ({ res: r }))];
+        msg.textContent = res.length === 1 ? `1 találat erre: ${q}` : `${res.length} találat erre: ${q}`;
+        await showMore();
+      }
+
+      input.addEventListener('input', () => search(input.value));
+      more.addEventListener('click', showMore);
+      clear.addEventListener('click', () => { input.value = ''; search(''); input.focus(); });
       const q = new URLSearchParams(location.search).get('q');
-      if (q) ui.triggerSearch(q);
-      setTimeout(() => document.querySelector('#kereso input')?.focus(), 50);
+      if (q) { input.value = q; search(q); }
+      setTimeout(() => input.focus(), 50);
     });
   </script>
 </Base>
 <style is:global>
   .search-page { max-width: 760px; margin: 0 auto; padding: 8px 0 48px; }
   .search-page h1 { margin-bottom: 4px; }
-  #kereso {
-    margin-top: 24px;
-    --pagefind-ui-scale: 0.9;
-    --pagefind-ui-primary: #111;
-    --pagefind-ui-text: #111;
-    --pagefind-ui-background: #fff;
-    --pagefind-ui-border: #d8d3cc;
-    --pagefind-ui-tag: #f3efe8;
-    --pagefind-ui-border-width: 2px;
-    --pagefind-ui-border-radius: 8px;
-    --pagefind-ui-font: inherit;
+  #kereso { margin-top: 24px; }
+  #kereso .pagefind-ui__form { position: relative; }
+  #kereso .pagefind-ui__search-input {
+    width: 100%; box-sizing: border-box; height: 56px; padding: 0 96px 0 18px;
+    font: 600 18px/1 var(--f-body); color: #111; background: #fff;
+    border: 2px solid #d8d3cc; border-radius: 8px;
   }
-  #kereso .pagefind-ui__search-input:focus { outline: 3px solid #f9ab0a; outline-offset: 1px; }
-  #kereso .pagefind-ui__result-link { color: #111; font-family: var(--f-head); }
-  #kereso mark { background: #ffe3a3; color: inherit; }
+  #kereso .pagefind-ui__search-input:focus { outline: 3px solid #f9ab0a; outline-offset: 1px; border-color: #111; }
+  #kereso .pagefind-ui__search-clear {
+    position: absolute; top: 10px; right: 10px; height: 36px; padding: 0 12px;
+    font: 600 14px var(--f-body); color: #111; background: #f3efe8; border: 0; border-radius: 6px; cursor: pointer;
+  }
+  #kereso .pagefind-ui__message { margin: 18px 0 6px; font: 600 15px var(--f-body); color: #6b6259; }
+  #kereso .pagefind-ui__results { list-style: none; margin: 0; padding: 0; }
+  #kereso .pagefind-ui__result { padding: 18px 0; border-top: 1px solid #e6e1da; }
+  #kereso .pagefind-ui__result-title { margin: 0; font: 800 20px/1.25 var(--f-head); }
+  #kereso .pagefind-ui__result-link { color: #111; text-decoration: none; }
+  #kereso .pagefind-ui__result-link:hover { text-decoration: underline; text-decoration-color: #f9ab0a; text-decoration-thickness: 3px; }
+  #kereso .pagefind-ui__result-date { margin: 4px 0 6px; font-size: 13px; color: #6b6259; }
+  #kereso .pagefind-ui__result-excerpt { margin: 0; font-size: 15px; line-height: 1.55; color: #333; }
+  #kereso .pagefind-ui__button {
+    display: block; width: 100%; margin-top: 12px; height: 48px;
+    font: 700 15px var(--f-body); color: #111; background: #fff; border: 2px solid #d8d3cc; border-radius: 8px; cursor: pointer;
+  }
+  #kereso .pagefind-ui__button:hover { border-color: #111; }
+  #kereso .pagefind-ui__search-clear[hidden], #kereso .pagefind-ui__button[hidden] { display: none; }
+  #kereso mark { background: #ffe3a3; color: inherit; padding: 0 1px; }
 </style>

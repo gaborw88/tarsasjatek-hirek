@@ -89,3 +89,6 @@ h1, h2, h3, h4 { font-family: var(--f-head); line-height: 1.12; font-weight: 800
   background: var(--c-mustard); color: var(--c-ink);
   text-align: center; font-weight: 600; font-size: 0.85rem; padding: 6px; margin-bottom: 24px; border-radius: 6px;
 }
+
+/* Csak képernyőolvasónak és a keresőnek látszik */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

@@ -31,15 +31,15 @@ const sourceLabel = d.type === 'forditas' ? 'Az eredeti cikk' : 'Források';
 ---
 <Base title={d.title} description={d.description} image={d.image || ytThumb} type="article" published={d.date}>
   {!d.published && <div class="draft-banner">TERVEZET – ez a cikk még nincs jóváhagyva, a nyilvános oldalon nem látszik.</div>}
-  <article class="article" data-pagefind-body data-pagefind-sort={`ido:${d.date.toISOString()}`}>
+  <article class="article" data-pagefind-body data-pagefind-meta={`ido:${d.date.toISOString()}`}>
     <header>
-      <div class="row">
+      <div class="row" data-pagefind-ignore>
         <span class="badge" style={`background:${t.color};color:${t.text}`}>{t.label}</span>
         {d.tags.map((tg) => <a class="tag" href={url(`/cimkek/${slugifyTag(tg)}/`)}>{tg}</a>)}
       </div>
       <h1 data-pagefind-meta="title">{d.title}</h1>
       <p class="lede">{d.description}</p>
-      <p class="meta">
+      <p class="meta" data-pagefind-ignore>
         {d.author ?? SITE.defaultAuthor} · <time datetime={d.date.toISOString()} data-pagefind-meta="date">{formatDate(d.date)}</time> · {readingTime(article.body ?? '')} perc olvasás
       </p>
     </header>
@@ -65,6 +65,8 @@ const sourceLabel = d.type === 'forditas' ? 'Az eredeti cikk' : 'Források';
 
     <div class="prose"><Content /></div>
 
+    {/* a címkék kereshetők maradnak, de a találati kivonat elején nem zavarnak */}
+    <p class="sr-only">{d.tags.join(', ')}.</p>
     <div data-pagefind-ignore><Share url={pageUrl} title={d.title} /></div>
 
     {disclosure && (
