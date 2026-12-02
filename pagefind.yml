@@ -1,0 +1,5 @@
+# Kereső (Pagefind) beállításai
+# A magyar szótőkezelés az angol szavakat is „magyarul” vágja (pl. GAMA és Game ugyanaz lett),
+# ezért szótőkezelés nélkül indexelünk. A toldalékos alakokat (GAMA-tól, Catant) így is megtalálja,
+# mert a kereső a szó elejére illeszt.
+force_language: zz
