@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
-approved: false
+status: ✅ megjelent
+approved: true
 chiefApproved: true
 azonnal: true
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 22:57
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Városépítés a dzsungelben, expedíció az elveszett városba: magyarul is kapható az Everdell: Smaragdföld'
-description: 'A Gémklub forgalmazásában magyarul is megjelent az Everdell világában játszódó önálló játék, az Emerland: a tervezőpáros ezúttal az esőerdőbe küldi a kis állatokat.'
+published: true
+publishedAt: 2026-12-02T14:26:00.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 02. 15:26
+approvedBy: Weszprémy Gábor · 2026. 12. 02. 15:26
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 02. 15:26
+title: "Városépítés a dzsungelben, expedíció az elveszett városba: magyarul is kapható az Everdell: Smaragdföld"
+description: "A Gémklub forgalmazásában magyarul is megjelent az Everdell világában játszódó önálló játék, az Emerland: a tervezőpáros ezúttal az esőerdőbe küldi a kis állatokat."
 date: 2026-12-01T18:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,18 +19,18 @@ tags:
   - Everdell
   - Starling Games
 jatekok:
-  - 'Everdell Emerland #455843'
+  - "Everdell Emerland #455843"
   - Everdell
 magyarCimek: |-
   Everdell Emerland → Everdell: Smaragdföld (Gémklub, 2026; BGG #455843)
   Everdell → Everdell: Az Örökfa Árnyékában (Gémklub, 2019; BGG #199792)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796221490377.png
-imageAlt: ''
-imageCredit: 'Kép: Gémklub'
-imageSuggestion: 'Hivatalos dobozkép a kiadói partner termékoldaláról: https://www.matagot.com/3283-large_default/everdell-emerland.jpg – ez a francia kiadás doboza; a magyar dobozképet a Gémklub termékoldaláról (https://www.gemklub.hu/everdell-smaragdfold-15501) érdemes letölteni, azt a futás nem tudta megnyitni. Javasolt forrásmegjelölés: Kép: Gémklub / Starling Games'
+imageAlt: ""
+imageCredit: "Kép: Gémklub"
+imageSuggestion: "Hivatalos dobozkép a kiadói partner termékoldaláról: https://www.matagot.com/3283-large_default/everdell-emerland.jpg – ez a francia kiadás doboza; a magyar dobozképet a Gémklub termékoldaláról (https://www.gemklub.hu/everdell-smaragdfold-15501) érdemes letölteni, azt a futás nem tudta megnyitni. Javasolt forrásmegjelölés: Kép: Gémklub / Starling Games"
 sources:
-  - name: 'tarsasjatekok.com – Everdell: Smaragdföld adatlap'
+  - name: "tarsasjatekok.com – Everdell: Smaragdföld adatlap"
     url: https://tarsasjatekok.com/tarsasjatek/everdell-smaragdfold-2026
   - name: Kockamanó – Everdell – Smaragdföld (Gémklub)
     url: https://kockamano.hu/jatek/everdell--smaragdfold-gmsta10020
