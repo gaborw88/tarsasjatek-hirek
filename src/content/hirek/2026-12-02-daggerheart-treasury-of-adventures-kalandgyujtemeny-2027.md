@@ -26,6 +26,7 @@ imageSuggestion: "Hivatalos borítókép a Darrington Press bejelentéséből (n
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 23:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Daggerheart: nem található a BGG-n – nézd meg kézzel"
 ---
 
 Megkapja első hivatalos kalandgyűjteményét a Critical Role kiadójának, a **Darrington Pressnek** a 2025-ben megjelent fantasy szerepjátéka, a **Daggerheart**. A kiadó december 1-jén jelentette be a **Daggerheart: Treasury of Adventures** című kötetet, amely 2027 második negyedévében kerül a boltokba.
