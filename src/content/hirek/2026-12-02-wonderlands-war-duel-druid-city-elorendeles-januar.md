@@ -27,6 +27,9 @@ imageSuggestion: "Hivatalos sajtóképet nem találtam: a dobozkép jelenleg csa
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Wonderland's War Duel: a BGG szerint nincs magyar kiadása (BGG #451803)
+  Wonderland's War → Csodaország csatái (Gémklub, 2023; BGG #227935)
 ---
 
 A Druid City Games előrendelésre bocsátotta a **Wonderland's War: Duel** című játékot, amely a kiadó 2022-es sikerének, a Lewis Carroll Csodaországában játszódó **Wonderland's War** zsáképítős stratégiai játéknak a kétszemélyes változata. Az ICv2 beszámolója szerint a doboz 2027. január 27-én kerül a boltokba, az amerikai ajánlott fogyasztói ár 59,99 dollár.

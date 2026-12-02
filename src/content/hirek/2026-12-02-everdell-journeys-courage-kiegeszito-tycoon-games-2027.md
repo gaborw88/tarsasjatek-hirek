@@ -29,6 +29,11 @@ imageSuggestion: "Hivatalos sajtóképet nem találtam: a Tycoon Games termékol
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Everdell Journeys: a BGG szerint nincs magyar kiadása (BGG #468395)
+  Courage: An Everdell Journeys Expansion: nem található a BGG-n – nézd meg kézzel
+  Everdell → Everdell: Az Örökfa Árnyékában (Gémklub, 2019; BGG #199792)
+  Everdell Emerland → Everdell: Smaragdföld (Gémklub, 2026; BGG #455843)
 ---
 
 A Tycoon Games bejelentette, hogy 2027 áprilisában boltokba kerül a **Courage**, az idén ősszel bemutatott **Journeys: An Everdell Game** első kiegészítője. A Journeys az erdei állatok világában játszódó, népszerű **Everdell** (magyarul: Everdell: Az Örökfa Árnyékában) univerzumának legújabb, könnyedebb tagja, amelyet James A. Wilson és Clarissa A. Wilson tervezett.

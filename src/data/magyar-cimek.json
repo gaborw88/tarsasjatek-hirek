@@ -825,6 +825,10 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Courage: An Everdell Journeys Expansion": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-02"
+  },
   "Cyberpunk TCG": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-19"
@@ -1088,6 +1092,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-01"
   },
+  "Everdell #199792": {
+    "id": "199792",
+    "nev": "Everdell",
+    "tipus": "boardgame",
+    "ev": 2018,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2019,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Everdell: Az Örökfa Árnyékában"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
+  },
   "Everdell Emerland #455843": {
     "id": "455843",
     "nev": "Everdell Emerland",
@@ -1110,6 +1137,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-01"
+  },
+  "Everdell Journeys #468395": {
+    "id": "468395",
+    "nev": "Everdell Journeys",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
   },
   "EXIT: Das Spiel – Fourth Wing: Das erste Jahr": {
     "id": "475427",
@@ -2790,6 +2829,41 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-21"
+  },
+  "Wonderland's War #227935": {
+    "id": "227935",
+    "nev": "Wonderland&#039;s War",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Csodaország csatái"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
+  },
+  "Wonderland's War Duel #451803": {
+    "id": "451803",
+    "nev": "Wonderland&#039;s War Duel",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
   },
   "Wyrmspan": {
     "id": "410201",
