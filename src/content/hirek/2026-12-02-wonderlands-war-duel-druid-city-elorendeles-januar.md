@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 03. 02:22"
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 11:01
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Kötélhúzás Csodaországban: január végén boltokba kerül a Csodaország csatái kétszemélyes változata'
+published: true
+publishedAt: 2026-12-03T01:22:40.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 02. 23:56
+approvedBy: Weszprémy Gábor · 2026. 12. 02. 23:56
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 02. 23:56
+title: "Kötélhúzás Csodaországban: január végén boltokba kerül a Csodaország csatái kétszemélyes változata"
 description: "Előrendelhető a Wonderland's War: Duel, a Druid City Games zsáképítős játékának párbajváltozata; a tavaly ősszel több mint 740 ezer dollárt gyűjtő játék 2027. január 27-én érkezik a boltokba."
 date: 2026-12-02T13:00:00+01:00
 type: gyujtott
@@ -24,10 +24,10 @@ jatekok:
 magyarCimek: |-
   Wonderland's War Duel: a BGG szerint nincs magyar kiadása (BGG #451803)
   Wonderland's War → Csodaország csatái (Gémklub, 2023; BGG #227935)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796252096732.png
-imageAlt: ''
-imageCredit: 'Kép: Druid City Games'
+imageAlt: ""
+imageCredit: "Kép: Druid City Games"
 imageSuggestion: "Hivatalos sajtóképet nem találtam: a dobozkép jelenleg csak webáruházak és a BoardGameGeek oldalán érhető el, ezeket nem javaslom. Megoldás: a Druid City Games Kickstarter-kampányoldalának (Wonderland's War Duel) dobozképe – javasolt forrásmegjelölés: Kép: Druid City Games –, vagy kérj képet a kiadótól. Kép nélkül is rendben van."
 sources:
   - name: ICv2 – 'Wonderland's War Duel' Hits Preorder
