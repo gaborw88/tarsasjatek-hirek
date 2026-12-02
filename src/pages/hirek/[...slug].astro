@@ -31,7 +31,7 @@ const sourceLabel = d.type === 'forditas' ? 'Az eredeti cikk' : 'Források';
 ---
 <Base title={d.title} description={d.description} image={d.image || ytThumb} type="article" published={d.date}>
   {!d.published && <div class="draft-banner">TERVEZET – ez a cikk még nincs jóváhagyva, a nyilvános oldalon nem látszik.</div>}
-  <article class="article" data-pagefind-body>
+  <article class="article" data-pagefind-body data-pagefind-sort={`ido:${d.date.toISOString()}`}>
     <header>
       <div class="row">
         <span class="badge" style={`background:${t.color};color:${t.text}`}>{t.label}</span>

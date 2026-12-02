@@ -21,6 +21,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         element: '#kereso',
         bundlePath: `${base}pagefind/`,
         showSubResults: false,
+        // a frissebb cikkek elöl (a cikk dátuma szerint)
+        sort: { ido: 'desc' },
         showImages: false,
         resetStyles: false,
         translations: {
