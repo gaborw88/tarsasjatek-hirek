@@ -2,22 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Fiú, lány, macska, panda: Antoine Bauza és Ludovic Maublanc 15 perces Ranma 1/2-társasjátéka januárban jön az amerikai boltokba"
-description: "A francia Don't Panic Games kiadásában megjelenő, 2–4 fős lapkalerakós és -fordítós versenyjáték a népszerű manga- és animesorozat szereplőivel 2027. január 27-én kerül az amerikai boltokba, 30 dolláros áron."
+description: A francia Don't Panic Games kiadásában megjelenő, 2–4 fős lapkalerakós és -fordítós versenyjáték a népszerű manga- és animesorozat szereplőivel 2027. január 27-én kerül az amerikai boltokba, 30 dolláros áron.
 date: 2026-12-02T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Don't Panic Games", "Antoine Bauza", "Ludovic Maublanc", "Licencjáték", "Családi játék"]
-jatekok: ["Ranma 1/2: The Board Game"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Don't Panic Games
+  - Antoine Bauza
+  - Ludovic Maublanc
+  - Licencjáték
+  - Családi játék
+jatekok:
+  - "Ranma 1/2: The Board Game"
 sources:
   - name: "ICv2 – 'Ranma 1/2: The Board Game' Heads to Retail"
-    url: "https://icv2.com/articles/news/view/64008/ranma-1-2-the-board-game-heads-retail"
-  - name: "Don't Panic Games – Ranma 1/2 the boardgame (termékoldal)"
-    url: "https://www.dontpanicgames.com/en/shop/boardgames/ranma-theboardgame/"
+    url: https://icv2.com/articles/news/view/64008/ranma-1-2-the-board-game-heads-retail
+  - name: Don't Panic Games – Ranma 1/2 the boardgame (termékoldal)
+    url: https://www.dontpanicgames.com/en/shop/boardgames/ranma-theboardgame/
   - name: "Backseat Gamer – Ranma 1/2 Board Game: Antoine Bauza's 15-Minute Tile Flipper"
-    url: "https://www.backseatgamer.com/news/ranma-12-board-game-antoine-bauzas-15-minute-tile-flipper"
+    url: https://www.backseatgamer.com/news/ranma-12-board-game-antoine-bauzas-15-minute-tile-flipper
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.dontpanicgames.com/wp-content/uploads/2026/10/ranma_shop.jpg – javasolt forrásmegjelölés: Kép: Don't Panic Games"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 18:58
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Rumiko Takahashi klasszikus manga- és animesorozata, a **Ranma 1/2** is társasjátékot kapott: a francia **Don't Panic Games** kiadásában megjelenő **Ranma 1/2: The Board Game** 2027. január 27-én kerül az amerikai boltokba, 30 dolláros ajánlott áron – számolt be december 2-án az ICv2. A kiadó saját webáruházában az angol–francia nyelvű doboz 30 euróba kerül, a becsült megjelenési dátumot ott november 27-re tették.

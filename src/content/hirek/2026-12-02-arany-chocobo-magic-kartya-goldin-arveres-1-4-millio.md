@@ -2,22 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Közel 380 ezer dollár egy árverésen, 1,4 millió egy magánadásvételben: elszálltak az árany chocobós Magic-lapok árai"
 description: "A Magic: The Gathering Final Fantasy-szettjének 77 példányban készült, sorszámozott Golden Traveling Chocobo lapjából november 30-án egy példány 378 200 dollárért kelt el a Goldin aukcióján; egy másik, hibátlan állapotúnak minősített lapért a hírek szerint egy magánvásárló 1,4 millió dollárt fizetett."
 date: 2026-12-02T16:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magic: The Gathering", "Gyűjtögetős kártyajáték", "Final Fantasy", "Gyűjtői piac"]
-jatekok: ["Magic: The Gathering"]
+author: Szerkesztőség
+tags:
+  - "Magic: The Gathering"
+  - Gyűjtögetős kártyajáték
+  - Final Fantasy
+  - Gyűjtői piac
+jatekok:
+  - "Magic: The Gathering"
 sources:
-  - name: "Wargamer – MTG's serialized Gold Chocobo cards are selling for silly money, with one buyer dropping $1.4 million"
-    url: "https://www.wargamer.com/magic-the-gathering/serialized-gold-chocobo-sells"
-  - name: "Draftsim – Serialized Golden Chocobo Sells For 1.4 Million Dollars"
-    url: "https://draftsim.com/mtg-traveling-chocobo-sale/"
+  - name: Wargamer – MTG's serialized Gold Chocobo cards are selling for silly money, with one buyer dropping $1.4 million
+    url: https://www.wargamer.com/magic-the-gathering/serialized-gold-chocobo-sells
+  - name: Draftsim – Serialized Golden Chocobo Sells For 1.4 Million Dollars
+    url: https://draftsim.com/mtg-traveling-chocobo-sale/
   - name: "Screen Rant – Magic: The Gathering x Final Fantasy Card Sells For $1.4 Million"
-    url: "https://screenrant.com/magic-gathering-gold-chocobo-card-selling-1-million/"
-imageSuggestion: "Gyűjtői piaci hír, hivatalos sajtókép a lapról nincs (a cikkek aukciós és felhasználói fotókat közölnek, ezeket ne használjuk). A Wizards of the Coast Final Fantasy-szettjének hivatalos sajtó- vagy termékképét kérheted a kiadótól – kép nélkül is rendben van."
+    url: https://screenrant.com/magic-gathering-gold-chocobo-card-selling-1-million/
+imageSuggestion: Gyűjtői piaci hír, hivatalos sajtókép a lapról nincs (a cikkek aukciós és felhasználói fotókat közölnek, ezeket ne használjuk). A Wizards of the Coast Final Fantasy-szettjének hivatalos sajtó- vagy termékképét kérheted a kiadótól – kép nélkül is rendben van.
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 18:58
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Rekordközeli összegekért cserélnek gazdát a **Magic: The Gathering** és a **Final Fantasy** közös szettjének legritkább lapjai. A gyűjtögetős kártyajáték crossoverkiadásában a **Golden Traveling Chocobo** aranyszínű, sorszámozott változatából mindössze 77 darab készült, és ezek csak a szett gyűjtői boosterjeiben bukkanhatnak fel.
