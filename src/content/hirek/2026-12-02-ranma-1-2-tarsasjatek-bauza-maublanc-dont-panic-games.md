@@ -28,6 +28,7 @@ imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.d
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 18:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Ranma 1/2: The Board Game: nem található a BGG-n – nézd meg kézzel"
 ---
 
 Rumiko Takahashi klasszikus manga- és animesorozata, a **Ranma 1/2** is társasjátékot kapott: a francia **Don't Panic Games** kiadásában megjelenő **Ranma 1/2: The Board Game** 2027. január 27-én kerül az amerikai boltokba, 30 dolláros ajánlott áron – számolt be december 2-án az ICv2. A kiadó saját webáruházában az angol–francia nyelvű doboz 30 euróba kerül, a becsült megjelenési dátumot ott november 27-re tették.

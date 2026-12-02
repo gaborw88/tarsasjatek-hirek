@@ -26,6 +26,7 @@ imageSuggestion: Gyűjtői piaci hír, hivatalos sajtókép a lapról nincs (a c
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 18:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
 ---
 
 Rekordközeli összegekért cserélnek gazdát a **Magic: The Gathering** és a **Final Fantasy** közös szettjének legritkább lapjai. A gyűjtögetős kártyajáték crossoverkiadásában a **Golden Traveling Chocobo** aranyszínű, sorszámozott változatából mindössze 77 darab készült, és ezek csak a szett gyűjtői boosterjeiben bukkanhatnak fel.
