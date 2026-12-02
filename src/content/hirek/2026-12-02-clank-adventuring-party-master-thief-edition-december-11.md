@@ -29,6 +29,10 @@ imageSuggestion: "Hivatalos dobozkép (Asmodee-termékoldal): https://store.asmo
 approvedBy: ""
 chiefApprovedBy: ""
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 06:57
+magyarCimek: |-
+  Clank!: A Deck-Building Adventure → Klank!: Lopakodj és arass zajos sikert! (Reflexshop, 2018; BGG #201808)
+  Clank!: Adventuring Party: a BGG szerint nincs magyar kiadása (BGG #308918)
+  Clank!: Catacombs → Klank!: Katakombák (Reflexshop, 2025; BGG #365717)
 ---
 
 December 11-én kerül a boltokba a **Clank! Adventuring Party** új, „Master Thief Edition” változata – számolt be december 1-jén az ICv2. A 2020-ban megjelent kiegészítőt a Dire Wolf a Paul Dennen tervezte pakliépítős kalandjáték, a **Clank! A Deck-Building Adventure** idén bemutatott, felújított alapkiadásához igazította. Az ár 35 dollár.

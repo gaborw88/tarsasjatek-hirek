@@ -635,6 +635,64 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-19"
   },
+  "Clank!: A Deck-Building Adventure #201808": {
+    "id": "201808",
+    "nev": "Clank!: A Deck-Building Adventure",
+    "tipus": "boardgame",
+    "ev": 2016,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2018,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Klank!: Lopakodj és arass zajos sikert!"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
+  },
+  "Clank!: Adventuring Party": {
+    "id": "308918",
+    "nev": "Clank!: Adventuring Party",
+    "tipus": "boardgameexpansion",
+    "ev": 2020,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
+  },
+  "Clank!: Catacombs": {
+    "id": "365717",
+    "nev": "Clank!: Catacombs",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Klank!: Katakombák"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
+  },
   "Codenames": {
     "id": "178900",
     "nev": "Codenames",
