@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Kötélhúzás Csodaországban: január végén boltokba kerül a Wonderland's War kétszemélyes változata"
 description: "Előrendelhető a Wonderland's War: Duel, a Druid City Games zsáképítős játékának párbajváltozata; a tavaly ősszel több mint 740 ezer dollárt gyűjtő játék 2027. január 27-én érkezik a boltokba."
 date: 2026-12-02T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Druid City Games", "Kétszemélyes", "Kickstarter"]
-jatekok: ["Wonderland's War Duel #451803", "Wonderland's War #227935"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Druid City Games
+  - Kétszemélyes
+  - Kickstarter
+jatekok:
+  - "Wonderland's War Duel #451803"
+  - "Wonderland's War #227935"
 sources:
-  - name: "ICv2 – 'Wonderland's War Duel' Hits Preorder"
-    url: "https://icv2.com/articles/news/view/63994/wonderlands-war-duel-hits-preorder"
-  - name: "BackerKit – Wonderland's War Duel (Druid City Games kampányoldala)"
-    url: "https://www.backerkit.com/projects/druidcitygames/wonderlands-war-duel"
-  - name: "The Dice Tower – Wonderland's War Duel adatlap"
-    url: "https://dicetower.com/board-game/451803"
+  - name: ICv2 – 'Wonderland's War Duel' Hits Preorder
+    url: https://icv2.com/articles/news/view/63994/wonderlands-war-duel-hits-preorder
+  - name: BackerKit – Wonderland's War Duel (Druid City Games kampányoldala)
+    url: https://www.backerkit.com/projects/druidcitygames/wonderlands-war-duel
+  - name: The Dice Tower – Wonderland's War Duel adatlap
+    url: https://dicetower.com/board-game/451803
 imageSuggestion: "Hivatalos sajtóképet nem találtam: a dobozkép jelenleg csak webáruházak és a BoardGameGeek oldalán érhető el, ezeket nem javaslom. Megoldás: a Druid City Games Kickstarter-kampányoldalának (Wonderland's War Duel) dobozképe – javasolt forrásmegjelölés: Kép: Druid City Games –, vagy kérj képet a kiadótól. Kép nélkül is rendben van."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 11:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Druid City Games előrendelésre bocsátotta a **Wonderland's War: Duel** című játékot, amely a kiadó 2022-es sikerének, a Lewis Carroll Csodaországában játszódó **Wonderland's War** zsáképítős stratégiai játéknak a kétszemélyes változata. Az ICv2 beszámolója szerint a doboz 2027. január 27-én kerül a boltokba, az amerikai ajánlott fogyasztói ár 59,99 dollár.
