@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 30. 19:05
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Társasjátékest egy román kori templomban: több mint száz középkori témájú játékkal vár a kölni Museum Schnütgen'
-description: 'December 3-án másodszor rendezik meg a Boardgame-Nachtot a kölni középkori művészeti múzeumban: ingyenes belépés, előadások, tárlatvezetés és kiadói standok várják a látogatókat.'
+published: true
+publishedAt: 2026-12-02T15:36:41.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 02. 16:36
+approvedBy: Weszprémy Gábor · 2026. 12. 02. 16:36
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 02. 16:36
+title: "Társasjátékest egy román kori templomban: több mint száz középkori témájú játékkal vár a kölni Museum Schnütgen"
+description: "December 3-án másodszor rendezik meg a Boardgame-Nachtot a kölni középkori művészeti múzeumban: ingyenes belépés, előadások, tárlatvezetés és kiadói standok várják a látogatókat."
 date: 2026-11-30T16:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -27,13 +27,13 @@ magyarCimek: |-
   Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)
   Catan → Catan: Základní hra (Piatnik Distribution, KOSMOS, 2005, 2011, 2015; BGG #13)
   Carcassonne → VAN MAGYAR KIADÁS (Hans im Glück, Piatnik Distribution, 2000, 2015, 2017), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Carcassonne da viaggio / Carcassonne de voyage / Carcassonne Jubilee Edition / Carcassonne: Plus / Carcassonne: Reiseditie / Domínio de Carcassonne / Reise-Carcassonne / Travel Carcassonne / קרקסון / كاركاسون (BGG #822)
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos sajtóképet nem találtam (a múzeum és az Asmodee rendezvényoldalát ebben a futásban nem sikerült megnyitni). Megoldás: a múzeum rendezvényoldalán (https://www.museum-schnuetgen.de/angebote/boardgame-nacht) érdemes megnézni, van-e sajtóképe vagy plakátja (forrásmegjelölés: Kép: Museum Schnütgen), vagy kérj képet a szervezőktől. Kép nélkül is rendben van.'
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos sajtóképet nem találtam (a múzeum és az Asmodee rendezvényoldalát ebben a futásban nem sikerült megnyitni). Megoldás: a múzeum rendezvényoldalán (https://www.museum-schnuetgen.de/angebote/boardgame-nacht) érdemes megnézni, van-e sajtóképe vagy plakátja (forrásmegjelölés: Kép: Museum Schnütgen), vagy kérj képet a szervezőktől. Kép nélkül is rendben van."
 sources:
-  - name: 'Brettspiel-News.de – Boardgame-Nacht im Museum Schnütgen: Über 100 Mittelalterspiele in Köln'
+  - name: "Brettspiel-News.de – Boardgame-Nacht im Museum Schnütgen: Über 100 Mittelalterspiele in Köln"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16589-boardgame-nacht-im-museum-schn-tgen-ber-100-mittelalterspiele-in-k-ln
   - name: Museum Schnütgen – Boardgame-Nacht (a rendezvény hivatalos oldala)
     url: https://www.museum-schnuetgen.de/angebote/boardgame-nacht
