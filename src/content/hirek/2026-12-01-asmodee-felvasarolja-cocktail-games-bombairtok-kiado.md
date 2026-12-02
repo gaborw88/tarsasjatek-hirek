@@ -1,13 +1,13 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 02. 22:22"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 11:02
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-12-02T21:22:40.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
+approvedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
 title: Az Asmodee-hoz kerül a Bombairtók francia kiadója, a Cocktail Games
 description: Felvásárolja az Asmodee a Bomb Busters, a Trio és a Top Ten kiadóját. A hatfős francia stúdió évi mintegy 10 millió eurós forgalmat bonyolít; a vételárat nem hozták nyilvánosságra.
 date: 2026-12-01T15:00:00+01:00
@@ -20,7 +20,7 @@ tags:
   - Felvásárlás
   - Bomb Busters
 jatekok:
-  - 'Bomb Busters #413246'
+  - "Bomb Busters #413246"
   - Trio
   - Top Ten
   - Time's Up!
@@ -29,15 +29,15 @@ magyarCimek: |-
   Trio → VAN MAGYAR KIADÁS (Reflexshop, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: nana / טריו (BGG #352515)
   Top Ten → VAN MAGYAR KIADÁS (Cocktail Games, Reflexshop, 2021), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Masomenos / Top 10 (BGG #300905)
   Time's Up!: a BGG szerint nincs magyar kiadása (BGG #1353, bizonytalan találat – ellenőrizd, jó játék-e)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796243067315.png
-imageAlt: ''
-imageCredit: 'Kép: Asmodee'
-imageSuggestion: 'Hivatalos sajtókép az Asmodee közleménye mellől: https://storage.mfn.se/2b59fb99-bb80-44b7-bd1c-6c751753f4e2/asmodee-welcomes-cocktail-games.jpg – javasolt forrásmegjelölés: Kép: Asmodee'
+imageAlt: ""
+imageCredit: "Kép: Asmodee"
+imageSuggestion: "Hivatalos sajtókép az Asmodee közleménye mellől: https://storage.mfn.se/2b59fb99-bb80-44b7-bd1c-6c751753f4e2/asmodee-welcomes-cocktail-games.jpg – javasolt forrásmegjelölés: Kép: Asmodee"
 sources:
   - name: Asmodee – Cocktail Games, publisher of Bomb Busters, Trio, Top Ten, joins long-time partner asmodee (sajtóközlemény, Inderes)
     url: https://www.inderes.fi/en/releases/cocktail-games-publisher-of-bomb-busters-trio-top-ten-joins-long-time-partner-asmodee
-  - name: 'Brettspielbox – Brettspiel News: asmodee übernimmt Cocktail Games'
+  - name: "Brettspielbox – Brettspiel News: asmodee übernimmt Cocktail Games"
     url: https://brettspielbox.de/brettspiel-news-asmodee-cocktail-games/
 ---
 
