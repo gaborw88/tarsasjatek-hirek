@@ -2,24 +2,33 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Hatfős kincsrablás: december 11-én érkezik a Clank! Adventuring Party megújult kiadása"
-description: "A Dire Wolf a Clank! Adventuring Party kiegészítőt is átdolgozta a pakliépítős kalandjáték „Master Thief” kiadásához; a hat új karaktert hozó doboz december 11-én kerül a boltokba."
+description: A Dire Wolf a Clank! Adventuring Party kiegészítőt is átdolgozta a pakliépítős kalandjáték „Master Thief” kiadásához; a hat új karaktert hozó doboz december 11-én kerül a boltokba.
 date: 2026-12-02T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Dire Wolf", "Clank!", "Kiegészítő", "Új kiadás"]
-jatekok: ["Clank!: A Deck-Building Adventure #201808", "Clank!: Adventuring Party", "Clank!: Catacombs"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Dire Wolf
+  - Clank!
+  - Kiegészítő
+  - Új kiadás
+jatekok:
+  - "Clank!: A Deck-Building Adventure #201808"
+  - "Clank!: Adventuring Party"
+  - "Clank!: Catacombs"
 sources:
-  - name: "ICv2 – Dire Wolf Digital Reveals New Edition of 'Clank! Adventuring Party'"
-    url: "https://icv2.com/articles/news/view/64003/dire-wolf-digital-reveals-new-edition-clank-adventuring-party"
+  - name: ICv2 – Dire Wolf Digital Reveals New Edition of 'Clank! Adventuring Party'
+    url: https://icv2.com/articles/news/view/64003/dire-wolf-digital-reveals-new-edition-clank-adventuring-party
   - name: "Dire Wolf – Coming Soon: Master Thief Editions for the Original Clank! and All its Expansions!"
-    url: "https://news.direwolfdigital.com/master-thief-editions-preview/"
+    url: https://news.direwolfdigital.com/master-thief-editions-preview/
   - name: "Asmodee Store – Clank! Adventuring Party: Master Thief Edition"
-    url: "https://store.asmodee.com/collections/coming-soon/products/clank-adventuring-party-master-thief-edition"
+    url: https://store.asmodee.com/collections/coming-soon/products/clank-adventuring-party-master-thief-edition
 imageSuggestion: "Hivatalos dobozkép (Asmodee-termékoldal): https://store.asmodee.com/cdn/shop/files/DWD02025-image0_2000.jpg?v=1795544875 – javasolt forrásmegjelölés: Kép: Dire Wolf / Asmodee. Alternatíva a kiadó saját bejelentéséből (az alapjáték új doboza és komponensei): https://news.direwolfdigital.com/wp-content/uploads/2026/08/WebArticle1_MasterThief_boxandcomponents-3.png – Kép: Dire Wolf"
 approvedBy: ""
 chiefApprovedBy: ""
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 06:57
 ---
 
 December 11-én kerül a boltokba a **Clank! Adventuring Party** új, „Master Thief Edition” változata – számolt be december 1-jén az ICv2. A 2020-ban megjelent kiegészítőt a Dire Wolf a Paul Dennen tervezte pakliépítős kalandjáték, a **Clank! A Deck-Building Adventure** idén bemutatott, felújított alapkiadásához igazította. Az ár 35 dollár.
