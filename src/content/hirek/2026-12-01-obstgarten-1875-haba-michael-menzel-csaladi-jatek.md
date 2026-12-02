@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 02. 23:22"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 01. 15:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Felnő a gyümölcsöskert: Michael Menzel családi játékot készít a HABA klasszikusából, jön az Obstgarten 1875'
-description: 'A HABA 40 éves gyerekjátéka, az Obstgarten kooperatív családi játékként tér vissza: a Michael Menzel által tervezett és illusztrált Obstgarten 1875 februárban, a nürnbergi játékvásáron mutatkozik be hivatalosan.'
+published: true
+publishedAt: 2026-12-02T22:22:40.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 02. 22:52
+approvedBy: Weszprémy Gábor · 2026. 12. 02. 22:52
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 02. 22:52
+title: "Felnő a gyümölcsöskert: Michael Menzel családi játékot készít a HABA klasszikusából, jön az Obstgarten 1875"
+description: "A HABA 40 éves gyerekjátéka, az Obstgarten kooperatív családi játékként tér vissza: a Michael Menzel által tervezett és illusztrált Obstgarten 1875 februárban, a nürnbergi játékvásáron mutatkozik be hivatalosan."
 date: 2026-12-01T17:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,17 +20,17 @@ tags:
   - Spielwarenmesse
 jatekok:
   - Obstgarten 1875
-  - 'Orchard #5770'
+  - "Orchard #5770"
   - Die Legenden von Andor
 magyarCimek: |-
   Obstgarten 1875: a BGG szerint nincs magyar kiadása (BGG #483330)
   Orchard → Gyümölcsöskert (HABA, 2011, 2020, többnyelvű dobozban; BGG #5770)
   Die Legenden von Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos sajtókép egyelőre nem található: a játéknak még nincs termékoldala a haba-play.com-on, a hírt közlő oldalak saját fotókat vagy forrás nélküli képet használnak. Javaslat: kérj képet a HABA sajtóosztályától, vagy a februári Spielwarenmesse után nézd meg a HABA termékoldalát (Kép: HABA). Kép nélkül is rendben van.'
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos sajtókép egyelőre nem található: a játéknak még nincs termékoldala a haba-play.com-on, a hírt közlő oldalak saját fotókat vagy forrás nélküli képet használnak. Javaslat: kérj képet a HABA sajtóosztályától, vagy a februári Spielwarenmesse után nézd meg a HABA termékoldalát (Kép: HABA). Kép nélkül is rendben van."
 sources:
   - name: toys-kids.de – Haba bringt mit „Obstgarten 1875“ den Spieleklassiker an den Familientisch
     url: https://www.toys-kids.de/2026/11/27/haba-bringt-mit-obstgarten-1875-den-spieleklassiker-an-den-familientisch
