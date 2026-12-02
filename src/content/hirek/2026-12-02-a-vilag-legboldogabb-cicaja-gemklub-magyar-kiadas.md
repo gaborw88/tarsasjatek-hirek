@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "The Happiest Cat in the World → A világ legboldogabb cicája! (Gémklub, 2026; BGG #463717)"
 ---
 
 Megérkezett a hazai boltokba a **The Happiest Cat in the World** (magyarul: **A világ legboldogabb cicája!**), a lengyel **Rebel Studio** idei macskás családi játéka. A magyar kiadást a **Gémklub** még áprilisban jelentette be, 2026 őszére ígérve – ezt sikerült tartani: a Gamerunner webáruházban például már készleten van, „Újdonság” jelöléssel, **9.990 forintért**. Érdekesség, hogy a magyar játékosok így előbb juthatnak hozzá, mint az amerikaiak: az angol nyelvű kiadás az Asmodee amerikai webáruháza szerint csak **2027. január 31-én** jelenik meg, 29,99 dolláros áron.

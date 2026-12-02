@@ -2353,6 +2353,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-24"
   },
+  "The Happiest Cat in the World": {
+    "id": "463717",
+    "nev": "The Happiest Cat in the World",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A világ legboldogabb cicája!"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-02"
+  },
   "The Lord of the Rings: Circle of Conflict": {
     "id": "462620",
     "nev": "The Lord of the Rings: Circle of Conflict",
