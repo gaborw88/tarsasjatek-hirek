@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 15:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Mozquitoz → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #468235)
+  Peacock: a BGG szerint nincs magyar kiadása (BGG #445590)
 ---
 
 A Reflexshop frissített „Hamarosan érkező” listáján két új tétel jelent meg december 9-i várható dátummal: a **Mozquitoz** című gyors partijáték és a **Peacock (magyarul: Pávatánc)** című madaras kártyajáték. Mindkettő kisdobozos, rövid játékidejű darab, így jó eséllyel még a karácsony előtti hetekben a boltokba kerülhet. A dátumok tájékoztató jellegűek, az árat a forgalmazó egyelőre nem tette közzé.

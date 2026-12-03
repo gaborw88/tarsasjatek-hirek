@@ -1796,6 +1796,27 @@
     "biztos": false,
     "ellenorizve": "2026-11-19"
   },
+  "Mozquitoz #468235": {
+    "id": "468235",
+    "nev": "Mozquitoz",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-03"
+  },
   "Namiji": {
     "id": "275215",
     "nev": "Namiji",
@@ -1949,6 +1970,18 @@
   "Pathfinder Roleplaying Game (Second Edition)": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
+  },
+  "Peacock": {
+    "id": "445590",
+    "nev": "Peacock",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-03"
   },
   "Pokémon Trading Card Game": {
     "id": "2165",
