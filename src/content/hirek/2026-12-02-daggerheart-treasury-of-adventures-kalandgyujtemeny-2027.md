@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 23:03
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Zöldségfalu és vámpír cowboyok: tíz kalanddal érkezik a Daggerheart első kalandgyűjteménye'
+published: true
+publishedAt: 2026-12-03T09:52:15.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 03. 10:52
+approvedBy: Weszprémy Gábor · 2026. 12. 03. 10:52
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 03. 10:52
+title: "Zöldségfalu és vámpír cowboyok: tíz kalanddal érkezik a Daggerheart első kalandgyűjteménye"
 description: A Darrington Press bejelentette a Daggerheart szerepjáték első hivatalos kalandkötetét. A Treasury of Adventures tíz kalandot tartalmaz, Chris Perkins és Rob Hebert vezetésével készül, és 2027 második negyedévében jelenik meg.
 date: 2026-12-02T15:00:00+01:00
 type: gyujtott
@@ -20,14 +20,14 @@ tags:
   - Daggerheart
 jatekok:
   - Daggerheart
-magyarCimek: 'Daggerheart: nem található a BGG-n – nézd meg kézzel'
-youtube: ''
+magyarCimek: "Daggerheart: nem található a BGG-n – nézd meg kézzel"
+youtube: ""
 image: /images/uploads/pasted-image-1796291297068.png
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos borítókép a Darrington Press bejelentéséből (normál kiadás): https://darringtonpress.com/wp-content/uploads/2026/11/TreasuryOfAdventures_Standard-scaled.png – alternatíva: a különkiadás borítója (https://darringtonpress.com/wp-content/uploads/2026/11/TreasuryOfAdventures_Special-scaled.png) vagy a sajtóbanner (https://darringtonpress.com/wp-content/uploads/2026/11/Treasury-PressHeader-1600x900.png) – javasolt forrásmegjelölés: Kép: Darrington Press. Megjegyzés: az ICv2 szerint a borító még nem végleges.'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos borítókép a Darrington Press bejelentéséből (normál kiadás): https://darringtonpress.com/wp-content/uploads/2026/11/TreasuryOfAdventures_Standard-scaled.png – alternatíva: a különkiadás borítója (https://darringtonpress.com/wp-content/uploads/2026/11/TreasuryOfAdventures_Special-scaled.png) vagy a sajtóbanner (https://darringtonpress.com/wp-content/uploads/2026/11/Treasury-PressHeader-1600x900.png) – javasolt forrásmegjelölés: Kép: Darrington Press. Megjegyzés: az ICv2 szerint a borító még nem végleges."
 sources:
-  - name: 'Darrington Press – HYPE: Daggerheart’s First Adventure Book is Coming!'
+  - name: "Darrington Press – HYPE: Daggerheart’s First Adventure Book is Coming!"
     url: https://darringtonpress.com/hype-daggerhearts-first-adventure-book-is-coming/
   - name: ICv2 – Darrington Press Reveals New 'Daggerheart RPG' Anthology Book
     url: https://icv2.com/articles/news/view/64007/darrington-press-reveals-new-daggerheart-rpg-anthology-book
