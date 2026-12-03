@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 03. 11:52"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 02. 18:58
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Fiú, lány, macska, panda: Antoine Bauza és Ludovic Maublanc 15 perces Ranma 1/2-társasjátéka januárban jön az amerikai boltokba'
+published: true
+publishedAt: 2026-12-03T10:52:15.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 03. 11:43
+approvedBy: Weszprémy Gábor · 2026. 12. 03. 11:43
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 03. 11:43
+title: "Fiú, lány, macska, panda: Antoine Bauza és Ludovic Maublanc 15 perces Ranma 1/2-társasjátéka januárban jön az amerikai boltokba"
 description: A francia Don't Panic Games kiadásában megjelenő, 2–4 fős lapkalerakós és -fordítós versenyjáték a népszerű manga- és animesorozat szereplőivel 2027. január 27-én kerül az amerikai boltokba, 30 dolláros áron.
 date: 2026-12-02T15:00:00+01:00
 type: gyujtott
@@ -21,11 +21,11 @@ tags:
   - Licencjáték
   - Családi játék
 jatekok:
-  - 'Ranma 1/2: The Board Game'
-magyarCimek: 'Ranma 1/2: The Board Game: nem található a BGG-n – nézd meg kézzel'
-youtube: ''
+  - "Ranma 1/2: The Board Game"
+magyarCimek: "Ranma 1/2: The Board Game: nem található a BGG-n – nézd meg kézzel"
+youtube: ""
 image: /images/uploads/pasted-image-1796294284842.png
-imageAlt: ''
+imageAlt: ""
 imageCredit: "Kép: Don't Panic Games"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.dontpanicgames.com/wp-content/uploads/2026/10/ranma_shop.jpg – javasolt forrásmegjelölés: Kép: Don't Panic Games"
 sources:
