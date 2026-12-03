@@ -25,6 +25,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 18:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel"
 ---
 
 A *Cyberpunk 2077* és a *Cyberpunk: Edgerunners* világára épülő **Cyberpunk TCG** gyűjtögetős kártyajáték kiadója, a **WeirdCo** közzétette első nagy versenysorozatának, az **Edgerunner Open Regionals** (EOR) eseményeinek eddigi menetrendjét. A játék idén tavasszal több mint 27 millió dollárral a Kickstarter legtöbb pénzt gyűjtő játékkampányát hozta össze, október végén pedig a boltokban is megtartották az első előbemutató versenyeket; most indul a nagy versenyek időszaka.
