@@ -1,9 +1,14 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Pakliselejtezés pókerkezekkel: 2027-ben a Gémklubnál érkezik a Trash Poker"
+approved: true
+chiefApproved: true
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 07:03
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Pakliselejtezés pókerkezekkel: 2027-ben a Gémklubnál érkezik a Trash Poker'
 description: A Gémklub bejelentette, hogy 2027-ben magyarul is kiadja a német Corax Games Trash Poker című kártyajátékát, amelyben a játékosok egy hagyományos pókerpaklit alakítanak át és selejteznek.
 date: 2026-12-03T10:00:00+01:00
 type: gyujtott
@@ -15,16 +20,17 @@ tags:
   - Kártyajátékok
 jatekok:
   - Trash Poker
-imageSuggestion: "Hivatalos dobozkép valószínűleg a Gémklub bejelentésénél található (https://www.gemklub.hu/hirek/uj-megjelenes-trash-poker-2906), de az oldalt ebben a futásban nem tudtam megnyitni, kérlek, ellenőrizd ott. Javasolt forrásmegjelölés: Kép: Gémklub / Corax Games"
+magyarCimek: 'Trash Poker: a BGG szerint nincs magyar kiadása (BGG #465286)'
+youtube: ''
+image: /images/uploads/pasted-image-1796302838320.png
+imageAlt: ''
+imageCredit: 'Kép: Gémklub / Corax Games'
+imageSuggestion: 'Hivatalos dobozkép valószínűleg a Gémklub bejelentésénél található (https://www.gemklub.hu/hirek/uj-megjelenes-trash-poker-2906), de az oldalt ebben a futásban nem tudtam megnyitni, kérlek, ellenőrizd ott. Javasolt forrásmegjelölés: Kép: Gémklub / Corax Games'
 sources:
-  - name: "Gémklub – Új megjelenés: Trash Poker"
+  - name: 'Gémklub – Új megjelenés: Trash Poker'
     url: https://www.gemklub.hu/hirek/uj-megjelenes-trash-poker-2906
   - name: tarsasjatekok.com – Trash Poker
     url: https://tarsasjatekok.com/tarsasjatek/trash-poker-2026
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 07:03
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Trash Poker: a BGG szerint nincs magyar kiadása (BGG #465286)"
 ---
 
 December 2-án újabb 2027-es címet jelentett be a Gémklub: jövőre magyarul is megjelenik a **Trash Poker** című kártyajáték. A kiadó egyelőre csak annyit közölt, hogy a játék 2027-ben érkezik; pontos dátumot és árat még nem adott meg.
