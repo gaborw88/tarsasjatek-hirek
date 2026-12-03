@@ -1,9 +1,14 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Kevesebb, de mélyebb kritika: Tom Brewster otthagyta a Shut Up & Sit Downt, saját csatornát indít Trusty Store néven"
+approved: true
+chiefApproved: true
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 07:03
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Kevesebb, de mélyebb kritika: Tom Brewster otthagyta a Shut Up & Sit Downt, saját csatornát indít Trusty Store néven'
 description: Hat év után távozott a népszerű brit társasjáték-kritikai oldaltól Tom Brewster, aki az üzleti irányvonallal kapcsolatos nézeteltérésre hivatkozott. Új, Patreonról finanszírozott csatornáján évente csak néhány játékról készítene hosszú videót.
 date: 2026-12-03T09:00:00+01:00
 type: gyujtott
@@ -14,17 +19,18 @@ tags:
   - Kritika
   - YouTube
 jatekok:
-  - "John Company: Second Edition"
+  - 'John Company: Second Edition'
+magyarCimek: 'John Company: Second Edition: a BGG szerint nincs magyar kiadása (BGG #332686)'
+youtube: ''
+image: ''
+imageAlt: ''
+imageCredit: ''
 imageSuggestion: Iparági hír, hivatalos sajtókép nincs (valódi személyről készült fotót nem javaslok). Esetleg a Shut Up & Sit Down vagy a Trusty Store hivatalos logója, ha a csatornák arculati anyagot tesznek közzé – kép nélkül is rendben van.
 sources:
   - name: BoardGameWire – Tom Brewster leaves Shut Up & Sit Down after disagreement over business direction, unveils new channel Trusty Store
     url: https://boardgamewire.com/index.php/2026/12/02/tom-brewster-leaves-shut-up-sit-down-after-disagreement-over-business-direction-unveils-new-channel-trusty-store/
   - name: Backseat Gamer – Tom Brewster Leaves Shut Up & Sit Down to Launch Trusty Store
     url: https://www.backseatgamer.com/news/tom-brewster-leaves-shut-up-sit-down-to-launch-trusty-store
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 07:03
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "John Company: Second Edition: a BGG szerint nincs magyar kiadása (BGG #332686)"
 ---
 
 Elhagyta a Shut Up & Sit Downt (SU&SD) Tom Brewster, a brit társasjáték-kritikai oldal egyik legismertebb arca. Brewster december 2-án jelentette be a Blueskyon, hogy szeptember végén hivatalosan is távozott, és saját, Patreonon keresztül finanszírozott YouTube-csatornát indít **Trusty Store** néven.
