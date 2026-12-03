@@ -2,20 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Chicagótól Varsóig és Londonig: hét városban rendeznek nagy versenyt a Cyberpunk TCG játékosainak"
-description: "December 11-én Chicagóban indul a Cyberpunk TCG első nagy regionális versenysorozata, az Edgerunner Open Regionals. Az első európai állomás január végén Varsó lesz, utána Párizs és London is sorra kerül."
+description: December 11-én Chicagóban indul a Cyberpunk TCG első nagy regionális versenysorozata, az Edgerunner Open Regionals. Az első európai állomás január végén Varsó lesz, utána Párizs és London is sorra kerül.
 date: 2026-12-03T16:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Gyűjtögetős kártyajátékok", "Cyberpunk", "Versenyek", "Rendezvények", "WeirdCo"]
-jatekok: ["Cyberpunk TCG"]
+author: Szerkesztőség
+tags:
+  - Gyűjtögetős kártyajátékok
+  - Cyberpunk
+  - Versenyek
+  - Rendezvények
+  - WeirdCo
+jatekok:
+  - Cyberpunk TCG
 imageSuggestion: "Hivatalos kép: https://cyberpunktcg.com/images/logos/cyberpunk-tcg-logo-yellow.webp (a játék hivatalos logója a fejlesztő WeirdCo oldaláról) – javasolt forrásmegjelölés: Kép: WeirdCo / CD Projekt Red. Sajtócsomagot nem találtam, ezért a felhasználás előtt érdemes ellenőrizni; kép nélkül is rendben van."
 sources:
-  - name: "ICv2 – Weird Co. Unveils 'Cyberpunk TCG' Major Event Schedule"
-    url: "https://icv2.com/articles/news/view/64002/weird-co-unveils-cyberpunk-tcg-major-event-schedule"
+  - name: ICv2 – Weird Co. Unveils 'Cyberpunk TCG' Major Event Schedule
+    url: https://icv2.com/articles/news/view/64002/weird-co-unveils-cyberpunk-tcg-major-event-schedule
   - name: "Cyberpunk TCG (hivatalos blog) – Edgerunner Open Regionals: All the news from our Digital Beta Celebration Stream"
-    url: "https://cyberpunktcg.com/blog/eo-announcements"
+    url: https://cyberpunktcg.com/blog/eo-announcements
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 18:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A *Cyberpunk 2077* és a *Cyberpunk: Edgerunners* világára épülő **Cyberpunk TCG** gyűjtögetős kártyajáték kiadója, a **WeirdCo** közzétette első nagy versenysorozatának, az **Edgerunner Open Regionals** (EOR) eseményeinek eddigi menetrendjét. A játék idén tavasszal több mint 27 millió dollárral a Kickstarter legtöbb pénzt gyűjtő játékkampányát hozta össze, október végén pedig a boltokban is megtartották az első előbemutató versenyeket; most indul a nagy versenyek időszaka.
