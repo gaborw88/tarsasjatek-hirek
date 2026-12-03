@@ -24,6 +24,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "John Company: Second Edition: a BGG szerint nincs magyar kiadása (BGG #332686)"
 ---
 
 Elhagyta a Shut Up & Sit Downt (SU&SD) Tom Brewster, a brit társasjáték-kritikai oldal egyik legismertebb arca. Brewster december 2-án jelentette be a Blueskyon, hogy szeptember végén hivatalosan is távozott, és saját, Patreonon keresztül finanszírozott YouTube-csatornát indít **Trusty Store** néven.

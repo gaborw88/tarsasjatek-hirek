@@ -24,6 +24,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Trash Poker: a BGG szerint nincs magyar kiadása (BGG #465286)"
 ---
 
 December 2-án újabb 2027-es címet jelentett be a Gémklub: jövőre magyarul is megjelenik a **Trash Poker** című kártyajáték. A kiadó egyelőre csak annyit közölt, hogy a játék 2027-ben érkezik; pontos dátumot és árat még nem adott meg.

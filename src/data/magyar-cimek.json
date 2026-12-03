@@ -1557,6 +1557,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-29"
   },
+  "John Company: Second Edition": {
+    "id": "332686",
+    "nev": "John Company: Second Edition",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-03"
+  },
   "LAND&SEA Tactical Miniatures Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
@@ -2627,6 +2639,18 @@
     ],
     "biztos": true,
     "ellenorizve": "2026-12-01"
+  },
+  "Trash Poker": {
+    "id": "465286",
+    "nev": "Trash Poker",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-03"
   },
   "Trinket Trove": {
     "id": "436931",
