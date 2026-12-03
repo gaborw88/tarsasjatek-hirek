@@ -2,24 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Zuhanó űrállomás, titkos szerepek: közel ötszörösen teljesült a Stationfall újranyomásának kampánya"
 description: "48 ezer eurót gyűjtött a Kickstarteren a svéd Ion Game Design a Stationfall újranyomására. A rejtett szerepes űrállomás-játék nem új kiadásként tér vissza: a tartalom marad, csak a szabálykönyv lesz átdolgozva."
 date: 2026-12-03T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Kickstarter", "Ion Game Design", "Újranyomás"]
-jatekok: ["Stationfall #316624"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Kickstarter
+  - Ion Game Design
+  - Újranyomás
+jatekok:
+  - "Stationfall #316624"
 sources:
   - name: "Kickstarter – Stationfall Reprint: Return to the Station (Ion Game Design)"
-    url: "https://www.kickstarter.com/projects/iongamedesign/stationfall-reprint-return-to-the-station"
+    url: https://www.kickstarter.com/projects/iongamedesign/stationfall-reprint-return-to-the-station
   - name: "Brettspiel-News.de – Stationfall auf Platz 6 der BGG-Hotness: Nachdruck-Kampagne holt das Raumstations-Chaos zurück"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16611-stationfall-auf-platz-6-der-bgg-hotness-nachdruck-kampagne-holt-das-raumstations-chaos-zur-ck"
-  - name: "Ion Game Design – Stationfall (termékoldal)"
-    url: "https://iongamedesign.com/products/stationfall"
-  - name: "GeekDad – Crowdfunding Tabletop Roundup"
-    url: "https://geekdad.com/2026/11/crowdfunding-tabletop-roundup-15/"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16611-stationfall-auf-platz-6-der-bgg-hotness-nachdruck-kampagne-holt-das-raumstations-chaos-zur-ck
+  - name: Ion Game Design – Stationfall (termékoldal)
+    url: https://iongamedesign.com/products/stationfall
+  - name: GeekDad – Crowdfunding Tabletop Roundup
+    url: https://geekdad.com/2026/11/crowdfunding-tabletop-roundup-15/
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://iongamedesign.com/cdn/shop/products/Stationfall_7.png – javasolt forrásmegjelölés: Kép: Ion Game Design"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 22:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Sikeresen zárult a stockholmi **Ion Game Design** Kickstarter-kampánya, amellyel a kiadó a 2021-ben megjelent **Stationfall** újranyomását finanszírozza. A november 17. és 30. között futó gyűjtés 10 ezer eurós célját többszörösen túlteljesítették: a kampányoldal szerint 624 támogató összesen 48 230 eurót ajánlott fel. A játék a kampány hatására a BoardGameGeek népszerűségi listáján is felkapaszkodott, december 2-án a 6. helyen állt.
