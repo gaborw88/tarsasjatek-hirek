@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 03. 12:52"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 07:03
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Kevesebb, de mélyebb kritika: Tom Brewster otthagyta a Shut Up & Sit Downt, saját csatornát indít Trusty Store néven'
+published: true
+publishedAt: 2026-12-03T11:52:15.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 03. 11:45
+approvedBy: Weszprémy Gábor · 2026. 12. 03. 11:45
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 03. 11:45
+title: "Kevesebb, de mélyebb kritika: Tom Brewster otthagyta a Shut Up & Sit Downt, saját csatornát indít Trusty Store néven"
 description: Hat év után távozott a népszerű brit társasjáték-kritikai oldaltól Tom Brewster, aki az üzleti irányvonallal kapcsolatos nézeteltérésre hivatkozott. Új, Patreonról finanszírozott csatornáján évente csak néhány játékról készítene hosszú videót.
 date: 2026-12-03T09:00:00+01:00
 type: gyujtott
@@ -19,12 +19,12 @@ tags:
   - Kritika
   - YouTube
 jatekok:
-  - 'John Company: Second Edition'
-magyarCimek: 'John Company: Second Edition: a BGG szerint nincs magyar kiadása (BGG #332686)'
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
+  - "John Company: Second Edition"
+magyarCimek: "John Company: Second Edition: a BGG szerint nincs magyar kiadása (BGG #332686)"
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
 imageSuggestion: Iparági hír, hivatalos sajtókép nincs (valódi személyről készült fotót nem javaslok). Esetleg a Shut Up & Sit Down vagy a Trusty Store hivatalos logója, ha a csatornák arculati anyagot tesznek közzé – kép nélkül is rendben van.
 sources:
   - name: BoardGameWire – Tom Brewster leaves Shut Up & Sit Down after disagreement over business direction, unveils new channel Trusty Store
