@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Szúnyogcsapkodás és madárvonulás: két kisdobozos játék érkezik a Reflexshoptól december 9-én"
-description: "A Reflexshop „Hamarosan érkező” listája szerint december 9-re várható a Mozquitoz című olasz partijáték és a francia Oka Luda Pávatánc című kártyajátéka magyarul."
+description: A Reflexshop „Hamarosan érkező” listája szerint december 9-re várható a Mozquitoz című olasz partijáték és a francia Oka Luda Pávatánc című kártyajátéka magyarul.
 date: 2026-12-03T17:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Reflexshop", "Partijátékok", "Kártyajátékok"]
-jatekok: ["Mozquitoz #468235", "Peacock"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Reflexshop
+  - Partijátékok
+  - Kártyajátékok
+jatekok:
+  - "Mozquitoz #468235"
+  - Peacock
 imageSuggestion: "Hivatalos dobozkép a Pávatánchoz (angol kiadás) a Gigamic exportoldaláról: https://export.gigamic.com/wp-content/uploads/2026/01/GIGAMIC_OKPAO-EN_3421278147919_PEACOCK_BOX-RIGHT.png – javasolt forrásmegjelölés: Kép: Oka Luda / Gigamic. A Mozquitozhoz kiadói dobozképet nem találtam; a Reflexshop termékoldalán (https://reflexshop.hu/mozquitoz-tarsasjatek) valószínűleg van magyar dobozkép, kérlek, ott ellenőrizd."
 sources:
-  - name: "Reflexshop – Hamarosan érkező társasjátékok"
-    url: "https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo"
-  - name: "Gigamic Export – Peacock"
-    url: "https://export.gigamic.com/?p=12956"
-  - name: "Társasjátékok.com – Mozquitoz adatlap"
-    url: "https://tarsasjatekok.com/tarsasjatek/mozquitoz-2025"
+  - name: Reflexshop – Hamarosan érkező társasjátékok
+    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
+  - name: Gigamic Export – Peacock
+    url: https://export.gigamic.com/?p=12956
+  - name: Társasjátékok.com – Mozquitoz adatlap
+    url: https://tarsasjatekok.com/tarsasjatek/mozquitoz-2025
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 15:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Reflexshop frissített „Hamarosan érkező” listáján két új tétel jelent meg december 9-i várható dátummal: a **Mozquitoz** című gyors partijáték és a **Peacock (magyarul: Pávatánc)** című madaras kártyajáték. Mindkettő kisdobozos, rövid játékidejű darab, így jó eséllyel még a karácsony előtti hetekben a boltokba kerülhet. A dátumok tájékoztató jellegűek, az árat a forgalmazó egyelőre nem tette közzé.
