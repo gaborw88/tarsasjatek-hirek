@@ -28,6 +28,7 @@ imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://ionga
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Stationfall: a BGG szerint nincs magyar kiadása (BGG #316624)"
 ---
 
 Sikeresen zárult a stockholmi **Ion Game Design** Kickstarter-kampánya, amellyel a kiadó a 2021-ben megjelent **Stationfall** újranyomását finanszírozza. A november 17. és 30. között futó gyűjtés 10 ezer eurós célját többszörösen túlteljesítették: a kampányoldal szerint 624 támogató összesen 48 230 eurót ajánlott fel. A játék a kampány hatására a BoardGameGeek népszerűségi listáján is felkapaszkodott, december 2-án a 6. helyen állt.

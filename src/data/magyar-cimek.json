@@ -2228,6 +2228,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-19"
   },
+  "Stationfall #316624": {
+    "id": "316624",
+    "nev": "Stationfall",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-03"
+  },
   "Stormbringer": {
     "id": "37800",
     "nev": "Stormbringer",
