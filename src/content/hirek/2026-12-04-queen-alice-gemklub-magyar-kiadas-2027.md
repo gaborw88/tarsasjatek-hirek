@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 15:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Sakklépések Tükörországban: 2027-ben a Gémklub kiadja a Queen Alice-t'
+published: true
+publishedAt: 2026-12-04T22:40:57.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 04. 23:40
+approvedBy: Weszprémy Gábor · 2026. 12. 04. 23:40
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 04. 23:40
+title: "Sakklépések Tükörországban: 2027-ben a Gémklub kiadja a Queen Alice-t"
 description: A Gémklub bejelentette, hogy 2027-ben magyarul is megjelenteti a spanyol Combo Games Queen Alice című pakliépítős eurójátékát, amely Lewis Carroll Alice-történetei nyomán készült.
 date: 2026-12-04T15:00:00+01:00
 type: gyujtott
@@ -20,14 +20,14 @@ tags:
   - Pakliépítés
 jatekok:
   - Queen Alice
-magyarCimek: 'Queen Alice: a BGG szerint nincs magyar kiadása (BGG #456236)'
-youtube: ''
+magyarCimek: "Queen Alice: a BGG szerint nincs magyar kiadása (BGG #456236)"
+youtube: ""
 image: /images/uploads/pasted-image-1796424037722.png
-imageAlt: ''
-imageCredit: 'Kép: Gémklub / Combo Games'
-imageSuggestion: 'A Gémklub nyitóoldalán a bejelentéshez saját bejelentő banner tartozik (Queen Alice), a hír oldala: https://www.gemklub.hu/hirek/uj-megjelenes-queen-alice-2908 – ezt az oldalt ebben a futásban nem tudtam megnyitni, kérlek, ott ellenőrizd a dobozképet. Javasolt forrásmegjelölés: Kép: Gémklub / Combo Games'
+imageAlt: ""
+imageCredit: "Kép: Gémklub / Combo Games"
+imageSuggestion: "A Gémklub nyitóoldalán a bejelentéshez saját bejelentő banner tartozik (Queen Alice), a hír oldala: https://www.gemklub.hu/hirek/uj-megjelenes-queen-alice-2908 – ezt az oldalt ebben a futásban nem tudtam megnyitni, kérlek, ott ellenőrizd a dobozképet. Javasolt forrásmegjelölés: Kép: Gémklub / Combo Games"
 sources:
-  - name: 'Gémklub – Új megjelenés: Queen Alice'
+  - name: "Gémklub – Új megjelenés: Queen Alice"
     url: https://www.gemklub.hu/hirek/uj-megjelenes-queen-alice-2908
   - name: Meeple Mountain – Queen Alice (játékadatlap)
     url: https://www.meeplemountain.com/boardgame/queen-alice/
