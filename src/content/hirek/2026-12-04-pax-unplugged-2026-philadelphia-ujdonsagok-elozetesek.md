@@ -2,22 +2,41 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Ma kezdődik a PAX Unplugged: felújított klasszikusok és crowdfunding előtti újdonságok Philadelphiában"
 description: "December 4. és 6. között több mint háromszáz kiállítóval várja a látogatókat a philadelphiai PAX Unplugged. Az előzetesek között ott van a Glenn Drover-féle Empires: Age of Discovery második kiadása és a Level 99 Games miniatúrás verekedős játéka, a Wardens."
 date: 2026-12-04T11:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Rendezvények", "PAX Unplugged", "Eagle-Gryphon Games", "Level 99 Games", "Gil Hova"]
-jatekok: ["Empires: Age of Discovery", "Age of Empires III: The Age of Discovery", "Wardens", "Rough Roads", "Outpost", "Chess Joker", "Push 'Em", "Cobalt", "Herding Cats", "Florafiora", "Clank!: A Deck-Building Adventure #201808"]
+author: Szerkesztőség
+tags:
+  - Rendezvények
+  - PAX Unplugged
+  - Eagle-Gryphon Games
+  - Level 99 Games
+  - Gil Hova
+jatekok:
+  - "Empires: Age of Discovery"
+  - "Age of Empires III: The Age of Discovery"
+  - Wardens
+  - Rough Roads
+  - Outpost
+  - Chess Joker
+  - Push 'Em
+  - Cobalt
+  - Herding Cats
+  - Florafiora
+  - "Clank!: A Deck-Building Adventure #201808"
 sources:
   - name: "Board Game Beat – W. Eric Martin: Preparing for PAX Unplugged 2026"
-    url: "https://www.wericmartin.com/preparing-for-pax-unplugged-2026/"
-  - name: "PhillyVoice – PAX Unplugged 2026"
-    url: "https://www.phillyvoice.com/pax-unplugged-philadelphia-2026-tabletop-gaming-convention-december/"
-  - name: "GamingTrend – PAX Unplugged announces its exhibitor and content lineup for 2026"
-    url: "https://gamingtrend.com/news/pax-unplugged-announces-its-exhibitor-and-content-lineup-for-2026/"
+    url: https://www.wericmartin.com/preparing-for-pax-unplugged-2026/
+  - name: PhillyVoice – PAX Unplugged 2026
+    url: https://www.phillyvoice.com/pax-unplugged-philadelphia-2026-tabletop-gaming-convention-december/
+  - name: GamingTrend – PAX Unplugged announces its exhibitor and content lineup for 2026
+    url: https://gamingtrend.com/news/pax-unplugged-announces-its-exhibitor-and-content-lineup-for-2026/
 imageSuggestion: "Rendezvényes gyűjtőcikk, egyetlen játékhoz kötődő hivatalos sajtókép nincs. Megoldás lehet a PAX Unplugged hivatalos logója a rendezvény sajtóoldaláról (unplugged.paxsite.com) – Kép: PAX Unplugged –, de kép nélkül is rendben van."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 11:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Pénteken, december 4-én nyitja meg kapuit az Egyesült Államok keleti partjának egyik legnagyobb társasjátékos rendezvénye, a **PAX Unplugged**. A philadelphiai Pennsylvania Convention Centerben december 4. és 6. között zajló eseményen a szervezők szerint több mint háromszáz kiállító – köztük a Wizards of the Coast, a Games Workshop, a Cephalofair Games és az Asmodee – mutatkozik be. A programban szerepel a Magic: The Gathering egyik bajnoksága, Disney Lorcana-selejtezők, valamint a tízéves Clank! (magyarul: Klank!: Lopakodj és arass zajos sikert!) ünnepi játékeseménye is.
