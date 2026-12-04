@@ -1,9 +1,14 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Sakklépések Tükörországban: 2027-ben a Gémklub kiadja a Queen Alice-t"
+approved: true
+chiefApproved: true
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 15:02
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Sakklépések Tükörországban: 2027-ben a Gémklub kiadja a Queen Alice-t'
 description: A Gémklub bejelentette, hogy 2027-ben magyarul is megjelenteti a spanyol Combo Games Queen Alice című pakliépítős eurójátékát, amely Lewis Carroll Alice-történetei nyomán készült.
 date: 2026-12-04T15:00:00+01:00
 type: gyujtott
@@ -15,18 +20,19 @@ tags:
   - Pakliépítés
 jatekok:
   - Queen Alice
-imageSuggestion: "A Gémklub nyitóoldalán a bejelentéshez saját bejelentő banner tartozik (Queen Alice), a hír oldala: https://www.gemklub.hu/hirek/uj-megjelenes-queen-alice-2908 – ezt az oldalt ebben a futásban nem tudtam megnyitni, kérlek, ott ellenőrizd a dobozképet. Javasolt forrásmegjelölés: Kép: Gémklub / Combo Games"
+magyarCimek: 'Queen Alice: a BGG szerint nincs magyar kiadása (BGG #456236)'
+youtube: ''
+image: /images/uploads/pasted-image-1796424037722.png
+imageAlt: ''
+imageCredit: 'Kép: Gémklub / Combo Games'
+imageSuggestion: 'A Gémklub nyitóoldalán a bejelentéshez saját bejelentő banner tartozik (Queen Alice), a hír oldala: https://www.gemklub.hu/hirek/uj-megjelenes-queen-alice-2908 – ezt az oldalt ebben a futásban nem tudtam megnyitni, kérlek, ott ellenőrizd a dobozképet. Javasolt forrásmegjelölés: Kép: Gémklub / Combo Games'
 sources:
-  - name: "Gémklub – Új megjelenés: Queen Alice"
+  - name: 'Gémklub – Új megjelenés: Queen Alice'
     url: https://www.gemklub.hu/hirek/uj-megjelenes-queen-alice-2908
   - name: Meeple Mountain – Queen Alice (játékadatlap)
     url: https://www.meeplemountain.com/boardgame/queen-alice/
   - name: Opinionated Gamers – Queen Alice (első benyomások, Essen 2026)
     url: https://opinionatedgamers.com/2026/10/29/queen-alice/
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 15:02
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Queen Alice: a BGG szerint nincs magyar kiadása (BGG #456236)"
 ---
 
 A Gémklub december 4-én jelentette be, hogy **2027-ben magyar nyelven is kiadja a Queen Alice** című társasjátékot. A kiadó rövid bejelentése pakliépítős eurójátékként mutatja be a címet; a pontos megjelenési dátumot és az árat egyelőre nem közölték, és külön magyar címről sem esett szó.
