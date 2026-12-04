@@ -5,7 +5,7 @@ chiefApproved: true
 azonnal: false
 published: true
 publishedAt: 2026-12-03T11:52:15.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 03. 11:45
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 10:55
 approvedBy: Weszprémy Gábor · 2026. 12. 03. 11:45
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 03. 11:45
 title: "Kevesebb, de mélyebb kritika: Tom Brewster otthagyta a Shut Up & Sit Downt, saját csatornát indít Trusty Store néven"
