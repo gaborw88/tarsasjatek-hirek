@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 22:57
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Zuhanó űrállomás, titkos szerepek: közel ötszörösen teljesült a Stationfall újranyomásának kampánya'
-description: '48 ezer eurót gyűjtött a Kickstarteren a svéd Ion Game Design a Stationfall újranyomására. A rejtett szerepes űrállomás-játék nem új kiadásként tér vissza: a tartalom marad, csak a szabálykönyv lesz átdolgozva.'
+published: true
+publishedAt: 2026-12-04T12:25:59.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 04. 13:25
+approvedBy: Weszprémy Gábor · 2026. 12. 04. 13:25
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 04. 13:25
+title: "Zuhanó űrállomás, titkos szerepek: közel ötszörösen teljesült a Stationfall újranyomásának kampánya"
+description: "48 ezer eurót gyűjtött a Kickstarteren a svéd Ion Game Design a Stationfall újranyomására. A rejtett szerepes űrállomás-játék nem új kiadásként tér vissza: a tartalom marad, csak a szabálykönyv lesz átdolgozva."
 date: 2026-12-03T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,17 +19,17 @@ tags:
   - Ion Game Design
   - Újranyomás
 jatekok:
-  - 'Stationfall #316624'
-magyarCimek: 'Stationfall: a BGG szerint nincs magyar kiadása (BGG #316624)'
-youtube: ''
+  - "Stationfall #316624"
+magyarCimek: "Stationfall: a BGG szerint nincs magyar kiadása (BGG #316624)"
+youtube: ""
 image: /images/uploads/pasted-image-1796387132894.png
-imageAlt: ''
-imageCredit: 'Kép: Ion Game Design'
-imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldaláról: https://iongamedesign.com/cdn/shop/products/Stationfall_7.png – javasolt forrásmegjelölés: Kép: Ion Game Design'
+imageAlt: ""
+imageCredit: "Kép: Ion Game Design"
+imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://iongamedesign.com/cdn/shop/products/Stationfall_7.png – javasolt forrásmegjelölés: Kép: Ion Game Design"
 sources:
-  - name: 'Kickstarter – Stationfall Reprint: Return to the Station (Ion Game Design)'
+  - name: "Kickstarter – Stationfall Reprint: Return to the Station (Ion Game Design)"
     url: https://www.kickstarter.com/projects/iongamedesign/stationfall-reprint-return-to-the-station
-  - name: 'Brettspiel-News.de – Stationfall auf Platz 6 der BGG-Hotness: Nachdruck-Kampagne holt das Raumstations-Chaos zurück'
+  - name: "Brettspiel-News.de – Stationfall auf Platz 6 der BGG-Hotness: Nachdruck-Kampagne holt das Raumstations-Chaos zurück"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16611-stationfall-auf-platz-6-der-bgg-hotness-nachdruck-kampagne-holt-das-raumstations-chaos-zur-ck
   - name: Ion Game Design – Stationfall (termékoldal)
     url: https://iongamedesign.com/products/stationfall
