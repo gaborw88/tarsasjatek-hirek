@@ -11,6 +11,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-22"
   },
+  "Age of Empires III: The Age of Discovery": {
+    "id": "22545",
+    "nev": "Age of Empires III: The Age of Discovery",
+    "tipus": "boardgame",
+    "ev": 2007,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
+  },
   "Agent Avenue": {
     "id": "422732",
     "nev": "Agent Avenue",
@@ -631,6 +643,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-28"
   },
+  "Chess Joker": {
+    "id": "447728",
+    "nev": "Chess Joker",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
+  },
   "Chocobo's Scout Frenzy": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-19"
@@ -692,6 +716,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-02"
+  },
+  "Cobalt": {
+    "id": "469674",
+    "nev": "Cobalt",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
   },
   "Codenames": {
     "id": "178900",
@@ -1022,6 +1058,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-24"
   },
+  "Empires: Age of Discovery": {
+    "id": "173442",
+    "nev": "Empires: Age of Discovery",
+    "tipus": "boardgame",
+    "ev": 2015,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
+  },
   "Endeavor: Deep Sea – Uncharted Waters #446892": {
     "id": "446892",
     "nev": "Endeavor: Deep Sea – Uncharted Waters",
@@ -1254,6 +1302,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Florafiora": {
+    "id": "286270",
+    "nev": "Florafiora: The Storytelling Card Game",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-04"
+  },
   "Food Chain Magnate #175914": {
     "id": "175914",
     "nev": "Food Chain Magnate",
@@ -1485,6 +1545,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-24"
+  },
+  "Herding Cats": {
+    "id": "355642",
+    "nev": "Herding Cats",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
   },
   "Hilt": {
     "id": "484019",
@@ -1967,6 +2039,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-20"
   },
+  "Outpost": {
+    "id": "1491",
+    "nev": "Outpost",
+    "tipus": "boardgame",
+    "ev": 1991,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
+  },
   "Pathfinder Roleplaying Game (Second Edition)": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
@@ -2030,6 +2114,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-30"
+  },
+  "Push 'Em": {
+    "id": "480358",
+    "nev": "Push &#039;Em",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-04"
   },
   "Queso": {
     "id": "483608",
@@ -2107,6 +2203,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-28"
+  },
+  "Rough Roads": {
+    "id": "482645",
+    "nev": "Rough Roads",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
   },
   "S.T.A.L.K.E.R. The Board Game #381246": {
     "id": "381246",
@@ -2822,6 +2930,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-27"
+  },
+  "Wardens": {
+    "id": "435535",
+    "nev": "Wardens",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
   },
   "Warmachine": {
     "id": "4741",

@@ -37,6 +37,18 @@ imageSuggestion: "Rendezvényes gyűjtőcikk, egyetlen játékhoz kötődő hiva
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 11:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Empires: Age of Discovery: a BGG szerint nincs magyar kiadása (BGG #173442)
+  Age of Empires III: The Age of Discovery: a BGG szerint nincs magyar kiadása (BGG #22545)
+  Wardens: a BGG szerint nincs magyar kiadása (BGG #435535)
+  Rough Roads: a BGG szerint nincs magyar kiadása (BGG #482645)
+  Outpost: a BGG szerint nincs magyar kiadása (BGG #1491)
+  Chess Joker: a BGG szerint nincs magyar kiadása (BGG #447728)
+  Push 'Em: a BGG szerint nincs magyar kiadása (BGG #480358, bizonytalan találat – ellenőrizd, jó játék-e)
+  Cobalt: a BGG szerint nincs magyar kiadása (BGG #469674)
+  Herding Cats: a BGG szerint nincs magyar kiadása (BGG #355642)
+  Florafiora: a BGG szerint nincs magyar kiadása (BGG #286270, bizonytalan találat – ellenőrizd, jó játék-e)
+  Clank!: A Deck-Building Adventure → Klank!: Lopakodj és arass zajos sikert! (Reflexshop, 2018; BGG #201808)
 ---
 
 Pénteken, december 4-én nyitja meg kapuit az Egyesült Államok keleti partjának egyik legnagyobb társasjátékos rendezvénye, a **PAX Unplugged**. A philadelphiai Pennsylvania Convention Centerben december 4. és 6. között zajló eseményen a szervezők szerint több mint háromszáz kiállító – köztük a Wizards of the Coast, a Games Workshop, a Cephalofair Games és az Asmodee – mutatkozik be. A programban szerepel a Magic: The Gathering egyik bajnoksága, Disney Lorcana-selejtezők, valamint a tízéves Clank! (magyarul: Klank!: Lopakodj és arass zajos sikert!) ünnepi játékeseménye is.
