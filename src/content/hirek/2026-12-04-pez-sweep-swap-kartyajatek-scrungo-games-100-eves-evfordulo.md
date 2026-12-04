@@ -2,18 +2,26 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Kártyajáték készül a PEZ cukorkából a márka 100. születésnapjára"
-description: "A Scrungo Games PEZ Sweep Swap címmel családi kártyajátékot ad ki a legendás osztrák cukorkamárka centenáriuma előtt; az amerikai boltokba 2027. február végén érkezik."
+status: ⏳ tervezet
+title: Kártyajáték készül a PEZ cukorkából a márka 100. születésnapjára
+description: A Scrungo Games PEZ Sweep Swap címmel családi kártyajátékot ad ki a legendás osztrák cukorkamárka centenáriuma előtt; az amerikai boltokba 2027. február végén érkezik.
 date: 2026-12-04T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Kártyajáték", "Családi játék", "Scrungo Games"]
-jatekok: ["PEZ Sweep Swap"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Kártyajáték
+  - Családi játék
+  - Scrungo Games
+jatekok:
+  - PEZ Sweep Swap
 sources:
-  - name: "ICv2 – Iconic Candy Brand PEZ Gets New Tabletop Card Game Ahead of 100th Anniversary"
-    url: "https://icv2.com/articles/news/view/64028/iconic-candy-brand-pez-gets-new-tabletop-card-game-ahead-100th-anniversary"
-imageSuggestion: "A kiadó (Scrungo Games) termékoldalát és sajtóanyagát a keresés nem hozta ki, hivatalos dobozkép egyelőre nem található. Kérj képet a kiadótól, vagy a megjelenés közelében nézd meg újra a Scrungo Games oldalát – kép nélkül is rendben van."
+  - name: ICv2 – Iconic Candy Brand PEZ Gets New Tabletop Card Game Ahead of 100th Anniversary
+    url: https://icv2.com/articles/news/view/64028/iconic-candy-brand-pez-gets-new-tabletop-card-game-ahead-100th-anniversary
+imageSuggestion: A kiadó (Scrungo Games) termékoldalát és sajtóanyagát a keresés nem hozta ki, hivatalos dobozkép egyelőre nem található. Kérj képet a kiadótól, vagy a megjelenés közelében nézd meg újra a Scrungo Games oldalát – kép nélkül is rendben van.
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 22:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Saját társasjátékot kap a PEZ: az amerikai **Scrungo Games** *PEZ Sweep Swap* címmel adja ki a cukorkamárkára épülő kártyajátékát. Az ICv2 beszámolója szerint a játék 2027. február 28-án kerül az amerikai üzletekbe, vagyis éppen abban az évben, amikor a márka betölti a 100. évét.
