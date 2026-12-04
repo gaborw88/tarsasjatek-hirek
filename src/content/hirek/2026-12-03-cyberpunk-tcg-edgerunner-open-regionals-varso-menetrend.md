@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 04. 16:25"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 18:55
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Chicagótól Varsóig és Londonig: hét városban rendeznek nagy versenyt a Cyberpunk TCG játékosainak'
+published: true
+publishedAt: 2026-12-04T15:25:59.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 04. 14:33
+approvedBy: Weszprémy Gábor · 2026. 12. 04. 14:33
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 04. 14:33
+title: "Chicagótól Varsóig és Londonig: hét városban rendeznek nagy versenyt a Cyberpunk TCG játékosainak"
 description: December 11-én Chicagóban indul a Cyberpunk TCG első nagy regionális versenysorozata, az Edgerunner Open Regionals. Az első európai állomás január végén Varsó lesz, utána Párizs és London is sorra kerül.
 date: 2026-12-03T16:00:00+01:00
 type: gyujtott
@@ -21,16 +21,16 @@ tags:
   - WeirdCo
 jatekok:
   - Cyberpunk TCG
-magyarCimek: 'Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel'
-youtube: ''
+magyarCimek: "Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel"
+youtube: ""
 image: /images/uploads/pasted-image-1796391195657.png
-imageAlt: ''
-imageCredit: 'Kép: WeirdCo / CD Projekt Red'
-imageSuggestion: 'Hivatalos kép: https://cyberpunktcg.com/images/logos/cyberpunk-tcg-logo-yellow.webp (a játék hivatalos logója a fejlesztő WeirdCo oldaláról) – javasolt forrásmegjelölés: Kép: WeirdCo / CD Projekt Red. Sajtócsomagot nem találtam, ezért a felhasználás előtt érdemes ellenőrizni; kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: WeirdCo / CD Projekt Red"
+imageSuggestion: "Hivatalos kép: https://cyberpunktcg.com/images/logos/cyberpunk-tcg-logo-yellow.webp (a játék hivatalos logója a fejlesztő WeirdCo oldaláról) – javasolt forrásmegjelölés: Kép: WeirdCo / CD Projekt Red. Sajtócsomagot nem találtam, ezért a felhasználás előtt érdemes ellenőrizni; kép nélkül is rendben van."
 sources:
   - name: ICv2 – Weird Co. Unveils 'Cyberpunk TCG' Major Event Schedule
     url: https://icv2.com/articles/news/view/64002/weird-co-unveils-cyberpunk-tcg-major-event-schedule
-  - name: 'Cyberpunk TCG (hivatalos blog) – Edgerunner Open Regionals: All the news from our Digital Beta Celebration Stream'
+  - name: "Cyberpunk TCG (hivatalos blog) – Edgerunner Open Regionals: All the news from our Digital Beta Celebration Stream"
     url: https://cyberpunktcg.com/blog/eo-announcements
 ---
 
