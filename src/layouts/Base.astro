@@ -38,6 +38,8 @@ const nav = [
   <meta name="twitter:card" content="summary_large_image" />
   {/* Nagy kép engedélyezése a Google találataiban és a Discover hírfolyamban */}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  {/* Google Search Console – az oldal tulajdonjogának igazolása */}
+  <meta name="google-site-verification" content="Xd5Av5KLQVRi36yFV7bAfQX9rIQQepIRm7JGq1e1-HE" />
   {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
   <link rel="alternate" type="application/rss+xml" title={SITE.name} href={url('/rss.xml')} />
   <link rel="preload" href={url('/fonts/archivo-hu.woff2')} as="font" type="font/woff2" crossorigin />
