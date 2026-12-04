@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "A Wizards of the Coast felvásárolja a Hero Forge egyedi miniatúra-platformot"
-description: "A Dungeons & Dragons kiadója megvásárolja a népszerű online miniatúratervezőt, amelyet később a D&D Beyondba is be akar építeni. Az ügylet 2027 első negyedévében zárulhat le, a vételárat nem hozták nyilvánosságra."
+status: ⏳ tervezet
+title: A Wizards of the Coast felvásárolja a Hero Forge egyedi miniatúra-platformot
+description: A Dungeons & Dragons kiadója megvásárolja a népszerű online miniatúratervezőt, amelyet később a D&D Beyondba is be akar építeni. Az ügylet 2027 első negyedévében zárulhat le, a vételárat nem hozták nyilvánosságra.
 date: 2026-12-04T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Wizards of the Coast", "Dungeons & Dragons", "Felvásárlás", "Miniatúrák"]
-jatekok: ["Dungeons & Dragons"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Wizards of the Coast
+  - Dungeons & Dragons
+  - Felvásárlás
+  - Miniatúrák
+jatekok:
+  - Dungeons & Dragons
 imageSuggestion: "Iparági hír, hivatalos sajtóképet nem találtam (a sajtóközlemény oldalait nem sikerült megnyitni). Szóba jöhet a Hero Forge vagy a Wizards of the Coast hivatalos logója a cégek saját oldaláról, illetve a D&D Beyond bejelentésének (dndbeyond.com/posts/2289-hero-forge-is-joining-the-wizards-of-the-coast) fejléce – ezt a szerkesztőnek kell ellenőriznie; javasolt forrásmegjelölés: Kép: Wizards of the Coast / Hero Forge. Kép nélkül is rendben van."
 sources:
-  - name: "ICv2 – WotC Pushes into Miniatures Space"
-    url: "https://icv2.com/articles/news/view/64020/wotc-pushes-miniatures-space"
-  - name: "Bleeding Cool – Wizards of the Coast Is Set To Acquire Hero Forge"
-    url: "https://bleedingcool.com/games/wizards-of-the-coast-is-set-to-acquire-hero-forge/"
-  - name: "D&D Fanatics – Wizards of the Coast to Acquire Hero Forge"
-    url: "https://dungeonsanddragonsfan.com/wizards-of-the-coast-acquires-hero-forge/"
+  - name: ICv2 – WotC Pushes into Miniatures Space
+    url: https://icv2.com/articles/news/view/64020/wotc-pushes-miniatures-space
+  - name: Bleeding Cool – Wizards of the Coast Is Set To Acquire Hero Forge
+    url: https://bleedingcool.com/games/wizards-of-the-coast-is-set-to-acquire-hero-forge/
+  - name: D&D Fanatics – Wizards of the Coast to Acquire Hero Forge
+    url: https://dungeonsanddragonsfan.com/wizards-of-the-coast-acquires-hero-forge/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 06:56
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Hasbróhoz tartozó Wizards of the Coast december 3-án jelentette be, hogy megállapodott a Hero Forge felvásárlásáról. Pontosabban a platformot működtető Sky Castle Studios, LLC eszközeit veszi meg. Az ügylet a szokásos feltételek teljesülése esetén 2027 első negyedévében zárulhat le, a vételárat egyik fél sem hozta nyilvánosságra.
