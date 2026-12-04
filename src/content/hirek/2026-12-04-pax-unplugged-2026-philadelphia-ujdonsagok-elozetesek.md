@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 04. 18:25"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 11:03
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Ma kezdődik a PAX Unplugged: felújított klasszikusok és crowdfunding előtti újdonságok Philadelphiában'
-description: 'December 4. és 6. között több mint háromszáz kiállítóval várja a látogatókat a philadelphiai PAX Unplugged. Az előzetesek között ott van a Glenn Drover-féle Empires: Age of Discovery második kiadása és a Level 99 Games miniatúrás verekedős játéka, a Wardens.'
+published: true
+publishedAt: 2026-12-04T17:25:59.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 04. 16:19
+approvedBy: Weszprémy Gábor · 2026. 12. 04. 16:19
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 04. 16:19
+title: "Ma kezdődik a PAX Unplugged: felújított klasszikusok és crowdfunding előtti újdonságok Philadelphiában"
+description: "December 4. és 6. között több mint háromszáz kiállítóval várja a látogatókat a philadelphiai PAX Unplugged. Az előzetesek között ott van a Glenn Drover-féle Empires: Age of Discovery második kiadása és a Level 99 Games miniatúrás verekedős játéka, a Wardens."
 date: 2026-12-04T11:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,8 +20,8 @@ tags:
   - Level 99 Games
   - Gil Hova
 jatekok:
-  - 'Empires: Age of Discovery'
-  - 'Age of Empires III: The Age of Discovery'
+  - "Empires: Age of Discovery"
+  - "Age of Empires III: The Age of Discovery"
   - Wardens
   - Rough Roads
   - Outpost
@@ -30,7 +30,7 @@ jatekok:
   - Cobalt
   - Herding Cats
   - Florafiora
-  - 'Clank!: A Deck-Building Adventure #201808'
+  - "Clank!: A Deck-Building Adventure #201808"
 magyarCimek: |-
   Empires: Age of Discovery: a BGG szerint nincs magyar kiadása (BGG #173442)
   Age of Empires III: The Age of Discovery: a BGG szerint nincs magyar kiadása (BGG #22545)
@@ -43,13 +43,13 @@ magyarCimek: |-
   Herding Cats: a BGG szerint nincs magyar kiadása (BGG #355642)
   Florafiora: a BGG szerint nincs magyar kiadása (BGG #286270, bizonytalan találat – ellenőrizd, jó játék-e)
   Clank!: A Deck-Building Adventure → Klank!: Lopakodj és arass zajos sikert! (Reflexshop, 2018; BGG #201808)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796397513409.png
-imageAlt: ''
-imageCredit: 'Kép: PAX Unplugged'
-imageSuggestion: 'Rendezvényes gyűjtőcikk, egyetlen játékhoz kötődő hivatalos sajtókép nincs. Megoldás lehet a PAX Unplugged hivatalos logója a rendezvény sajtóoldaláról (unplugged.paxsite.com) – Kép: PAX Unplugged –, de kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: PAX Unplugged"
+imageSuggestion: "Rendezvényes gyűjtőcikk, egyetlen játékhoz kötődő hivatalos sajtókép nincs. Megoldás lehet a PAX Unplugged hivatalos logója a rendezvény sajtóoldaláról (unplugged.paxsite.com) – Kép: PAX Unplugged –, de kép nélkül is rendben van."
 sources:
-  - name: 'Board Game Beat – W. Eric Martin: Preparing for PAX Unplugged 2026'
+  - name: "Board Game Beat – W. Eric Martin: Preparing for PAX Unplugged 2026"
     url: https://www.wericmartin.com/preparing-for-pax-unplugged-2026/
   - name: PhillyVoice – PAX Unplugged 2026
     url: https://www.phillyvoice.com/pax-unplugged-philadelphia-2026-tabletop-gaming-convention-december/
