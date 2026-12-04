@@ -78,6 +78,10 @@ A tulajdonos nem programozó: vele mindig magyarul, egyszerűen, szakzsargon né
   vagy egyszerűen `… a [Spiel des Jahres](/hirek/<fájlnév .md nélkül>/) díjazottja …`.
   - A link címe a fájlnév `.md` nélkül: `/hirek/<fájlnév>/`.
   - A linkelt szó legyen a mondat természetes része (ne „itt”, „ebben a cikkben”, „kattints ide”).
+  - Használhatsz visszautaló fordulatot is, ilyenkor a fordulat (vagy annak lényege) legyen a link, pl.
+    „[ahogy korábban már beszámoltunk róla](/hirek/…/)”, „[portálunkon már írtunk](/hirek/…/) a játék első bejelentéséről”,
+    „a [korábban bemutatott](/hirek/…/) Obstgarten 1875”, „[múlt heti cikkünkben](/hirek/…/) már szó volt róla”.
+    Váltogasd a megfogalmazást (ne mindig ugyanaz a fordulat), és csak akkor írj ilyet, ha valóban volt erről cikkünk.
   - Csak tényleg kapcsolódó cikkre linkelj, egy célcikkre egyszer (az első releváns említésnél), cikkenként legfeljebb 3–4 belső link.
   - Ha több korábbi cikk is van ugyanarról, a legfrissebbre vagy a legrelevánsabbra linkelj.
   - Tervezetre is linkelhetsz: amíg a célcikk nem jelent meg, a link helyén az oldalon sima szöveg látszik,
