@@ -71,6 +71,19 @@ A tulajdonos nem programozó: vele mindig magyarul, egyszerűen, szakzsargon né
   (Gém Klub, Reflexshop, Delta Vision, Compaya, Piatnik stb.), akkor van magyar kiadás: ilyenkor a magyar kiadó oldalán
   keresd meg a címét; ha nem találod, írd a futás végi beszámolóba, hogy a magyar címet a szerkesztőnek kell pótolnia.
   Azonos címmel jelent meg magyarul (nem kell zárójel): Ark Nova, Talisman, Ticket to Ride, Azul, Carcassonne, Bohnanza (Piatnik).
+- **Belső linkek – korábbi cikkeink:** írás közben nézd meg, volt-e már cikkünk a hírben szereplő játékról, kiadóról,
+  személyről, rendezvényről vagy ügyről (pl. `grep -il "obstgarten\|menzel" src/content/hirek/*.md`, a címekben és a
+  szövegben is). Ha igen, a folyószövegben **az adott kifejezést alakítsd linkké** a korábbi cikkre:
+  `… a [GAMA vezetői válságáról](/hirek/2026-11-24-gama-harom-igazgatosagi-tag-lemondott-elnok-titkar/) már beszámoltunk …`
+  vagy egyszerűen `… a [Spiel des Jahres](/hirek/<fájlnév .md nélkül>/) díjazottja …`.
+  - A link címe a fájlnév `.md` nélkül: `/hirek/<fájlnév>/`.
+  - A linkelt szó legyen a mondat természetes része (ne „itt”, „ebben a cikkben”, „kattints ide”).
+  - Csak tényleg kapcsolódó cikkre linkelj, egy célcikkre egyszer (az első releváns említésnél), cikkenként legfeljebb 3–4 belső link.
+  - Ha több korábbi cikk is van ugyanarról, a legfrissebbre vagy a legrelevánsabbra linkelj.
+  - Tervezetre is linkelhetsz: amíg a célcikk nem jelent meg, a link helyén az oldalon sima szöveg látszik,
+    megjelenése után magától linkké válik (`scripts/belso-linkek.mjs`).
+  - A `sources` lista továbbra is a külső forrásoké; a belső link a szövegbe kerül, nem oda.
+  - Megjelent cikkbe utólag ne írj be linket (az jóváhagyás nélkül jelenne meg) – erről a tulajdonos dönt.
 - Szerzői jog: más weboldalak szövegét **nem másolod át**. Hírösszefoglalónál saját szavaiddal írod meg a tényeket. Idézet legfeljebb egy rövid mondat, idézőjelben, forrásmegjelöléssel.
 - Képek: képet **soha ne tölts le, ne linkelj be és ne tegyél az `image` mezőbe** – azt mindig egy szerkesztő tölti fel, miután ellenőrizte a felhasználási jogot.
   Helyette, ha találsz **hivatalos, sajtó számára közzétett képet** (kiadói sajtócsomag / „press kit” / „sajtóanyag” oldal,
