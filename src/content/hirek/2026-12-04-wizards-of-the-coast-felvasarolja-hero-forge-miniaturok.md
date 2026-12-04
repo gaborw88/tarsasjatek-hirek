@@ -1,13 +1,13 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 04. 17:25"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 06:56
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-12-04T16:25:59.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 04. 15:17
+approvedBy: Weszprémy Gábor · 2026. 12. 04. 15:17
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 04. 15:17
 title: A Wizards of the Coast felvásárolja a Hero Forge egyedi miniatúra-platformot
 description: A Dungeons & Dragons kiadója megvásárolja a népszerű online miniatúratervezőt, amelyet később a D&D Beyondba is be akar építeni. Az ügylet 2027 első negyedévében zárulhat le, a vételárat nem hozták nyilvánosságra.
 date: 2026-12-04T09:00:00+01:00
@@ -21,12 +21,12 @@ tags:
   - Miniatúrák
 jatekok:
   - Dungeons & Dragons
-magyarCimek: 'Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)'
-youtube: ''
+magyarCimek: "Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)"
+youtube: ""
 image: /images/uploads/pasted-image-1793794154054.png
-imageAlt: ''
-imageCredit: 'Kép: Wizards of the Coast'
-imageSuggestion: 'Iparági hír, hivatalos sajtóképet nem találtam (a sajtóközlemény oldalait nem sikerült megnyitni). Szóba jöhet a Hero Forge vagy a Wizards of the Coast hivatalos logója a cégek saját oldaláról, illetve a D&D Beyond bejelentésének (dndbeyond.com/posts/2289-hero-forge-is-joining-the-wizards-of-the-coast) fejléce – ezt a szerkesztőnek kell ellenőriznie; javasolt forrásmegjelölés: Kép: Wizards of the Coast / Hero Forge. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Wizards of the Coast"
+imageSuggestion: "Iparági hír, hivatalos sajtóképet nem találtam (a sajtóközlemény oldalait nem sikerült megnyitni). Szóba jöhet a Hero Forge vagy a Wizards of the Coast hivatalos logója a cégek saját oldaláról, illetve a D&D Beyond bejelentésének (dndbeyond.com/posts/2289-hero-forge-is-joining-the-wizards-of-the-coast) fejléce – ezt a szerkesztőnek kell ellenőriznie; javasolt forrásmegjelölés: Kép: Wizards of the Coast / Hero Forge. Kép nélkül is rendben van."
 sources:
   - name: ICv2 – WotC Pushes into Miniatures Space
     url: https://icv2.com/articles/news/view/64020/wotc-pushes-miniatures-space
