@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 04. 15:25"
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 15:01
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Szúnyogcsapkodás és madárvonulás: két kisdobozos játék érkezik a Reflexshoptól december 9-én'
+published: true
+publishedAt: 2026-12-04T14:25:59.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 04. 13:29
+approvedBy: Weszprémy Gábor · 2026. 12. 04. 13:29
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 04. 13:29
+title: "Szúnyogcsapkodás és madárvonulás: két kisdobozos játék érkezik a Reflexshoptól december 9-én"
 description: A Reflexshop „Hamarosan érkező” listája szerint december 9-re várható a Mozquitoz című olasz partijáték és a francia Oka Luda Pávatánc című kártyajátéka magyarul.
 date: 2026-12-03T17:00:00+01:00
 type: gyujtott
@@ -19,16 +19,16 @@ tags:
   - Partijátékok
   - Kártyajátékok
 jatekok:
-  - 'Mozquitoz #468235'
+  - "Mozquitoz #468235"
   - Peacock
 magyarCimek: |-
   Mozquitoz → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #468235)
   Peacock: a BGG szerint nincs magyar kiadása (BGG #445590)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796387338004.png
-imageAlt: ''
-imageCredit: 'Kép: Reflexshop'
-imageSuggestion: 'Hivatalos dobozkép a Pávatánchoz (angol kiadás) a Gigamic exportoldaláról: https://export.gigamic.com/wp-content/uploads/2026/01/GIGAMIC_OKPAO-EN_3421278147919_PEACOCK_BOX-RIGHT.png – javasolt forrásmegjelölés: Kép: Oka Luda / Gigamic. A Mozquitozhoz kiadói dobozképet nem találtam; a Reflexshop termékoldalán (https://reflexshop.hu/mozquitoz-tarsasjatek) valószínűleg van magyar dobozkép, kérlek, ott ellenőrizd.'
+imageAlt: ""
+imageCredit: "Kép: Reflexshop"
+imageSuggestion: "Hivatalos dobozkép a Pávatánchoz (angol kiadás) a Gigamic exportoldaláról: https://export.gigamic.com/wp-content/uploads/2026/01/GIGAMIC_OKPAO-EN_3421278147919_PEACOCK_BOX-RIGHT.png – javasolt forrásmegjelölés: Kép: Oka Luda / Gigamic. A Mozquitozhoz kiadói dobozképet nem találtam; a Reflexshop termékoldalán (https://reflexshop.hu/mozquitoz-tarsasjatek) valószínűleg van magyar dobozkép, kérlek, ott ellenőrizd."
 sources:
   - name: Reflexshop – Hamarosan érkező társasjátékok
     url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
