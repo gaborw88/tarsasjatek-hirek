@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 06:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)"
 ---
 
 A Hasbróhoz tartozó Wizards of the Coast december 3-án jelentette be, hogy megállapodott a Hero Forge felvásárlásáról. Pontosabban a platformot működtető Sky Castle Studios, LLC eszközeit veszi meg. Az ügylet a szokásos feltételek teljesülése esetén 2027 első negyedévében zárulhat le, a vételárat egyik fél sem hozta nyilvánosságra.
