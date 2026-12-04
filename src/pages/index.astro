@@ -12,8 +12,36 @@ const grid = rest.slice(2);
 const tagCounts = new Map<string, number>();
 articles.forEach((a) => a.data.tags.forEach((t) => tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1)));
 const topTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 14);
+
+// Strukturált adat a Google-nek: az oldal neve, kiadója és a beépített kereső
+const siteUrl = new URL(url('/'), Astro.site).href;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: siteUrl,
+    inLanguage: 'hu',
+    description: SITE.description,
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: { '@type': 'EntryPoint', urlTemplate: `${siteUrl}kereses/?q={search_term_string}` },
+      'query-input': 'required name=search_term_string',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'NewsMediaOrganization',
+    name: SITE.name,
+    url: siteUrl,
+    logo: new URL(url('/images/logo.png'), Astro.site).href,
+    email: SITE.email,
+    sameAs: [SITE.facebook],
+    parentOrganization: { '@type': 'Organization', name: 'Magyar Társasjáték-fejlesztők Egyesülete' },
+  },
+];
 ---
-<Base>
+<Base jsonld={jsonld}>
   {articles.length === 0 ? (
     <p>Hamarosan érkeznek az első hírek!</p>
   ) : (

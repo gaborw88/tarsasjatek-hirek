@@ -28,8 +28,32 @@ const disclosures: Record<string, string> = {
 };
 const disclosure = disclosures[d.type];
 const sourceLabel = d.type === 'forditas' ? 'Az eredeti cikk' : 'Források';
+// Strukturált adat a Google-nek: ebből ismeri fel, hogy ez egy hírcikk (cím, dátum, szerző, kiadó, kép)
+const siteUrl = new URL(url('/'), Astro.site).href;
+const author = d.author ?? SITE.defaultAuthor;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': d.type === 'sajat' ? 'Article' : 'NewsArticle',
+  headline: d.title.slice(0, 110),
+  description: d.description,
+  image: [new URL(url(d.image || ytThumb || '/og-default.png'), Astro.site).href],
+  datePublished: (d.publishedAt ?? d.date).toISOString(),
+  dateModified: (d.publishedAt ?? d.date).toISOString(),
+  inLanguage: 'hu',
+  keywords: d.tags.join(', '),
+  mainEntityOfPage: pageUrl,
+  author: author === SITE.defaultAuthor
+    ? { '@type': 'Organization', name: SITE.name, url: siteUrl }
+    : { '@type': 'Person', name: author },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.name,
+    url: siteUrl,
+    logo: { '@type': 'ImageObject', url: new URL(url('/images/logo.png'), Astro.site).href },
+  },
+};
 ---
-<Base title={d.title} description={d.description} image={d.image || ytThumb} type="article" published={d.date}>
+<Base title={d.title} description={d.description} image={d.image || ytThumb} type="article" published={d.date} jsonld={jsonld}>
   {!d.published && <div class="draft-banner">TERVEZET – ez a cikk még nincs jóváhagyva, a nyilvános oldalon nem látszik.</div>}
   <article class="article" data-pagefind-body data-pagefind-meta={`ido:${d.date.toISOString()}`}>
     <header>

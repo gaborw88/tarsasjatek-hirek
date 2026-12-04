@@ -11,5 +11,6 @@ export default defineConfig({
   site,
   base,
   trailingSlash: 'ignore',
-  integrations: [sitemap()],
+  // Oldaltérkép a Google-nek (a kereső találati oldala kimarad belőle)
+  integrations: [sitemap({ filter: (page) => !page.includes('/kereses/') })],
 });
