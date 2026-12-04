@@ -1,9 +1,14 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Szúnyogcsapkodás és madárvonulás: két kisdobozos játék érkezik a Reflexshoptól december 9-én"
+approved: true
+chiefApproved: true
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 15:01
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Szúnyogcsapkodás és madárvonulás: két kisdobozos játék érkezik a Reflexshoptól december 9-én'
 description: A Reflexshop „Hamarosan érkező” listája szerint december 9-re várható a Mozquitoz című olasz partijáték és a francia Oka Luda Pávatánc című kártyajátéka magyarul.
 date: 2026-12-03T17:00:00+01:00
 type: gyujtott
@@ -14,9 +19,16 @@ tags:
   - Partijátékok
   - Kártyajátékok
 jatekok:
-  - "Mozquitoz #468235"
+  - 'Mozquitoz #468235'
   - Peacock
-imageSuggestion: "Hivatalos dobozkép a Pávatánchoz (angol kiadás) a Gigamic exportoldaláról: https://export.gigamic.com/wp-content/uploads/2026/01/GIGAMIC_OKPAO-EN_3421278147919_PEACOCK_BOX-RIGHT.png – javasolt forrásmegjelölés: Kép: Oka Luda / Gigamic. A Mozquitozhoz kiadói dobozképet nem találtam; a Reflexshop termékoldalán (https://reflexshop.hu/mozquitoz-tarsasjatek) valószínűleg van magyar dobozkép, kérlek, ott ellenőrizd."
+magyarCimek: |-
+  Mozquitoz → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #468235)
+  Peacock: a BGG szerint nincs magyar kiadása (BGG #445590)
+youtube: ''
+image: /images/uploads/pasted-image-1796387338004.png
+imageAlt: ''
+imageCredit: 'Kép: Reflexshop'
+imageSuggestion: 'Hivatalos dobozkép a Pávatánchoz (angol kiadás) a Gigamic exportoldaláról: https://export.gigamic.com/wp-content/uploads/2026/01/GIGAMIC_OKPAO-EN_3421278147919_PEACOCK_BOX-RIGHT.png – javasolt forrásmegjelölés: Kép: Oka Luda / Gigamic. A Mozquitozhoz kiadói dobozképet nem találtam; a Reflexshop termékoldalán (https://reflexshop.hu/mozquitoz-tarsasjatek) valószínűleg van magyar dobozkép, kérlek, ott ellenőrizd.'
 sources:
   - name: Reflexshop – Hamarosan érkező társasjátékok
     url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
@@ -24,12 +36,6 @@ sources:
     url: https://export.gigamic.com/?p=12956
   - name: Társasjátékok.com – Mozquitoz adatlap
     url: https://tarsasjatekok.com/tarsasjatek/mozquitoz-2025
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 03. 15:01
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Mozquitoz → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #468235)
-  Peacock: a BGG szerint nincs magyar kiadása (BGG #445590)
 ---
 
 A Reflexshop frissített „Hamarosan érkező” listáján két új tétel jelent meg december 9-i várható dátummal: a **Mozquitoz** című gyors partijáték és a **Peacock (magyarul: Pávatánc)** című madaras kártyajáték. Mindkettő kisdobozos, rövid játékidejű darab, így jó eséllyel még a karácsony előtti hetekben a boltokba kerülhet. A dátumok tájékoztató jellegűek, az árat a forgalmazó egyelőre nem tette közzé.
