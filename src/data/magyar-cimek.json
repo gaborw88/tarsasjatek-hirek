@@ -2127,6 +2127,18 @@
     "biztos": false,
     "ellenorizve": "2026-12-04"
   },
+  "Queen Alice": {
+    "id": "456236",
+    "nev": "Queen Alice",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-04"
+  },
   "Queso": {
     "id": "483608",
     "nev": "Queso",
