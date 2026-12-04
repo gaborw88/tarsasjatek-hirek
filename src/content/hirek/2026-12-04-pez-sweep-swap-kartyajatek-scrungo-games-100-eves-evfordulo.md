@@ -22,6 +22,7 @@ imageSuggestion: A kiadó (Scrungo Games) termékoldalát és sajtóanyagát a k
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 04. 22:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "PEZ Sweep Swap: nem található a BGG-n – nézd meg kézzel"
 ---
 
 Saját társasjátékot kap a PEZ: az amerikai **Scrungo Games** *PEZ Sweep Swap* címmel adja ki a cukorkamárkára épülő kártyajátékát. Az ICv2 beszámolója szerint a játék 2027. február 28-án kerül az amerikai üzletekbe, vagyis éppen abban az évben, amikor a márka betölti a 100. évét.
