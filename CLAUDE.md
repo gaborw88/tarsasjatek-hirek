@@ -127,6 +127,18 @@ megnézni.
    Ilyen cikknél: `tags` között legyen a „Magyar megjelenések” és a kiadó neve; add meg a magyar címet és az
    eredeti címet, a kiadót, a megjelenés várható idejét és – ha a kiadó közölte – az árat. Több apró
    bejelentésből készülhet egy gyűjtőcikk is (pl. „Magyar megjelenések a héten”).
+**Válaszok, reakciók követése:** ha egy hírben valamelyik érintett fél (cég, szervezet, személy) „nem reagált”,
+„nem nyilatkozott”, „nem válaszolt” vagy hasonló, akkor:
+   - **írás közben** rögtön keress rá, hogy közben nem tett-e közzé választ vagy közleményt (saját oldalán, blogján,
+     közösségi oldalán, vagy más hírportál beszámolójában). Ha igen, írd bele a cikkbe, és add meg forrásként.
+   - **minden futás elején** nézd át az elmúlt 14 nap cikkeit ilyen mondatokért (pl. `grep -il "nem reagált\|nem nyilatkoz\|nem válaszolt\|nem kommentál" src/content/hirek/*.md`),
+     és keress rá, született-e azóta válasz. Ha igen:
+     - **tervezetnél** (`published: false`): frissítsd a cikket (a „nem reagált” mondatot írd át, a választ egy
+       „Frissítés: … válasza” alcím alatt foglald össze saját szavaiddal, és vedd fel forrásként). A cím elé vagy a
+       leírás végére írd: „Frissítve – …”.
+     - **megjelent cikknél** (`published: true`): ne módosítsd (a változás jóváhagyás nélkül jelenne meg), hanem a
+       futás végi beszámolóban írd meg: melyik cikkről van szó, ki válaszolt, mikor, és a válasz linkjét – a
+       tulajdonos kérésére frissíted.
 3. Mielőtt írsz, nézd meg a `src/content/hirek/` mappát: ne írj meg olyan hírt, ami már szerepel (tervezetként sem).
 4. Válaszd ki a legfontosabb, egymástól különböző híreket (ütemezett futásnál 1–3, kézi kérésnél 3–5). Mindegyikből külön cikk legyen:
    - `type: gyujtott`
