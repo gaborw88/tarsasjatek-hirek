@@ -907,6 +907,10 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Cosmere Roleplaying Game": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-05"
+  },
   "Courage: An Everdell Journeys Expansion": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-02"
@@ -1934,6 +1938,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-23"
   },
+  "Mistborn: The Deckbuilding Game": {
+    "id": "422780",
+    "nev": "Mistborn: The Deckbuilding Game",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Ködszerzet: A pakliépítő játék"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
+  },
   "Monster Hunter World: Iceborne - The Board Game": {
     "id": "385319",
     "nev": "Monster Hunter World: Iceborne – The Board Game",
@@ -2534,6 +2561,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Stormlight: War for Roshar": {
+    "id": "478965",
+    "nev": "Stormlight: War for Roshar",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
   },
   "Sword World 2.5": {
     "hiba": "nincs találat",
