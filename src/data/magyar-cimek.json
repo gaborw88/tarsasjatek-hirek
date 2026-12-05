@@ -564,6 +564,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Cascadia #295947": {
+    "id": "295947",
+    "nev": "Cascadia",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Cascadia vadvilága"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
+  },
   "Cascadia: Alpine Lakes": {
     "id": "446815",
     "nev": "Cascadia: Alpine Lakes",
@@ -586,6 +609,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Cascadia: Alpine Lakes #446815": {
+    "id": "446815",
+    "nev": "Cascadia: Alpine Lakes",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Cascadia: Tengerszemek"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
   },
   "Cat Approved": {
     "hiba": "nincs találat",
@@ -1657,6 +1703,27 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "LEDA": {
+    "id": "453163",
+    "nev": "LEDA",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
+  },
   "Legends of Andor #127398": {
     "id": "127398",
     "nev": "Legends of Andor",
@@ -1695,6 +1762,29 @@
   "Love Potion Factory": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
+  },
+  "Lucky Numbers": {
+    "id": "118247",
+    "nev": "Lucky Numbers",
+    "tipus": "boardgame",
+    "ev": 2012,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Nyerő számok"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
   },
   "Lumare": {
     "hiba": "nincs találat",
@@ -2051,6 +2141,52 @@
     "biztos": true,
     "ellenorizve": "2026-12-04"
   },
+  "Pagan: Fate of Roanoke": {
+    "id": "319910",
+    "nev": "Pagan: Fate of Roanoke",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Pagan: Az elveszett kolónia rejtélye"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
+  },
+  "Panda Panda": {
+    "id": "400113",
+    "nev": "Panda Panda",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Cat Poker"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
+  },
   "Pathfinder Roleplaying Game (Second Edition)": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-20"
@@ -2066,6 +2202,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-03"
+  },
+  "Perfect Words": {
+    "id": "393352",
+    "nev": "Perfect Words",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Nyerő szavak"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-05"
   },
   "PEZ Sweep Swap": {
     "hiba": "nincs találat",

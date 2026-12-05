@@ -35,6 +35,14 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 05. 07:07
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  LEDA → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #453163)
+  Cascadia: Alpine Lakes → Cascadia: Tengerszemek (Gémklub, 2026; BGG #446815)
+  Cascadia → Cascadia vadvilága (Gémklub, 2021; BGG #295947)
+  Pagan: Fate of Roanoke → Pagan: Az elveszett kolónia rejtélye (Gémklub, 2026; BGG #319910)
+  Lucky Numbers → Nyerő számok (Gémklub, 2026; BGG #118247)
+  Perfect Words → Nyerő szavak (Gémklub, 2026; BGG #393352)
+  Panda Panda → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Cat Poker (BGG #400113)
 ---
 
 A Gémklub megjelenési listája szerint december elején több új cím is elérhetővé vált magyarul, és a következő napokban újabbak érkeznek. A legfrissebb megjelenés a **LEDA** című kétszemélyes kártyajáték, a legnagyobb érdeklődésre pedig valószínűleg a *Cascadia* önálló folytatása tarthat számot.
