@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 05. 07:07
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Megjelent a LEDA magyarul, úton a Cascadia: Tengerszemek – a Gémklub decemberi újdonságai'
+published: true
+publishedAt: 2026-12-05T09:53:10.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 05. 10:53
+approvedBy: Weszprémy Gábor · 2026. 12. 05. 10:53
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 05. 10:53
+title: "Megjelent a LEDA magyarul, úton a Cascadia: Tengerszemek – a Gémklub decemberi újdonságai"
 description: A Gémklub kiadta a kétszemélyes LEDA kártyajátékot, a következő napokban pedig a Cascadia önálló folytatása, a Pagan és a Michael Schacht-féle Nyerő számok is a boltokba érkezik.
 date: 2026-12-05T13:00:00+01:00
 type: gyujtott
@@ -19,9 +19,9 @@ tags:
   - Cascadia
 jatekok:
   - LEDA
-  - 'Cascadia: Alpine Lakes #446815'
-  - 'Cascadia #295947'
-  - 'Pagan: Fate of Roanoke'
+  - "Cascadia: Alpine Lakes #446815"
+  - "Cascadia #295947"
+  - "Pagan: Fate of Roanoke"
   - Lucky Numbers
   - Perfect Words
   - Panda Panda
@@ -33,11 +33,11 @@ magyarCimek: |-
   Lucky Numbers → Nyerő számok (Gémklub, 2026; BGG #118247)
   Perfect Words → Nyerő szavak (Gémklub, 2026; BGG #393352)
   Panda Panda → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Cat Poker (BGG #400113)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796464325338.png
-imageAlt: ''
-imageCredit: 'Kép: Gémklub'
-imageSuggestion: 'Hivatalos dobozkép (LEDA) a terjesztő Gigamic termékoldaláról: https://en.gigamic.com/4481-large_default/leda.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French / Gigamic. (A Gémklub termékoldalait ebben a futásban nem tudtam megnyitni; ha ott van magyar dobozkép, az még jobb: Kép: Gémklub.)'
+imageAlt: ""
+imageCredit: "Kép: Gémklub"
+imageSuggestion: "Hivatalos dobozkép (LEDA) a terjesztő Gigamic termékoldaláról: https://en.gigamic.com/4481-large_default/leda.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French / Gigamic. (A Gémklub termékoldalait ebben a futásban nem tudtam megnyitni; ha ott van magyar dobozkép, az még jobb: Kép: Gémklub.)"
 sources:
   - name: Gémklub – Új megjelenések (megjelenési állapotok)
     url: https://ujmegjelenesek.gemklub.hu/
@@ -45,9 +45,9 @@ sources:
     url: https://tarsasjatekok.com/tarsasjatek/leda-2026
   - name: Gigamic – LEDA
     url: https://en.gigamic.com/gateway-games/1464-leda.html
-  - name: 'Flatout Games – Cascadia: Alpine Lakes'
+  - name: "Flatout Games – Cascadia: Alpine Lakes"
     url: https://www.flatout.games/cascadia-alpine-lakes
-  - name: 'Meeple Mountain – Pagan: Fate of Roanoke (játékadatlap)'
+  - name: "Meeple Mountain – Pagan: Fate of Roanoke (játékadatlap)"
     url: https://www.meeplemountain.com/boardgame/pagan-fate-of-roanoke/
 ---
 
