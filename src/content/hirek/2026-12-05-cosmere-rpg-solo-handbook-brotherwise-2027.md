@@ -2,24 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Mesélő nélkül is játszható lesz Brandon Sanderson szerepjátéka: jövő augusztusban jön a Cosmere RPG szólókönyve"
 description: "A Brotherwise Games 2027 augusztusában kiadja a Cosmere RPG: Solo Handbook című kötetet, amellyel egyedül is játszható a Brandon Sanderson regényvilágaira épülő szerepjáték. A kiadó a sorozat jövő évi további köteteit is felvázolta."
 date: 2026-12-05T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Szerepjátékok", "Brotherwise Games", "Brandon Sanderson", "Cosmere RPG"]
-jatekok: ["Cosmere Roleplaying Game", "Stormlight: War for Roshar", "Mistborn: The Deckbuilding Game"]
-imageSuggestion: "A Brotherwise Games oldalán külön termékoldalt vagy sajtócsomagot a Solo Handbookhoz nem találtam; a hírportálok képei a saját tárhelyükön vannak, ezeket nem javaslom. Érdemes a kiadótól kérni borítóképet, vagy kép nélkül közölni a cikket."
+author: Szerkesztőség
+tags:
+  - Szerepjátékok
+  - Brotherwise Games
+  - Brandon Sanderson
+  - Cosmere RPG
+jatekok:
+  - Cosmere Roleplaying Game
+  - "Stormlight: War for Roshar"
+  - "Mistborn: The Deckbuilding Game"
+imageSuggestion: A Brotherwise Games oldalán külön termékoldalt vagy sajtócsomagot a Solo Handbookhoz nem találtam; a hírportálok képei a saját tárhelyükön vannak, ezeket nem javaslom. Érdemes a kiadótól kérni borítóképet, vagy kép nélkül közölni a cikket.
 sources:
   - name: "ICv2 – Brotherwise Will Release 'Cosmere RPG: Solo Handbook'"
-    url: "https://icv2.com/articles/news/view/64022/brotherwise-will-release-cosmere-rpg-solo-handbook"
-  - name: "Screen Rant – New Cosmere Book Officially Announced For August 2027"
-    url: "https://screenrant.com/cosmere-solo-handbook-release-august-2027/"
-  - name: "TTRPG Fanatics – Cosmere RPG Reveals Its Complete 2027 Lineup of Books"
-    url: "https://ttrpgfans.com/cosmere-rpg-2027-lineup/"
-  - name: "Brotherwise Games – Cosmere RPG projektfrissítések (BackerKit)"
-    url: "https://the-stormlight-archive-rpg.backerkit.com/hosted_preorders/project_updates"
+    url: https://icv2.com/articles/news/view/64022/brotherwise-will-release-cosmere-rpg-solo-handbook
+  - name: Screen Rant – New Cosmere Book Officially Announced For August 2027
+    url: https://screenrant.com/cosmere-solo-handbook-release-august-2027/
+  - name: TTRPG Fanatics – Cosmere RPG Reveals Its Complete 2027 Lineup of Books
+    url: https://ttrpgfans.com/cosmere-rpg-2027-lineup/
+  - name: Brotherwise Games – Cosmere RPG projektfrissítések (BackerKit)
+    url: https://the-stormlight-archive-rpg.backerkit.com/hosted_preorders/project_updates
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 05. 22:58
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Egyedül is játszható lesz a **Brotherwise Games** Brandon Sanderson regényvilágaira épülő szerepjátéka, a **Cosmere RPG**. A kiadó december 3-án az ICv2 iparági hírportálon jelentette be, hogy a **Cosmere RPG: Solo Handbook** című kötet 2027 augusztusában kerül a boltokba. A megjelenési hónapot a Brotherwise már a nyári Gen Conon említette, a kötet részleteit azonban most ismertette először.
