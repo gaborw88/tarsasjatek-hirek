@@ -2,26 +2,39 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Megjelent a LEDA magyarul, úton a Cascadia: Tengerszemek – a Gémklub decemberi újdonságai"
-description: "A Gémklub kiadta a kétszemélyes LEDA kártyajátékot, a következő napokban pedig a Cascadia önálló folytatása, a Pagan és a Michael Schacht-féle Nyerő számok is a boltokba érkezik."
+description: A Gémklub kiadta a kétszemélyes LEDA kártyajátékot, a következő napokban pedig a Cascadia önálló folytatása, a Pagan és a Michael Schacht-féle Nyerő számok is a boltokba érkezik.
 date: 2026-12-05T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Gémklub", "Cascadia"]
-jatekok: ["LEDA", "Cascadia: Alpine Lakes #446815", "Cascadia #295947", "Pagan: Fate of Roanoke", "Lucky Numbers", "Perfect Words", "Panda Panda"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Gémklub
+  - Cascadia
+jatekok:
+  - LEDA
+  - "Cascadia: Alpine Lakes #446815"
+  - "Cascadia #295947"
+  - "Pagan: Fate of Roanoke"
+  - Lucky Numbers
+  - Perfect Words
+  - Panda Panda
 imageSuggestion: "Hivatalos dobozkép (LEDA) a terjesztő Gigamic termékoldaláról: https://en.gigamic.com/4481-large_default/leda.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French / Gigamic. (A Gémklub termékoldalait ebben a futásban nem tudtam megnyitni; ha ott van magyar dobozkép, az még jobb: Kép: Gémklub.)"
 sources:
-  - name: "Gémklub – Új megjelenések (megjelenési állapotok)"
-    url: "https://ujmegjelenesek.gemklub.hu/"
-  - name: "Tarsasjatekok.com – LEDA (adatlap, magyar kiadás)"
-    url: "https://tarsasjatekok.com/tarsasjatek/leda-2026"
-  - name: "Gigamic – LEDA"
-    url: "https://en.gigamic.com/gateway-games/1464-leda.html"
+  - name: Gémklub – Új megjelenések (megjelenési állapotok)
+    url: https://ujmegjelenesek.gemklub.hu/
+  - name: Tarsasjatekok.com – LEDA (adatlap, magyar kiadás)
+    url: https://tarsasjatekok.com/tarsasjatek/leda-2026
+  - name: Gigamic – LEDA
+    url: https://en.gigamic.com/gateway-games/1464-leda.html
   - name: "Flatout Games – Cascadia: Alpine Lakes"
-    url: "https://www.flatout.games/cascadia-alpine-lakes"
+    url: https://www.flatout.games/cascadia-alpine-lakes
   - name: "Meeple Mountain – Pagan: Fate of Roanoke (játékadatlap)"
-    url: "https://www.meeplemountain.com/boardgame/pagan-fate-of-roanoke/"
+    url: https://www.meeplemountain.com/boardgame/pagan-fate-of-roanoke/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 05. 07:07
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Gémklub megjelenési listája szerint december elején több új cím is elérhetővé vált magyarul, és a következő napokban újabbak érkeznek. A legfrissebb megjelenés a **LEDA** című kétszemélyes kártyajáték, a legnagyobb érdeklődésre pedig valószínűleg a *Cascadia* önálló folytatása tarthat számot.
