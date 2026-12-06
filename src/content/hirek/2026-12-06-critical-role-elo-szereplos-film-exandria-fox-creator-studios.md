@@ -33,6 +33,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 06. 22:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Codenames: Critical Role Adventures: a BGG szerint nincs magyar kiadása (BGG #465849)
+  Daggerheart: nem található a BGG-n – nézd meg kézzel
 ---
 
 Élőszereplős nagyjátékfilmet készít a **Critical Role**, a világ egyik legismertebb, _Dungeons & Dragons_-játékot közvetítő műsora. A cég december 3-án jelentette be, hogy a film a csapat kampányainak otthonában, a saját fantasyvilágukban, **Exandriában** játszódik majd. Partnerük a Fox nemrég indult, internetes alkotókkal dolgozó részlege, a **Fox Creator Studios**.
