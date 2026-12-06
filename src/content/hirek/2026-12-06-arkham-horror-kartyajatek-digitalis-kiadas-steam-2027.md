@@ -2,14 +2,21 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Képernyőre költözik a Rettegés Arkhamban kártyajáték: 2027-ben jön a digitális kiadás PC-re és Macre"
 description: "A Tree Fort Games és a Fantasy Flight Games bejelentette az Arkham Horror: The Card Game digitális változatát. A Steamen megjelenő játék az alapdobozt és a The Dunwich Legacy kampányt tartalmazza majd, zárt tesztjére már lehet jelentkezni."
 date: 2026-12-06T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Fantasy Flight Games", "Arkham Horror", "Digitális társasjátékok", "PAX Unplugged"]
-jatekok: ["Arkham Horror: The Card Game", "Arkham Horror: The Card Game – The Dunwich Legacy"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Fantasy Flight Games
+  - Arkham Horror
+  - Digitális társasjátékok
+  - PAX Unplugged
+jatekok:
+  - "Arkham Horror: The Card Game"
+  - "Arkham Horror: The Card Game – The Dunwich Legacy"
 youtube: ""
 image: ""
 imageAlt: ""
@@ -17,9 +24,12 @@ imageCredit: ""
 imageSuggestion: "Hivatalos bejelentőkép a kiadó saját hírében (https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/): https://cdn.svc.asmodee.net/production-arkhamhorror/uploads/image-converter/2026/12/2026-12-04-AH-LCG-Digital-Announce_featured.webp – javasolt forrásmegjelölés: Kép: Fantasy Flight Games / Tree Fort Games"
 sources:
   - name: "Arkham Horror (Fantasy Flight Games) – Announcing Arkham Horror: The Card Game Digital Edition"
-    url: "https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/"
+    url: https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/
   - name: "Bleeding Cool – Arkham Horror: The Card Game Is Getting a Digital Version"
-    url: "https://bleedingcool.com/games/arkham-horror-the-card-game-is-getting-a-digital-version/"
+    url: https://bleedingcool.com/games/arkham-horror-the-card-game-is-getting-a-digital-version/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 06. 07:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Digitális változatot kap a Fantasy Flight Games egyik legnépszerűbb kooperatív játéka, az **Arkham Horror: The Card Game** (magyarul: *Rettegés Arkhamban: A kártyajáték*). A kiadó december 4-én jelentette be, hogy a Tree Fort Games fejlesztésében készülő **Arkham Horror: The Card Game – Digital Edition** 2027-ben jelenik meg a Steamen, PC-re és Macre. Pontos megjelenési dátum még nincs. A hírt a hétvégi [PAX Unplugged rendezvényen](/hirek/2026-12-04-pax-unplugged-2026-philadelphia-ujdonsagok-elozetesek/) is megerősítették.
