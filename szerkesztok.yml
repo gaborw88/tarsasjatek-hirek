@@ -1,7 +1,11 @@
-# A szerkesztőség tagjai. Ezt a listát csak főszerkesztő módosíthatja
-# (ha más menti, a rendszer automatikusan visszaállítja).
 szerkesztok:
-  - github: gaborw88
-    nev: Weszprémy Gábor
+  - nev: Weszprémy Gábor
+    github: gaborw88
+    githubNev: ''
     szerep: foszerkeszto
     ellenorzesNelkul: true
+  - nev: Horányi Zsolt
+    github: HuriZsolti
+    githubNev: ''
+    szerep: szerkeszto
+    ellenorzesNelkul: false
