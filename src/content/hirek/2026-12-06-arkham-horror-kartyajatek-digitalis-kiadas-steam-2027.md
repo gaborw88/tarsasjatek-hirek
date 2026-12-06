@@ -30,6 +30,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 06. 07:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)
+  Arkham Horror: The Card Game – The Dunwich Legacy → Rettegés Arkhamban: A kártyajáték – A dunwichi örökség: Kampány kiegészítő (Delta Vision Publishing, Fantasy Flight Games, 2024; BGG #347149, bizonytalan találat – ellenőrizd, jó játék-e)
 ---
 
 Digitális változatot kap a Fantasy Flight Games egyik legnépszerűbb kooperatív játéka, az **Arkham Horror: The Card Game** (magyarul: *Rettegés Arkhamban: A kártyajáték*). A kiadó december 4-én jelentette be, hogy a Tree Fort Games fejlesztésében készülő **Arkham Horror: The Card Game – Digital Edition** 2027-ben jelenik meg a Steamen, PC-re és Macre. Pontos megjelenési dátum még nincs. A hírt a hétvégi [PAX Unplugged rendezvényen](/hirek/2026-12-04-pax-unplugged-2026-philadelphia-ujdonsagok-elozetesek/) is megerősítették.

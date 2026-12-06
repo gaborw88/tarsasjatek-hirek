@@ -167,6 +167,54 @@
     "biztos": true,
     "ellenorizve": "2026-11-27"
   },
+  "Arkham Horror: The Card Game": {
+    "id": "463126",
+    "nev": "Arkham Horror: The Card Game",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing",
+          "Fantasy Flight Games"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Rettegés Arkhamban: A kártyajáték"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-06"
+  },
+  "Arkham Horror: The Card Game – The Dunwich Legacy": {
+    "id": "347149",
+    "nev": "Arkham Horror: The Card Game – The Dunwich Legacy: Campaign Expansion",
+    "tipus": "boardgameexpansion",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing",
+          "Fantasy Flight Games"
+        ],
+        "ev": 2024,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Rettegés Arkhamban: A kártyajáték – A dunwichi örökség: Kampány kiegészítő"
+    ],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-06"
+  },
   "Art Society": {
     "id": "395375",
     "nev": "Art Society",
