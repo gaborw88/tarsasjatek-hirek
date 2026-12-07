@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 05. 22:58
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Mesélő nélkül is játszható lesz Brandon Sanderson szerepjátéka: jövő augusztusban jön a Cosmere RPG szólókönyve'
-description: 'A Brotherwise Games 2027 augusztusában kiadja a Cosmere RPG: Solo Handbook című kötetet, amellyel egyedül is játszható a Brandon Sanderson regényvilágaira épülő szerepjáték. A kiadó a sorozat jövő évi további köteteit is felvázolta.'
+lastEditedBy: Horányi Zsolt · 2026. 12. 07. 17:54
+approvedBy: Horányi Zsolt · 2026. 12. 07. 17:54
+chiefApprovedBy: ""
+title: "Mesélő nélkül is játszható lesz Brandon Sanderson szerepjátéka: jövő augusztusban jön a Cosmere RPG szólókönyve"
+description: "A Brotherwise Games 2027 augusztusában kiadja a Cosmere RPG: Solo Handbook című kötetet, amellyel egyedül is játszható a Brandon Sanderson regényvilágaira épülő szerepjáték. A kiadó a sorozat jövő évi további köteteit is felvázolta."
 date: 2026-12-05T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,16 +19,16 @@ tags:
   - Cosmere RPG
 jatekok:
   - Cosmere Roleplaying Game
-  - 'Stormlight: War for Roshar'
-  - 'Mistborn: The Deckbuilding Game'
+  - "Stormlight: War for Roshar"
+  - "Mistborn: The Deckbuilding Game"
 magyarCimek: |-
   Cosmere Roleplaying Game: nem található a BGG-n – nézd meg kézzel
   Stormlight: War for Roshar: a BGG szerint nincs magyar kiadása (BGG #478965)
   Mistborn: The Deckbuilding Game → Ködszerzet: A pakliépítő játék (Gémklub, 2025; BGG #422780)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796662054056.png
-imageAlt: ''
-imageCredit: ''
+imageAlt: ""
+imageCredit: ""
 imageSuggestion: A Brotherwise Games oldalán külön termékoldalt vagy sajtócsomagot a Solo Handbookhoz nem találtam; a hírportálok képei a saját tárhelyükön vannak, ezeket nem javaslom. Érdemes a kiadótól kérni borítóképet, vagy kép nélkül közölni a cikket.
 sources:
   - name: "ICv2 – Brotherwise Will Release 'Cosmere RPG: Solo Handbook'"
