@@ -1,10 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Mesélő nélkül is játszható lesz Brandon Sanderson szerepjátéka: jövő augusztusban jön a Cosmere RPG szólókönyve"
-description: "A Brotherwise Games 2027 augusztusában kiadja a Cosmere RPG: Solo Handbook című kötetet, amellyel egyedül is játszható a Brandon Sanderson regényvilágaira épülő szerepjáték. A kiadó a sorozat jövő évi további köteteit is felvázolta."
+approved: true
+chiefApproved: false
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 05. 22:58
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Mesélő nélkül is játszható lesz Brandon Sanderson szerepjátéka: jövő augusztusban jön a Cosmere RPG szólókönyve'
+description: 'A Brotherwise Games 2027 augusztusában kiadja a Cosmere RPG: Solo Handbook című kötetet, amellyel egyedül is játszható a Brandon Sanderson regényvilágaira épülő szerepjáték. A kiadó a sorozat jövő évi további köteteit is felvázolta.'
 date: 2026-12-05T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -15,8 +20,16 @@ tags:
   - Cosmere RPG
 jatekok:
   - Cosmere Roleplaying Game
-  - "Stormlight: War for Roshar"
-  - "Mistborn: The Deckbuilding Game"
+  - 'Stormlight: War for Roshar'
+  - 'Mistborn: The Deckbuilding Game'
+magyarCimek: |-
+  Cosmere Roleplaying Game: nem található a BGG-n – nézd meg kézzel
+  Stormlight: War for Roshar: a BGG szerint nincs magyar kiadása (BGG #478965)
+  Mistborn: The Deckbuilding Game → Ködszerzet: A pakliépítő játék (Gémklub, 2025; BGG #422780)
+youtube: ''
+image: /images/uploads/pasted-image-1796662054056.png
+imageAlt: ''
+imageCredit: ''
 imageSuggestion: A Brotherwise Games oldalán külön termékoldalt vagy sajtócsomagot a Solo Handbookhoz nem találtam; a hírportálok képei a saját tárhelyükön vannak, ezeket nem javaslom. Érdemes a kiadótól kérni borítóképet, vagy kép nélkül közölni a cikket.
 sources:
   - name: "ICv2 – Brotherwise Will Release 'Cosmere RPG: Solo Handbook'"
@@ -27,13 +40,6 @@ sources:
     url: https://ttrpgfans.com/cosmere-rpg-2027-lineup/
   - name: Brotherwise Games – Cosmere RPG projektfrissítések (BackerKit)
     url: https://the-stormlight-archive-rpg.backerkit.com/hosted_preorders/project_updates
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 05. 22:58
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Cosmere Roleplaying Game: nem található a BGG-n – nézd meg kézzel
-  Stormlight: War for Roshar: a BGG szerint nincs magyar kiadása (BGG #478965)
-  Mistborn: The Deckbuilding Game → Ködszerzet: A pakliépítő játék (Gémklub, 2025; BGG #422780)
 ---
 
 Egyedül is játszható lesz a **Brotherwise Games** Brandon Sanderson regényvilágaira épülő szerepjátéka, a **Cosmere RPG**. A kiadó december 3-án az ICv2 iparági hírportálon jelentette be, hogy a **Cosmere RPG: Solo Handbook** című kötet 2027 augusztusában kerül a boltokba. A megjelenési hónapot a Brotherwise már a nyári Gen Conon említette, a kötet részleteit azonban most ismertette először.
