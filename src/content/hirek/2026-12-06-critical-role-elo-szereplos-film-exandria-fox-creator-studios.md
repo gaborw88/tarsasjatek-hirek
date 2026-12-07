@@ -1,26 +1,34 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Mozivászonra készül Exandria: élőszereplős filmet forgat a Critical Role"
-description: A népszerű amerikai szerepjátékos műsor, a Critical Role a Fox Creator Studiosszal közösen élőszereplős nagyjátékfilmet készít saját fantasyvilágában, Exandriában. Szereplőket, rendezőt és bemutatót még nem jelentettek be.
+approved: true
+chiefApproved: false
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 06. 22:56
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Mozivászonra készül Exandria: élőszereplős filmet forgat a Critical Role'
+description: A népszerű amerikai szerepjátékos műsor, a Critical Role a Fox Creator Studios-szal közösen élőszereplős nagyjátékfilmet készít saját fantasy világában, Exandriában. Szereplőket, rendezőt és bemutatót még nem jelentettek be.
 date: 2026-12-06T15:00:00+01:00
 type: gyujtott
-author: Szerkesztőség
+author: Szerkesztőség és Zsolti
 tags:
   - Iparági hírek
   - Critical Role
   - Szerepjáték
   - Film
 jatekok:
-  - "Codenames: Critical Role Adventures #465849"
+  - 'Codenames: Critical Role Adventures #465849'
   - Daggerheart
-youtube: ""
-image: ""
-imageAlt: ""
-imageCredit: ""
-imageSuggestion: "Hivatalos sajtókép nem található: a bejelentést kísérő képek a csapat tagjairól készült fotók (valódi személyekről készült fotót nem javaslok). Megoldás lehet a Critical Role hivatalos logója, ha a cég sajtó- vagy arculati oldalán közzéteszi – kép nélkül is rendben van."
+magyarCimek: |-
+  Codenames: Critical Role Adventures: a BGG szerint nincs magyar kiadása (BGG #465849)
+  Daggerheart: nem található a BGG-n – nézd meg kézzel
+youtube: ''
+image: /images/uploads/pasted-image-1796649763370.png
+imageAlt: ''
+imageCredit: 'boardgamegeek.com Front cover - Codenames: Critical Role Adventures  - CzechGamesEdition'
+imageSuggestion: 'Hivatalos sajtókép nem található: a bejelentést kísérő képek a csapat tagjairól készült fotók (valódi személyekről készült fotót nem javaslok). Megoldás lehet a Critical Role hivatalos logója, ha a cég sajtó- vagy arculati oldalán közzéteszi – kép nélkül is rendben van.'
 sources:
   - name: GamesRadar+ – Live-action Critical Role movie in development
     url: https://gamesradar.com/entertainment/live-action-movies/live-action-critical-role-movie-in-development-making-a-feature-film-has-been-a-longtime-ambition-for-us
@@ -30,21 +38,15 @@ sources:
     url: https://nerdist.com/article/critical-role-live-action-exandria-movie/
   - name: Wargamer – Critical Role confirms its first live-action movie, set in Exandria
     url: https://www.wargamer.com/dnd/critical-role-movie
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 06. 22:56
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Codenames: Critical Role Adventures: a BGG szerint nincs magyar kiadása (BGG #465849)
-  Daggerheart: nem található a BGG-n – nézd meg kézzel
 ---
 
-Élőszereplős nagyjátékfilmet készít a **Critical Role**, a világ egyik legismertebb, _Dungeons & Dragons_-játékot közvetítő műsora. A cég december 3-án jelentette be, hogy a film a csapat kampányainak otthonában, a saját fantasyvilágukban, **Exandriában** játszódik majd. Partnerük a Fox nemrég indult, internetes alkotókkal dolgozó részlege, a **Fox Creator Studios**.
+Élőszereplős nagyjátékfilmet készít a **Critical Role**, a világ egyik legismertebb, _Dungeons & Dragons_-játékot közvetítő műsora. A cég december 3-án jelentette be, hogy a film a csapat kampányainak otthonában, a saját fantasy világukban, **Exandriában** játszódik majd. Partnerük a Fox nemrég indult, internetes alkotókkal dolgozó részlege, a **Fox Creator Studios**.
 
 ## Amit tudni lehet – és amit nem
 
-A beszámolók egyezően arról írnak, hogy a filmet a Fox Creator Studios finanszírozza, a Critical Role tagjai pedig vezető producerként vesznek részt benne. Abban viszont eltérnek a források, hogy a gyártást maga a Fox Creator Studios vagy a Fox Entertainment stúdiója végzi. A Wargamer szerint ez lesz a Critical Role első élőszereplős nagyjátékfilmje, és egyben a Fox Creator Studios első filmes projektje is.
+A beszámolók egyezően arról írnak, hogy a filmet a Fox Creator Studios finanszírozza, a Critical Role tagjai pedig vezető producerként vesznek részt benne. Abban viszont eltérnek a források, hogy a gyártást maga a Fox Creator Studios vagy a Fox Entertainment stúdiója végzi. A Wargamer.com szerint ez lesz a Critical Role első élőszereplős nagyjátékfilmje, és egyben a Fox Creator Studios első filmes projektje is.
 
-Rendezőt, forgatókönyvírót és szereplőket egyelőre nem neveztek meg, bemutató dátuma sincs. Azt sem közölték, hogy a történet a korábbi kampányok ismert hőseire épül-e, vagy teljesen új kalandot mesél el. A Nerdist inkább önálló, új történetre számít. A Wargamer felvetette, hogy horrorfilm lehet belőle, de ez csak egy másik lap cikkének webcíméből kiolvasott, meg nem erősített feltételezés.
+Rendezőt, forgatókönyvírót és szereplőket egyelőre nem neveztek meg, bemutató dátuma sincs. Azt sem közölték, hogy a történet a korábbi kampányok ismert hőseire épül-e, vagy teljesen új kalandot mesél el. A Nerdist.com inkább önálló, új történetre számít. A Wargamer felvetette, hogy horrorfilm lehet belőle, de ez csak egy másik lap cikkének webcíméből kiolvasott, meg nem erősített feltételezés.
 
 Travis Willingham, a Critical Role társalapítója és vezérigazgatója a bejelentésben azt mondta: „Egy nagyjátékfilm elkészítése régóta dédelgetett álmunk.”
 
