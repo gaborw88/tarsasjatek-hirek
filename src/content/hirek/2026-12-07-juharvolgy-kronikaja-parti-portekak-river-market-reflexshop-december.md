@@ -2,24 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Decemberben érkezik a Juharvölgy krónikája: Parti portékák a Reflexshoptól"
-description: "Magyarul jelenik meg a River Market, Roberta Taylor könnyed, önállóan játszható családi játéka a Maple Valley világából. A Reflexshop decemberre várja."
+description: Magyarul jelenik meg a River Market, Roberta Taylor könnyed, önállóan játszható családi játéka a Maple Valley világából. A Reflexshop decemberre várja.
 date: 2026-12-07T23:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Reflexshop", "Családi játékok"]
-jatekok: ["River Market", "Maple Valley"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Reflexshop
+  - Családi játékok
+jatekok:
+  - River Market
+  - Maple Valley
 sources:
-  - name: "Reflexshop – Hamarosan érkező társasjátékok"
-    url: "https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo"
+  - name: Reflexshop – Hamarosan érkező társasjátékok
+    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
   - name: "tarsasjatekok.com – Juharvölgy krónikája: Parti portékák"
-    url: "https://tarsasjatekok.com/tarsasjatek/juharvolgy-kronikaja-parti-portekak-2026"
-  - name: "Gaming Trend – KTBG Announces River Market, a new game in the Creature Comforts world"
-    url: "https://gamingtrend.com/news/ktbg-announces-river-market-a-new-game-in-the-creature-comforts-world"
-  - name: "Asmodee Canada – River Market (EN)"
-    url: "https://shop.asmodee.ca/en/ktbktg1900"
+    url: https://tarsasjatekok.com/tarsasjatek/juharvolgy-kronikaja-parti-portekak-2026
+  - name: Gaming Trend – KTBG Announces River Market, a new game in the Creature Comforts world
+    url: https://gamingtrend.com/news/ktbg-announces-river-market-a-new-game-in-the-creature-comforts-world
+  - name: Asmodee Canada – River Market (EN)
+    url: https://shop.asmodee.ca/en/ktbktg1900
 imageSuggestion: "Dobozkép a forgalmazó termékoldalán: https://shop.asmodee.ca//img/product/KTBKTG1900_1-B.jpg (angol kiadás, Asmodee Canada) – javasolt forrásmegjelölés: Kép: Kids Table Board Gaming. A magyar dobozkép a Reflexshop termékoldalán (reflexshop.hu/Juharvolgy-kronikaja-Parti-portekak) lehet; ezt a futás során nem sikerült megnyitni, érdemes ott ellenőrizni."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 07. 23:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb magyar megjelenés került fel a Reflexshop [érkező játékainak listájára](/hirek/2026-11-30-reflexshop-hamarosan-erkezo-szinerzek-vandortaj-kutyanapok/): a **Juharvölgy krónikája: Parti portékák** a kiadó oldala szerint 2026 decemberében jelenik meg. A játék eredeti címe **River Market**, tervezője Roberta Taylor, eredeti kiadója az amerikai Kids Table Board Gaming (KTBG).
