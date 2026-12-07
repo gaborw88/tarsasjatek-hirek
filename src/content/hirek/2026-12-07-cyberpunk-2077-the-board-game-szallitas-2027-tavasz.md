@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Jövő tavasszal érkezik a támogatókhoz a Cyberpunk 2077 társasjáték"
-description: "A Go On Board szerint az angol nyelvű példányok 2027 március végén vagy április elején indulnak a Gamefound-támogatókhoz, a többi nyelvi változat néhány hónappal később. Bolti megjelenési dátum még nincs."
+status: ⏳ tervezet
+title: Jövő tavasszal érkezik a támogatókhoz a Cyberpunk 2077 társasjáték
+description: A Go On Board szerint az angol nyelvű példányok 2027 március végén vagy április elején indulnak a Gamefound-támogatókhoz, a többi nyelvi változat néhány hónappal később. Bolti megjelenési dátum még nincs.
 date: 2026-12-07T19:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Go On Board", "CD Projekt Red", "Cyberpunk", "Crowdfunding"]
-jatekok: ["Cyberpunk 2077: The Board Game #417542"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Go On Board
+  - CD Projekt Red
+  - Cyberpunk
+  - Crowdfunding
+jatekok:
+  - "Cyberpunk 2077: The Board Game #417542"
 imageSuggestion: "Hivatalos sajtókép a CD Projekt Red sajtóoldalán, a játék kampányindulásáról szóló közlemény fejlécképe: https://press.cdn.cdpr.app/news/52cb609bb93913a231752104741b4659382a86bd_q90_1024x576.png – javasolt forrásmegjelölés: Kép: CD Projekt Red / Go On Board"
 sources:
   - name: "GamesRadar+ – Benjamin Abbott: Highly anticipated Cyberpunk 2077 board game due to release in 2027"
-    url: "https://www.gamesradar.com/games/board-games/highly-anticipated-cyberpunk-2077-board-game-due-to-release-in-2027/"
+    url: https://www.gamesradar.com/games/board-games/highly-anticipated-cyberpunk-2077-board-game-due-to-release-in-2027/
   - name: "Ludum – Fabien Lelion: Le calendrier français du jeu Cyberpunk 2077 se précise"
-    url: "https://www.ludum.fr/blog/actu-jeux-de-societe/cyberpunk-2077-jeu-plateau-calendrier-livraison-vf-2027"
-  - name: "CD Projekt Red – Cyberpunk 2077 - The Board Game Crowdfunding Campaign is Live!"
-    url: "https://press.cdprojektred.com/en/news/1645/cyberpunk-2077-the-board-game-crowdfunding-campaign-is-live"
+    url: https://www.ludum.fr/blog/actu-jeux-de-societe/cyberpunk-2077-jeu-plateau-calendrier-livraison-vf-2027
+  - name: CD Projekt Red – Cyberpunk 2077 - The Board Game Crowdfunding Campaign is Live!
+    url: https://press.cdprojektred.com/en/news/1645/cyberpunk-2077-the-board-game-crowdfunding-campaign-is-live
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 07. 18:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Konkrét szállítási időpontot közölt a **Cyberpunk 2077: The Board Game** készítője. A lengyel **Go On Board** stúdió legutóbbi, a Gamefound-kampányoldalon közzétett gyártási beszámolója szerint az angol nyelvű példányok 2027 március végén vagy április elején indulnak útnak a támogatókhoz.
