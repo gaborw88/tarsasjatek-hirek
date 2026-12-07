@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 07. 18:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Cyberpunk 2077: The Board Game: a BGG szerint nincs magyar kiadása (BGG #417542)"
 ---
 
 Konkrét szállítási időpontot közölt a **Cyberpunk 2077: The Board Game** készítője. A lengyel **Go On Board** stúdió legutóbbi, a Gamefound-kampányoldalon közzétett gyártási beszámolója szerint az angol nyelvű példányok 2027 március végén vagy április elején indulnak útnak a támogatókhoz.
