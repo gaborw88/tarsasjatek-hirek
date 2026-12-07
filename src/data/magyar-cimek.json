@@ -2442,6 +2442,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-24"
   },
+  "Rocket Rollout": {
+    "id": "471986",
+    "nev": "Rocket Rollout",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-07"
+  },
   "Rooms & Roomies #473557": {
     "id": "473557",
     "nev": "Rooms & Roomies",
@@ -2923,6 +2935,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Ticket to Ride": {
+    "id": "9209",
+    "nev": "Ticket to Ride",
+    "tipus": "boardgame",
+    "ev": 2004,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-07"
   },
   "Tidal Blades 2: Rise of the Unfolders": {
     "id": "233261",

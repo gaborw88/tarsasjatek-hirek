@@ -29,6 +29,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 07. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Rocket Rollout: a BGG szerint nincs magyar kiadása (BGG #471986)
+  Ticket to Ride: a BGG szerint nincs magyar kiadása (BGG #9209)
 ---
 
 A *Ticket to Ride* kiadójaként ismert **Days of Wonder** jövő tavasszal új, az eddigieknél harcosabb hangulatú játékkal jelentkezik. Az Asmodee – amelynek a stúdió is a része – amerikai és brit webáruháza szerint a **Rocket Rollout** 2027. március 26-án jelenik meg; a játékról vasárnap W. Eric Martin is előzetest közölt a Board Game Beat oldalán, az idei nagy rendezvényeken pedig már prototípusként is ki lehetett próbálni.
