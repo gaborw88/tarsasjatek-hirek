@@ -28,6 +28,9 @@ imageSuggestion: "Dobozkép a forgalmazó termékoldalán: https://shop.asmodee.
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 07. 23:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  River Market → Juharvölgy krónikája: Parti portékák (Reflexshop, 2026; BGG #435311)
+  Maple Valley → Juharvölgy krónikája: Tavaszi karnevál (Reflexshop, 2024; BGG #361958)
 ---
 
 Újabb magyar megjelenés került fel a Reflexshop [érkező játékainak listájára](/hirek/2026-11-30-reflexshop-hamarosan-erkezo-szinerzek-vandortaj-kutyanapok/): a **Juharvölgy krónikája: Parti portékák** a kiadó oldala szerint 2026 decemberében jelenik meg. A játék eredeti címe **River Market**, tervezője Roberta Taylor, eredeti kiadója az amerikai Kids Table Board Gaming (KTBG).

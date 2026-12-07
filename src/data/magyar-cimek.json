@@ -1917,6 +1917,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Maple Valley": {
+    "id": "361958",
+    "nev": "Maple Valley",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2024,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Juharvölgy krónikája: Tavaszi karnevál"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-07"
+  },
   "Marrakesh": {
     "id": "342810",
     "nev": "Marrakesh",
@@ -2453,6 +2476,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-24"
+  },
+  "River Market": {
+    "id": "435311",
+    "nev": "River Market",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Juharvölgy krónikája: Parti portékák"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-07"
   },
   "Rocket Rollout": {
     "id": "471986",
