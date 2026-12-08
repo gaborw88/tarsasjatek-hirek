@@ -1,14 +1,13 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 07. 23:00
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Decemberben érkezik a Juharvölgy krónikája: Parti portékák a Reflexshoptól'
+lastEditedBy: Horányi Zsolt · 2026. 12. 08. 10:46
+approvedBy: Horányi Zsolt · 2026. 12. 08. 10:46
+chiefApprovedBy: ""
+title: "Decemberben érkezik a Juharvölgy krónikája: Parti portékák a Reflexshoptól"
 description: Magyarul jelenik meg a River Market, Roberta Taylor könnyed, önállóan játszható családi játéka a Maple Valley világából. A Reflexshop decemberre várja.
 date: 2026-12-07T23:00:00+01:00
 type: gyujtott
@@ -23,15 +22,15 @@ jatekok:
 magyarCimek: |-
   River Market → Juharvölgy krónikája: Parti portékák (Reflexshop, 2026; BGG #435311)
   Maple Valley → Juharvölgy krónikája: Tavaszi karnevál (Reflexshop, 2024; BGG #361958)
-youtube: ''
+youtube: ""
 image: /images/uploads/Juharvölgy krónikája Parti portékák.png
-imageAlt: ''
-imageCredit: 'Kép: Reflexshop'
-imageSuggestion: 'Dobozkép a forgalmazó termékoldalán: https://shop.asmodee.ca//img/product/KTBKTG1900_1-B.jpg (angol kiadás, Asmodee Canada) – javasolt forrásmegjelölés: Kép: Kids Table Board Gaming. A magyar dobozkép a Reflexshop termékoldalán (reflexshop.hu/Juharvolgy-kronikaja-Parti-portekak) lehet; ezt a futás során nem sikerült megnyitni, érdemes ott ellenőrizni.'
+imageAlt: ""
+imageCredit: "Kép: Reflexshop"
+imageSuggestion: "Dobozkép a forgalmazó termékoldalán: https://shop.asmodee.ca//img/product/KTBKTG1900_1-B.jpg (angol kiadás, Asmodee Canada) – javasolt forrásmegjelölés: Kép: Kids Table Board Gaming. A magyar dobozkép a Reflexshop termékoldalán (reflexshop.hu/Juharvolgy-kronikaja-Parti-portekak) lehet; ezt a futás során nem sikerült megnyitni, érdemes ott ellenőrizni."
 sources:
   - name: Reflexshop – Hamarosan érkező társasjátékok
     url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
-  - name: 'tarsasjatekok.com – Juharvölgy krónikája: Parti portékák'
+  - name: "tarsasjatekok.com – Juharvölgy krónikája: Parti portékák"
     url: https://tarsasjatekok.com/tarsasjatek/juharvolgy-kronikaja-parti-portekak-2026
   - name: Gaming Trend – KTBG Announces River Market, a new game in the Creature Comforts world
     url: https://gamingtrend.com/news/ktbg-announces-river-market-a-new-game-in-the-creature-comforts-world
