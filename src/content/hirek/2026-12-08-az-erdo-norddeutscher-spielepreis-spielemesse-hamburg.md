@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 06:57
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'A játékosok szavaztak: Az erdő nyerte az első Norddeutscher Spielepreist'
-description: 'Kosch kártyás erdőépítő játéka, a Mischwald (magyarul: Az erdő) lett az első észak-német közönségdíj győztese. A második helyen az Ark Nova, a harmadikon a Fesztáv végzett; a díjat a rekordlátogatottságú Spielemesse Hamburgon adták át.'
+lastEditedBy: Horányi Zsolt · 2026. 12. 08. 13:03
+approvedBy: Horányi Zsolt · 2026. 12. 08. 13:03
+chiefApprovedBy: ""
+title: "A játékosok szavaztak: Az erdő nyerte az első Norddeutscher Spielepreist"
+description: "Kosch kártyás erdőépítő játéka, a Mischwald (magyarul: Az erdő) lett az első észak-német közönségdíj győztese. A második helyen az Ark Nova, a harmadikon a Fesztáv végzett; a díjat a rekordlátogatottságú Spielemesse Hamburgon adták át."
 date: 2026-12-08T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -22,19 +21,19 @@ jatekok:
   - Forest Shuffle
   - Ark Nova
   - Wingspan
-  - 'Forest Shuffle: Smoky Mountains'
+  - "Forest Shuffle: Smoky Mountains"
 magyarCimek: |-
   Forest Shuffle → Az erdő (Gémklub, 2023; BGG #391163)
   Ark Nova → VAN MAGYAR KIADÁS (Feuerland Spiele, Gémklub, 2022, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Archa Nova / Arche Nova (BGG #342942)
   Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
   Forest Shuffle: Smoky Mountains → Az erdő: Smoky Mountains (Gémklub, 2026; BGG #463296)
-youtube: ''
+youtube: ""
 image: /images/uploads/norddeutscher Spielerpreis.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos dobozkép a kiadó, a Lookout Games termékoldaláról: https://www.lookout-spiele.de/en/games/forrestshuffle.html – javasolt forrásmegjelölés: Kép: Lookout Games. (A Gémklubnál kapható magyar kiadás dobozképe is jó választás lehet.)'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos dobozkép a kiadó, a Lookout Games termékoldaláról: https://www.lookout-spiele.de/en/games/forrestshuffle.html – javasolt forrásmegjelölés: Kép: Lookout Games. (A Gémklubnál kapható magyar kiadás dobozképe is jó választás lehet.)"
 sources:
-  - name: 'spielbox – Spielemesse Hamburg: 15.200 Besucher, Norddt. Spielepreis an „Mischwald”'
+  - name: "spielbox – Spielemesse Hamburg: 15.200 Besucher, Norddt. Spielepreis an „Mischwald”"
     url: https://www.spielbox.de/veranstaltungen/1398-spielemesse-hamburg-15-200-besucher-norddt-spielepreis-an-mischwald-15-200-visitors-award-to-forest-shuffle
   - name: Würfelreich – Mischwald gewinnt ersten Norddeutschen Spielepreis
     url: https://wuerfelreich.de/mischwald-norddeutscher-spielepreis-2026/
