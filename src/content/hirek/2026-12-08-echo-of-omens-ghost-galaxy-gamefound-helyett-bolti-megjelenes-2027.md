@@ -1,10 +1,16 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Közösségi gyűjtés helyett egyenesen a boltokba: lemondott a Gamefoundról az Echo of Omens kiadója"
-description: "A Ghost Galaxy mégsem Gamefound-kampánnyal indítja aszimmetrikus, kétszemélyes gyűjtögetős kártyajátékát, az Echo of Omenst: a játék 2027-ben közvetlenül a szaküzletekbe kerül. Addig egy kétszemélyes bemutatócsomag és ingyenes, otthon kinyomtatható változat érhető el."
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 18:57
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Közösségi gyűjtés helyett egyenesen a boltokba: lemondott a Gamefoundról az Echo of Omens kiadója'
+description: 'A Ghost Galaxy mégsem Gamefound-kampánnyal indítja aszimmetrikus, kétszemélyes gyűjtögetős kártyajátékát, az Echo of Omenst: a játék 2027-ben közvetlenül a szaküzletekbe kerül. Addig egy kétszemélyes bemutatócsomag és ingyenes, otthon kinyomtatható változat érhető el.'
 date: 2026-12-08T19:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -16,8 +22,15 @@ tags:
   - Gamefound
 jatekok:
   - Echo of Omens
-  - "Mindbug: First Contact"
-imageSuggestion: "Hivatalos kép a kiadó bejelentésében (a bemutatócsomag termékképe): https://cdn.shopify.com/s/files/1/0680/8983/9931/files/EoO_PreviewKit_Right-Square.png – a bejegyzés: https://www.ghostgalaxy.com/blogs/news/the-omenfall-nears – javasolt forrásmegjelölés: Kép: Ghost Galaxy. (Ugyanitt van egy kártyákat bemutató kép is: https://cdn.shopify.com/s/files/1/0680/8983/9931/files/CardSpread_1200px.png)"
+  - 'Mindbug: First Contact'
+magyarCimek: |-
+  Echo of Omens: a BGG szerint nincs magyar kiadása (BGG #455230)
+  Mindbug: First Contact → Mindbug: Első találkozás (Gémklub, 2025; BGG #345584)
+youtube: ''
+image: /images/uploads/Echo of omens.png
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Hivatalos kép a kiadó bejelentésében (a bemutatócsomag termékképe): https://cdn.shopify.com/s/files/1/0680/8983/9931/files/EoO_PreviewKit_Right-Square.png – a bejegyzés: https://www.ghostgalaxy.com/blogs/news/the-omenfall-nears – javasolt forrásmegjelölés: Kép: Ghost Galaxy. (Ugyanitt van egy kártyákat bemutató kép is: https://cdn.shopify.com/s/files/1/0680/8983/9931/files/CardSpread_1200px.png)'
 sources:
   - name: Ghost Galaxy – The Omenfall Nears! (2026. december 4.)
     url: https://www.ghostgalaxy.com/blogs/news/the-omenfall-nears
@@ -25,12 +38,6 @@ sources:
     url: https://brettspielbox.de/brettspielbox-brettspiel-news-50-2026/
   - name: Ghost Galaxy – Announcing Echo of Omens (2025. július 22.)
     url: https://www.ghostgalaxy.com/blogs/news/announcing-echo-of-omens
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 18:57
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Echo of Omens: a BGG szerint nincs magyar kiadása (BGG #455230)
-  Mindbug: First Contact → Mindbug: Első találkozás (Gémklub, 2025; BGG #345584)
 ---
 
 Irányt váltott az amerikai **Ghost Galaxy**: az **Echo of Omens** című kétszemélyes gyűjtögetős kártyajátékát mégsem közösségi finanszírozással, hanem közvetlenül a társasjáték-szaküzleteken keresztül hozza piacra. A kiadó december 4-i blogbejegyzése szerint a játékot eredetileg Gamefound-kampánnyal indították volna, ettől azonban teljesen elálltak. A teljes, bolti megjelenés 2027-ben várható; a részleteket később közlik.
