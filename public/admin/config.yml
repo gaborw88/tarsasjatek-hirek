@@ -72,7 +72,7 @@ collections:
         add_to_top: true
         collapsed: false
         summary: "{{fields.szerzo}} · {{fields.ido}}: {{fields.uzenet}}"
-        hint: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és mentsd a cikket. A neved és az időpont mentés után magától kitöltődik. Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
+        hint: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és mentsd a cikket. A neved és az időpont mentés után kb. egy perccel magától kitöltődik (az oldal újratöltése után látszik). Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
         fields:
           - { name: uzenet, label: "Üzenet", widget: text }
           - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
@@ -211,7 +211,7 @@ collections:
       - name: uzenofal
         label: "Üzenőfal"
         file: src/data/uzenofal.yml
-        description: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és ments. A neved és az időpont mentés után magától kitöltődik. Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
+        description: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és ments. A neved és az időpont mentés után kb. egy perccel magától kitöltődik – akkor töltsd újra az oldalt, hogy lásd. Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
         fields:
           - name: uzenetek
             label: "Üzenetek"
@@ -221,8 +221,9 @@ collections:
             default: []
             add_to_top: true
             collapsed: false
-            summary: "{{fields.szerzo}} · {{fields.ido}}: {{fields.uzenet}}"
+            summary: "{{fields.cim}} — {{fields.szerzo}}, {{fields.ido}}"
             fields:
+              - { name: cim, label: "Cím", widget: string, required: false, hint: "Rövid tárgy, pl. „Karácsonyi ügyelet”." }
               - { name: uzenet, label: "Üzenet", widget: text }
               - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
               - { name: ido, label: "Időpont", widget: string, required: false, readonly: true }
