@@ -28,6 +28,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 18:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Echo of Omens: a BGG szerint nincs magyar kiadása (BGG #455230)
+  Mindbug: First Contact → Mindbug: Első találkozás (Gémklub, 2025; BGG #345584)
 ---
 
 Irányt váltott az amerikai **Ghost Galaxy**: az **Echo of Omens** című kétszemélyes gyűjtögetős kártyajátékát mégsem közösségi finanszírozással, hanem közvetlenül a társasjáték-szaküzleteken keresztül hozza piacra. A kiadó december 4-i blogbejegyzése szerint a játékot eredetileg Gamefound-kampánnyal indították volna, ettől azonban teljesen elálltak. A teljes, bolti megjelenés 2027-ben várható; a részleteket később közlik.
