@@ -1,13 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
+egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 07. 14:45
 approvedBy: Horányi Zsolt · 2026. 12. 07. 14:45
-chiefApprovedBy: ""
-title: "Mozivászonra készül Exandria: élőszereplős filmet forgat a Critical Role"
+chiefApprovedBy: ''
+title: 'Mozivászonra készül Exandria: élőszereplős filmet forgat a Critical Role'
 description: A népszerű amerikai szerepjátékos műsor, a Critical Role a Fox Creator Studios-szal közösen élőszereplős nagyjátékfilmet készít saját fantasy világában, Exandriában. Szereplőket, rendezőt és bemutatót még nem jelentettek be.
 date: 2026-12-06T15:00:00+01:00
 type: gyujtott
@@ -18,16 +20,16 @@ tags:
   - Szerepjáték
   - Film
 jatekok:
-  - "Codenames: Critical Role Adventures #465849"
+  - 'Codenames: Critical Role Adventures #465849'
   - Daggerheart
 magyarCimek: |-
   Codenames: Critical Role Adventures: a BGG szerint nincs magyar kiadása (BGG #465849)
   Daggerheart: nem található a BGG-n – nézd meg kézzel
-youtube: ""
+youtube: ''
 image: /images/uploads/pasted-image-1796649763370.png
-imageAlt: ""
-imageCredit: "boardgamegeek.com Front cover - Codenames: Critical Role Adventures  - CzechGamesEdition"
-imageSuggestion: "Hivatalos sajtókép nem található: a bejelentést kísérő képek a csapat tagjairól készült fotók (valódi személyekről készült fotót nem javaslok). Megoldás lehet a Critical Role hivatalos logója, ha a cég sajtó- vagy arculati oldalán közzéteszi – kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: CzechGamesEdition'
+imageSuggestion: 'Hivatalos sajtókép nem található: a bejelentést kísérő képek a csapat tagjairól készült fotók (valódi személyekről készült fotót nem javaslok). Megoldás lehet a Critical Role hivatalos logója, ha a cég sajtó- vagy arculati oldalán közzéteszi – kép nélkül is rendben van.'
 sources:
   - name: GamesRadar+ – Live-action Critical Role movie in development
     url: https://gamesradar.com/entertainment/live-action-movies/live-action-critical-role-movie-in-development-making-a-feature-film-has-been-a-longtime-ambition-for-us
