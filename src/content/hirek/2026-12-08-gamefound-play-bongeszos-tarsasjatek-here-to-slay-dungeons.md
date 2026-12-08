@@ -31,6 +31,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 10:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Here to Slay: Dungeons: a BGG szerint nincs magyar kiadása (BGG #468361, bizonytalan találat – ellenőrizd, jó játék-e)
+  Unstable Unicorns → Unikornisok: A rémes ménes (Gémklub, 2020; BGG #234190)
 ---
 
 Saját online játékszolgáltatást indított a lengyel **Gamefound**, az egyik legnagyobb társasjátékos közösségi finanszírozási platform. A december 2-án bejelentett **Gamefound Play** böngészőben futó digitális társasjátékokat kínál: a szolgáltatás ingyenes, nem kell hozzá programot telepíteni, és a Gamefound szerint felhasználói fiók sem szükséges. Számítógépen és mobileszközön is működik.

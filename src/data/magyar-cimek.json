@@ -1747,6 +1747,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-04"
   },
+  "Here to Slay: Dungeons": {
+    "id": "468361",
+    "nev": "Here to Slay Dungeons:  Holographic Promo Card Pack",
+    "tipus": "boardgameexpansion",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-08"
+  },
   "Hilt": {
     "id": "484019",
     "nev": "Hilt",
@@ -3296,6 +3308,29 @@
   "Unmatched: Bruce Lee vs. Muhammad Ali": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-29"
+  },
+  "Unstable Unicorns": {
+    "id": "234190",
+    "nev": "Unstable Unicorns",
+    "tipus": "boardgame",
+    "ev": 2017,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Unikornisok: A rémes ménes"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-08"
   },
   "Unstoppable": {
     "id": "420498",
