@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 10:58
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Megszavazták: szakszervezetbe lépnek a D&D és a Magic alkotói a Wizards of the Coastnál'
-description: 'Sikerrel zárult a Dungeons & Dragons és a Magic: The Gathering asztali csapatainak szakszervezeti szavazása. A dolgozók a CWA-hoz tartozó United Wizards of the Coast tagjai lesznek, a következő lépés az első kollektív szerződés megtárgyalása.'
+lastEditedBy: Horányi Zsolt · 2026. 12. 08. 11:55
+approvedBy: Horányi Zsolt · 2026. 12. 08. 11:55
+chiefApprovedBy: ""
+title: "Megszavazták: szakszervezetbe lépnek a D&D és a Magic alkotói a Wizards of the Coastnál"
+description: "Sikerrel zárult a Dungeons & Dragons és a Magic: The Gathering asztali csapatainak szakszervezeti szavazása. A dolgozók a CWA-hoz tartozó United Wizards of the Coast tagjai lesznek, a következő lépés az első kollektív szerződés megtárgyalása."
 date: 2026-12-08T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -18,14 +17,14 @@ tags:
   - Wizards of the Coast
   - Hasbro
   - Dungeons & Dragons
-  - 'Magic: The Gathering'
+  - "Magic: The Gathering"
 jatekok: []
-magyarCimek: ''
-youtube: ''
+magyarCimek: ""
+youtube: ""
 image: /images/uploads/Wizards of the coasts test.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs. Ha szeretnél képet: a korábbi szakszervezeti cikkeinknél már feltöltött Wizards of the Coast-logó (/images/uploads/pasted-image-1793794154054.png) újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Iparági hír, hivatalos sajtókép nincs. Ha szeretnél képet: a korábbi szakszervezeti cikkeinknél már feltöltött Wizards of the Coast-logó (/images/uploads/pasted-image-1793794154054.png) újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
 sources:
   - name: GeekWire – 'Dungeons & Dragons' and 'Magic' teams at Wizards of the Coast officially vote to unionize
     url: https://www.geekwire.com/2026/dungeons-dragons-and-magic-teams-at-wizards-of-the-coast-officially-vote-to-unionize/
