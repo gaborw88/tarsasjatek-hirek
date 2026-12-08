@@ -1,10 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
+approved: true
+chiefApproved: false
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 10:58
+approvedBy: ''
+chiefApprovedBy: ''
 title: Előbb kipróbálni, aztán támogatni? Böngészőben játszható társasjátékokat hoz a Gamefound
-description: "Elindult a Gamefound Play, a közösségi finanszírozási platform ingyenes, böngészőben futó játékszolgáltatása. Az első játék az Unstable Games Here to Slay: Dungeons című kalandos kártyajátéka."
+description: 'Elindult a Gamefound Play, a közösségi finanszírozási platform ingyenes, böngészőben futó játékszolgáltatása. Az első játék az Unstable Games Here to Slay: Dungeons című kalandos kártyajátéka.'
 date: 2026-12-08T14:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -15,25 +20,25 @@ tags:
   - Unstable Games
   - Digitális társasjáték
 jatekok:
-  - "Here to Slay: Dungeons"
+  - 'Here to Slay: Dungeons'
   - Unstable Unicorns
-youtube: ""
-imageSuggestion: "Hivatalos kép: a Gamefound bejelentő blogbejegyzésének saját képe: https://imgcdn.gamefound.com/og-image-square/blogposts/196c69ab-5d80-4bff-b2f1-34fe05ef8835.png (blogbejegyzés: https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) – javasolt forrásmegjelölés: Kép: Gamefound. Alternatíva: a kiadó Gamefound-kampányoldalának képe (Unstable Games) – Kép: Unstable Games."
-sources:
-  - name: "Gamefound – Gamefound Play: Try Here to Slay DUNGEONS in your browser"
-    url: https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons
-  - name: "Gamefound – Here to Slay DUNGEONS: Play Here to Slay DUNGEONS Online Now! (kampányfrissítés)"
-    url: https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/48
-  - name: Brettspiel-News.de – Erst ausprobieren, dann unterstützen. Gamefound bringt Brettspiele in den Browser
-    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16624-erst-ausprobieren-dann-unterstuetzen-gamefound-bringt-brettspiele-in-den-browser
-  - name: "Gus&Co – Gamefound Play : on peut enfin essayer un jeu avant de le financer"
-    url: https://gusandco.net/2026/12/07/gamefound-play-essayer-jeu-crowdfunding/
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 10:58
-approvedBy: ""
-chiefApprovedBy: ""
 magyarCimek: |-
   Here to Slay: Dungeons: a BGG szerint nincs magyar kiadása (BGG #468361, bizonytalan találat – ellenőrizd, jó játék-e)
   Unstable Unicorns → Unikornisok: A rémes ménes (Gémklub, 2020; BGG #234190)
+youtube: https://www.youtube.com/watch?v=KHpqV3Jor84
+image: /images/uploads/Unikorns Here to slay.png
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Hivatalos kép: a Gamefound bejelentő blogbejegyzésének saját képe: https://imgcdn.gamefound.com/og-image-square/blogposts/196c69ab-5d80-4bff-b2f1-34fe05ef8835.png (blogbejegyzés: https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) – javasolt forrásmegjelölés: Kép: Gamefound. Alternatíva: a kiadó Gamefound-kampányoldalának képe (Unstable Games) – Kép: Unstable Games.'
+sources:
+  - name: 'Gamefound – Gamefound Play: Try Here to Slay DUNGEONS in your browser'
+    url: https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons
+  - name: 'Gamefound – Here to Slay DUNGEONS: Play Here to Slay DUNGEONS Online Now! (kampányfrissítés)'
+    url: https://gamefound.com/en/projects/unstable-games/here-to-slay-dungeons/updates/48
+  - name: Brettspiel-News.de – Erst ausprobieren, dann unterstützen. Gamefound bringt Brettspiele in den Browser
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16624-erst-ausprobieren-dann-unterstuetzen-gamefound-bringt-brettspiele-in-den-browser
+  - name: 'Gus&Co – Gamefound Play : on peut enfin essayer un jeu avant de le financer'
+    url: https://gusandco.net/2026/12/07/gamefound-play-essayer-jeu-crowdfunding/
 ---
 
 Saját online játékszolgáltatást indított a lengyel **Gamefound**, az egyik legnagyobb társasjátékos közösségi finanszírozási platform. A december 2-án bejelentett **Gamefound Play** böngészőben futó digitális társasjátékokat kínál: a szolgáltatás ingyenes, nem kell hozzá programot telepíteni, és a Gamefound szerint felhasználói fiók sem szükséges. Számítógépen és mobileszközön is működik.
