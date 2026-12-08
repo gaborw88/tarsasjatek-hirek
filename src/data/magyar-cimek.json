@@ -167,6 +167,39 @@
     "biztos": true,
     "ellenorizve": "2026-11-27"
   },
+  "Ark Nova": {
+    "id": "342942",
+    "nev": "Ark Nova",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian first edition",
+        "kiadok": [
+          "Feuerland Spiele",
+          "Gémklub"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian second edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Archa Nova",
+      "Arche Nova"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-08"
+  },
   "Arkham Horror: The Card Game": {
     "id": "463126",
     "nev": "Arkham Horror: The Card Game",
@@ -1447,6 +1480,52 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-20"
+  },
+  "Forest Shuffle": {
+    "id": "391163",
+    "nev": "Forest Shuffle",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Az erdő"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-08"
+  },
+  "Forest Shuffle: Smoky Mountains": {
+    "id": "463296",
+    "nev": "Forest Shuffle: Smoky Mountains",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Az erdő: Smoky Mountains"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-08"
   },
   "Formaggio": {
     "id": "430533",
@@ -3287,6 +3366,26 @@
     "biztos": true,
     "ellenorizve": "2026-12-04"
   },
+  "Warhammer 40,000": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-08"
+  },
+  "Warhammer 40,000: Kill Team": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-08"
+  },
+  "Warhammer Age of Sigmar": {
+    "id": "180241",
+    "nev": "Warhammer Age of Sigmar",
+    "tipus": "boardgame",
+    "ev": 2015,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-08"
+  },
   "Warmachine": {
     "id": "4741",
     "nev": "Warmachine",
@@ -3357,6 +3456,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-24"
+  },
+  "Wingspan": {
+    "id": "266192",
+    "nev": "Wingspan",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing",
+          "Stonemaier Games"
+        ],
+        "ev": 2019,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Fesztáv"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-08"
   },
   "Wingspan #266192": {
     "id": "266192",

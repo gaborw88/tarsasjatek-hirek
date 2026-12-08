@@ -32,6 +32,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 06:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Warhammer 40,000: nem található a BGG-n – nézd meg kézzel
+  Warhammer Age of Sigmar: a BGG szerint nincs magyar kiadása (BGG #180241)
+  Warhammer 40,000: Kill Team: nem található a BGG-n – nézd meg kézzel
 ---
 
 Véget ért Barcelonában a Games Workshop négynapos nagy versenye, a **World Championships of Warhammer 2026**. A legnépesebb mezőnyt a **Warhammer 40,000** vonzotta: a nyolcfordulós világbajnokságon 1002 játékos indult, a címet pedig **Gustavo José Branco Varandas de Sousa** szerezte meg.

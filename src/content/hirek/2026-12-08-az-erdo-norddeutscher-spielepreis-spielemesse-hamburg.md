@@ -33,6 +33,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 06:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Forest Shuffle → Az erdő (Gémklub, 2023; BGG #391163)
+  Ark Nova → VAN MAGYAR KIADÁS (Feuerland Spiele, Gémklub, 2022, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Archa Nova / Arche Nova (BGG #342942)
+  Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
+  Forest Shuffle: Smoky Mountains → Az erdő: Smoky Mountains (Gémklub, 2026; BGG #463296)
 ---
 
 Új társasjáték-díjjal bővült a német díjszezon, és az első győztes egy régi ismerős: a **Norddeutscher Spielepreis** (Észak-német Társasjáték-díj) első kiírását a Lookout Games 2023-ban megjelent kártyás erdőépítő játéka, Kosch **Mischwald** (nemzetközileg Forest Shuffle, magyarul: *Az erdő*) nyerte. Az elismerést november 28-án, szombaton adták át a Spielemesse Hamburgon.
