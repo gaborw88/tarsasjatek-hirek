@@ -38,7 +38,7 @@ jobs:
           AFTER: ${{ github.sha }}
         run: |
           # A cikkbe szövegként bemásolt képeket külön fájlba menti (különben lassú az oldal és zavart a kereső)
-          out=$(node scripts/kepek-kiemelese.mjs; node scripts/jovahagyas.mjs); echo "$out"
+          out=$(node scripts/kepek-kiemelese.mjs; node scripts/kepek-optimalizalasa.mjs; node scripts/jovahagyas.mjs); echo "$out"
           if echo "$out" | grep -q VALTOZOTT; then
             git config user.name "github-actions"
             git config user.email "github-actions@users.noreply.github.com"
@@ -48,7 +48,7 @@ jobs:
             for i in 1 2 3 4 5; do
               git push -q origin HEAD:main && break
               git fetch -q origin main && git reset -q --hard origin/main
-              out=$(node scripts/kepek-kiemelese.mjs; AFTER=HEAD node scripts/jovahagyas.mjs); echo "$out"
+              out=$(node scripts/kepek-kiemelese.mjs; node scripts/kepek-optimalizalasa.mjs; AFTER=HEAD node scripts/jovahagyas.mjs); echo "$out"
               echo "$out" | grep -q VALTOZOTT || break
               git add -A src/content/hirek src/content/oldalak szerkesztok.yml public/images/uploads src/data/uzenofal.yml
               git commit -q -m "Jóváhagyási állapotok frissítése" || break

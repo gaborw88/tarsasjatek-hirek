@@ -226,6 +226,28 @@ for (const x of fresh) {
   x.d.publishedAt = new Date(Math.max(x.when, last + GAP_MS)).toISOString();
 }
 
+// --- 4. Megjegyzések jelzése: 💬 a cikklistában, és összesítő az Üzenőfalon ---
+const notes = [];
+for (const { f, d } of items) {
+  const list = Array.isArray(d.egyeztetes) ? d.egyeztetes.filter((m) => m && String(m.uzenet || '').trim()) : [];
+  if (list.length) d.jelzes = `💬 ${list.length}`; else delete d.jelzes;
+  for (const m of list) notes.push({ slug: f.replace(/\.md$/, ''), title: d.title || f, ...m });
+}
+if (existsSync(BOARD)) {
+  // a legfrissebb 20 cikk-megjegyzés, a legújabb felül (az időpont szövege időrendben rendezhető)
+  notes.sort((a, b) => String(b.ido || '').localeCompare(String(a.ido || '')));
+  const md = notes.slice(0, 20).map((n) =>
+    `**[${String(n.title).replace(/[\[\]]/g, '')}](/admin/#/collections/hirek/entries/${n.slug})**  \n${n.szerzo || '?'}, ${n.ido || ''}: ${String(n.uzenet).replace(/\s*\n\s*/g, ' ')}`
+  ).join('\n\n') || '_Még nincs megjegyzés egyik cikknél sem._';
+  const doc = YAML.parse(readFileSync(BOARD, 'utf8')) || {};
+  if (doc.cikkMegjegyzesek !== md) {
+    const out = { cikkMegjegyzesek: md, uzenetek: doc.uzenetek || [] };
+    writeFileSync(BOARD, YAML.stringify(out, { lineWidth: 0 }));
+    changedSomething = true;
+    console.log('Üzenőfal: cikk-megjegyzések összesítője frissítve');
+  }
+}
+
 for (const { f, file, d, body, before } of items) {
   d.status = statusOf(d);
   if (JSON.stringify(d) !== before) {

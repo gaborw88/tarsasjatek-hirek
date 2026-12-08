@@ -15,7 +15,7 @@ collections:
     folder: src/content/hirek
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    summary: "{{status}}  ·  {{title}}  ·  {{date | date('YYYY.MM.DD')}}"
+    summary: "{{jelzes}} {{status}}  ·  {{title}}  ·  {{date | date('YYYY.MM.DD')}}"
     sortable_fields: [date, publishedAt, title]
     view_filters:
       - label: "⏳ Tervezet (szerkesztőre vár)"
@@ -30,6 +30,9 @@ collections:
       - label: "✅ Megjelent"
         field: status
         pattern: "megjelent"
+      - label: "💬 Van megjegyzés"
+        field: jelzes
+        pattern: "💬"
       - label: "Hírösszefoglalók"
         field: type
         pattern: gyujtott
@@ -77,6 +80,9 @@ collections:
           - { name: uzenet, label: "Üzenet", widget: text }
           - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
           - { name: ido, label: "Időpont", widget: string, required: false, readonly: true }
+      - name: jelzes
+        widget: hidden
+        required: false
       - name: published
         widget: hidden
         default: false
@@ -213,6 +219,12 @@ collections:
         file: src/data/uzenofal.yml
         description: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és ments. A neved és az időpont mentés után kb. egy perccel magától kitöltődik – akkor töltsd újra az oldalt, hogy lásd. Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
         fields:
+          - name: cikkMegjegyzesek
+            label: "📝 Legutóbbi megjegyzések a cikkeknél"
+            widget: markdown
+            required: false
+            readonly: true
+            hint: "Automatikus összesítő a cikkek „Egyeztetés” rovatából (a legfrissebb 20, a legújabb felül). A cikk címére kattintva megnyílik a cikk."
           - name: uzenetek
             label: "Üzenetek"
             label_singular: "üzenet"
