@@ -1,1 +1,4 @@
-uzenetek: []
+uzenetek:
+  - uzenet: Test
+    szerzo: ''
+    ido: ''
