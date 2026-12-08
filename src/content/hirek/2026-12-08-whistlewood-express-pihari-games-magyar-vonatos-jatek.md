@@ -5,7 +5,7 @@ chiefApproved: true
 azonnal: true
 published: true
 publishedAt: 2026-12-08T07:22:15.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 08:43
 approvedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
 title: "Közös vonat, két fuvarmester: kézbe vehető a Pihári Games Whistlewood Expressze"
