@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: true
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 07:54
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Közös vonat, két fuvarmester: kézbe vehető a Pihári Games Whistlewood Expressze'
+published: true
+publishedAt: 2026-12-08T07:22:15.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
+approvedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
+title: "Közös vonat, két fuvarmester: kézbe vehető a Pihári Games Whistlewood Expressze"
 description: Felkerült a webshopukba a magyar Pihári Games vonatos játéka, a Tóth Péter tervezte Whistlewood Express. A kétszemélyes vonatos kártyajátékban a játékosok egy közös szerelvényre kapcsolják saját vagonjaikat, a dobozban lévő fuvarmesteri napló pedig tíz feloldható kihívással bővíti a játékot.
 date: 2026-12-08T09:00:00+01:00
 type: gyujtott
@@ -20,14 +20,14 @@ tags:
   - Kétszemélyes játékok
 jatekok:
   - Whistlewood Express
-magyarCimek: 'Whistlewood Express: a BGG szerint nincs magyar kiadása (BGG #455984)'
-youtube: ''
+magyarCimek: "Whistlewood Express: a BGG szerint nincs magyar kiadása (BGG #455984)"
+youtube: ""
 image: /images/uploads/whistlewood-express-jatek-felulnezet.jpg
-imageAlt: 'Whistlewood Express-parti felülnézetből: a közös vonat vagonjai, a helyszínkártyák sorai és a játék doboza egy fa asztalon'
-imageCredit: ''
-imageSuggestion: 'A borítókép és a cikkben lévő fotó a főszerkesztőtől érkezett (a két fotót ő küldte). A forrásmegjelölést (pl. „Kép: Pihári Games”) a szerkesztő pótolja, ha tudja, ki készítette.'
+imageAlt: "Whistlewood Express-parti felülnézetből: a közös vonat vagonjai, a helyszínkártyák sorai és a játék doboza egy fa asztalon"
+imageCredit: ""
+imageSuggestion: "A borítókép és a cikkben lévő fotó a főszerkesztőtől érkezett (a két fotót ő küldte). A forrásmegjelölést (pl. „Kép: Pihári Games”) a szerkesztő pótolja, ha tudja, ki készítette."
 sources:
-  - name: 'Meeple Mountain – Kevin Brantley: Whistlewood Express Game Review'
+  - name: "Meeple Mountain – Kevin Brantley: Whistlewood Express Game Review"
     url: https://www.meeplemountain.com/reviews/whistlewood-express/
   - name: Meeple Mountain – Whistlewood Express (játékadatlap)
     url: https://www.meeplemountain.com/boardgame/whistlewood-express/
