@@ -1,9 +1,14 @@
 ---
 status: ⏳ tervezet
-approved: false
+approved: true
 chiefApproved: false
+azonnal: false
 published: false
-title: "Iron Hands-tükörmeccs döntött Barcelonában: a Space Marine-ok uralták a Warhammer 40,000 világbajnokságát"
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 06:57
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Iron Hands-tükörmeccs döntött Barcelonában: a Space Marine-ok uralták a Warhammer 40,000 világbajnokságát'
 description: Ezerkét játékos közül Gustavo José Branco Varandas de Sousa nyerte a 2026-os Warhammer-világbajnokság 40k-versenyét. Az első tizenkét helyen kivétel nélkül Space Marine-seregek végeztek, a Games Workshop egyensúlyfrissítést ígért.
 date: 2026-12-08T14:00:00+01:00
 type: gyujtott
@@ -16,26 +21,23 @@ tags:
 jatekok:
   - Warhammer 40,000
   - Warhammer Age of Sigmar
-  - "Warhammer 40,000: Kill Team"
-youtube: ""
-image: ""
-imageAlt: ""
-imageCredit: ""
-imageSuggestion: "A Games Workshop hivatalos hírportálján, a Warhammer Community élő közvetítésének cikkén szereplő rendezvénygrafika: https://assets.warhammer-community.com/worldchamps2026_liveblog-dec03-2-share-qkbp3xsklu.jpg – javasolt forrásmegjelölés: Kép: Games Workshop. Ez nem kifejezetten sajtócsomagból származik, ezért felhasználás előtt érdemes ellenőrizni; kép nélkül is rendben van."
-sources:
-  - name: "Frontline Gaming – Worlds 2026 Wrap-Up: Iron Hands Take the Crown in Barcelona"
-    url: https://frontlinegaming.org/2026/12/06/worlds-2026-wrap-up-iron-hands-take-the-crown-in-barcelona/
-  - name: "Wargamer – Timothy Linward: Space Marines claim top twelve places at Warhammer 40k World Championships"
-    url: https://www.wargamer.com/warhammer-40k/world-championships-2026-space-marine-dominance
-  - name: "Warhammer Community – World Championships of Warhammer 2026: Live Updates"
-    url: https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates/
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 06:57
-approvedBy: ""
-chiefApprovedBy: ""
+  - 'Warhammer 40,000: Kill Team'
 magyarCimek: |-
   Warhammer 40,000: nem található a BGG-n – nézd meg kézzel
   Warhammer Age of Sigmar: a BGG szerint nincs magyar kiadása (BGG #180241)
   Warhammer 40,000: Kill Team: nem található a BGG-n – nézd meg kézzel
+youtube: ''
+image: /images/uploads/Warhammer Barcelona2026 logo.jpg
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'A Games Workshop hivatalos hírportálján, a Warhammer Community élő közvetítésének cikkén szereplő rendezvénygrafika: https://assets.warhammer-community.com/worldchamps2026_liveblog-dec03-2-share-qkbp3xsklu.jpg – javasolt forrásmegjelölés: Kép: Games Workshop. Ez nem kifejezetten sajtócsomagból származik, ezért felhasználás előtt érdemes ellenőrizni; kép nélkül is rendben van.'
+sources:
+  - name: 'Frontline Gaming – Worlds 2026 Wrap-Up: Iron Hands Take the Crown in Barcelona'
+    url: https://frontlinegaming.org/2026/12/06/worlds-2026-wrap-up-iron-hands-take-the-crown-in-barcelona/
+  - name: 'Wargamer – Timothy Linward: Space Marines claim top twelve places at Warhammer 40k World Championships'
+    url: https://www.wargamer.com/warhammer-40k/world-championships-2026-space-marine-dominance
+  - name: 'Warhammer Community – World Championships of Warhammer 2026: Live Updates'
+    url: https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates/
 ---
 
 Véget ért Barcelonában a Games Workshop négynapos nagy versenye, a **World Championships of Warhammer 2026**. A legnépesebb mezőnyt a **Warhammer 40,000** vonzotta: a nyolcfordulós világbajnokságon 1002 játékos indult, a címet pedig **Gustavo José Branco Varandas de Sousa** szerezte meg.
