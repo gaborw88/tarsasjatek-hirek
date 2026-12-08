@@ -9,7 +9,7 @@ lastEditedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
 approvedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 08. 08:22
 title: "Közös vonat, két fuvarmester: kézbe vehető a Pihári Games Whistlewood Expressze"
-description: Felkerült a webshopukba a magyar Pihári Games vonatos játéka, a Tóth Péter tervezte Whistlewood Express. A kétszemélyes vonatos kártyajátékban a játékosok egy közös szerelvényre kapcsolják saját vagonjaikat, a dobozban lévő fuvarmesteri napló pedig tíz feloldható kihívással bővíti a játékot.
+description: Felkerült a webshopukba a magyar Pihári Games vonatos játéka, a Tóth Péter tervezte Whistlewood Express. A kétszemélyes vonatos kártyajátékban a játékosok egy közös szerelvényre kapcsolják saját vagonjaikat, a dobozban lévő keményfedeles Fuvarmesterek naplója pedig tíz feloldható kihívással bővíti a játékot.
 date: 2026-12-08T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -45,9 +45,9 @@ A játék Whistlewood kitalált vidékén játszódik, ahol a falvakat a vasút 
 
 Egy parti nagyjából 15–20 perc, a játékhoz egyszemélyes mód is tartozik. A dobozban a kártyák mellett egyetlen fa mozdony utazik.
 
-## Tíz kihívás a fuvarmesteri naplóban
+## Tíz kihívás a Fuvarmesterek naplójában
 
-A dobozban egy spirálfüzet is lapul, a fuvarmesteri napló. Ez tíz egymásra épülő kihívást tartalmaz, amelyek új modulokat oldanak fel: további vagonokat, új helyszínkártyákat, húzózsákot, valamint környezeti és rakományjelölőket. A teljesített fejezetek szabályai beépíthetők az alapjátékba, így a játék az ismerkedéssel együtt bővül. A kiadó külön deluxe kiegészítőt is készített.
+A dobozban egy keményfedeles kötet is lapul: a Fuvarmesterek naplója. Ez tíz egymásra épülő kihívást tartalmaz, amelyek új modulokat oldanak fel: további vagonokat, új helyszínkártyákat, húzózsákot, valamint környezeti és rakományjelölőket. A teljesített fejezetek szabályai beépíthetők az alapjátékba, így a játék az ismerkedéssel együtt bővül. A kiadó külön deluxe kiegészítőt is készített.
 
 ![A Whistlewood Express és deluxe kiegészítőjének dobozai a Pihári Games standján](/images/uploads/whistlewood-express-dobozok.jpg)
 
