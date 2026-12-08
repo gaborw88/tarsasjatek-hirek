@@ -11,7 +11,7 @@ tags:
   - Gamefound
   - Helldivers 2
 youtube: ""
-image: /images/uploads/pasted-image-1793794204435.png
+image: /images/uploads/pasted-image-1793794204435.jpg
 imageAlt: ""
 imageCredit: "Kép: Steamforged Games"
 imageSuggestion: "Hivatalos kép a kiadó saját bejelentő oldalán: https://steamforged.com/blogs/brands/helldivers-2-board-game-announcement – javasolt forrásmegjelölés: Kép: Steamforged Games. (Alternatíva: a kiadó Gamefound-kampányoldalának képei.)"

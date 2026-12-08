@@ -17,7 +17,7 @@ tags:
   - Lookout Games
   - Az erdő
 youtube: ""
-image: /images/uploads/pasted-image-1794211724857.png
+image: /images/uploads/pasted-image-1794211724857.jpg
 imageAlt: ""
 imageCredit: "Kép: Gémklub"
 imageSuggestion: "Hivatalos dobozkép az eredeti kiadó, a Lookout Games termékoldaláról: https://www.lookout-spiele.de/upload/en_smoky.html_CoverImage.jpg (termékoldal: https://www.lookout-spiele.de/en/games/smoky.html) – javasolt forrásmegjelölés: Kép: Lookout Games. A magyar kiadás dobozképe a Gémklub termékoldalán érhető el (https://www.gemklub.hu/az-erdo-smoky-mountains-15649), ezt a futás során nem tudtam megnyitni, érdemes kézzel megnézni."

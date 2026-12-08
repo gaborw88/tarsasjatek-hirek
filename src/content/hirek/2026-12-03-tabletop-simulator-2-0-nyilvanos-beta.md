@@ -20,7 +20,7 @@ tags:
 jatekok: []
 magyarCimek: ""
 youtube: ""
-image: /images/uploads/pasted-image-1796387188797.png
+image: /images/uploads/pasted-image-1796387188797.jpg
 imageAlt: ""
 imageCredit: "Kép: Berserk Games"
 imageSuggestion: "Hivatalos kép: https://www.tabletopsimulator.com/user/pages/04.news/01.announcements/40.new-year-new-tabletop-simulator-tabletop-simulator-2-0-overhaul-roadmap/default.jpg (a 2.0-s ütemterv bejelentésének fejléce a fejlesztő oldalán) – javasolt forrásmegjelölés: Kép: Berserk Games. Ez egy videójátékról (szimulátorról) szól, ezért kép nélkül is rendben van."

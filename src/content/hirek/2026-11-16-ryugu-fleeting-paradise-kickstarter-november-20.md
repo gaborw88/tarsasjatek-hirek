@@ -18,7 +18,7 @@ tags:
   - 14games
   - Ryugu the Fleeting Paradise
 youtube: ""
-image: /images/uploads/pasted-image-1794947952035.png
+image: /images/uploads/pasted-image-1794947952035.jpg
 imageAlt: ""
 imageCredit: "Kép: 14games"
 imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/14games/ryugu (az oldalt most nem tudtam megnyitni; a kampány indulása után a kiadó által feltöltött dobozkép használható) – javasolt forrásmegjelölés: Kép: 14games. A 14games-nek külön sajtóoldalát nem találtam; ha addig nincs kép, kép nélkül is rendben van."

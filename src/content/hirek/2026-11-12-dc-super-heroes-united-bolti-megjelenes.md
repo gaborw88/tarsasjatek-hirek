@@ -18,7 +18,7 @@ tags:
   - CMON
   - Asmodee
 youtube: ""
-image: /images/uploads/pasted-image-1794525753663.png
+image: /images/uploads/pasted-image-1794525753663.jpg
 imageAlt: ""
 imageCredit: "Kép: CMON"
 imageSuggestion: "A CMON hivatalos termékoldalán (https://www.cmon.com/?p=17944) nem találtam letölthető dobozképet vagy sajtóképet. Megoldás: a CMON Gamefound-kampányoldalának képe, vagy kérj képet a CMON-tól. Kép nélkül is rendben van."

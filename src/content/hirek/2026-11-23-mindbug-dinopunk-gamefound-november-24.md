@@ -26,7 +26,7 @@ magyarCimek: |-
   Mindbug: Dinopunk Ice: a BGG szerint nincs magyar kiadása (BGG #470135)
   Mindbug: First Contact → Mindbug: Első találkozás (Gémklub, 2025; BGG #345584)
 youtube: ""
-image: /images/uploads/pasted-image-1795500403425.png
+image: /images/uploads/pasted-image-1795500403425.jpg
 imageAlt: ""
 imageCredit: "Kép: Nerdlab Games"
 imageSuggestion: "Hivatalos kép a kiadó Dinopunk-oldaláról: https://shop.nerdlab-games.com/cdn/shop/files/Dinopunk_Website_artwork.jpg?v=1779968175 (vagy a Gamefound-kampány kiadó által feltöltött képe: https://imgcdn.gamefound.com/og-image-square/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg) – javasolt forrásmegjelölés: Kép: Nerdlab Games"

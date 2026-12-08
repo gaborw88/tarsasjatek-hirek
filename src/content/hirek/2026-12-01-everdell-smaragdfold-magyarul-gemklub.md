@@ -25,7 +25,7 @@ magyarCimek: |-
   Everdell Emerland → Everdell: Smaragdföld (Gémklub, 2026; BGG #455843)
   Everdell → Everdell: Az Örökfa Árnyékában (Gémklub, 2019; BGG #199792)
 youtube: ""
-image: /images/uploads/pasted-image-1796221490377.png
+image: /images/uploads/pasted-image-1796221490377.jpg
 imageAlt: ""
 imageCredit: "Kép: Gémklub"
 imageSuggestion: "Hivatalos dobozkép a kiadói partner termékoldaláról: https://www.matagot.com/3283-large_default/everdell-emerland.jpg – ez a francia kiadás doboza; a magyar dobozképet a Gémklub termékoldaláról (https://www.gemklub.hu/everdell-smaragdfold-15501) érdemes letölteni, azt a futás nem tudta megnyitni. Javasolt forrásmegjelölés: Kép: Gémklub / Starling Games"

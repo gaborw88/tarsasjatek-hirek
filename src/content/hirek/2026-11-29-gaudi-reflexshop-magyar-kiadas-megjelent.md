@@ -21,7 +21,7 @@ jatekok:
   - "Gaudí #457557"
 magyarCimek: "Gaudí → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #457557)"
 youtube: ""
-image: /images/uploads/pasted-image-1796074337788.png
+image: /images/uploads/pasted-image-1796074337788.jpg
 imageAlt: ""
 imageCredit: "Kép: Reflexshop / Devir"
 imageSuggestion: "Hivatalos dobozkép a Reflexshop termékoldaláról: https://reflexshop.hu/img/51636/DEGARS/0x0,r,1792665698/DEGARS.webp (termékoldal: https://reflexshop.hu/Gaudi) – javasolt forrásmegjelölés: Kép: Reflexshop / Devir"

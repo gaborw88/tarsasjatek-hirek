@@ -21,7 +21,7 @@ jatekok:
   - The Book Women
 magyarCimek: "The Book Women: a BGG szerint nincs magyar kiadása (BGG #474888)"
 youtube: ""
-image: /images/uploads/pasted-image-1796157079228.png
+image: /images/uploads/pasted-image-1796157079228.jpg
 imageAlt: ""
 imageCredit: "Kép: Salt & Pepper Games"
 imageSuggestion: "Hivatalos kép a kiadó saját blogbejegyzéséből (játékbejelentés): https://saltandpeppergames.es/cdn/shop/articles/unnamed_627a627d-606f-4ad7-a6bd-14a5871b1bd1.jpg?v=1784190447 – javasolt forrásmegjelölés: Kép: Salt & Pepper Games. Alternatíva: a kiadó Gamefound-oldalának képe (https://gamefound.com/en/projects/saltandpepper/the-book-women)."

@@ -28,7 +28,7 @@ magyarCimek: |-
   Clank!: Adventuring Party: a BGG szerint nincs magyar kiadása (BGG #308918)
   Clank!: Catacombs → Klank!: Katakombák (Reflexshop, 2025; BGG #365717)
 youtube: ""
-image: /images/uploads/pasted-image-1796251895644.png
+image: /images/uploads/pasted-image-1796251895644.jpg
 imageAlt: ""
 imageCredit: "Kép: Dire Wolf"
 imageSuggestion: "Hivatalos dobozkép (Asmodee-termékoldal): https://store.asmodee.com/cdn/shop/files/DWD02025-image0_2000.jpg?v=1795544875 – javasolt forrásmegjelölés: Kép: Dire Wolf / Asmodee. Alternatíva a kiadó saját bejelentéséből (az alapjáték új doboza és komponensei): https://news.direwolfdigital.com/wp-content/uploads/2026/08/WebArticle1_MasterThief_boxandcomponents-3.png – Kép: Dire Wolf"

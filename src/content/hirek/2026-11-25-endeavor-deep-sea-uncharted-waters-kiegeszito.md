@@ -25,7 +25,7 @@ magyarCimek: |-
   Endeavor: Deep Sea → Endeavor: A mélység felfedezői (Reflexshop, 2026; BGG #367966)
   Endeavor: Deep Sea – Uncharted Waters: a BGG szerint nincs magyar kiadása (BGG #446892)
 youtube: ""
-image: /images/uploads/pasted-image-1795614323169.png
+image: /images/uploads/pasted-image-1795614323169.jpg
 imageAlt: ""
 imageCredit: "Kép: Frosted Games"
 imageSuggestion: "Hivatalos termékoldal (dobozkép valószínűleg itt van): https://www.burntislandgames.com/uncharted-waters – javasolt forrásmegjelölés: Kép: Burnt Island Games. Alternatíva a német kiadó (Frosted Games) deluxe termékoldala: https://frostedgames.de/shop/endeavor-die-tiefsee-am-meeresgrund-deluxe-erweiterung/ – Kép: Frosted Games"

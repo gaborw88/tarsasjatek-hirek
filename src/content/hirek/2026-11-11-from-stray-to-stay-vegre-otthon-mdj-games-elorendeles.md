@@ -19,7 +19,7 @@ tags:
   - Magyar fejlesztés
   - Essen Spiel
 youtube: ""
-image: /images/uploads/pasted-image-1794405411454.png
+image: /images/uploads/pasted-image-1794405411454.jpg
 imageAlt: ""
 imageCredit: "Kép: MDJ Games"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.mdjgames.hu/wp-content/uploads/2026/09/box.jpg (a teljes játék fotója: https://www.mdjgames.hu/wp-content/uploads/2026/09/whole-game.jpg) – javasolt forrásmegjelölés: Kép: MDJ Games"

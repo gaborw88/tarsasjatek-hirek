@@ -27,7 +27,7 @@ magyarCimek: |-
   Agent Avenue: Four Seasons: a BGG szerint nincs magyar kiadása (BGG #474854)
   Agent Avenue: Division M → Kertvárosi kémek: Egerek a szomszédban (Gémklub, 2026; BGG #450196)
 youtube: ""
-image: /images/uploads/pasted-image-1795310106199.png
+image: /images/uploads/pasted-image-1795310106199.jpg
 imageAlt: ""
 imageCredit: "Kép: Nerdlab Games"
 imageSuggestion: "Hivatalos dobozkép a Nerdlab Games webshopjának termékoldalán várható: https://shop.nerdlab-games.com/products/agent-avenue-expansion-four-seasons (a link a kiadó Agent Avenue-oldaláról származik, a képet nem ellenőriztem – kérlek, nézd meg) – javasolt forrásmegjelölés: Kép: Nerdlab Games. A magyar dobozképet a Gémklubtól lehet kérni."

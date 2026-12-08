@@ -19,7 +19,7 @@ tags:
   - Partijátékok
   - Kártyajátékok
 youtube: ""
-image: /images/uploads/pasted-image-1794782131720.png
+image: /images/uploads/pasted-image-1794782131720.jpg
 imageAlt: ""
 imageCredit: "Kép: The Pokémon Company"
 imageSuggestion: "Hivatalos termékoldal, a dobozkép innen kérhető/tölthető le: https://www.pokemon.co.jp/ex/omaroke/ – javasolt forrásmegjelölés: Kép: The Pokémon Company. Figyelem: a japán sajtóközlemény szerint a termékfotók fejlesztés alatti állapotot mutatnak, és ezt felhasználáskor jelölni kell; a pontos képlinket a szerkesztő ellenőrizze. Ha bizonytalan, kép nélkül is rendben van."

@@ -19,7 +19,7 @@ tags:
   - Condottiere
   - Magical Athlete
 youtube: ""
-image: /images/uploads/pasted-image-1795032161430.png
+image: /images/uploads/pasted-image-1795032161430.jpg
 imageAlt: ""
 imageCredit: "Kép: CMYK"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán: https://www.cmyk.games/products/hilt (képfájl: https://www.cmyk.games/cdn/shop/files/Hilt_1024x1024.png) – javasolt forrásmegjelölés: Kép: CMYK"

@@ -18,7 +18,7 @@ tags:
   - Sinister Fish Games
   - Yonder
 youtube: ""
-image: /images/uploads/pasted-image-1795031048351.png
+image: /images/uploads/pasted-image-1795031048351.jpg
 imageAlt: ""
 imageCredit: "Kép: Sinister Fish Games"
 imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/sinisterfish/yonder (a Sinister Fish Games által feltöltött dobozkép) – javasolt forrásmegjelölés: Kép: Sinister Fish Games. Külön sajtóoldalt sem a Sinister Fish Games-nél, sem az Ares Gamesnél nem találtam; ha a kampányoldal képe nem megfelelő, érdemes az Ares Gamestől sajtóképet kérni."

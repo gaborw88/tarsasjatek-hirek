@@ -22,7 +22,7 @@ jatekok:
   - "Cyberpunk 2077: The Board Game #417542"
 magyarCimek: "Cyberpunk 2077: The Board Game: a BGG szerint nincs magyar kiadása (BGG #417542)"
 youtube: https://www.youtube.com/watch?v=3oXBCQPsMZ0&t=1s
-image: /images/uploads/Cyberpunk 2077 The Board Game.png
+image: /images/uploads/Cyberpunk 2077 The Board Game.jpg
 imageAlt: ""
 imageCredit: "Kép: CD Projekt Red / Go On Board"
 imageSuggestion: "Hivatalos sajtókép a CD Projekt Red sajtóoldalán, a játék kampányindulásáról szóló közlemény fejlécképe: https://press.cdn.cdpr.app/news/52cb609bb93913a231752104741b4659382a86bd_q90_1024x576.png – javasolt forrásmegjelölés: Kép: CD Projekt Red / Go On Board"

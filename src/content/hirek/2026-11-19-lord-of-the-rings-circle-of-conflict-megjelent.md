@@ -19,7 +19,7 @@ tags:
   - A Gyűrűk Ura
   - Megjelenések
 youtube: ""
-image: /images/uploads/pasted-image-1795119945212.png
+image: /images/uploads/pasted-image-1795119945212.jpg
 imageAlt: ""
 imageCredit: "Kép: Office Dog / Asmodee"
 imageSuggestion: "Hivatalos dobozkép az Asmodee UK termékoldalán: https://www.asmodee.co.uk/products/odgrwm0201-the-lord-of-the-rings-circle-of-conflict (képfájl: https://www.asmodee.co.uk/cdn/shop/files/ODGRWM0201_1.jpg) – javasolt forrásmegjelölés: Kép: Office Dog / Asmodee"

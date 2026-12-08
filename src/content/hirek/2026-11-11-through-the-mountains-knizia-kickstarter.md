@@ -19,7 +19,7 @@ tags:
   - Allplay
   - Reiner Knizia
 youtube: ""
-image: /images/uploads/pasted-image-1794388679832.png
+image: /images/uploads/pasted-image-1794388679832.jpg
 imageAlt: ""
 imageCredit: "Kép: Allplay"
 imageSuggestion: "Hivatalos sajtókép nem volt elérhető a kiadó honlapján (az Allplaynek nincs külön termékoldala a játékhoz). Elfogadható forrás a kiadó saját Kickstarter-kampányoldalának képe: https://www.kickstarter.com/projects/boardgametables/through-the-mountains-through-the-desert-deluxe-more – javasolt forrásmegjelölés: Kép: Allplay. (Az oldalt nem tudtam megnyitni, a képet feltöltés előtt érdemes megnézni.)"

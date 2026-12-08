@@ -11,7 +11,7 @@ tags:
   - Kickstarter
   - Stomp
 youtube: ""
-image: /images/uploads/pasted-image-1793832341739.png
+image: /images/uploads/pasted-image-1793832341739.jpg
 imageAlt: ""
 imageCredit: "Kép: Leder Games"
 imageSuggestion: "Hivatalos sajtókép egyelőre nem található: a játékot csak egy Twitch-közvetítésen jelentették be, a Leder Games oldalán és a Kickstarteren nem találtam hozzá nyilvános képet. Ha elindul a Kickstarter-előoldal, onnan lehet hivatalos képet választani (Kép: Leder Games), vagy kérj képet a kiadótól. Kép nélkül is rendben van."

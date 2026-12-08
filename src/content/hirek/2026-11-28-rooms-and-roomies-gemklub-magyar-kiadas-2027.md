@@ -23,7 +23,7 @@ jatekok:
   - "Rooms & Roomies #473557"
 magyarCimek: "Rooms & Roomies: a BGG szerint nincs magyar kiadása (BGG #473557)"
 youtube: ""
-image: /images/uploads/pasted-image-1796030689288.png
+image: /images/uploads/pasted-image-1796030689288.jpg
 imageAlt: ""
 imageCredit: "Kép: Pegasus Spiele / Deep Print Games"
 imageSuggestion: "Hivatalos sajtókép a Pegasus Spiele sajtóközleményéből: https://news.pegasus.de/wp-content/uploads/2026/11/pegasus-spiele-rooms-roomies-en.webp (a közlemény: https://news.pegasus.de/en/rooms-roomies-en/) – javasolt forrásmegjelölés: Kép: Pegasus Spiele / Deep Print Games. Ez az angol kiadás képe; a magyar dobozképet a Gémklubtól lehet kérni."

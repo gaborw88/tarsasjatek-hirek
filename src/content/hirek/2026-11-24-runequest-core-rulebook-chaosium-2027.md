@@ -19,7 +19,7 @@ tags:
 jatekok: []
 magyarCimek: ""
 youtube: ""
-image: /images/uploads/pasted-image-1795588361350.png
+image: /images/uploads/pasted-image-1795588361350.jpg
 imageAlt: ""
 imageCredit: "Kép: Chaosium"
 imageSuggestion: "Hivatalos promóciós kép a Chaosium bejelentéséből: https://www.chaosium.com/product_images/uploaded_images/rq-core-rulebook-promo.png – javasolt forrásmegjelölés: Kép: Chaosium"

@@ -14,7 +14,7 @@ author: Szerkesztőség
 tags:
   - Az oldalról
 youtube: ""
-image: /images/uploads/DOBJektív Dice News Logo.png
+image: /images/uploads/DOBJektív Dice News Logo.jpg
 imageAlt: ""
 imageCredit: ""
 imageSuggestion: "Saját cikk: ide egy saját fotó illik (pl. a szerkesztőség vagy egy társasjátékos esemény). Kép nélkül is rendben van."

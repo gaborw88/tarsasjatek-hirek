@@ -30,7 +30,7 @@ magyarCimek: |-
   Top Ten → VAN MAGYAR KIADÁS (Cocktail Games, Reflexshop, 2021), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Masomenos / Top 10 (BGG #300905)
   Time's Up!: a BGG szerint nincs magyar kiadása (BGG #1353, bizonytalan találat – ellenőrizd, jó játék-e)
 youtube: ""
-image: /images/uploads/pasted-image-1796243067315.png
+image: /images/uploads/pasted-image-1796243067315.jpg
 imageAlt: ""
 imageCredit: "Kép: Asmodee"
 imageSuggestion: "Hivatalos sajtókép az Asmodee közleménye mellől: https://storage.mfn.se/2b59fb99-bb80-44b7-bd1c-6c751753f4e2/asmodee-welcomes-cocktail-games.jpg – javasolt forrásmegjelölés: Kép: Asmodee"

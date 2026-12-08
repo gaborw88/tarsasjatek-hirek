@@ -26,7 +26,7 @@ magyarCimek: |-
   Lands of Evershade: a BGG szerint nincs magyar kiadása (BGG #415848)
   S.T.A.L.K.E.R. The Board Game → S.T.A.L.K.E.R.: A társasjáték (Delta Vision Publishing, 2026; BGG #381246)
 youtube: ""
-image: /images/uploads/pasted-image-1796131003265.png
+image: /images/uploads/pasted-image-1796131003265.jpg
 imageAlt: ""
 imageCredit: "Kép: Awaken Realms"
 imageSuggestion: "Hivatalos sajtókép nem találtam. A kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/awaken-realms/scoundrels) az Awaken Realms által feltöltött képek használhatók – javasolt forrásmegjelölés: Kép: Awaken Realms. Szerkesztő ellenőrizze a felhasználási jogot."

@@ -11,7 +11,7 @@ tags:
   - Essen Spiel
   - Kaiju, War of the Yōkai
 youtube: ""
-image: /images/uploads/pasted-image-1793918487478.png
+image: /images/uploads/pasted-image-1793918487478.jpg
 imageAlt: ""
 imageCredit: "Kép: Devir"
 imageSuggestion: "Hivatalos sajtókép egyelőre nem található: a Devir honlapjain még nincs termékoldal, a bemutatott doboz pedig a kiadó szerint csak tervezet. Ha megjelenik a termékoldal vagy a sajtóanyag, onnan lehet dobozképet választani (Kép: Devir), vagy kérj képet a kiadótól. Kép nélkül is rendben van."

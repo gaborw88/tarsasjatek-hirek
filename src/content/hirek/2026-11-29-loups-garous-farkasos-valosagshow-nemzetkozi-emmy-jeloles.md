@@ -22,7 +22,7 @@ jatekok:
   - "The Werewolves of Miller's Hollow #25821"
 magyarCimek: "The Werewolves of Miller's Hollow → Vérfarkasok Miller&#039;s Hollow-ban (Gémklub, 2018; BGG #25821)"
 youtube: ""
-image: /images/uploads/pasted-image-1796074613607.png
+image: /images/uploads/pasted-image-1796074613607.jpg
 imageAlt: ""
 imageCredit: "Kép: Zygomatic / Asmodee"
 imageSuggestion: "Hivatalos dobozkép a kiadó (Zygomatic / Asmodee) termékoldalán: https://store.asmodee.com/products/the-werewolves-of-millers-hollow – javasolt forrásmegjelölés: Kép: Zygomatic / Asmodee. A tévéműsor képeit ne használd, azokhoz a gyártó engedélye kellene."

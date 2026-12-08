@@ -34,7 +34,7 @@ magyarCimek: |-
   Bruges: a BGG szerint nincs magyar kiadása (BGG #136888)
   Alhambra → Münster (Piatnik Distribution, Queen Games, 2003, 2011; BGG #6249)
 youtube: ""
-image: /images/uploads/pasted-image-1795512656305.png
+image: /images/uploads/pasted-image-1795512656305.jpg
 imageAlt: ""
 imageCredit: "Kép: Queen Games"
 imageSuggestion: "Hivatalos kép a kiadó sorozatoldalán: https://new.queen-games.com/wp-content/uploads/banner_sfcc.webp (a Stefan Feld City Collection bannere) – javasolt forrásmegjelölés: Kép: Queen Games. Alternatíva: a Reflexshop Marrakesh-termékoldalának dobozképe (https://reflexshop.hu/img/51636/QGMARRS/0x0,r,1756893615/QGMARRS.webp) – Kép: Queen Games."

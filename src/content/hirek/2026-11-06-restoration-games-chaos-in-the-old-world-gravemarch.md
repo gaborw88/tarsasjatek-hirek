@@ -12,7 +12,7 @@ tags:
   - Talisman
   - Crowdfunding
 youtube: ""
-image: /images/uploads/pasted-image-1794084418303.png
+image: /images/uploads/pasted-image-1794084418303.jpg
 imageAlt: ""
 imageCredit: ""
 imageSuggestion: "Hivatalos sajtókép: https://restorationgames.com/wp-content/uploads/2026/11/Talisman-Day-Blog-Thumbnail.png (a Restoration Games sajtóközleményének saját illusztrációja) – javasolt forrásmegjelölés: Kép: Restoration Games. Dobozkép még nincs, mert a játék csak 2027-ben kerül a közösségi finanszírozásra."

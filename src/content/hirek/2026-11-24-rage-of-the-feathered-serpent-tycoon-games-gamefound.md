@@ -30,7 +30,7 @@ magyarCimek: |-
   Ankh: Gods of Egypt → Ankh: Egyiptom istenei (CMON Global Limited, Delta Vision Publishing, Guillotine Games, 2021; BGG #285967)
   Blood Rage: Valhalla: a BGG szerint nincs magyar kiadása (BGG #449472)
 youtube: ""
-image: /images/uploads/pasted-image-1795596901790.png
+image: /images/uploads/pasted-image-1795596901790.jpg
 imageAlt: ""
 imageCredit: "Kép: Tycoon Games"
 imageSuggestion: "Hivatalos kampánykép a kiadó Gamefound-oldaláról: https://imgcdn.gamefound.com/og-image-square/projects/12925/c2658db6-ee19-42d6-9c67-a391077ee947.jpg (kampányoldal: https://gamefound.com/en/projects/tabletop-tycoon/rage-of-the-feathered-serpent) – javasolt forrásmegjelölés: Kép: Tycoon Games"

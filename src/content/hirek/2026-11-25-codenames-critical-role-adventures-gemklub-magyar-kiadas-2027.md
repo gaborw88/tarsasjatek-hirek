@@ -25,7 +25,7 @@ magyarCimek: |-
   Codenames: Critical Role Adventures: a BGG szerint nincs magyar kiadása (BGG #465849)
   Codenames → Fedőnevek (Czech Games Edition (CGE), Gémklub, 2016, 2025; BGG #178900)
 youtube: ""
-image: /images/uploads/pasted-image-1795677299260.png
+image: /images/uploads/pasted-image-1795677299260.jpg
 imageAlt: ""
 imageCredit: "Kép: Czech Games Edition"
 imageSuggestion: "Hivatalos dobozkép a Czech Games Edition német forgalmazójának termékoldalán: https://pegasus.de/en/CODENAMES-Critical-Role-Adventures/CGE00148 (közvetlen kép: https://cdn.pegasus.de/public/media/0b/27/38/1773743120/8594156311483_web.jpg?ts=1773743120) – javasolt forrásmegjelölés: Kép: Czech Games Edition. Ez az angol kiadás doboza; a magyar dobozképet a Gémklubtól lehet kérni."

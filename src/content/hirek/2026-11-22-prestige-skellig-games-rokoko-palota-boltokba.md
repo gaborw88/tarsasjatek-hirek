@@ -21,7 +21,7 @@ jatekok:
   - "Prestige #444252"
 magyarCimek: "Prestige: a BGG szerint nincs magyar kiadása (BGG #444252)"
 youtube: ""
-image: /images/uploads/pasted-image-1795375663113.png
+image: /images/uploads/pasted-image-1795375663113.jpg
 imageAlt: ""
 imageCredit: "Kép: Skellig Games"
 imageSuggestion: "Hivatalos dobozkép a Skellig Games termékoldalán várható: https://www.skellig-games.de/prestige.html (ebben a futásban nem tudtam megnyitni, a Brettspiel-News.de cikke hivatkozik rá – kérlek, ellenőrizd), illetve a kiadó Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/skellig-games/prestige – javasolt forrásmegjelölés: Kép: Skellig Games"

@@ -19,7 +19,7 @@ tags:
   - Tycoon Games
   - Arcadia Quest
 youtube: ""
-image: /images/uploads/pasted-image-1794400673790.png
+image: /images/uploads/pasted-image-1794400673790.jpg
 imageAlt: ""
 imageCredit: "Kép: Tycoon Games"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://tycoongames.com/cdn/shop/files/FableQuest-DELUXEBox.jpg?v=1793978430 – javasolt forrásmegjelölés: Kép: Tycoon Games"

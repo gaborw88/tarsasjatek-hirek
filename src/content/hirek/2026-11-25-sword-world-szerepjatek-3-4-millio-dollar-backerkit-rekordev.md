@@ -22,7 +22,7 @@ jatekok:
   - Sword World 2.5
 magyarCimek: "Sword World 2.5: nem található a BGG-n – nézd meg kézzel"
 youtube: ""
-image: /images/uploads/pasted-image-1795607616172.png
+image: /images/uploads/pasted-image-1795607616172.jpg
 imageAlt: ""
 imageCredit: "Kép: Mugen Gaming / Group SNE"
 imageSuggestion: "Hivatalos sajtóképet nem találtam (a kiadó BackerKit-kampányoldala ebben a futásban csak szövegként volt elérhető). Megoldás: a Mugen Gaming kampányoldalán (https://www.backerkit.com/c/projects/mugen-gaming/sword-world) feltöltött borítókép – javasolt forrásmegjelölés: Kép: Mugen Gaming / Group SNE. Kép nélkül is rendben van."

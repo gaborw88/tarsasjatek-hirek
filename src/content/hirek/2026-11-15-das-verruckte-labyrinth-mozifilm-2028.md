@@ -17,7 +17,7 @@ tags:
   - Ravensburger
   - Labyrinth
 youtube: ""
-image: /images/uploads/pasted-image-1794869611799.png
+image: /images/uploads/pasted-image-1794869611799.jpg
 imageAlt: ""
 imageCredit: "Kép: Ravensburger"
 imageSuggestion: "Hivatalos kiadói termékoldal dobozképekkel: https://www.ravensburger.de/de-DE/produkte/spiele/marke-labyrinth – javasolt forrásmegjelölés: Kép: Ravensburger. (A filmből hivatalos sajtókép egyelőre nem található; ha a Constantin Film kiad állóképet vagy plakátot, az is jó választás lehet.)"

@@ -10,7 +10,7 @@ tags:
   - Asmodee
   - Akadálymentesség
 youtube: ""
-image: /images/uploads/pasted-image-1793780609651.png
+image: /images/uploads/pasted-image-1793780609651.jpg
 imageAlt: ""
 imageCredit: "Kép: Asmodee"
 imageSuggestion: "Hivatalos sajtókép: https://storage.mfn.se/cad34c6d-dbf0-4838-847e-f5d1a5e4b57a/asmodee-access.png (az Asmodee sajtóközleményéhez csatolt „Asmodee Access+” kép) – javasolt forrásmegjelölés: Kép: Asmodee"

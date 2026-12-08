@@ -27,7 +27,7 @@ magyarCimek: |-
   Dungeon Crawler Carl Roleplaying Game: nem található a BGG-n – nézd meg kézzel
   Unstoppable: a BGG szerint nincs magyar kiadása (BGG #420498)
 youtube: ""
-image: /images/uploads/pasted-image-1795390067262.png
+image: /images/uploads/pasted-image-1795390067262.jpg
 imageAlt: ""
 imageCredit: "Kép: Renegade Game Studios"
 imageSuggestion: "Hivatalos dobozkép a forgalmazó Asmodee UK termékoldalán: https://www.asmodee.co.uk/cdn/shop/files/RGS02988_1.jpg (termékoldal: https://www.asmodee.co.uk/products/rgs02988-dungeon-crawler-carl-unstoppable) – javasolt forrásmegjelölés: Kép: Renegade Game Studios. Alternatíva: a szerepjáték-könyvek képe a Renegade Carlsgiving-oldalán (https://dungeoncrawlercarl.renegadegamestudios.com/carlsgiving)."

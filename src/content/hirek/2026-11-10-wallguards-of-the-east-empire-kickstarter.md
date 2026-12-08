@@ -18,7 +18,7 @@ tags:
   - Kickstarter
   - Garphill Games
 youtube: ""
-image: /images/uploads/pasted-image-1794315885682.png
+image: /images/uploads/pasted-image-1794315885682.jpg
 imageAlt: ""
 imageCredit: "Kép: Garphill Games"
 imageSuggestion: "Hivatalos sajtókép (a kiadó bejelentő bejegyzésének fejléce): https://www.garphill.com/cdn/shop/articles/Wallguards_News_59b90d18-1aa6-495b-ac1d-a1409b07a950.jpg?v=1789510170&width=3840 – javasolt forrásmegjelölés: Kép: Garphill Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"

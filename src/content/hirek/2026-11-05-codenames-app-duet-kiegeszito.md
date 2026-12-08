@@ -11,7 +11,7 @@ tags:
   - Codenames
   - Digitális társasjáték
 youtube: ""
-image: /images/uploads/pasted-image-1793919793102.png
+image: /images/uploads/pasted-image-1793919793102.jpg
 imageAlt: ""
 imageCredit: "Kép: Czech Games Edition"
 imageSuggestion: "Hivatalos sajtóanyag: https://codenamesapp.com/press (letölthető médiacsomag, alkalmazás-képernyőképek, dobozkép és logók), például a logó: https://codenamesapp.com/press/img/screenshots/cn_logo_eng.png – javasolt forrásmegjelölés: Kép: Czech Games Edition"

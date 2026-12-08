@@ -17,7 +17,7 @@ tags:
   - Paizo
   - Pathfinder
 youtube: ""
-image: /images/uploads/pasted-image-1795210621894.png
+image: /images/uploads/pasted-image-1795210621894.jpg
 imageAlt: ""
 imageCredit: "Kép: Paizo"
 imageSuggestion: "Hivatalos sajtókép nem volt elérhető. A bejelentés eredeti forrása a Paizo blogbejegyzése (https://paizo.com/blog/visit-arcadia-in-2027), a hírportálok által átvett klinkoi koncepcióképet (Kent Hamilton) a Paizo tette közzé – képet a Paizótól érdemes kérni, javasolt forrásmegjelölés: Kép: Paizo. Kép nélkül is rendben van."

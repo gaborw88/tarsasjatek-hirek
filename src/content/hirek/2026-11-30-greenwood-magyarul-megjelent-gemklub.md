@@ -22,7 +22,7 @@ jatekok:
   - "Greenwood #469383"
 magyarCimek: "Greenwood → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #469383)"
 youtube: ""
-image: /images/uploads/pasted-image-1796136313303.png
+image: /images/uploads/pasted-image-1796136313303.jpg
 imageAlt: ""
 imageCredit: "Kép: Gémklub"
 imageSuggestion: "Hivatalos dobozkép a Gémklub termékoldaláról: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P24722_1.jpg (termékoldal: https://www.gemklub.hu/greenwood-16340) – javasolt forrásmegjelölés: Kép: Gémklub"

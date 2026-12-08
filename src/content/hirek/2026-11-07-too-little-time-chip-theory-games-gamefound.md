@@ -17,7 +17,7 @@ tags:
   - Chip Theory Games
   - Too Many Bones
 youtube: ""
-image: /images/uploads/pasted-image-1794161949683.png
+image: /images/uploads/pasted-image-1794161949683.jpg
 imageAlt: ""
 imageCredit: "Kép: Chip Theory Games"
 imageSuggestion: "A kiadó saját Gamefound-kampányoldalának megosztási képe: https://imgcdn.gamefound.com/og-image-fb/projects/12995/54b0e377-9229-49da-8382-b63b241c9c6c.png – javasolt forrásmegjelölés: Kép: Chip Theory Games"

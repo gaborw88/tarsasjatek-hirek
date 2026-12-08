@@ -18,7 +18,7 @@ tags:
   - R2i Games
   - Kickstarter
 youtube: ""
-image: /images/uploads/pasted-image-1795209278731.png
+image: /images/uploads/pasted-image-1795209278731.jpg
 imageAlt: ""
 imageCredit: "Kép: R2i Games"
 imageSuggestion: "A Quesóhoz még nincs hivatalos kép (a játék fejlesztés alatt áll). A kiadó honlapján a Fromage dobozképe és logója elérhető: https://roadtoinfamy.com/ – javasolt forrásmegjelölés: Kép: R2i Games. Később a Queso Kickstarter-oldalának (https://www.kickstarter.com/projects/roadtoinfamy/queso) kiadói képe is használható lesz. Kép nélkül is rendben van."

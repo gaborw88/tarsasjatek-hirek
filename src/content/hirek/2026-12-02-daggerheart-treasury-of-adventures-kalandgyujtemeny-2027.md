@@ -22,7 +22,7 @@ jatekok:
   - Daggerheart
 magyarCimek: "Daggerheart: nem található a BGG-n – nézd meg kézzel"
 youtube: ""
-image: /images/uploads/pasted-image-1796291297068.png
+image: /images/uploads/pasted-image-1796291297068.jpg
 imageAlt: ""
 imageCredit: ""
 imageSuggestion: "Hivatalos borítókép a Darrington Press bejelentéséből (normál kiadás): https://darringtonpress.com/wp-content/uploads/2026/11/TreasuryOfAdventures_Standard-scaled.png – alternatíva: a különkiadás borítója (https://darringtonpress.com/wp-content/uploads/2026/11/TreasuryOfAdventures_Special-scaled.png) vagy a sajtóbanner (https://darringtonpress.com/wp-content/uploads/2026/11/Treasury-PressHeader-1600x900.png) – javasolt forrásmegjelölés: Kép: Darrington Press. Megjegyzés: az ICv2 szerint a borító még nem végleges."

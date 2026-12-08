@@ -20,7 +20,7 @@ jatekok:
   - Defenders of the Realm
 magyarCimek: "Defenders of the Realm: a BGG szerint nincs magyar kiadása (BGG #65532)"
 youtube: ""
-image: /images/uploads/pasted-image-1795707716855.png
+image: /images/uploads/pasted-image-1795707716855.jpg
 imageAlt: ""
 imageCredit: "Kép: Greater Than Games"
 imageSuggestion: "Hivatalos sajtóképet a kiadó oldalán nem találtam (az ICv2 cikk képe nincs forrásmegjelöléssel ellátva). Megoldás: kérj dobozképet a Greater Than Gamestől, vagy a kiadó saját BackerKit-kampányoldalának képe jöhet szóba (https://www.backerkit.com/c/projects/greater-than-games/defenders-of-the-realm – ez a 2024-es Legends Edition kampánya, nem biztos, hogy azonos a most bejelentett dobozzal), forrásmegjelölés: Kép: Greater Than Games. Kép nélkül is rendben van."

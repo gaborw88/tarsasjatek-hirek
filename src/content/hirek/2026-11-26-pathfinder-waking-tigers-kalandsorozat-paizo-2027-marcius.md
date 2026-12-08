@@ -20,7 +20,7 @@ jatekok:
   - Pathfinder Roleplaying Game (Second Edition)
 magyarCimek: "Pathfinder Roleplaying Game (Second Edition): nem található a BGG-n – nézd meg kézzel"
 youtube: ""
-image: /images/uploads/pasted-image-1795710412741.png
+image: /images/uploads/pasted-image-1795710412741.jpg
 imageAlt: ""
 imageCredit: "Kép: Paizo"
 imageSuggestion: "Hivatalos dobozkép (borítóterv) a Paizo saját webáruházának termékoldalán: https://store.paizo.com/pathfinder-waking-tigers-adventure-path/ (közvetlen kép: https://cdn11.bigcommerce.com/s-e0sdfpgiwh/images/stencil/500x659/products/15109/20520/PZO15226-HC_Waking_Tigers_Adventure_2d_Mock-Print__02962.1779918894.jpg?c=1) – javasolt forrásmegjelölés: Kép: Paizo"

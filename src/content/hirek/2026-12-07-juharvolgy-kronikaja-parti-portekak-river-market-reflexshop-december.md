@@ -23,7 +23,7 @@ magyarCimek: |-
   River Market → Juharvölgy krónikája: Parti portékák (Reflexshop, 2026; BGG #435311)
   Maple Valley → Juharvölgy krónikája: Tavaszi karnevál (Reflexshop, 2024; BGG #361958)
 youtube: ""
-image: /images/uploads/Juharvölgy krónikája Parti portékák.png
+image: /images/uploads/Juharvölgy krónikája Parti portékák.jpg
 imageAlt: ""
 imageCredit: "Kép: Reflexshop"
 imageSuggestion: "Dobozkép a forgalmazó termékoldalán: https://shop.asmodee.ca//img/product/KTBKTG1900_1-B.jpg (angol kiadás, Asmodee Canada) – javasolt forrásmegjelölés: Kép: Kids Table Board Gaming. A magyar dobozkép a Reflexshop termékoldalán (reflexshop.hu/Juharvolgy-kronikaja-Parti-portekak) lehet; ezt a futás során nem sikerült megnyitni, érdemes ott ellenőrizni."

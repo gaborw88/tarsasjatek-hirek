@@ -18,7 +18,7 @@ tags:
   - UVS Games
   - Iparági hírek
 youtube: ""
-image: /images/uploads/pasted-image-1794771958771.png
+image: /images/uploads/pasted-image-1794771958771.jpg
 imageAlt: ""
 imageCredit: "Kép: UVS Game"
 imageSuggestion: "Hivatalos sajtókép nincs a bejelentéshez. A UVS Games logója a cég saját honlapján: https://uvsgames.com/wp-content/uploads/2025/09/Content_2x_UVSGamesLogo.jpg – javasolt forrásmegjelölés: Kép: UVS Games (ez nem sajtóoldal, ezért előtte érdemes rákérdezni a cégnél). Kép nélkül is rendben van."

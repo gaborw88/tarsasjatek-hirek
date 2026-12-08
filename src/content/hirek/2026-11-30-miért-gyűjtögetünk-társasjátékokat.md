@@ -40,7 +40,7 @@ De tényleg baj, ha több játékunk van, mint amennyivel reálisan fogunk/tudun
 
 Lehet, hogy a következő vásárlás helyett éppen egy régóta bontatlan játékot kellene elővennünk… és ki tudja? Talán az lesz az év legjobb partijának kezdete.
 
-![](/images/uploads/2026-11-30-miert-gyujtogetunk-tarsasjatekokat-c493ac4a.png)
+![](/images/uploads/2026-11-30-miert-gyujtogetunk-tarsasjatekokat-c493ac4a.jpg)
 
 forrás: [https://boxkinggaming.com/blogs/news/5-best-board-game-storage-cabinets-recommended-by-reddit-users?srsltid=AYCX9vKB4m7k_xWIdDEIwkXqgPBeX0BNIFZVCV3Ae4cs3ILSX4khfso\_](https://boxkinggaming.com/blogs/news/5-best-board-game-storage-cabinets-recommended-by-reddit-users?srsltid=AYCX9vKB4m7k_xWIdDEIwkXqgPBeX0BNIFZVCV3Ae4cs3ILSX4khfso_)
 

@@ -26,7 +26,7 @@ magyarCimek: |-
   Codenames: Critical Role Adventures: a BGG szerint nincs magyar kiadása (BGG #465849)
   Daggerheart: nem található a BGG-n – nézd meg kézzel
 youtube: ""
-image: /images/uploads/pasted-image-1796649763370.png
+image: /images/uploads/pasted-image-1796649763370.jpg
 imageAlt: ""
 imageCredit: "Kép: CzechGamesEdition"
 imageSuggestion: "Hivatalos sajtókép nem található: a bejelentést kísérő képek a csapat tagjairól készült fotók (valódi személyekről készült fotót nem javaslok). Megoldás lehet a Critical Role hivatalos logója, ha a cég sajtó- vagy arculati oldalán közzéteszi – kép nélkül is rendben van."

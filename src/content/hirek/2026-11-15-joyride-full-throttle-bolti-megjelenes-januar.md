@@ -17,7 +17,7 @@ tags:
   - Rebellion Unplugged
   - Joyride
 youtube: ""
-image: /images/uploads/pasted-image-1794868448292.png
+image: /images/uploads/pasted-image-1794868448292.jpg
 imageAlt: ""
 imageCredit: "Kép: Rebellion Unplugged"
 imageSuggestion: "A kiadó saját Gamefound-kampányoldalának képe: https://imgcdn.gamefound.com/og-image-fb/projects/6102/3f3dd5be-ca68-4b5e-8f7d-0fc228da466a.jpg – javasolt forrásmegjelölés: Kép: Rebellion Unplugged. (Kampányoldal: https://gamefound.com/en/projects/rebellionunplugged/joyride-full-throttle/updates/23)"

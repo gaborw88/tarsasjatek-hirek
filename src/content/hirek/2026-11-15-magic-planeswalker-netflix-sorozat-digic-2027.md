@@ -19,7 +19,7 @@ tags:
   - Netflix
   - Wizards of the Coast
 youtube: ""
-image: /images/uploads/pasted-image-1794945448426.png
+image: /images/uploads/pasted-image-1794945448426.jpg
 imageAlt: ""
 imageCredit: "Kép: Wizards of the Coast / Netflix"
 imageSuggestion: "Hivatalos kulcsgrafika a Wizards of the Coast bejelentése mellől: https://images.ctfassets.net/s5n2t79q9icq/L8M1wBB2xzbT4ArIrtyNc/c15395b81b0728f0267a36db03d304e7/Netflix_Planeswalker_VOD.webp – javasolt forrásmegjelölés: Kép: Wizards of the Coast / Netflix. (Forrásoldal: https://magic.wizards.com/en/news/announcements/netflix-reveals-magic-the-gathering-animated-series-planeswalker)"

@@ -21,7 +21,7 @@ jatekok:
   - "Dark Sun: Edge of Oblivion"
 magyarCimek: "Dark Sun: Edge of Oblivion: nem található a BGG-n – nézd meg kézzel"
 youtube: ""
-image: /images/uploads/pasted-image-1795809567647.png
+image: /images/uploads/pasted-image-1795809567647.jpg
 imageAlt: ""
 imageCredit: "Kép: Beadle & Grimm's"
 imageSuggestion: "A Beadle & Grimm's saját oldalán még nincs termékoldal vagy sajtókép a dobozhoz (a hírportálok és a viszonteladók képeit nem javaslom). Megoldás: kérj képet a kiadótól (beadleandgrimms.com), vagy várj, amíg elindul a hivatalos előrendelési oldal – kép nélkül is rendben van."

@@ -19,7 +19,7 @@ tags:
   - Kiegészítők
   - Gloomhaven
 youtube: ""
-image: /images/uploads/pasted-image-1795092938043.png
+image: /images/uploads/pasted-image-1795092938043.jpg
 imageAlt: ""
 imageCredit: "Kép: Cephalofair Games"
 imageSuggestion: "Hivatalos dobozkép a kiadó (Cephalofair Games) termékoldalán: https://cephalofair.com/products/gloomhaven-pubcrawlers-a-buttons-bugs-expansion (képfájl: https://cephalofair.com/cdn/shop/files/BBPC_FM.jpg?v=1784855029&width=2048) – javasolt forrásmegjelölés: Kép: Cephalofair Games. A Gémklub bejelentésénél kép nem látszott; ha lesz magyar dobozkép, az még jobb."

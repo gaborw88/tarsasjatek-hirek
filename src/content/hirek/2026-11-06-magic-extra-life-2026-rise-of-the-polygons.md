@@ -11,7 +11,7 @@ tags:
   - Jótékonyság
   - Gyűjtögetős kártyajáték
 youtube: ""
-image: /images/uploads/pasted-image-1794083771515.png
+image: /images/uploads/pasted-image-1794083771515.jpg
 imageAlt: ""
 imageCredit: "Kép: Wizards of the Coast"
 imageSuggestion: "Hivatalos sajtókép (a Wizards of the Coast bejelentésének fejléce): https://images.ctfassets.net/s5n2t79q9icq/6Cj6ZFu7Ry4A1gJI8EBnRE/a4088d3658ca7dca49d1203d4be58271/Extra_Life_2026_1920x1080.webp – javasolt forrásmegjelölés: Kép: Wizards of the Coast"

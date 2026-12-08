@@ -18,7 +18,7 @@ tags:
   - Videojáték-adaptáció
   - Paper Fort Games
 youtube: ""
-image: /images/uploads/pasted-image-1794497946858.png
+image: /images/uploads/pasted-image-1794497946858.jpg
 imageAlt: ""
 imageCredit: "Kép: Paper Fort Games"
 imageSuggestion: "A kiadó saját Kickstarter-kampányoldalán vannak hivatalos képek (dobozkép, látványképek): https://www.kickstarter.com/projects/paperfortgames/cult-of-the-lamb-the-board-game – javasolt forrásmegjelölés: Kép: Paper Fort Games. A kampányoldal most nem nyílt meg, ezért közvetlen képlinket nem tudtam ellenőrizni; feltöltés előtt nézd meg az oldalt."

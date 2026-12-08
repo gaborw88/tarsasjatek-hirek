@@ -26,7 +26,7 @@ magyarCimek: |-
   Rocket Rollout: a BGG szerint nincs magyar kiadása (BGG #471986)
   Ticket to Ride: a BGG szerint nincs magyar kiadása (BGG #9209)
 youtube: ""
-image: /images/uploads/Rocket Rollout borítókép.png
+image: /images/uploads/Rocket Rollout borítókép.jpg
 imageAlt: ""
 imageCredit: "Kép: Days of Wonder"
 imageSuggestion: "Hivatalos dobozkép az Asmodee amerikai webáruházának termékoldaláról: https://store.asmodee.com/cdn/shop/files/DOWRRT0101EN-image0_2000.jpg – javasolt forrásmegjelölés: Kép: Days of Wonder / Asmodee"

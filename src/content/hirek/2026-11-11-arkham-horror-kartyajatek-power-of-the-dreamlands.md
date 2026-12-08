@@ -18,7 +18,7 @@ tags:
   - Arkham Horror
   - Kiegészítők
 youtube: ""
-image: /images/uploads/pasted-image-1794388870225.png
+image: /images/uploads/pasted-image-1794388870225.jpg
 imageAlt: ""
 imageCredit: "Kép: Fantasy Flight Games"
 imageSuggestion: "Hivatalos dobozkép a kiadó (Asmodee) webáruházának termékoldaláról: https://store.asmodee.com/cdn/shop/files/AHC108EN-image0_2000.jpg?v=1793200096 – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"

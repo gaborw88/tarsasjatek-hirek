@@ -21,7 +21,7 @@ jatekok:
   - Arcs
 magyarCimek: "Arcs: a BGG szerint nincs magyar kiadása (BGG #359871)"
 youtube: ""
-image: /images/uploads/pasted-image-1795814080776.png
+image: /images/uploads/pasted-image-1795814080776.jpg
 imageAlt: ""
 imageCredit: "Kép: Dire Wolf"
 imageSuggestion: "Hivatalos bejelentőkép a Dire Wolf saját hírében (https://news.direwolfdigital.com/arcs-digital-is-coming-soon/): https://news.direwolfdigital.com/wp-content/uploads/2026/11/Arcs_ComingSoon_Social_Bluesky_1600x900-1024x576.png – javasolt forrásmegjelölés: Kép: Dire Wolf"

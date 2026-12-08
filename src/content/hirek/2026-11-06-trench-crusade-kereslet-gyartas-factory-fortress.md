@@ -11,7 +11,7 @@ tags:
   - Asztali hadijáték
   - Iparági hírek
 youtube: ""
-image: /images/uploads/pasted-image-1794084007035.png
+image: /images/uploads/pasted-image-1794084007035.jpg
 imageAlt: ""
 imageCredit: "Kép: Factory Fortress / Trench Crusade"
 imageSuggestion: "A kiadó saját oldalán, a Carcass Front dobozt bemutató cikk fő képe: https://www.trenchcrusade.com/app/uploads/2026/07/DeepDive_Feature.webp – javasolt forrásmegjelölés: Kép: Factory Fortress / Trench Crusade. (Ez nem kifejezetten sajtócsomagból származik; ha biztosra akarsz menni, kérj képet a kiadótól.)"

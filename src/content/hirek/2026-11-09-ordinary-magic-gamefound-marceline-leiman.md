@@ -18,7 +18,7 @@ tags:
   - Unstable Games
   - Ordinary Magic
 youtube: ""
-image: /images/uploads/pasted-image-1794258503992.png
+image: /images/uploads/pasted-image-1794258503992.jpg
 imageAlt: ""
 imageCredit: "Kép: Unstable Games / Ordinary Magic"
 imageSuggestion: "A kiadó saját Gamefound-kampányképe: https://imgcdn.gamefound.com/og-image-fb/projects/11584/94235e0e-33ca-450d-8ed2-1c81aac54df2.jpg – javasolt forrásmegjelölés: Kép: Unstable Games / Ordinary Magic"

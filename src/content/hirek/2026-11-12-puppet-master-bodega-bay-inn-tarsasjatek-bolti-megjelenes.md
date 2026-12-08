@@ -18,7 +18,7 @@ tags:
   - Dynamite Entertainment
   - Horror
 youtube: ""
-image: /images/uploads/pasted-image-1794734587215.png
+image: /images/uploads/pasted-image-1794734587215.jpg
 imageAlt: ""
 imageCredit: "Kép: Dynamite Entertainment"
 imageSuggestion: "A Dynamite Entertainment hivatalos termékoldalát vagy sajtóanyagát nem találtam, a kampányoldal hivatalos linkjét sem tudtam ellenőrizni. Megoldás: a kiadó Gamefound-kampányoldalának dobozképe (ha a szerkesztő megtalálja), vagy kérj képet a Dynamite-tól. Kép nélkül is rendben van."

@@ -11,7 +11,7 @@ tags:
   - Mojito Studios
   - Kártyajáték
 youtube: ""
-image: /images/uploads/pasted-image-1794086298168.png
+image: /images/uploads/pasted-image-1794086298168.jpg
 imageAlt: ""
 imageCredit: "Kép: Mojito Studios"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.mojitostudios.com/assets/covers/bear-necessities.webp?v=1784025164 (termékoldal: https://mojitostudios.com/?code=bear-necessities&section=games) – javasolt forrásmegjelölés: Kép: Mojito Studios"

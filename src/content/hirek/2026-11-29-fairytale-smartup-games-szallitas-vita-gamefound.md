@@ -21,7 +21,7 @@ jatekok:
   - "Fairytale #439745"
 magyarCimek: "Fairytale: a BGG szerint nincs magyar kiadása (BGG #439745)"
 youtube: ""
-image: /images/uploads/pasted-image-1796130761942.png
+image: /images/uploads/pasted-image-1796130761942.jpg
 imageAlt: ""
 imageCredit: "Kép: SmartUp Games"
 imageSuggestion: "Hivatalos sajtókép nem találtam. A kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/smartup/fairytale) a SmartUp Games által feltöltött képek használhatók – javasolt forrásmegjelölés: Kép: SmartUp Games. Kép nélkül is rendben van."

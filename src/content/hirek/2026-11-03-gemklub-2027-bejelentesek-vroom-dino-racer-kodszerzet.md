@@ -11,7 +11,7 @@ tags:
   - Mistborn
   - Kiegészítők
 youtube: ""
-image: /images/uploads/Screenshot 2026-11-04 at 01-16-42 Mistborn The Deckbuilding Game — Brotherwise Games.png
+image: /images/uploads/Screenshot 2026-11-04 at 01-16-42 Mistborn The Deckbuilding Game — Brotherwise Games.jpg
 imageAlt: ""
 imageCredit: "Kép: Brotherwise Games"
 imageSuggestion: "Hivatalos dobozkép (Mistborn: The Well of Ascension) a kiadó termékoldalán: https://www.brotherwisegames.com/mistborn-well-of-ascension – javasolt forrásmegjelölés: Kép: Brotherwise Games. A többi bejelentett játék képeit a Gémklub hírei között (https://www.gemklub.hu/hirek) érdemes keresni, vagy elkérni a Gémklubtól."

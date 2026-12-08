@@ -18,7 +18,7 @@ tags:
   - Wargame
   - The Dietz Foundation
 youtube: ""
-image: /images/uploads/pasted-image-1794489357398.png
+image: /images/uploads/pasted-image-1794489357398.jpg
 imageAlt: ""
 imageCredit: "Kép: The Dietz Foundation"
 imageSuggestion: "Hivatalos kép a kiadó termékoldaláról (valószínűleg a dobozborító): https://dietzfoundation.org/wp-content/uploads/2024/09/Graphic.jpg – javasolt forrásmegjelölés: Kép: The Dietz Foundation. Termékoldal: https://dietzfoundation.org/product/chicago68/ (feltöltés előtt érdemes megnézni, hogy valóban a dobozkép-e)."

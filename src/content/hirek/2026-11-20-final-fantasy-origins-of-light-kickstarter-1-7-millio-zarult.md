@@ -19,7 +19,7 @@ tags:
   - KessCo
   - Videójáték-adaptáció
 youtube: ""
-image: /images/uploads/pasted-image-1794075141521.png
+image: /images/uploads/pasted-image-1794075141521.jpg
 imageAlt: ""
 imageCredit: "Kép: KessCo / Square Enix"
 imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának fő képe (a korábbi cikkünknél is ezt javasoltuk): https://i.kickstarter.com/assets/055/578/886/ac9ae957ea9743e653500766682a0abd_original.png – javasolt forrásmegjelölés: Kép: KessCo / Square Enix. (A képlink a PledgeBox kampánykövető oldaláról származik; érdemes a Kickstarter-oldalon ellenőrizni. A november 5-i cikkhez feltöltött kép is újra felhasználható.)"

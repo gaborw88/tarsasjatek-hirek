@@ -24,7 +24,7 @@ magyarCimek: |-
   Bomb Busters → Bombairtók (Reflexshop, 2025; BGG #413246)
   Bomb Busters: The Pro Kit → Bombairtók: Elit alakulat (Reflexshop, 2026; BGG #472930)
 youtube: ""
-image: /images/uploads/pasted-image-1795603648902.png
+image: /images/uploads/pasted-image-1795603648902.jpg
 imageAlt: ""
 imageCredit: "Kép: Reflexshop"
 imageSuggestion: "Hivatalos termékoldal a magyar kiadótól (dobozkép): https://reflexshop.hu/bombairtok-elit-alakulat – javasolt forrásmegjelölés: Kép: Reflexshop"

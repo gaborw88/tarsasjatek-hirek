@@ -34,7 +34,7 @@ magyarCimek: |-
   Perfect Words → Nyerő szavak (Gémklub, 2026; BGG #393352)
   Panda Panda → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Cat Poker (BGG #400113)
 youtube: ""
-image: /images/uploads/pasted-image-1796464325338.png
+image: /images/uploads/pasted-image-1796464325338.jpg
 imageAlt: ""
 imageCredit: "Kép: Gémklub"
 imageSuggestion: "Hivatalos dobozkép (LEDA) a terjesztő Gigamic termékoldaláról: https://en.gigamic.com/4481-large_default/leda.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French / Gigamic. (A Gémklub termékoldalait ebben a futásban nem tudtam megnyitni; ha ott van magyar dobozkép, az még jobb: Kép: Gémklub.)"

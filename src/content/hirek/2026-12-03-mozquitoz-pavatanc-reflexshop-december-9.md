@@ -25,7 +25,7 @@ magyarCimek: |-
   Mozquitoz → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #468235)
   Peacock: a BGG szerint nincs magyar kiadása (BGG #445590)
 youtube: ""
-image: /images/uploads/pasted-image-1796387338004.png
+image: /images/uploads/pasted-image-1796387338004.jpg
 imageAlt: ""
 imageCredit: "Kép: Reflexshop"
 imageSuggestion: "Hivatalos dobozkép a Pávatánchoz (angol kiadás) a Gigamic exportoldaláról: https://export.gigamic.com/wp-content/uploads/2026/01/GIGAMIC_OKPAO-EN_3421278147919_PEACOCK_BOX-RIGHT.png – javasolt forrásmegjelölés: Kép: Oka Luda / Gigamic. A Mozquitozhoz kiadói dobozképet nem találtam; a Reflexshop termékoldalán (https://reflexshop.hu/mozquitoz-tarsasjatek) valószínűleg van magyar dobozkép, kérlek, ott ellenőrizd."

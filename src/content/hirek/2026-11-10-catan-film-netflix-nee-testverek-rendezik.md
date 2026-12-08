@@ -19,7 +19,7 @@ tags:
   - Netflix
   - Asmodee
 youtube: ""
-image: /images/uploads/pasted-image-1794306315962.png
+image: /images/uploads/pasted-image-1794306315962.jpg
 imageAlt: ""
 imageCredit: "Kép: Catan Studio / Catan GmbH"
 imageSuggestion: "Filmes hír, a filmhez még nincs hivatalos kép. Kiadói dobozkép a Catan alapjátékról a Catan Studio hivatalos webáruházában: https://catanshop.com/catan-6th-edition-base-game – javasolt forrásmegjelölés: Kép: Catan Studio / Catan GmbH. (A kép felhasználásáról érdemes rákérdezni, vagy a Catan logója is jó lehet; kép nélkül is rendben van.)"

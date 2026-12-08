@@ -22,7 +22,7 @@ jatekok:
   - Hatalom Kártyái
 magyarCimek: "Hatalom Kártyái: a BGG szerint nincs magyar kiadása (BGG #59650, bizonytalan találat – ellenőrizd, jó játék-e)"
 youtube: ""
-image: /images/uploads/pasted-image-1795303200444.png
+image: /images/uploads/pasted-image-1795303200444.jpg
 imageAlt: ""
 imageCredit: "Kép: Beholder"
 imageSuggestion: "Dobozkép a hkk.hu-n nem látszott (a webbolt termékoldalát nem sikerült megnyitni: https://webbolt.hkk.hu/termek/hatalom_kartyai___lovagi_torna/2207 – ott valószínűleg van termékkép). A kiadó beharangozó cikkének illusztrációja: https://hkk.hu/pic/zoli/HKK_cikk_lapok/lovagibecsulet_FA.jpg (Patkós Ferenc illusztrációja) – javasolt forrásmegjelölés: Kép: Beholder / Patkós Ferenc. Ez kártyaillusztráció, nem kifejezetten sajtókép, ezért érdemes engedélyt kérni a Beholdertől."

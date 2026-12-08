@@ -25,7 +25,7 @@ magyarCimek: |-
   Compile: Main 2 → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Compile: Gold / Compile: Unidad principal 02 / Kontroll 2.0 (BGG #440606)
   Compile: Main 1 → Kód: Ovládni kyberprostor (Gémklub, 2025; BGG #406652)
 youtube: ""
-image: /images/uploads/pasted-image-1796118466792.png
+image: /images/uploads/pasted-image-1796118466792.jpg
 imageAlt: ""
 imageCredit: "Kép: Gémklub"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P19712_1.jpg?lastmod=1791807359.1788504975 (termékoldal: https://www.gemklub.hu/kontroll-20-15343) – javasolt forrásmegjelölés: Kép: Gémklub"

@@ -18,7 +18,7 @@ tags:
   - Plaid Hat Games
   - Közösségi finanszírozás
 youtube: ""
-image: /images/uploads/pasted-image-1794862882926.png
+image: /images/uploads/pasted-image-1794862882926.jpg
 imageAlt: ""
 imageCredit: "Kép: Plaid Hat Games"
 imageSuggestion: "A kiadó saját bejelentőoldalán van hivatalos fejléckép a Godfall dobozával: https://media.plaidhatgames.com/filer_public_thumbnails/filer_public/cd/f4/cdf4cfb9-987e-43d9-a1cc-5925956ddc0b/sw_godfall-website_header_1281x503.jpg__1281.0x503.0_q85_subsampling-2.jpg – javasolt forrásmegjelölés: Kép: Plaid Hat Games (a bejelentőoldalról, nem külön sajtócsomagból, ezért érdemes lehet rákérdezni a kiadónál)."

@@ -18,7 +18,7 @@ tags:
   - Coffee Rush
   - Korea Boardgames
 youtube: ""
-image: /images/uploads/pasted-image-1794946962249.png
+image: /images/uploads/pasted-image-1794946962249.jpg
 imageAlt: ""
 imageCredit: "Kép: Gémklub"
 imageSuggestion: "A dobozkép a Gémklub termékoldalán várhatóan elérhető: https://www.gemklub.hu/coffee-rush-teli-kiadas-16358 (ezt az oldalt most nem tudtam megnyitni, kérlek, ellenőrizd). Alternatíva: az angol kiadás hivatalos dobozképe az Asmodee UK termékoldaláról: https://www.asmodee.co.uk/cdn/shop/files/KBGCRW0101_1.jpg?v=1794732380&width=1214 – javasolt forrásmegjelölés: Kép: Korea Boardgames (magyar dobozhoz: Kép: Gémklub)."

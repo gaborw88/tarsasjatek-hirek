@@ -25,7 +25,7 @@ magyarCimek: |-
   Wonderland's War Duel: a BGG szerint nincs magyar kiadása (BGG #451803)
   Wonderland's War → Csodaország csatái (Gémklub, 2023; BGG #227935)
 youtube: ""
-image: /images/uploads/pasted-image-1796252096732.png
+image: /images/uploads/pasted-image-1796252096732.jpg
 imageAlt: ""
 imageCredit: "Kép: Druid City Games"
 imageSuggestion: "Hivatalos sajtóképet nem találtam: a dobozkép jelenleg csak webáruházak és a BoardGameGeek oldalán érhető el, ezeket nem javaslom. Megoldás: a Druid City Games Kickstarter-kampányoldalának (Wonderland's War Duel) dobozképe – javasolt forrásmegjelölés: Kép: Druid City Games –, vagy kérj képet a kiadótól. Kép nélkül is rendben van."

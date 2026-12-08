@@ -31,7 +31,7 @@ magyarCimek: |-
   Terraforming Mars: Utopia & Cimmeria → A Mars terraformálása: Utopia & Cimmeria (Reflexshop, 2026; BGG #428511)
   Terraforming Mars: Amazonis & Vastitas → A Mars terraformálása: Amazonis & Vastitas (Reflexshop, 2026; BGG #406001)
 youtube: ""
-image: /images/uploads/pasted-image-1796111103415.png
+image: /images/uploads/pasted-image-1796111103415.jpg
 imageAlt: ""
 imageCredit: "Kép: Reflexshop"
 imageSuggestion: "Hivatalos dobozkép a kiadó bejelentésében: https://restorationgames.com/wp-content/uploads/2026/01/TMNT-Box-Cover-Manhole-5-1024x683.jpeg – javasolt forrásmegjelölés: Kép: Restoration Games. (Ez az angol doboz; magyar dobozképet a Reflexshoptól lehet kérni.)"

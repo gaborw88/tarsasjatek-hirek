@@ -22,7 +22,7 @@ jatekok:
   - "Shackleton Base: A Journey to the Moon #408180"
 magyarCimek: "Shackleton Base: A Journey to the Moon → Shackleton Holdbázis: A kráter árnyékában (Vagabund, 2026; BGG #408180)"
 youtube: ""
-image: /images/uploads/pasted-image-1796242915393.png
+image: /images/uploads/pasted-image-1796242915393.jpg
 imageAlt: ""
 imageCredit: ""
 imageSuggestion: "Hivatalos dobozkép (az eredeti kiadásé) a forgalmazó Gigamic termékoldaláról: https://en.gigamic.com/3275-large_default/shackleton-base.jpg (termékoldal: https://en.gigamic.com/expert-games/1201-shackleton-base.html) – javasolt forrásmegjelölés: Kép: Sorry We Are French / Gigamic. A magyar doboz képe a Vagabund Kiadó termékoldalán lehet (https://jojatekjoaron.hu/termek/shackleton-holdbazis/), ezt a futás során nem sikerült megnyitni – ha ott van, inkább azt érdemes használni (Kép: Vagabund Kiadó)."

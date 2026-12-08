@@ -18,7 +18,7 @@ tags:
   - StarCraft
   - Miniatűrjátékok
 youtube: ""
-image: /images/uploads/pasted-image-1795212420837.png
+image: /images/uploads/pasted-image-1795212420837.jpg
 imageAlt: ""
 imageCredit: "Kép: Archon Studio"
 imageSuggestion: "A kiadó webáruházában (archon-studio.com, StarCraft Tabletop Miniatures Game rovat) a Purification készlet termékoldalát nem találtam meg; ha felkerül, onnan lehet hivatalos dobozképet venni – javasolt forrásmegjelölés: Kép: Archon Studio. Addig érdemes képet kérni a kiadótól, vagy kép nélkül közölni."

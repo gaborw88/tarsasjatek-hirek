@@ -18,7 +18,7 @@ tags:
   - Kártyajátékok
   - Adventure Time
 youtube: ""
-image: /images/uploads/pasted-image-1794162377234.png
+image: /images/uploads/pasted-image-1794162377234.jpg
 imageAlt: ""
 imageCredit: ""
 imageSuggestion: "Hivatalos sajtókép: https://cdn.shopify.com/s/files/1/0464/6961/1676/files/ATCW2026_KS_CampaignImage.jpg – javasolt forrásmegjelölés: Kép: Cryptozoic Entertainment"

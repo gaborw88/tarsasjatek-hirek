@@ -18,7 +18,7 @@ tags:
   - Családi játékok
   - Schmidt Spiele
 youtube: ""
-image: /images/uploads/pasted-image-1794758136132.png
+image: /images/uploads/pasted-image-1794758136132.jpg
 imageAlt: ""
 imageCredit: "Kép: Schmidt Spiele"
 imageSuggestion: "Hivatalos dobozkép a Schmidt Spiele termékoldalán (Morty Sorty Magic Shop): https://www.schmidtspiele.de/assets/images/e/49468_Morty_Sorty_Magic_Shop_Hexen_Zauberer_nominiert_Spiel_des_Jahres_Familienspiel_72ppi_A_Packshot-7bazb1na6qszmah.jpg – javasolt forrásmegjelölés: Kép: Schmidt Spiele. (Termékoldal: https://www.schmidtspiele.de/detail/product/morty-sorty-magic-shop.html)"

@@ -19,7 +19,7 @@ tags:
   - Funtails
   - Feed the Kraken
 youtube: ""
-image: /images/uploads/pasted-image-1794399652965.png
+image: /images/uploads/pasted-image-1794399652965.jpg
 imageAlt: ""
 imageCredit: "Kép: Funtails"
 imageSuggestion: "Hivatalos termékkép (a meglévő Deluxe kiadás doboza, a kiadó termékoldaláról): https://funtails.de/wp-content/uploads/2022/04/FtK-Deluxe.jpg – javasolt forrásmegjelölés: Kép: Funtails. Az új Black Box és Sea of Shadows dobozáról hivatalos letölthető kép még nincs a kiadó oldalán; érdemes lehet képet kérni a Funtailstől."

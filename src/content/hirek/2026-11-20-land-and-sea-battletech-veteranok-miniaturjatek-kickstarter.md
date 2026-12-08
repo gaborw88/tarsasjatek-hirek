@@ -24,7 +24,7 @@ magyarCimek: |-
   LAND&SEA Tactical Miniatures Game: nem található a BGG-n – nézd meg kézzel
   BattleTech: a BGG szerint nincs magyar kiadása (BGG #1540)
 youtube: ""
-image: /images/uploads/pasted-image-1795278427386.png
+image: /images/uploads/pasted-image-1795278427386.jpg
 imageAlt: ""
 imageCredit: "Kép: Creative Juggernaut"
 imageSuggestion: "Hivatalos sajtókit vagy kiadói termékoldal nem volt elérhető. A GamingTrend cikkében szereplő figurafotók Brent Evans nevével vannak jelölve, de felhasználási engedélyt nem találtam. Javaslat: a november 24-én induló Kickstarter-oldal (kickstarter.com/projects/1790714474/landandsea-tactical-miniatures-game) fő képe, amint a kampány elindul – javasolt forrásmegjelölés: Kép: Creative Juggernaut –, vagy kép kérése az alkotóktól a landandseagame.com oldalon keresztül. Kép nélkül is közölhető."

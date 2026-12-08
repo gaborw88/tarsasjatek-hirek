@@ -21,7 +21,7 @@ jatekok:
   - Assassin's Creed - Animus
 magyarCimek: "Assassin's Creed - Animus: a BGG szerint nincs magyar kiadása (BGG #445690, bizonytalan találat – ellenőrizd, jó játék-e)"
 youtube: ""
-image: /images/uploads/pasted-image-1795526251360.png
+image: /images/uploads/pasted-image-1795526251360.jpg
 imageAlt: ""
 imageCredit: "Kép: Mantic Games"
 imageSuggestion: "Hivatalos kampánykép a kiadó saját oldaláról (dobozkép a kiskereskedelmi termékoldal megjelenésekor kérhető): https://www.manticgames.com/wp-content/uploads/2025/08/ac-banner-19th-august-1.webp – javasolt forrásmegjelölés: Kép: Mantic Games"

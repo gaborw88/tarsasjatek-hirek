@@ -12,7 +12,7 @@ tags:
   - Modiphius
   - Korongvilág
 youtube: ""
-image: /images/uploads/pasted-image-1793812204519.png
+image: /images/uploads/pasted-image-1793812204519.jpg
 imageAlt: ""
 imageCredit: "Kép: Modiphius Entertainment"
 imageSuggestion: "Hivatalos kiadói kép (a kiadó webshopjában, az ingyenes Quickstart borítója): https://modiphius.net/cdn/shop/files/terry-pratchetts-discworld-adventures-in-lancre-and-uberwald-quickstart-pdf-discworld-modiphius-entertainment-464058.jpg?v=1793389683 – javasolt forrásmegjelölés: Kép: Modiphius Entertainment. (Alternatíva: a kiadó Gamefound-kampányoldalának képei.)"

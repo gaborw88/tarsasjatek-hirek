@@ -12,7 +12,7 @@ tags:
   - Feuerland Spiele
   - Mathias Wigge
 youtube: ""
-image: /images/uploads/pasted-image-1793751813610.png
+image: /images/uploads/pasted-image-1793751813610.jpg
 imageAlt: ""
 imageCredit: "Kép: Capstone Games"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán: https://capstone-games.com/board-games/sanctuary/ (angol kiadás; a német eredeti a Feuerland Spiele oldalán) – javasolt forrásmegjelölés: Kép: Feuerland Spiele / Capstone Games"

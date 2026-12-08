@@ -18,7 +18,7 @@ tags:
   - Drillers
   - Gen Con
 youtube: ""
-image: /images/uploads/pasted-image-1794754072185.png
+image: /images/uploads/pasted-image-1794754072185.jpg
 imageAlt: ""
 imageCredit: "Kép: Czech Games Edition"
 imageSuggestion: "Hivatalos dobozkép a német forgalmazó, a Pegasus Spiele termékoldalán: https://pegasus.de/en/Drillers/CGE00146 (közvetlen kép: https://cdn.pegasus.de/public/media/e7/f3/81/1773743101/8594156311469_web.jpg?ts=1773743101) – javasolt forrásmegjelölés: Kép: Czech Games Edition"

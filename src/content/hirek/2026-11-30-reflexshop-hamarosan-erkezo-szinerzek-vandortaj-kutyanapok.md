@@ -27,7 +27,7 @@ magyarCimek: |-
   Faraway → Vándortáj (Reflexshop, 2024; BGG #385761)
   Never Have I Ever: a BGG szerint nincs magyar kiadása (BGG #193841, bizonytalan találat – ellenőrizd, jó játék-e)
 youtube: ""
-image: /images/uploads/pasted-image-1796138759165.png
+image: /images/uploads/pasted-image-1796138759165.jpg
 imageAlt: ""
 imageCredit: "Kép: Reflexshop / Catch Up Games"
 imageSuggestion: "A Reflexshop új termékoldalain még csak helyőrző kép van, hivatalos magyar dobozkép nincs. Az alapjáték magyar dobozképe a kiadói termékoldalon: https://reflexshop.hu/img/51636/BLAFARS/0x0,r,1752920789/BLAFARS.webp – javasolt forrásmegjelölés: Kép: Reflexshop / Catch Up Games. Más megoldás: kérj képet a Reflexshoptól, vagy kép nélkül is rendben van."

@@ -10,7 +10,7 @@ tags:
   - Gyűjtögetős kártyajáték
   - Díjak
 youtube: ""
-image: /images/uploads/pasted-image-1794117719391.png
+image: /images/uploads/pasted-image-1794117719391.jpg
 imageAlt: ""
 imageCredit: "Kép: The Strong National Museum of Play"
 imageSuggestion: "A The Strong múzeum sajtóközleményéhez tartozó kép a négy új tagról: https://www.museumofplay.org/app/uploads/2026/11/NTHOF-Inductees-26-1024x494.jpg – javasolt forrásmegjelölés: Kép: The Strong National Museum of Play. (Ez a közlemény megosztási képe, külön sajtókép-letöltés nincs; ha bizonytalan, kép nélkül is rendben van, vagy kérj képet a múzeumtól.)"

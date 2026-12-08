@@ -18,7 +18,7 @@ tags:
   - Wolf Storm Entertainment
   - Mesterséges intelligencia
 youtube: ""
-image: /images/uploads/pasted-image-1794863401042.png
+image: /images/uploads/pasted-image-1794863401042.jpg
 imageAlt: ""
 imageCredit: "Kép: Wolf Storm Entertainment"
 imageSuggestion: "A kiadó saját Gamefound-kampányoldalának megosztási képe: https://imgcdn.gamefound.com/og-image-fb/projects/5330/e9878e3d-c7b2-4b40-bd36-aec0598a86f6.png – javasolt forrásmegjelölés: Kép: Wolf Storm Entertainment. Figyelem: a kiadó elismerte, hogy egyes promóciós képeket MI-eszközökkel javítottak, és nem ellenőriztem, mit ábrázol ez a kép – mivel a cikk éppen erről szól, kép nélkül is rendben van."

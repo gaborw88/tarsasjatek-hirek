@@ -17,7 +17,7 @@ tags:
   - Rendezvények
   - Társasjátékok Ünnepe
 youtube: ""
-image: /images/uploads/pasted-image-1793751910563.png
+image: /images/uploads/pasted-image-1793751910563.jpg
 imageAlt: ""
 imageCredit: "Kép: Társasjátékok Ünnepe"
 imageSuggestion: "Hivatalos sajtókép nem található: a rendezvény honlapján (tarsasjatekokunnepe.hu) nincs sajtó- vagy arculati oldal. Megoldás: kérj logót vagy plakátot a szervezőktől (Játékostárs Alapítvány, a honlapon megadott e-mail-címen) – javasolt forrásmegjelölés: Kép: Társasjátékok Ünnepe. Kép nélkül is rendben van."

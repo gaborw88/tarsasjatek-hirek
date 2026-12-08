@@ -18,7 +18,7 @@ tags:
   - Final Fantasy
   - Videójáték-adaptáció
 youtube: ""
-image: /images/uploads/pasted-image-1795127719489.png
+image: /images/uploads/pasted-image-1795127719489.jpg
 imageAlt: ""
 imageCredit: "Kép: Square Enix"
 imageSuggestion: "Hivatalos sajtóképet vagy a Square Enix webáruházának termékoldalát nem találtam meg a keresőben (a japán hírportálok a kiadó képeit használják, de azokat nem javaslom). Megoldás: a Square Enix e-STORE vagy a nyugati Square Enix Store termékoldaláról vehető dobozkép, ha a termék felkerül – javasolt forrásmegjelölés: Kép: Square Enix. Kép nélkül is rendben van."

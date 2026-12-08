@@ -25,7 +25,7 @@ magyarCimek: |-
   Watergate → A Watergate-ügy (Gémklub, 2021; BGG #274364)
   Public Enemy: a BGG szerint nincs magyar kiadása (BGG #484037)
 youtube: ""
-image: /images/uploads/pasted-image-1796140099536.png
+image: /images/uploads/pasted-image-1796140099536.jpg
 imageAlt: ""
 imageCredit: "Kép: Historius Games"
 imageSuggestion: "A kiadó saját Gamefound-kampányoldalának fő képe (a Historius Games töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/13412/c324873f-649d-4251-87b3-6b1c391225bd.jpg – javasolt forrásmegjelölés: Kép: Historius Games"

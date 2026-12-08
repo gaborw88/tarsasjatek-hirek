@@ -12,7 +12,7 @@ tags:
   - MOOD Publishing
   - Videójáték-adaptáció
 youtube: ""
-image: /images/uploads/pasted-image-1794075197226.png
+image: /images/uploads/pasted-image-1794075197226.jpg
 imageAlt: ""
 imageCredit: "Kép: MOOD Publishing / Coffee Stain"
 imageSuggestion: "A kiadó saját Gamefound-kampányoldalának megosztási képe: https://imgcdn.gamefound.com/og-image-square/projects/11362/cbd459fe-aa2f-49a4-bb9a-57df2837b839.png – javasolt forrásmegjelölés: Kép: MOOD Publishing / Coffee Stain. (A kampányoldal tartalmát nem sikerült betölteni, ezért érdemes a Gamefound-oldalon egy dobozképet vagy fő kampányképet választani.)"

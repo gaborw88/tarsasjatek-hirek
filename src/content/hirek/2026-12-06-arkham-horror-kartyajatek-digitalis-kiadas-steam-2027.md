@@ -27,7 +27,7 @@ magyarCimek: |-
   Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)
   Arkham Horror: The Card Game – The Dunwich Legacy → Rettegés Arkhamban: A kártyajáték – A dunwichi örökség: Kampány kiegészítő (Delta Vision Publishing, Fantasy Flight Games, 2024; BGG #347149, bizonytalan találat – ellenőrizd, jó játék-e)
 youtube: https://www.youtube.com/watch?v=LJ8OyPrWlV4
-image: /images/uploads/Arkham Horror The Card Game Digital Edition.png
+image: /images/uploads/Arkham Horror The Card Game Digital Edition.jpg
 imageAlt: ""
 imageCredit: "Kép: Fantasy Flight Games"
 imageSuggestion: "Hivatalos bejelentőkép a kiadó saját hírében (https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/): https://cdn.svc.asmodee.net/production-arkhamhorror/uploads/image-converter/2026/12/2026-12-04-AH-LCG-Digital-Announce_featured.webp – javasolt forrásmegjelölés: Kép: Fantasy Flight Games / Tree Fort Games"

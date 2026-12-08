@@ -24,7 +24,7 @@ jatekok:
   - "Ranma 1/2: The Board Game"
 magyarCimek: "Ranma 1/2: The Board Game: nem található a BGG-n – nézd meg kézzel"
 youtube: ""
-image: /images/uploads/pasted-image-1796294284842.png
+image: /images/uploads/pasted-image-1796294284842.jpg
 imageAlt: ""
 imageCredit: "Kép: Don't Panic Games"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.dontpanicgames.com/wp-content/uploads/2026/10/ranma_shop.jpg – javasolt forrásmegjelölés: Kép: Don't Panic Games"

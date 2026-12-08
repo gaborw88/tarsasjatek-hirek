@@ -40,7 +40,7 @@ magyarCimek: |-
   Divine Right: a BGG szerint nincs magyar kiadása (BGG #23)
   Trucks Full of People: nem található a BGG-n – nézd meg kézzel
 youtube: ""
-image: /images/uploads/pasted-image-1795297392055.png
+image: /images/uploads/pasted-image-1795297392055.jpg
 imageAlt: ""
 imageCredit: "Kép: PAX Unplugged"
 imageSuggestion: Rendezvényhír, hivatalos sajtókép nincs (a szervezőknek nincs honlapjuk, csak közösségimédia-fiókjuk). Kép nélkül is rendben van; ha mégis kell, kérj képet a szervezőktől (Tony Tran, Gene Koo).
