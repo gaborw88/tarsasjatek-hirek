@@ -216,4 +216,5 @@ A dátumot és a tartalmat mindig a készítő saját oldaláról vedd, ne talá
 - Szerkesztőfelület: https://dobjektiv.hu/admin/ – beállítások: `public/admin/config.yml` (Sveltia CMS, GitHub backend).
 - Az oldal címe: https://dobjektiv.hu (GitHub Pages, saját domain).
 - Késleltetett megjelenés: a jóváhagyott cikkek sorban, óránként egymás után jelennek meg (`publishedAt`, állapot „🕒 időzítve”); az `azonnal` kapcsolóval (alapból kikapcsolva) egy fontos hír rögtön kimegy. Az időzített cikkeket a `.github/workflows/idozitett.yml` teszi ki 15 percenként. Az `azonnal` mezőt te ne kapcsold be.
+- Belső üzenetek: a cikkek `egyeztetes` mezője (szerkesztő–főszerkesztő egyeztetés) és a `src/data/uzenofal.yml` (Üzenőfal) a szerkesztőség belső üzenetei; az oldalon nem jelennek meg, a nevet és az időpontot a `scripts/jovahagyas.mjs` írja be. Ezeket ne módosítsd és ne töröld, hacsak a tulajdonos kifejezetten nem kéri; ha a tulajdonos megkér, olvasd el őket.
 - Közzététel: `.github/workflows/deploy.yml` – minden push a `main` ágra automatikusan frissíti az oldalt.

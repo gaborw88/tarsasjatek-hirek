@@ -63,6 +63,20 @@ collections:
         widget: boolean
         default: false
         hint: "Alapból kikapcsolva: a jóváhagyott cikkek sorban, egymás után óránként jelennek meg. Ha bekapcsolod, ez a cikk a sort megelőzve rögtön kikerül (időzített cikknél is)."
+      - name: egyeztetes
+        label: "💬 Egyeztetés a cikkről (csak a szerkesztőségnek)"
+        label_singular: "üzenet"
+        widget: list
+        required: false
+        default: []
+        add_to_top: true
+        collapsed: false
+        summary: "{{fields.szerzo}} · {{fields.ido}}: {{fields.uzenet}}"
+        hint: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és mentsd a cikket. A neved és az időpont mentés után magától kitöltődik. Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
+        fields:
+          - { name: uzenet, label: "Üzenet", widget: text }
+          - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
+          - { name: ido, label: "Időpont", widget: string, required: false, readonly: true }
       - name: published
         widget: hidden
         default: false
@@ -189,6 +203,29 @@ collections:
         label: "Adatkezelési tájékoztató"
         file: src/content/oldalak/adatkezeles.md
         fields: *oldal_mezok
+
+  - name: uzenofal
+    label: "💬 Üzenőfal"
+    description: "Általános üzenetek a szerkesztőségnek (nem egy-egy cikkről). A legújabb üzenet van felül."
+    files:
+      - name: uzenofal
+        label: "Üzenőfal"
+        file: src/data/uzenofal.yml
+        description: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és ments. A neved és az időpont mentés után magától kitöltődik. Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
+        fields:
+          - name: uzenetek
+            label: "Üzenetek"
+            label_singular: "üzenet"
+            widget: list
+            required: false
+            default: []
+            add_to_top: true
+            collapsed: false
+            summary: "{{fields.szerzo}} · {{fields.ido}}: {{fields.uzenet}}"
+            fields:
+              - { name: uzenet, label: "Üzenet", widget: text }
+              - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
+              - { name: ido, label: "Időpont", widget: string, required: false, readonly: true }
 
   - name: beallitasok
     label: "⚙️ Beállítások"

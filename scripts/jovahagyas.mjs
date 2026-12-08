@@ -112,6 +112,35 @@ for (const [file, who] of lastAuthor) {
   }
 }
 
+// --- 1/c. Üzenetek (cikkenkénti egyeztetés és üzenőfal): a név és az időpont kitöltése ---
+const timeStr = (iso) => new Intl.DateTimeFormat('hu-HU', { timeZone: 'Europe/Budapest', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).format(new Date(iso || Date.now()));
+/** Az új (még névtelen) üzenetekre ráírja, ki és mikor írta; az üres üzeneteket törli. Igaz, ha változott. */
+function stampMessages(list, loginRaw, when) {
+  if (!Array.isArray(list)) return false;
+  const login = String(loginRaw || '').toLowerCase();
+  const isBot = loginRaw === 'Claude' || /\[bot\]$/.test(loginRaw || '') || login === 'github-actions';
+  let changed = false;
+  for (let i = list.length - 1; i >= 0; i--) {
+    const m = list[i] || {};
+    if (!String(m.uzenet || '').trim()) { list.splice(i, 1); changed = true; continue; }
+    if (!m.szerzo && loginRaw) {
+      m.szerzo = isBot ? 'Hírgyűjtő (nyelvi modell)' : nameOf(login);
+      m.ido = timeStr(when);
+      list[i] = m; changed = true;
+    }
+  }
+  return changed;
+}
+const BOARD = 'src/data/uzenofal.yml';
+if (lastAuthor.has(BOARD) && existsSync(BOARD)) {
+  const doc = YAML.parse(readFileSync(BOARD, 'utf8')) || {};
+  if (stampMessages(doc.uzenetek, lastAuthor.get(BOARD), lastTime.get(BOARD))) {
+    writeFileSync(BOARD, YAML.stringify(doc, { lineWidth: 0 }));
+    changedSomething = true;
+    console.log('Üzenőfal: új üzenet(ek) aláírva');
+  }
+}
+
 // --- 2. Cikkek -----------------------------------------------------------------
 const items = []; // az újonnan megjelenő cikkek sorba állításához előbb mindent feldolgozunk
 for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
@@ -139,6 +168,7 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
     const pChief = p.chiefApproved ?? !!p.published;
 
     // Utolsó szerkesztő
+    stampMessages(d.egyeztetes, loginRaw, when);
     d.lastEditedBy = stamp(isBot ? 'Hírgyűjtő (nyelvi modell)' : nameOf(login), when);
 
     // Jóváhagyást a hírgyűjtő vagy listán kívüli felhasználó nem adhat
@@ -163,7 +193,8 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
     }
     // Ellenőrzött szerkesztő módosította egy már jóváhagyott cikk szövegét -> újra ellenőrzés
     if (prev && pChief && d.chiefApproved && !trusted && !isBot && ed) {
-      const contentChanged = prev.body !== cur.body || p.title !== d.title || p.description !== d.description;
+      // (a szöveg végi üres sorok nem számítanak – a korábbi változat beolvasásakor levágódnak)
+      const contentChanged = prev.body.trim() !== cur.body.trim() || p.title !== d.title || p.description !== d.description;
       if (contentChanged) { d.chiefApproved = false; d.chiefApprovedBy = ''; console.log(`${f}: módosult, újra főszerkesztőre vár`); }
     }
     // Visszavonások

@@ -42,7 +42,7 @@ jobs:
           if echo "$out" | grep -q VALTOZOTT; then
             git config user.name "github-actions"
             git config user.email "github-actions@users.noreply.github.com"
-            git add -A src/content/hirek src/content/oldalak szerkesztok.yml public/images/uploads
+            git add -A src/content/hirek src/content/oldalak szerkesztok.yml public/images/uploads src/data/uzenofal.yml
             git commit -m "Jóváhagyási állapotok frissítése" || exit 0
             # Ha közben újabb mentés érkezett: a legfrissebb állapotra újra lefuttatjuk, nem fésüljük össze
             for i in 1 2 3 4 5; do
@@ -50,7 +50,7 @@ jobs:
               git fetch -q origin main && git reset -q --hard origin/main
               out=$(node scripts/kepek-kiemelese.mjs; AFTER=HEAD node scripts/jovahagyas.mjs); echo "$out"
               echo "$out" | grep -q VALTOZOTT || break
-              git add -A src/content/hirek src/content/oldalak szerkesztok.yml public/images/uploads
+              git add -A src/content/hirek src/content/oldalak szerkesztok.yml public/images/uploads src/data/uzenofal.yml
               git commit -q -m "Jóváhagyási állapotok frissítése" || break
               sleep 3
             done

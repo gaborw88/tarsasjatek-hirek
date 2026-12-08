@@ -18,6 +18,8 @@ const hirek = defineCollection({
     approvedBy: z.string().optional(),
     chiefApprovedBy: z.string().optional(),
     lastEditedBy: z.string().optional(),
+    // belső egyeztetés a szerkesztőségen belül – az oldalon nem jelenik meg
+    egyeztetes: z.array(z.object({ uzenet: z.string().nullish(), szerzo: z.string().nullish(), ido: z.string().nullish() })).nullish(),
     azonnal: z.boolean().default(false), // fontos hír: nem áll sorba, rögtön megjelenik
     publishedAt: z.preprocess((v) => (v === '' || v === null ? undefined : v), z.coerce.date().optional()),
     author: z.string().optional(),
