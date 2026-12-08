@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 15:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
 ---
 
 Van, aki a legritkább és legdrágább lapokat hajszolja – a Magic: The Gathering gyűjtői piacán nemrég [egyetlen arany chocobós lapért is százezreket fizettek](/hirek/2026-12-02-arany-chocobo-magic-kartya-goldin-arveres-1-4-millio/) –, és van, aki egészen más utat választ. Dan Barnard, a wisconsini Green Bay Magic-játékosa és -versenybírója évtizedek óta egyetlen, kifejezetten olcsó közönséges lapot gyűjt: a Stone Raint. A hétvégén ezzel hivatalos Guinness-világrekordot állított fel.
