@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 23:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Warhammer 40,000: nem található a BGG-n – nézd meg kézzel
+  Warhammer Age of Sigmar: a BGG szerint nincs magyar kiadása (BGG #180241)
 ---
 
 A Warhammer 40,000 és a Warhammer Age of Sigmar kiadója, a brit **Games Workshop** kedden reggel rövid tőzsdei gyorsjelentést tett közzé a 2026. november 29-ig tartó hat hónapról. A számok a tavalyi év azonos időszakánál jobbak, a befektetők mégsem fogadták lelkesen a közleményt.
