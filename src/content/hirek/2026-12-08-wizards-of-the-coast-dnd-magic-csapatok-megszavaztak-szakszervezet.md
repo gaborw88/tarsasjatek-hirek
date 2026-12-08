@@ -1,10 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Megszavazták: szakszervezetbe lépnek a D&D és a Magic alkotói a Wizards of the Coastnál"
-description: "Sikerrel zárult a Dungeons & Dragons és a Magic: The Gathering asztali csapatainak szakszervezeti szavazása. A dolgozók a CWA-hoz tartozó United Wizards of the Coast tagjai lesznek, a következő lépés az első kollektív szerződés megtárgyalása."
+approved: true
+chiefApproved: false
+azonnal: false
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 10:58
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Megszavazták: szakszervezetbe lépnek a D&D és a Magic alkotói a Wizards of the Coastnál'
+description: 'Sikerrel zárult a Dungeons & Dragons és a Magic: The Gathering asztali csapatainak szakszervezeti szavazása. A dolgozók a CWA-hoz tartozó United Wizards of the Coast tagjai lesznek, a következő lépés az első kollektív szerződés megtárgyalása.'
 date: 2026-12-08T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -13,10 +18,14 @@ tags:
   - Wizards of the Coast
   - Hasbro
   - Dungeons & Dragons
-  - "Magic: The Gathering"
+  - 'Magic: The Gathering'
 jatekok: []
-youtube: ""
-imageSuggestion: "Iparági hír, hivatalos sajtókép nincs. Ha szeretnél képet: a korábbi szakszervezeti cikkeinknél már feltöltött Wizards of the Coast-logó (/images/uploads/pasted-image-1793794154054.png) újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
+magyarCimek: ''
+youtube: ''
+image: /images/uploads/Wizards of the coasts test.jpg
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs. Ha szeretnél képet: a korábbi szakszervezeti cikkeinknél már feltöltött Wizards of the Coast-logó (/images/uploads/pasted-image-1793794154054.png) újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van.'
 sources:
   - name: GeekWire – 'Dungeons & Dragons' and 'Magic' teams at Wizards of the Coast officially vote to unionize
     url: https://www.geekwire.com/2026/dungeons-dragons-and-magic-teams-at-wizards-of-the-coast-officially-vote-to-unionize/
@@ -24,9 +33,6 @@ sources:
     url: https://www.rascal.news/wizards-of-the-coast-workers-win-union-vote/
   - name: Graphic Policy – Dungeons & Dragons and Studio X teams Vote to Unionize and join UWOTC-CWA
     url: https://graphicpolicy.com/2026/12/04/dungeons-dragons-and-studio-x-vote-unionize/
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 10:58
-approvedBy: ""
-chiefApprovedBy: ""
 ---
 
 Szakszervezetbe lépnek a Dungeons & Dragons és a Magic: The Gathering asztali változatán dolgozó csapatok a Wizards of the Coastnál. Az eredményt a dolgozók szervezete, a **United Wizards of the Coast** (UWOTC-CWA) december 4-én, pénteken késő este jelentette be. A szervezet az amerikai Communications Workers of America (CWA) szakszervezethez tartozik.
