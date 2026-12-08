@@ -1,14 +1,16 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
+egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 07. 17:54
 approvedBy: Horányi Zsolt · 2026. 12. 07. 17:54
-chiefApprovedBy: ""
-title: "Mesélő nélkül is játszható lesz Brandon Sanderson szerepjátéka: jövő augusztusban jön a Cosmere RPG szólókönyve"
-description: "A Brotherwise Games 2027 augusztusában kiadja a Cosmere RPG: Solo Handbook című kötetet, amellyel egyedül is játszható a Brandon Sanderson regényvilágaira épülő szerepjáték. A kiadó a sorozat jövő évi további köteteit is felvázolta."
+chiefApprovedBy: ''
+title: 'Mesélő nélkül is játszható lesz Brandon Sanderson szerepjátéka: jövő augusztusban jön a Cosmere RPG szólókönyve'
+description: 'A Brotherwise Games 2027 augusztusában kiadja a Cosmere RPG: Solo Handbook című kötetet, amellyel egyedül is játszható a Brandon Sanderson regényvilágaira épülő szerepjáték. A kiadó a sorozat jövő évi további köteteit is felvázolta.'
 date: 2026-12-05T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,16 +21,16 @@ tags:
   - Cosmere RPG
 jatekok:
   - Cosmere Roleplaying Game
-  - "Stormlight: War for Roshar"
-  - "Mistborn: The Deckbuilding Game"
+  - 'Stormlight: War for Roshar'
+  - 'Mistborn: The Deckbuilding Game'
 magyarCimek: |-
   Cosmere Roleplaying Game: nem található a BGG-n – nézd meg kézzel
   Stormlight: War for Roshar: a BGG szerint nincs magyar kiadása (BGG #478965)
   Mistborn: The Deckbuilding Game → Ködszerzet: A pakliépítő játék (Gémklub, 2025; BGG #422780)
-youtube: ""
+youtube: ''
 image: /images/uploads/pasted-image-1796662054056.png
-imageAlt: ""
-imageCredit: ""
+imageAlt: ''
+imageCredit: ''
 imageSuggestion: A Brotherwise Games oldalán külön termékoldalt vagy sajtócsomagot a Solo Handbookhoz nem találtam; a hírportálok képei a saját tárhelyükön vannak, ezeket nem javaslom. Érdemes a kiadótól kérni borítóképet, vagy kép nélkül közölni a cikket.
 sources:
   - name: "ICv2 – Brotherwise Will Release 'Cosmere RPG: Solo Handbook'"
@@ -45,16 +47,16 @@ Egyedül is játszható lesz a **Brotherwise Games** Brandon Sanderson regényvi
 
 ## Mesélő helyett kockák és véletlen táblák
 
-A szólókönyv abban segít, hogy a játékos saját magának mesélhessen: eszközöket és tanácsokat ad hozzá, a történet alakulását pedig véletlenszerű elemek, a kiadó által „duality rolls” és „fortunes” néven emlegetett mechanikák döntik el. A kötet önmagában nem elég a játékhoz: a *Stormlight Handbook* vagy a *Mistborn Handbook* alapkönyv is kell hozzá. A szólószabályokat **Shawn Tomkin** és **Matt Click** írja. Tomkin a szólószerepjátékok közönsége előtt az Ironsworn tervezőjeként ismert. Az árat a kiadó még nem közölte.
+A szólókönyv abban segít, hogy a játékos saját magának mesélhessen: eszközöket és tanácsokat ad hozzá, a történet alakulását pedig véletlenszerű elemek, a kiadó által „duality rolls” és „fortunes” néven emlegetett mechanikák döntik el. A kötet önmagában nem elég a játékhoz: a _Stormlight Handbook_ vagy a _Mistborn Handbook_ alapkönyv is kell hozzá. A szólószabályokat **Shawn Tomkin** és **Matt Click** írja. Tomkin a szólószerepjátékok közönsége előtt az Ironsworn tervezőjeként ismert. Az árat a kiadó még nem közölte.
 
 ## Mi jön még 2027-ben?
 
 A Brotherwise BackerKit-oldalán és a TTRPG Fanatics összefoglalója szerint a szólókönyv mellett több kiadvány is érkezik jövőre:
 
-- tavasszal a *Heroes of the Lost Desolation* puhafedeles kaland, amelyben a hősök egy erődöt védenek a Fused nevű ellenséges sereg ellen;
-- nyáron a *Showdown in Shadesmar* digitális kaland, amelyet a kampány támogatói ingyen kapnak meg;
-- októberben a *Tidebreakers* keményfedeles kampánykötet, amely 10. és 16. szint közötti karaktereknek szól.
+- tavasszal a _Heroes of the Lost Desolation_ puhafedeles kaland, amelyben a hősök egy erődöt védenek a Fused nevű ellenséges sereg ellen;
+- nyáron a _Showdown in Shadesmar_ digitális kaland, amelyet a kampány támogatói ingyen kapnak meg;
+- októberben a _Tidebreakers_ keményfedeles kampánykötet, amely 10. és 16. szint közötti karaktereknek szól.
 
-A kiadó novemberi frissítése szerint a sorozat következő két évének kötetei közösségi finanszírozás nélkül, közvetlenül a boltokba kerülnek. A Brotherwise ezzel párhuzamosan társasjátékokon is dolgozik Sanderson világaiban: a *Stormlight: War for Roshar* stratégiai játék [kickstarteres kampányáról már beszámoltunk](/hirek/2026-11-03-kozossegi-kampanyok-zarulnak-a-heten/), a *Mistborn: The Deckbuilding Game* (magyarul: *Ködszerzet*) pedig a Gémklubnál jelent meg magyarul, [kiegészítője 2027-ben érkezik](/hirek/2026-11-03-gemklub-2027-bejelentesek-vroom-dino-racer-kodszerzet/).
+A kiadó novemberi frissítése szerint a sorozat következő két évének kötetei közösségi finanszírozás nélkül, közvetlenül a boltokba kerülnek. A Brotherwise ezzel párhuzamosan társasjátékokon is dolgozik Sanderson világaiban: a _Stormlight: War for Roshar_ stratégiai játék [kickstarteres kampányáról már beszámoltunk](/hirek/2026-11-03-kozossegi-kampanyok-zarulnak-a-heten/), a _Mistborn: The Deckbuilding Game_ (magyarul: _Ködszerzet_) pedig a Gémklubnál jelent meg magyarul, [kiegészítője 2027-ben érkezik](/hirek/2026-11-03-gemklub-2027-bejelentesek-vroom-dino-racer-kodszerzet/).
 
-A Cosmere RPG-nek magyar kiadásáról nincs hír.
+A Cosmere RPG magyar kiadásáról nincs hír.
