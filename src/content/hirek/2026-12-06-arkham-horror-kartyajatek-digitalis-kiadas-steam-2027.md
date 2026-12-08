@@ -1,14 +1,16 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
+egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 07. 23:48
 approvedBy: Horányi Zsolt · 2026. 12. 07. 23:48
-chiefApprovedBy: ""
-title: "Képernyőre költözik a Rettegés Arkhamban kártyajáték: 2027-ben jön a digitális kiadás PC-re és Macre"
-description: "A Tree Fort Games és a Fantasy Flight Games bejelentette az Arkham Horror: The Card Game digitális változatát. A Steamen megjelenő játék az alapdobozt és a The Dunwich Legacy kampányt tartalmazza majd. Zárt tesztjére már lehet jelentkezni."
+chiefApprovedBy: ''
+title: 'Képernyőre költözik a Rettegés Arkhamban kártyajáték: 2027-ben jön a digitális kiadás PC-re és Macre'
+description: 'A Tree Fort Games és a Fantasy Flight Games bejelentette az Arkham Horror: The Card Game digitális változatát. A Steamen megjelenő játék az alapdobozt és a The Dunwich Legacy kampányt tartalmazza majd. Zárt tesztjére már lehet jelentkezni.'
 date: 2026-12-06T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,20 +21,20 @@ tags:
   - Digitális társasjátékok
   - PAX Unplugged
 jatekok:
-  - "Arkham Horror: The Card Game"
-  - "Arkham Horror: The Card Game – The Dunwich Legacy"
+  - 'Arkham Horror: The Card Game'
+  - 'Arkham Horror: The Card Game – The Dunwich Legacy'
 magyarCimek: |-
   Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)
   Arkham Horror: The Card Game – The Dunwich Legacy → Rettegés Arkhamban: A kártyajáték – A dunwichi örökség: Kampány kiegészítő (Delta Vision Publishing, Fantasy Flight Games, 2024; BGG #347149, bizonytalan találat – ellenőrizd, jó játék-e)
 youtube: https://www.youtube.com/watch?v=LJ8OyPrWlV4
 image: /images/uploads/Arkham Horror The Card Game Digital Edition.png
-imageAlt: ""
-imageCredit: "Kép: Fantasy Flight Games"
-imageSuggestion: "Hivatalos bejelentőkép a kiadó saját hírében (https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/): https://cdn.svc.asmodee.net/production-arkhamhorror/uploads/image-converter/2026/12/2026-12-04-AH-LCG-Digital-Announce_featured.webp – javasolt forrásmegjelölés: Kép: Fantasy Flight Games / Tree Fort Games"
+imageAlt: ''
+imageCredit: 'Kép: Fantasy Flight Games'
+imageSuggestion: 'Hivatalos bejelentőkép a kiadó saját hírében (https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/): https://cdn.svc.asmodee.net/production-arkhamhorror/uploads/image-converter/2026/12/2026-12-04-AH-LCG-Digital-Announce_featured.webp – javasolt forrásmegjelölés: Kép: Fantasy Flight Games / Tree Fort Games'
 sources:
-  - name: "Arkham Horror (Fantasy Flight Games) – Announcing Arkham Horror: The Card Game Digital Edition"
+  - name: 'Arkham Horror (Fantasy Flight Games) – Announcing Arkham Horror: The Card Game Digital Edition'
     url: https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/
-  - name: "Bleeding Cool – Arkham Horror: The Card Game Is Getting a Digital Version"
+  - name: 'Bleeding Cool – Arkham Horror: The Card Game Is Getting a Digital Version'
     url: https://bleedingcool.com/games/arkham-horror-the-card-game-is-getting-a-digital-version/
 ---
 
