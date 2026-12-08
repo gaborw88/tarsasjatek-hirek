@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Legalább 150 millió font profit fél év alatt, mégis zuhant az árfolyam: szűkszavú gyorsjelentést adott ki a Games Workshop"
-description: "A Warhammer kiadója szerint a novemberig tartó félévben legalább 345 millió font lett az alapbevétele és legalább 150 millió font az adózás előtti eredménye. A részletek januárban jönnek, a részvények kedden mégis jelentősen estek."
+description: A Warhammer kiadója szerint a novemberig tartó félévben legalább 345 millió font lett az alapbevétele és legalább 150 millió font az adózás előtti eredménye. A részletek januárban jönnek, a részvények kedden mégis jelentősen estek.
 date: 2026-12-08T17:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Games Workshop", "Warhammer", "Miniatűrjátékok"]
-jatekok: ["Warhammer 40,000", "Warhammer Age of Sigmar"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Games Workshop
+  - Warhammer
+  - Miniatűrjátékok
+jatekok:
+  - Warhammer 40,000
+  - Warhammer Age of Sigmar
 imageSuggestion: "Tőzsdei/üzleti hír, hivatalos sajtókép nincs hozzá. A Games Workshop befektetői oldalának fejlécében szereplő hivatalos Warhammer-logó: https://images.ctfassets.net/ost7hseic9hc/1qpnPpjRxVuVchXPLRX3Wa/0cfa021cd33eee80dbd41bc7467866cb/Black.svg – javasolt forrásmegjelölés: Kép: Games Workshop. Kép nélkül is rendben van."
 sources:
-  - name: "Games Workshop Group PLC – Trading Update (2026. december 8.)"
-    url: "https://investor.games-workshop.com/news-posts/tradingupdate081226"
-  - name: "AskTraders – Games Workshop Expects At Least £150m Half-Year Pre-Tax Profit"
-    url: "https://www.asktraders.com/analysis/games-workshop-expects-at-least-150m-half-year-pre-tax-profit/"
-  - name: "Halifax Investments / Sharecast – Games Workshop confirms interim sales, profits set to spark"
-    url: "https://www.investments.halifax.co.uk/research-centre/news-centre/article/?id=24403306&type=bsm"
+  - name: Games Workshop Group PLC – Trading Update (2026. december 8.)
+    url: https://investor.games-workshop.com/news-posts/tradingupdate081226
+  - name: AskTraders – Games Workshop Expects At Least £150m Half-Year Pre-Tax Profit
+    url: https://www.asktraders.com/analysis/games-workshop-expects-at-least-150m-half-year-pre-tax-profit/
+  - name: Halifax Investments / Sharecast – Games Workshop confirms interim sales, profits set to spark
+    url: https://www.investments.halifax.co.uk/research-centre/news-centre/article/?id=24403306&type=bsm
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 23:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Warhammer 40,000 és a Warhammer Age of Sigmar kiadója, a brit **Games Workshop** kedden reggel rövid tőzsdei gyorsjelentést tett közzé a 2026. november 29-ig tartó hat hónapról. A számok a tavalyi év azonos időszakánál jobbak, a befektetők mégsem fogadták lelkesen a közleményt.
