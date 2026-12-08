@@ -31,6 +31,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 07:54
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Whistlewood Express: a BGG szerint nincs magyar kiadása (BGG #455984)"
 ---
 
 Elkészült, és rendezvényeken már ki is próbálható a magyar **Pihári Games** vonatos játéka, a **Whistlewood Express**. A kétszemélyes vonatos kártyajátékot Tóth Péter tervezte, illusztrációit Kovács Anna Mónika készítette. A kiadó a játékot idén február végén közösségi finanszírozással, a Gamefoundon indította útjára; a dobozban magyar szabálykönyv is található.
