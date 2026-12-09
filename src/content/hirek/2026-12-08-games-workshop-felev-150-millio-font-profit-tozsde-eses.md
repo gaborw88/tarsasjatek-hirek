@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 08. 23:03
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Legalább 150 millió font profit fél év alatt, mégis zuhant az árfolyam: szűkszavú gyorsjelentést adott ki a Games Workshop'
+lastEditedBy: Horányi Zsolt · 2026. 12. 09. 16:28
+approvedBy: Horányi Zsolt · 2026. 12. 09. 16:28
+chiefApprovedBy: ""
+title: "Legalább 150 millió font profit fél év alatt, mégis zuhant az árfolyam: szűkszavú gyorsjelentést adott ki a Games Workshop"
 description: A Warhammer kiadója szerint a novemberig tartó félévben legalább 345 millió font lett az alapbevétele és legalább 150 millió font az adózás előtti eredménye. A részletek januárban jönnek, a részvények kedden mégis jelentősen estek.
 date: 2026-12-08T17:00:00+01:00
 type: gyujtott
@@ -25,11 +24,11 @@ jatekok:
 magyarCimek: |-
   Warhammer 40,000: nem található a BGG-n – nézd meg kézzel
   Warhammer Age of Sigmar: a BGG szerint nincs magyar kiadása (BGG #180241)
-youtube: ''
+youtube: ""
 image: /images/uploads/WarhammerBrandLogo.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Tőzsdei/üzleti hír, hivatalos sajtókép nincs hozzá. A Games Workshop befektetői oldalának fejlécében szereplő hivatalos Warhammer-logó: https://images.ctfassets.net/ost7hseic9hc/1qpnPpjRxVuVchXPLRX3Wa/0cfa021cd33eee80dbd41bc7467866cb/Black.svg – javasolt forrásmegjelölés: Kép: Games Workshop. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Tőzsdei/üzleti hír, hivatalos sajtókép nincs hozzá. A Games Workshop befektetői oldalának fejlécében szereplő hivatalos Warhammer-logó: https://images.ctfassets.net/ost7hseic9hc/1qpnPpjRxVuVchXPLRX3Wa/0cfa021cd33eee80dbd41bc7467866cb/Black.svg – javasolt forrásmegjelölés: Kép: Games Workshop. Kép nélkül is rendben van."
 sources:
   - name: Games Workshop Group PLC – Trading Update (2026. december 8.)
     url: https://investor.games-workshop.com/news-posts/tradingupdate081226
