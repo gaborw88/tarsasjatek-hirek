@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 10:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
 ---
 
 A Magic: The Gathering egyik legnézettebb tartalomgyártója, a **The Command Zone** hétfőn, december 7-én bejelentette, hogy azonnali hatállyal megvált társalapítójától és műsorvezetőjétől, **Jimmy Wongtól**. A 2014-ben indult heti podcast a kártyajáték Commander nevű, többszemélyes játékmódjával foglalkozik; YouTube-csatornájának az MTG Insider szerint több mint 900 ezer feliratkozója van, *Game Knights* című, hírességeket is felvonultató játéksorozatát pedig rendszeresen százezrek nézik. A műsort Wong Josh Lee Kwai-jal közösen alapította.
