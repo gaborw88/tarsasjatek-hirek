@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Karácsony előtt magyarul is érkezik a Fesztáv zsebméretű változata, a Zsebfesztáv"
-description: "A Delta Vision bejelentése szerint még az ünnepek előtt boltokba kerül a Wingspan Pocket magyar kiadása Zsebfesztáv címen; a kártyás, kocka nélküli madaras játék már előrendelhető."
+status: ⏳ tervezet
+title: Karácsony előtt magyarul is érkezik a Fesztáv zsebméretű változata, a Zsebfesztáv
+description: A Delta Vision bejelentése szerint még az ünnepek előtt boltokba kerül a Wingspan Pocket magyar kiadása Zsebfesztáv címen; a kártyás, kocka nélküli madaras játék már előrendelhető.
 date: 2026-12-09T17:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Delta Vision", "Stonemaier Games", "Fesztáv"]
-jatekok: ["Wingspan Pocket #473508", "Wingspan #266192"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Delta Vision
+  - Stonemaier Games
+  - Fesztáv
+jatekok:
+  - "Wingspan Pocket #473508"
+  - "Wingspan #266192"
 imageSuggestion: "Hivatalos dobozkép a Delta Vision termékoldalán várható: https://www.deltavision.hu/zsebfesztav/ (az oldalt ebben a futásban nem tudtam megnyitni, csak a keresőben jelent meg – kérlek, ellenőrizd) – javasolt forrásmegjelölés: Kép: Delta Vision. Másik lehetőség az angol dobozkép a Stonemaier Games termékoldaláról – Kép: Stonemaier Games."
 sources:
-  - name: "Delta Vision – Karácsony előtt érkezik meg a legújabb, legpörgősebb Fesztáv társas, a Zsebfesztáv!"
-    url: "https://www.deltavision.hu/kiadoi-terv/hirek/karacsony-elott-erkezik-meg-a-legujabb-legporgosebb-fesztav-tarsas-a-zsebfesztav-elorendeles/"
-  - name: "Delta Vision – Zsebfesztáv (termékoldal)"
-    url: "https://www.deltavision.hu/zsebfesztav/"
+  - name: Delta Vision – Karácsony előtt érkezik meg a legújabb, legpörgősebb Fesztáv társas, a Zsebfesztáv!
+    url: https://www.deltavision.hu/kiadoi-terv/hirek/karacsony-elott-erkezik-meg-a-legujabb-legporgosebb-fesztav-tarsas-a-zsebfesztav-elorendeles/
+  - name: Delta Vision – Zsebfesztáv (termékoldal)
+    url: https://www.deltavision.hu/zsebfesztav/
   - name: "tarsasjatekok.com – A Fesztáv és Mélytáv új rétege: pocket verzió és kiegészítő"
-    url: "https://tarsasjatekok.com/ismerteto/2026/08/24/a-fesztav-es-melytav-uj-retege-pocket-verzio-es-kiegeszito"
+    url: https://tarsasjatekok.com/ismerteto/2026/08/24/a-fesztav-es-melytav-uj-retege-pocket-verzio-es-kiegeszito
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 15:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyar kiadást kap a **Wingspan Pocket**, Elizabeth Hargrave madaras sikerjátékának kártyás kistestvére. A Delta Vision bejelentése szerint a játék **Zsebfesztáv** címen még karácsony előtt megérkezik, és már előrendelhető. Az árat és a pontos megjelenési napot a kiadó oldalán érdemes ellenőrizni, ezeket ebben a cikkben nem tudtuk megerősíteni.
