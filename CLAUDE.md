@@ -48,7 +48,7 @@ A tulajdonos nem programozó: vele mindig magyarul, egyszerűen, szakzsargon né
   benne vannak a magyar címek is). Jó forrás még a tarsasjatekok.com adatlapja és a magyar kiadó termékoldala vagy
   magyar szabálykönyve.
   **Ismert magyar címek** (ezeket mindig így írd, és bővítsd a listát, ha újat találsz):
-  Catan → Catan telepesei · Wingspan → Fesztáv · Codenames → Fedőnevek · Codenames: Duet → Fedőnevek: Négyszemközt ·
+  Catan → Catan telepesei · Wingspan → Fesztáv · Wingspan Pocket → Zsebfesztáv (Delta Vision) · Codenames → Fedőnevek · Codenames: Duet → Fedőnevek: Négyszemközt ·
   Agent Avenue → Kertvárosi kémek · Forest Shuffle → Az erdő · Exploding Kittens → Robbanó cicák ·
   Exploding Kittens: The Board Game → Robbanó cicák – A társasjáték · Mistborn → Ködszerzet ·
   Arkham Horror (3. kiadás) → Rettegés Arkhamban · Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték ·
