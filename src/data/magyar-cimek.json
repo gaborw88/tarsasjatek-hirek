@@ -1416,6 +1416,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "Final Titan": {
+    "id": "428280",
+    "nev": "Final Titan",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Az utolsó titán"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
+  },
   "Flamecraft": {
     "id": "336986",
     "nev": "Flamecraft",
@@ -1937,6 +1960,52 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-01"
+  },
+  "Lost Ruins of Arnak": {
+    "id": "312484",
+    "nev": "Lost Ruins of Arnak",
+    "tipus": "boardgame",
+    "ev": 2020,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Arnak elveszett romjai"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
+  },
+  "Lost Ruins of Arnak: Surprise Shipment": {
+    "id": "475207",
+    "nev": "Lost Ruins of Arnak: Surprise Shipment",
+    "tipus": "boardgameexpansion",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Arnak elveszett romjai: Meglepetés szállítmány"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
   },
   "Love Potion Factory": {
     "hiba": "nincs találat",

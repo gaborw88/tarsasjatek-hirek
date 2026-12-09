@@ -32,6 +32,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 19:06
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Final Titan → Az utolsó titán (Gémklub, 2026; BGG #428280)
+  Lost Ruins of Arnak: Surprise Shipment → Arnak elveszett romjai: Meglepetés szállítmány (Gémklub, 2026; BGG #475207)
+  Lost Ruins of Arnak → Arnak elveszett romjai (Gémklub, 2021; BGG #312484)
 ---
 
 A Gémklub megjelenési listája szerint november végén megjelent a Nerdlab Games kockás párbajjátéka, a **Final Titan** magyar kiadása, *Az utolsó titán*. A kiadó egyik régóta várt kiegészítője viszont késik: az *Arnak elveszett romjai* utolsó bővítése a lista szerint jelenleg is gyártás alatt áll.
