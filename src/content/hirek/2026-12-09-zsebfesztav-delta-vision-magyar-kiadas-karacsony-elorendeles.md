@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 15:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Wingspan Pocket: a BGG szerint nincs magyar kiadása (BGG #473508)
+  Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
 ---
 
 Magyar kiadást kap a **Wingspan Pocket**, Elizabeth Hargrave madaras sikerjátékának kártyás kistestvére. A Delta Vision bejelentése szerint a játék **Zsebfesztáv** címen még karácsony előtt megérkezik, és már előrendelhető. Az árat és a pontos megjelenési napot a kiadó oldalán érdemes ellenőrizni, ezeket ebben a cikkben nem tudtuk megerősíteni.
