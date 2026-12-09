@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Marvel Champions: The Card Game: a BGG szerint nincs magyar kiadása (BGG #285774)"
 ---
 
 Hét évvel a megjelenése után teljesen új alapdobozt kap a Fantasy Flight Games kooperatív szuperhősös kártyajátéka, a Marvel Champions: The Card Game. A bejelentés a kiadó december 4-i, a philadelphiai [PAX Unplugged](/hirek/2026-12-04-pax-unplugged-2026-philadelphia-ujdonsagok-elozetesek/) rendezvényen tartott éves bemutatóján (In-Flight Report) hangzott el, ahol a cég [a Rettegés Arkhamban: A kártyajáték digitális változatát](/hirek/2026-12-06-arkham-horror-kartyajatek-digitalis-kiadas-steam-2027/) is bejelentette. Az ICv2 beszámolója szerint az új alapdoboz 2027. május 21-én kerül a boltokba, 69,99 dolláros ajánlott áron.

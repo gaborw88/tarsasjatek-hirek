@@ -29,6 +29,13 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  6 nimmt! → Vigyáz(z)6! (AMIGO, Piatnik Distribution, 1998, 2001, 2011, 2014; BGG #432)
+  Heimlich & Co.: a BGG szerint nincs magyar kiadása (BGG #382)
+  Tempo: a BGG szerint nincs magyar kiadása (BGG #341501)
+  El Grande → VAN MAGYAR KIADÁS (Gémklub, 2024), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #93)
+  Tikal → VAN MAGYAR KIADÁS (Gémklub, Rio Grande Games, 2005), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #54)
+  Torres: a BGG szerint nincs magyar kiadása (BGG #88)
 ---
 
 Németország egyik legsikeresebb társasjáték-tervezője, Wolfgang Kramer megkapta a Németországi Szövetségi Köztársaság Érdemrendjének Érdemkeresztjét (Verdienstkreuz am Bande), amelyet a köznyelv egyszerűen Bundesverdienstkreuznak hív. A kitüntetést december 5-én, az önkéntesség nemzetközi napján adta át Cem Özdemir, Baden-Württemberg miniszterelnöke a stuttgarti Új Kastélyban, ahol összesen húsz, a tartományban élő polgárt ismertek el.

@@ -1,4 +1,55 @@
 {
+  "6 nimmt!": {
+    "id": "432",
+    "nev": "Take 5",
+    "tipus": "boardgame",
+    "ev": 1994,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Piatnik Hungarian first edition",
+        "kiadok": [
+          "AMIGO",
+          "Piatnik Distribution"
+        ],
+        "ev": 1998,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Piatnik Hungarian Jubilee edition",
+        "kiadok": [
+          "AMIGO",
+          "Piatnik Distribution"
+        ],
+        "ev": 2014,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Piatnik Hungarian second edition",
+        "kiadok": [
+          "AMIGO",
+          "Piatnik Distribution"
+        ],
+        "ev": 2001,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Piatnik Hungarian third edition",
+        "kiadok": [
+          "AMIGO",
+          "Piatnik Distribution"
+        ],
+        "ev": 2011,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Vigyáz(z)6!"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
+  },
   "Adventures in Neverland #260143": {
     "id": "260143",
     "nev": "Adventures in Neverland",
@@ -1209,6 +1260,27 @@
     "biztos": true,
     "ellenorizve": "2026-12-08"
   },
+  "El Grande": {
+    "id": "93",
+    "nev": "El Grande",
+    "tipus": "boardgame",
+    "ev": 1995,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2024,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
+  },
   "Elden Ring: Rot & Sorcery": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-24"
@@ -1770,6 +1842,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-24"
   },
+  "Heimlich & Co.": {
+    "id": "382",
+    "nev": "Heimlich & Co.",
+    "tipus": "boardgame",
+    "ev": 1984,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
+  },
   "Helldivers 2: The Board Game": {
     "id": "440991",
     "nev": "HELLDIVERS 2: The Board Game",
@@ -2135,6 +2219,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-23"
+  },
+  "Marvel Champions: The Card Game": {
+    "id": "285774",
+    "nev": "Marvel Champions: The Card Game",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
   },
   "Men-Nefer": {
     "id": "404431",
@@ -2939,6 +3035,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-27"
   },
+  "Tempo": {
+    "id": "341501",
+    "nev": "Tempo",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
+  },
   "Terra Mystica": {
     "id": "120677",
     "nev": "Terra Mystica",
@@ -3214,6 +3322,28 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Tikal": {
+    "id": "54",
+    "nev": "Tikal",
+    "tipus": "boardgame",
+    "ev": 1999,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Gém Klub Hungarian edition",
+        "kiadok": [
+          "Gémklub",
+          "Rio Grande Games"
+        ],
+        "ev": 2005,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
+  },
   "Time's Up!": {
     "id": "1353",
     "nev": "Time&#039;s Up!",
@@ -3332,6 +3462,18 @@
     ],
     "biztos": true,
     "ellenorizve": "2026-12-01"
+  },
+  "Torres": {
+    "id": "88",
+    "nev": "Torres",
+    "tipus": "boardgame",
+    "ev": 1999,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-09"
   },
   "Trash Poker": {
     "id": "465286",
