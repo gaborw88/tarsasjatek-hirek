@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Fourth Wing: Formations: a BGG szerint nincs magyar kiadása (BGG #483961, bizonytalan találat – ellenőrizd, jó játék-e)
+  EXIT: Das Spiel – Fourth Wing: Das erste Jahr: a BGG szerint nincs magyar kiadása (BGG #475427)
 ---
 
 Újabb asztali játék épül Rebecca Yarros sikerregényére: a **WizKids** bejelentette a **Fourth Wing: Formations** című kártyajátékot, amely az ICv2 szerint 2027 januárjában kerül a boltokba, 19,99 dolláros ajánlott áron. Az alap a romantikus fantasy-sorozat (Empyrean) első kötete, amely magyarul *Negyedik szárny* címmel jelent meg.

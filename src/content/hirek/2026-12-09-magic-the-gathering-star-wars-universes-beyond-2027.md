@@ -28,6 +28,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
+  Star Wars: Unlimited: a BGG szerint nincs magyar kiadása (BGG #387866)
 ---
 
 A **Wizards of the Coast** december 8-án bejelentette: a **Magic: The Gathering** következő nagy licences együttműködése a **Star Wars**. A Lucasfilmmel kötött megállapodás többéves, az első Star Wars-témájú Magic-készlet 2027-ben jelenik meg. A hírt a kiadó egy rövid, 45 másodperces előzetessel és közösségi médiás bejegyzésekkel tette közzé; a Star City Games beszámolója szerint a videóban Luke Skywalker a Tatuin látképét nézi.
