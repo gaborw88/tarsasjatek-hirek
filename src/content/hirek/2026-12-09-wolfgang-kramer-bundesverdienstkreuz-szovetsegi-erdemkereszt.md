@@ -1,0 +1,31 @@
+---
+published: false
+approved: false
+chiefApproved: false
+status: "⏳ tervezet"
+title: "Szövetségi Érdemkeresztet kapott Wolfgang Kramer, a 6 nimmt! és a Heimlich & Co. szerzője"
+description: "A 84 éves német játéktervezőt nem a díjnyertes játékaiért, hanem önkéntes munkájáért tüntették ki: játékszemináriumokat tart, iskolákban és idősotthonban szervez játékdélutánokat, és társalapítója volt a német játékszerzők szövetségének."
+date: 2026-12-09T18:00:00+01:00
+type: gyujtott
+author: "Szerkesztőség"
+tags: ["Iparági hírek", "Díjak", "Wolfgang Kramer", "Spiele-Autoren-Zunft"]
+jatekok: ["6 nimmt!", "Heimlich & Co.", "Tempo", "El Grande", "Tikal", "Torres"]
+imageSuggestion: "Hivatalos sajtókép (a kitüntetés tárgyáról, személy nélkül) Baden-Württemberg tartomány sajtóoldalán: https://www.baden-wuerttemberg.de/de/service/media/mid/oezdemir-wuerdigt-herausragendes-ehrenamtliches-engagement – javasolt forrásmegjelölés: Kép: Staatsministerium Baden-Württemberg / Franziska Kraufmann. (A csoportképet valódi személyek miatt ne használjuk.) Kép nélkül is rendben van."
+sources:
+  - name: "Staatsministerium Baden-Württemberg – Herausragendes ehrenamtliches Engagement gewürdigt"
+    url: "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/herausragendes-ehrenamtliches-engagement-gewuerdigt"
+  - name: "Brettspiel-News.de – Wolfgang Kramer erhält das Bundesverdienstkreuz"
+    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16664-wolfgang-kramer-erh-lt-das-bundesverdienstkreuz-f-r-sein-ehrenamt-am-spieltisch"
+---
+
+Németország egyik legsikeresebb társasjáték-tervezője, Wolfgang Kramer megkapta a Németországi Szövetségi Köztársaság Érdemrendjének Érdemkeresztjét (Verdienstkreuz am Bande), amelyet a köznyelv egyszerűen Bundesverdienstkreuznak hív. A kitüntetést december 5-én, az önkéntesség nemzetközi napján adta át Cem Özdemir, Baden-Württemberg miniszterelnöke a stuttgarti Új Kastélyban, ahol összesen húsz, a tartományban élő polgárt ismertek el.
+
+## Nem a díjakért, hanem az önkéntes munkáért
+
+A tartományi kormány közleménye szerint a 84 éves, stuttgarti Kramert elsősorban társadalmi szerepvállalásáért tüntették ki. Önkéntesként játékszemináriumokat tart népfőiskolákon (Volkshochschule), előadásokat ad, és játékalkalmakat szervez egy idősotthonban, városi könyvtárakban, iskolákban és egy gyermekotthonban. 1991-ben más szerzőkkel együtt alapította meg a német játékszerzők érdekvédelmi szervezetét, a Spiele-Autoren-Zunftot (SAZ), amelynek tiszteletbeli elnöke is volt, és amelyet ma is támogat.
+
+## Ötszörös Spiel des Jahres-győztes
+
+Kramer első játéka, a Tempo 1974-ben jelent meg; azóta több mint háromszáz játékot tervezett, ezek összesített példányszáma a közlemény szerint meghaladja a 15 milliót. Áttörését a Heimlich & Co. hozta, amely 1986-ban elnyerte a [Spiel des Jahres](/hirek/2026-12-01-spiel-des-jahres-2027-menetrend-foerderprogramm/) díjat – a Brettspiel-News.de összesítése szerint ezt a rangos német díjat összesen ötször vihette haza, többek között az El Grande, a Tikal és a Torres társszerzőjeként. Legismertebb kártyajátékából, a 6 nimmt!-ből több mint hatmillió példány kelt el.
+
+A nevét viseli a társasjátékokban ma is általános pontszámláló sáv a tábla szélén, a „Kramerleiste”, amely először a Heimlich & Co.-ban szerepelt. A Brettspiel-News.de emlékeztet rá, hogy a játékos közösségért végzett munkáért korábban is adtak már szövetségi érdemrendet: 1997-ben Bernward Thole, 2020-ban pedig Friedel Hoffmann, egy dinslakeni játékkör vezetője kapta meg.
