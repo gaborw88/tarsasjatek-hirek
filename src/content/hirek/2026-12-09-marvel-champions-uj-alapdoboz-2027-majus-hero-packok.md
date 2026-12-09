@@ -2,24 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Új alapdobozzal indul újra a Marvel Champions: Wolverine, Black Widow, Miles Morales és Ms. Marvel nyitja a második kötetet"
 description: "Hét év után új alapdobozt kap a Fantasy Flight Games kooperatív kártyajátéka: 2027 májusában négy új hőssel és kampánnyal jön a „második kötet”, a régi lapok továbbra is használhatók maradnak."
 date: 2026-12-09T19:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Fantasy Flight Games", "Marvel Champions", "Kártyajáték"]
-jatekok: ["Marvel Champions: The Card Game"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Fantasy Flight Games
+  - Marvel Champions
+  - Kártyajáték
+jatekok:
+  - "Marvel Champions: The Card Game"
 imageSuggestion: "Hivatalos kiadói termékoldal (dobozkép, hősképek): https://www.fantasyflightgames.com/product/marvel-champions-core-set/ – javasolt forrásmegjelölés: Kép: Fantasy Flight Games"
 sources:
   - name: "ICv2 – Fantasy Flight Games Unveils Refreshed 'Marvel Champions: The Card Game' Core Set"
-    url: "https://icv2.com/articles/news/view/64070/fantasy-flight-games-unveils-refreshed-marvel-champions-the-card-game-core-set"
-  - name: "Tabletop Sentinel – Marvel Champions gets a new core set and four redesigned Hero Packs in 2027"
-    url: "https://www.tabletopsentinel.com/news/superheroes/marvel-champions-gets-a-new-core-set-and-four-redesigned-hero-packs-in-2027"
-  - name: "Fandom Pulse – Fantasy Flight Games Resets Marvel Champions…"
-    url: "https://www.fandompulse.com/p/fantasy-flight-games-resets-marvel"
-  - name: "The Board Game Collection – Marvel Champions Is Getting a New Core Set in May 2027"
-    url: "https://theboardgamecollection.com/marvel-champions-new-core-set-volume-2/"
+    url: https://icv2.com/articles/news/view/64070/fantasy-flight-games-unveils-refreshed-marvel-champions-the-card-game-core-set
+  - name: Tabletop Sentinel – Marvel Champions gets a new core set and four redesigned Hero Packs in 2027
+    url: https://www.tabletopsentinel.com/news/superheroes/marvel-champions-gets-a-new-core-set-and-four-redesigned-hero-packs-in-2027
+  - name: Fandom Pulse – Fantasy Flight Games Resets Marvel Champions…
+    url: https://www.fandompulse.com/p/fantasy-flight-games-resets-marvel
+  - name: The Board Game Collection – Marvel Champions Is Getting a New Core Set in May 2027
+    url: https://theboardgamecollection.com/marvel-champions-new-core-set-volume-2/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Hét évvel a megjelenése után teljesen új alapdobozt kap a Fantasy Flight Games kooperatív szuperhősös kártyajátéka, a Marvel Champions: The Card Game. A bejelentés a kiadó december 4-i, a philadelphiai [PAX Unplugged](/hirek/2026-12-04-pax-unplugged-2026-philadelphia-ujdonsagok-elozetesek/) rendezvényen tartott éves bemutatóján (In-Flight Report) hangzott el, ahol a cég [a Rettegés Arkhamban: A kártyajáték digitális változatát](/hirek/2026-12-06-arkham-horror-kartyajatek-digitalis-kiadas-steam-2027/) is bejelentette. Az ICv2 beszámolója szerint az új alapdoboz 2027. május 21-én kerül a boltokba, 69,99 dolláros ajánlott áron.

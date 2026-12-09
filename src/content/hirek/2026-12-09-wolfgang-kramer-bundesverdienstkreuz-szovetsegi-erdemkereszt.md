@@ -2,20 +2,33 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Szövetségi Érdemkeresztet kapott Wolfgang Kramer, a 6 nimmt! és a Heimlich & Co. szerzője"
+status: ⏳ tervezet
+title: Szövetségi Érdemkeresztet kapott Wolfgang Kramer, a 6 nimmt! és a Heimlich & Co. szerzője
 description: "A 84 éves német játéktervezőt nem a díjnyertes játékaiért, hanem önkéntes munkájáért tüntették ki: játékszemináriumokat tart, iskolákban és idősotthonban szervez játékdélutánokat, és társalapítója volt a német játékszerzők szövetségének."
 date: 2026-12-09T18:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Díjak", "Wolfgang Kramer", "Spiele-Autoren-Zunft"]
-jatekok: ["6 nimmt!", "Heimlich & Co.", "Tempo", "El Grande", "Tikal", "Torres"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Díjak
+  - Wolfgang Kramer
+  - Spiele-Autoren-Zunft
+jatekok:
+  - 6 nimmt!
+  - Heimlich & Co.
+  - Tempo
+  - El Grande
+  - Tikal
+  - Torres
 imageSuggestion: "Hivatalos sajtókép (a kitüntetés tárgyáról, személy nélkül) Baden-Württemberg tartomány sajtóoldalán: https://www.baden-wuerttemberg.de/de/service/media/mid/oezdemir-wuerdigt-herausragendes-ehrenamtliches-engagement – javasolt forrásmegjelölés: Kép: Staatsministerium Baden-Württemberg / Franziska Kraufmann. (A csoportképet valódi személyek miatt ne használjuk.) Kép nélkül is rendben van."
 sources:
-  - name: "Staatsministerium Baden-Württemberg – Herausragendes ehrenamtliches Engagement gewürdigt"
-    url: "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/herausragendes-ehrenamtliches-engagement-gewuerdigt"
-  - name: "Brettspiel-News.de – Wolfgang Kramer erhält das Bundesverdienstkreuz"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16664-wolfgang-kramer-erh-lt-das-bundesverdienstkreuz-f-r-sein-ehrenamt-am-spieltisch"
+  - name: Staatsministerium Baden-Württemberg – Herausragendes ehrenamtliches Engagement gewürdigt
+    url: https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/herausragendes-ehrenamtliches-engagement-gewuerdigt
+  - name: Brettspiel-News.de – Wolfgang Kramer erhält das Bundesverdienstkreuz
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16664-wolfgang-kramer-erh-lt-das-bundesverdienstkreuz-f-r-sein-ehrenamt-am-spieltisch
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Németország egyik legsikeresebb társasjáték-tervezője, Wolfgang Kramer megkapta a Németországi Szövetségi Köztársaság Érdemrendjének Érdemkeresztjét (Verdienstkreuz am Bande), amelyet a köznyelv egyszerűen Bundesverdienstkreuznak hív. A kitüntetést december 5-én, az önkéntesség nemzetközi napján adta át Cem Özdemir, Baden-Württemberg miniszterelnöke a stuttgarti Új Kastélyban, ahol összesen húsz, a tartományban élő polgárt ismertek el.
