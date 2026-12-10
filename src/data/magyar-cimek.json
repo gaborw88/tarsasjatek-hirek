@@ -1747,6 +1747,18 @@
     "biztos": false,
     "ellenorizve": "2026-12-09"
   },
+  "Frieren: Replica Ruins": {
+    "id": "473696",
+    "nev": "Frieren: Replica Ruins",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
   "Fromage": {
     "id": "384213",
     "nev": "Fromage",

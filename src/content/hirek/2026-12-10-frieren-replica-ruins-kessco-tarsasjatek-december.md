@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 19:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Frieren: Replica Ruins: a BGG szerint nincs magyar kiadása (BGG #473696)"
 ---
 
 Asztalra költözik a *Frieren: Beyond Journey's End* című népszerű fantasy-anime egyik legemlékezetesebb története. Az amerikai KessCo a Crunchyroll licencével adja ki a **Frieren: Replica Ruins** című társasjátékot, amely az ICv2 december 10-i beszámolója szerint még ebben a hónapban megjelenik az amerikai boltokban. A kiadó nemrég a [Final Fantasy-társasjátékának sikeres Kickstarter-kampányával](/hirek/2026-11-20-final-fantasy-origins-of-light-kickstarter-1-7-millio-zarult/) hívta fel magára a figyelmet.
