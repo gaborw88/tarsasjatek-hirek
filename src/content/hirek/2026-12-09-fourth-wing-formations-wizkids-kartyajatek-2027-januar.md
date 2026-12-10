@@ -1,10 +1,16 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Kártyával védik Navarre-t: olcsó Fourth Wing-kártyajátékot ad ki a WizKids"
-description: "A WizKids januárban boltokba küldi a Fourth Wing: Formations című kártyajátékot, amely Rebecca Yarros népszerű regénye alapján készült, és a klasszikus Kings in the Corner pasziánszszerű játékra épül. Az ára mindössze 19,99 dollár."
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 07:01
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Kártyával védik Navarre-t: olcsó Fourth Wing-kártyajátékot ad ki a WizKids'
+description: 'A WizKids januárban boltokba küldi a Fourth Wing: Formations című kártyajátékot, amely Rebecca Yarros népszerű regénye alapján készült, és a klasszikus Kings in the Corner pasziánszszerű játékra épül. Az ára mindössze 19,99 dollár.'
 date: 2026-12-09T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -14,20 +20,21 @@ tags:
   - Kártyajáték
   - Fourth Wing
 jatekok:
-  - "Fourth Wing: Formations"
-  - "EXIT: Das Spiel – Fourth Wing: Das erste Jahr"
-imageSuggestion: "Hivatalos sajtóképet nem találtam: a WizKids termékoldalát a kereső nem adta ki, a bolti előrendelési oldalak képei nem a kiadó sajtóanyagai. Megoldás: a WizKids honlapján (Fourth Wing: Formations termékoldal) keress dobozképet – javasolt forrásmegjelölés: Kép: WizKids –, vagy kérj képet a kiadótól. Kép nélkül is rendben van."
-sources:
-  - name: ICv2 – WizKids Reveals Low Cost 'Fourth Wing' Card Game
-    url: https://icv2.com/articles/news/view/64046/wizkids-reveals-low-cost-fourth-wing-card-game
-  - name: "Board Game Bliss – Fourth Wing: Formations – The Card Game (előrendelés)"
-    url: https://www.boardgamebliss.com/collections/available-for-pre-order/products/fourth-wing-formations-the-card-game
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 07:01
-approvedBy: ""
-chiefApprovedBy: ""
+  - 'Fourth Wing: Formations'
+  - 'EXIT: Das Spiel – Fourth Wing: Das erste Jahr'
 magyarCimek: |-
   Fourth Wing: Formations: a BGG szerint nincs magyar kiadása (BGG #483961, bizonytalan találat – ellenőrizd, jó játék-e)
   EXIT: Das Spiel – Fourth Wing: Das erste Jahr: a BGG szerint nincs magyar kiadása (BGG #475427)
+youtube: ''
+image: /images/uploads/Fourth Wing Formations.jpg
+imageAlt: ''
+imageCredit: 'Kép: WizKids'
+imageSuggestion: 'Hivatalos sajtóképet nem találtam: a WizKids termékoldalát a kereső nem adta ki, a bolti előrendelési oldalak képei nem a kiadó sajtóanyagai. Megoldás: a WizKids honlapján (Fourth Wing: Formations termékoldal) keress dobozképet – javasolt forrásmegjelölés: Kép: WizKids –, vagy kérj képet a kiadótól. Kép nélkül is rendben van.'
+sources:
+  - name: ICv2 – WizKids Reveals Low Cost 'Fourth Wing' Card Game
+    url: https://icv2.com/articles/news/view/64046/wizkids-reveals-low-cost-fourth-wing-card-game
+  - name: 'Board Game Bliss – Fourth Wing: Formations – The Card Game (előrendelés)'
+    url: https://www.boardgamebliss.com/collections/available-for-pre-order/products/fourth-wing-formations-the-card-game
 ---
 
 Újabb asztali játék épül Rebecca Yarros sikerregényére: a **WizKids** bejelentette a **Fourth Wing: Formations** című kártyajátékot, amely az ICv2 szerint 2027 januárjában kerül a boltokba, 19,99 dolláros ajánlott áron. Az alap a romantikus fantasy-sorozat (Empyrean) első kötete, amely magyarul *Negyedik szárny* címmel jelent meg.
