@@ -1,16 +1,15 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 11:03
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 10. 14:45
+approvedBy: Horányi Zsolt · 2026. 12. 10. 14:45
+chiefApprovedBy: ""
 title: Kooperatív folytatást és partijátékot kap a Lángművesek
-description: 'A Flamecraft (magyarul: Lángművesek) kiadója, a Cardboard Alchemy két új játékot jelentett be a sárkányos világban: a kooperatív Flamebound 2028-ra, a Flamecraft Party nevű kártyás partijáték 2027-re várható.'
+description: "A Flamecraft (magyarul: Lángművesek) kiadója, a Cardboard Alchemy két új játékot jelentett be a sárkányos világban: a kooperatív Flamebound 2028-ra, a Flamecraft Party nevű kártyás partijáték 2027-re várható."
 date: 2026-12-10T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,20 +18,20 @@ tags:
   - Cardboard Alchemy
   - Lángművesek
 jatekok:
-  - 'Flamecraft #336986'
-  - 'Flamebound #484103'
-  - 'Flamecraft Party #484105'
+  - "Flamecraft #336986"
+  - "Flamebound #484103"
+  - "Flamecraft Party #484105"
   - Flamecraft Duals
 magyarCimek: |-
   Flamecraft → Lángművesek (Cardboard Alchemy, Lucky Duck Games, Gémklub, 2022; BGG #336986)
   Flamebound: a BGG szerint nincs magyar kiadása (BGG #484103)
   Flamecraft Party: a BGG szerint nincs magyar kiadása (BGG #484105)
   Flamecraft Duals: a BGG szerint nincs magyar kiadása (BGG #439305)
-youtube: ''
+youtube: ""
 image: /images/uploads/Flamecraft.jpg
-imageAlt: ''
-imageCredit: 'Kép: Cardboard Alchemy'
-imageSuggestion: 'Az új játékokhoz hivatalos sajtóképet nem találtam (a Backseat Gamer képe a portál saját illusztrációja, azt ne használjuk). Érdemes megnézni a Cardboard Alchemy Flamecraft-oldalát (https://cardboardalchemy.com/flamecraft/) – onnan a Flamecraft dobozképe használható, javasolt forrásmegjelölés: Kép: Cardboard Alchemy –, vagy képet kérni a kiadótól. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Cardboard Alchemy"
+imageSuggestion: "Az új játékokhoz hivatalos sajtóképet nem találtam (a Backseat Gamer képe a portál saját illusztrációja, azt ne használjuk). Érdemes megnézni a Cardboard Alchemy Flamecraft-oldalát (https://cardboardalchemy.com/flamecraft/) – onnan a Flamecraft dobozképe használható, javasolt forrásmegjelölés: Kép: Cardboard Alchemy –, vagy képet kérni a kiadótól. Kép nélkül is rendben van."
 sources:
   - name: "Backseat Gamer – Flamebound: Flamecraft's Dragons Head Out in a Co-op Sequel"
     url: https://www.backseatgamer.com/news/flamebound-flamecrafts-dragons-head-out-in-a-co-op-sequel
