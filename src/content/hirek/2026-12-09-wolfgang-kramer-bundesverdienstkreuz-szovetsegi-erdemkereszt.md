@@ -1,10 +1,16 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
+approvedBy: ''
+chiefApprovedBy: ''
 title: Szövetségi Érdemkeresztet kapott Wolfgang Kramer, a 6 nimmt! és a Heimlich & Co. szerzője
-description: "A 84 éves német játéktervezőt nem a díjnyertes játékaiért, hanem önkéntes munkájáért tüntették ki: játékszemináriumokat tart, iskolákban és idősotthonban szervez játékdélutánokat, és társalapítója volt a német játékszerzők szövetségének."
+description: 'A 84 éves német játéktervezőt nem a díjnyertes játékaiért, hanem önkéntes munkájáért tüntették ki: játékszemináriumokat tart, iskolákban és idősotthonban szervez játékdélutánokat, és társalapítója volt a német játékszerzők szövetségének.'
 date: 2026-12-09T18:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,15 +26,6 @@ jatekok:
   - El Grande
   - Tikal
   - Torres
-imageSuggestion: "Hivatalos sajtókép (a kitüntetés tárgyáról, személy nélkül) Baden-Württemberg tartomány sajtóoldalán: https://www.baden-wuerttemberg.de/de/service/media/mid/oezdemir-wuerdigt-herausragendes-ehrenamtliches-engagement – javasolt forrásmegjelölés: Kép: Staatsministerium Baden-Württemberg / Franziska Kraufmann. (A csoportképet valódi személyek miatt ne használjuk.) Kép nélkül is rendben van."
-sources:
-  - name: Staatsministerium Baden-Württemberg – Herausragendes ehrenamtliches Engagement gewürdigt
-    url: https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/herausragendes-ehrenamtliches-engagement-gewuerdigt
-  - name: Brettspiel-News.de – Wolfgang Kramer erhält das Bundesverdienstkreuz
-    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16664-wolfgang-kramer-erh-lt-das-bundesverdienstkreuz-f-r-sein-ehrenamt-am-spieltisch
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
-approvedBy: ""
-chiefApprovedBy: ""
 magyarCimek: |-
   6 nimmt! → Vigyáz(z)6! (AMIGO, Piatnik Distribution, 1998, 2001, 2011, 2014; BGG #432)
   Heimlich & Co.: a BGG szerint nincs magyar kiadása (BGG #382)
@@ -36,13 +33,23 @@ magyarCimek: |-
   El Grande → VAN MAGYAR KIADÁS (Gémklub, 2024), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #93)
   Tikal → VAN MAGYAR KIADÁS (Gémklub, Rio Grande Games, 2005), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #54)
   Torres: a BGG szerint nincs magyar kiadása (BGG #88)
+youtube: ''
+image: /images/uploads/Gr_Verdienstkreuz_BVK.jpg
+imageAlt: Der Verdienstorden der Bundesrepublik Deutschland
+imageCredit: 'Kép: Wikipedia'
+imageSuggestion: 'Hivatalos sajtókép (a kitüntetés tárgyáról, személy nélkül) Baden-Württemberg tartomány sajtóoldalán: https://www.baden-wuerttemberg.de/de/service/media/mid/oezdemir-wuerdigt-herausragendes-ehrenamtliches-engagement – javasolt forrásmegjelölés: Kép: Staatsministerium Baden-Württemberg / Franziska Kraufmann. (A csoportképet valódi személyek miatt ne használjuk.) Kép nélkül is rendben van.'
+sources:
+  - name: Staatsministerium Baden-Württemberg – Herausragendes ehrenamtliches Engagement gewürdigt
+    url: https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/herausragendes-ehrenamtliches-engagement-gewuerdigt
+  - name: Brettspiel-News.de – Wolfgang Kramer erhält das Bundesverdienstkreuz
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/branche/16664-wolfgang-kramer-erh-lt-das-bundesverdienstkreuz-f-r-sein-ehrenamt-am-spieltisch
 ---
 
 Németország egyik legsikeresebb társasjáték-tervezője, Wolfgang Kramer megkapta a Németországi Szövetségi Köztársaság Érdemrendjének Érdemkeresztjét (Verdienstkreuz am Bande), amelyet a köznyelv egyszerűen Bundesverdienstkreuznak hív. A kitüntetést december 5-én, az önkéntesség nemzetközi napján adta át Cem Özdemir, Baden-Württemberg miniszterelnöke a stuttgarti Új Kastélyban, ahol összesen húsz, a tartományban élő polgárt ismertek el.
 
 ## Nem a díjakért, hanem az önkéntes munkáért
 
-A tartományi kormány közleménye szerint a 84 éves, stuttgarti Kramert elsősorban társadalmi szerepvállalásáért tüntették ki. Önkéntesként játékszemináriumokat tart népfőiskolákon (Volkshochschule), előadásokat ad, és játékalkalmakat szervez egy idősotthonban, városi könyvtárakban, iskolákban és egy gyermekotthonban. 1991-ben más szerzőkkel együtt alapította meg a német játékszerzők érdekvédelmi szervezetét, a Spiele-Autoren-Zunftot (SAZ), amelynek tiszteletbeli elnöke is volt, és amelyet ma is támogat.
+A tartományi kormány közleménye szerint a 84 éves, stuttgarti Wolfgang Kramert elsősorban társadalmi szerepvállalásáért tüntették ki. Önkéntesként játékszemináriumokat tart felnőtt- és továbbképzési intézményekben (Volkshochschule), előadásokat ad, és játékalkalmakat szervez egy idősotthonban, városi könyvtárakban, iskolákban és egy gyermekotthonban. 1991-ben más szerzőkkel együtt alapította meg a német játékszerzők érdekvédelmi szervezetét, a Spiele-Autoren-Zunftot (SAZ), amelynek tiszteletbeli elnöke is volt, és amelyet ma is támogat.
 
 ## Ötszörös Spiel des Jahres-győztes
 
