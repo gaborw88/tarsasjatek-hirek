@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 22:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Carl von Linné → VAN MAGYAR KIADÁS (Vagabund, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #462012)"
 ---
 
 Magyar nyelven is megjelent a **Carl von Linné**, **Michal Peichl** idei stratégiai játéka. A hazai kiadást a **Vagabund Kiadó** készítette, amely nemrég a [Shackleton Holdbázist](/hirek/2026-11-30-shackleton-holdbazis-vagabund-magyar-kiadas/) is elhozta a magyar játékosoknak. A játék magyarul is az eredeti címén kapható; a magyar szabálykönyv a dobozban található.

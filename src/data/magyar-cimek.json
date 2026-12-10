@@ -685,6 +685,27 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "Carl von Linné #462012": {
+    "id": "462012",
+    "nev": "Carl v. Linné",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Vagabund"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
   "Cascadia": {
     "id": "295947",
     "nev": "Cascadia",
