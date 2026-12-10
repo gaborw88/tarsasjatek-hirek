@@ -562,7 +562,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Café Global #462717": {
     "id": "462717",
@@ -835,7 +835,7 @@
   },
   "Chocobo's Scout Frenzy": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Clank!: A Deck-Building Adventure #201808": {
     "id": "201808",
@@ -1061,7 +1061,7 @@
   },
   "Cyberpunk TCG": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Daggerheart": {
     "hiba": "nincs találat",
@@ -1644,7 +1644,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Fourth Wing: Formations": {
     "id": "483961",
@@ -1668,7 +1668,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Fruit Fight": {
     "id": "339214",
@@ -1680,7 +1680,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Gaudí #457557": {
     "id": "457557",
@@ -1773,6 +1773,98 @@
     "biztos": false,
     "ellenorizve": "2026-11-28"
   },
+  "Great Western Trail: Argentina": {
+    "id": "364011",
+    "nev": "Great Western Trail: Argentina",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing",
+          "eggertspiele"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A nagy western utazás: Argentína"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
+  "Great Western Trail: El Paso": {
+    "id": "431305",
+    "nev": "Great Western Trail: El Paso",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
+  "Great Western Trail: New Zealand": {
+    "id": "380607",
+    "nev": "Great Western Trail: New Zealand",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Great Western Trail: Nouvelle-Zélande",
+      "Great Western Trail: Új-Zéland"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
+  "Great Western Trail: Second Edition": {
+    "id": "341169",
+    "nev": "Great Western Trail: Second Edition",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A nagy western utazás: Második kiadás"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
   "Greenwood #469383": {
     "id": "469383",
     "nev": "Greenwood",
@@ -1816,7 +1908,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Hatalom Kártyái": {
     "id": "59650",
@@ -1900,7 +1992,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Hovercraft": {
     "id": "466896",
@@ -2144,7 +2236,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Magical Athlete": {
     "id": "454103",
@@ -2183,7 +2275,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Maple Valley": {
     "id": "361958",
@@ -2346,7 +2438,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Mozquitoz #468235": {
     "id": "468235",
@@ -2379,7 +2471,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Never Have I Ever": {
     "id": "193841",
@@ -2630,7 +2722,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Pokémon Trading Card Game #2165": {
     "id": "2165",
@@ -2702,7 +2794,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Rage of the Feathered Serpent": {
     "id": "472846",
@@ -2730,7 +2822,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Rising Sun": {
     "id": "205896",
@@ -2946,7 +3038,7 @@
   },
   "Starfaring": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Stationfall #316624": {
     "id": "316624",
@@ -2970,7 +3062,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Stormlight: War for Roshar": {
     "id": "478965",
@@ -3021,7 +3113,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Tea & Rum": {
     "id": "462017",
@@ -3195,7 +3287,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "The Werewolves of Miller's Hollow #25821": {
     "id": "25821",
@@ -3320,7 +3412,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Tikal": {
     "id": "54",
@@ -3424,7 +3516,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Tokaido Duo #363183": {
     "id": "363183",
@@ -3497,7 +3589,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Trio": {
     "id": "352515",
@@ -3529,7 +3621,7 @@
   },
   "Tunnels & Trolls": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Unmatched Adventures: Teenage Mutant Ninja Turtles #425276": {
     "id": "425276",
@@ -3713,7 +3805,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-19"
+    "ellenorizve": "2026-12-10"
   },
   "Whistlewood Express": {
     "id": "455984",

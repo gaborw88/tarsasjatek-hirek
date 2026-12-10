@@ -27,6 +27,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 06:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Great Western Trail: New Zealand → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2025); lehetséges magyar cím: Great Western Trail: Nouvelle-Zélande / Great Western Trail: Új-Zéland (BGG #380607)
+  Great Western Trail: Second Edition → A nagy western utazás: Második kiadás (Delta Vision Publishing, 2022; BGG #341169)
+  Great Western Trail: Argentina → A nagy western utazás: Argentína (Delta Vision Publishing, eggertspiele, 2022; BGG #364011)
+  Great Western Trail: El Paso → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2025), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #431305)
 ---
 
 Még az ünnepek előtt magyar nyelven is boltokba kerülhet Alexander Pfister nagy sikerű marhahajtós sorozatának harmadik, záró része. A Delta Vision december 4-én jelentette be, hogy a Great Western Trail: New Zealand (magyarul: A nagy western utazás: Új-Zéland) decemberben érkezik, és a játék már előrendelhető.
