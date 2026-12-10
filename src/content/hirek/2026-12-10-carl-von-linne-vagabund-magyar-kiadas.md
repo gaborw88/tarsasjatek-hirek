@@ -2,24 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Természettudósok versenye: magyarul is megjelent a Carl von Linné"
-description: "A Vagabund Kiadó gondozásában magyar nyelven is kapható Michal Peichl 2026-os stratégiai játéka, amelyben a játékosok a svéd botanikus nyomdokain járó természettudósokként gyűjtenek és rendszereznek."
+description: A Vagabund Kiadó gondozásában magyar nyelven is kapható Michal Peichl 2026-os stratégiai játéka, amelyben a játékosok a svéd botanikus nyomdokain járó természettudósokként gyűjtenek és rendszereznek.
 date: 2026-12-10T21:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Vagabund Kiadó", "Pink Troubadour", "Carl von Linné"]
-jatekok: ["Carl von Linné #462012"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Vagabund Kiadó
+  - Pink Troubadour
+  - Carl von Linné
+jatekok:
+  - "Carl von Linné #462012"
 youtube: ""
 image: ""
 imageSuggestion: "Hivatalos dobozkép a magyar kiadó, a Vagabund Kiadó termékoldaláról: https://jojatekjoaron.hu/wp-content/uploads/carl-linne-2026-.jpg (termékoldal: https://jojatekjoaron.hu/termek/carl-linne-magyar-kiadas/) – javasolt forrásmegjelölés: Kép: Vagabund Kiadó. Alternatíva a Delta Vision termékoldalának képe: https://www.deltavision.hu/images/detailed/15/Carl_v_Linne.png (Kép: Vagabund Kiadó / Delta Vision)."
 sources:
-  - name: "Vagabund Kiadó webshop – Carl von Linné (magyar kiadás)"
-    url: "https://jojatekjoaron.hu/termek/carl-linne-magyar-kiadas/"
-  - name: "Delta Vision – Carl von Linné – Magyar kiadás (termékoldal)"
-    url: "https://www.deltavision.hu/carl-von-linne-magyar-kiadas/"
-  - name: "Meeple Mountain – Carl v. Linné (játékadatlap)"
-    url: "https://www.meeplemountain.com/boardgame/carl-v-linne/"
+  - name: Vagabund Kiadó webshop – Carl von Linné (magyar kiadás)
+    url: https://jojatekjoaron.hu/termek/carl-linne-magyar-kiadas/
+  - name: Delta Vision – Carl von Linné – Magyar kiadás (termékoldal)
+    url: https://www.deltavision.hu/carl-von-linne-magyar-kiadas/
+  - name: Meeple Mountain – Carl v. Linné (játékadatlap)
+    url: https://www.meeplemountain.com/boardgame/carl-v-linne/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 22:56
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyar nyelven is megjelent a **Carl von Linné**, **Michal Peichl** idei stratégiai játéka. A hazai kiadást a **Vagabund Kiadó** készítette, amely nemrég a [Shackleton Holdbázist](/hirek/2026-11-30-shackleton-holdbazis-vagabund-magyar-kiadas/) is elhozta a magyar játékosoknak. A játék magyarul is az eredeti címén kapható; a magyar szabálykönyv a dobozban található.
