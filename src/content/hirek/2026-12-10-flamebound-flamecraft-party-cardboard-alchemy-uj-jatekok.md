@@ -2,20 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Kooperatív folytatást és partijátékot kap a Lángművesek"
+status: ⏳ tervezet
+title: Kooperatív folytatást és partijátékot kap a Lángművesek
 description: "A Flamecraft (magyarul: Lángművesek) kiadója, a Cardboard Alchemy két új játékot jelentett be a sárkányos világban: a kooperatív Flamebound 2028-ra, a Flamecraft Party nevű kártyás partijáték 2027-re várható."
 date: 2026-12-10T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Cardboard Alchemy", "Lángművesek"]
-jatekok: ["Flamecraft #336986", "Flamebound #484103", "Flamecraft Party #484105", "Flamecraft Duals"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Cardboard Alchemy
+  - Lángművesek
+jatekok:
+  - "Flamecraft #336986"
+  - "Flamebound #484103"
+  - "Flamecraft Party #484105"
+  - Flamecraft Duals
 imageSuggestion: "Az új játékokhoz hivatalos sajtóképet nem találtam (a Backseat Gamer képe a portál saját illusztrációja, azt ne használjuk). Érdemes megnézni a Cardboard Alchemy Flamecraft-oldalát (https://cardboardalchemy.com/flamecraft/) – onnan a Flamecraft dobozképe használható, javasolt forrásmegjelölés: Kép: Cardboard Alchemy –, vagy képet kérni a kiadótól. Kép nélkül is rendben van."
 sources:
   - name: "Backseat Gamer – Flamebound: Flamecraft's Dragons Head Out in a Co-op Sequel"
-    url: "https://www.backseatgamer.com/news/flamebound-flamecrafts-dragons-head-out-in-a-co-op-sequel"
-  - name: "Brettspielbox – Brettspiel News 49/2026"
-    url: "https://brettspielbox.de/brettspielbox-brettspiel-news-49-2026/"
+    url: https://www.backseatgamer.com/news/flamebound-flamecrafts-dragons-head-out-in-a-co-op-sequel
+  - name: Brettspielbox – Brettspiel News 49/2026
+    url: https://brettspielbox.de/brettspielbox-brettspiel-news-49-2026/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 11:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Két új játékkal bővül a 2022-es sikerjáték, a Flamecraft (magyarul: *Lángművesek*) sárkányos világa. A brit **Cardboard Alchemy** december elején hivatalosan is bejelentette a **Flamebound** című kooperatív folytatást, emellett egy könnyed partijáték, a **Flamecraft Party** is készül.
