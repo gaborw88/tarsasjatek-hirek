@@ -1,5 +1,5 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
@@ -7,15 +7,14 @@ egyeztetes:
   - uzenet: |-
       https://www.fantasyflightgames.com/product/marvel-champions-the-card-game/
       oldalon találtam a játék összes kiegészítőjéről egy képet azt a képet formáztam 800 x 450 pixelre és azt tettem a cikkhez.
-    szerzo: ''
-    ido: ''
+    szerzo: Horányi Zsolt
+    ido: 2026. 12. 10. 12:31
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Új alapdobozzal indul újra a Marvel Champions: Wolverine, Black Widow, Miles Morales és Ms. Marvel nyitja a második kötetet'
-description: 'Hét év után új alapdobozt kap a Fantasy Flight Games kooperatív kártyajátéka: 2027 májusában négy új hőssel és kampánnyal jön a „második kötet”, a régi lapok továbbra is használhatók maradnak.'
+lastEditedBy: Horányi Zsolt · 2026. 12. 10. 12:31
+approvedBy: Horányi Zsolt · 2026. 12. 10. 12:31
+chiefApprovedBy: ""
+title: "Új alapdobozzal indul újra a Marvel Champions: Wolverine, Black Widow, Miles Morales és Ms. Marvel nyitja a második kötetet"
+description: "Hét év után új alapdobozt kap a Fantasy Flight Games kooperatív kártyajátéka: 2027 májusában négy új hőssel és kampánnyal jön a „második kötet”, a régi lapok továbbra is használhatók maradnak."
 date: 2026-12-09T19:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -25,13 +24,13 @@ tags:
   - Marvel Champions
   - Kártyajáték
 jatekok:
-  - 'Marvel Champions: The Card Game'
-magyarCimek: 'Marvel Champions: The Card Game: a BGG szerint nincs magyar kiadása (BGG #285774)'
-youtube: ''
+  - "Marvel Champions: The Card Game"
+magyarCimek: "Marvel Champions: The Card Game: a BGG szerint nincs magyar kiadása (BGG #285774)"
+youtube: ""
 image: /images/uploads/Marvel Champions.jpg
-imageAlt: 'Kép: Fantasy Flight Games - Marvel Champions The Card Game and Expansions'
-imageCredit: ''
-imageSuggestion: 'Hivatalos kiadói termékoldal (dobozkép, hősképek): https://www.fantasyflightgames.com/product/marvel-champions-core-set/ – javasolt forrásmegjelölés: Kép: Fantasy Flight Games'
+imageAlt: "Kép: Fantasy Flight Games - Marvel Champions The Card Game and Expansions"
+imageCredit: ""
+imageSuggestion: "Hivatalos kiadói termékoldal (dobozkép, hősképek): https://www.fantasyflightgames.com/product/marvel-champions-core-set/ – javasolt forrásmegjelölés: Kép: Fantasy Flight Games"
 sources:
   - name: "ICv2 – Fantasy Flight Games Unveils Refreshed 'Marvel Champions: The Card Game' Core Set"
     url: https://icv2.com/articles/news/view/64070/fantasy-flight-games-unveils-refreshed-marvel-champions-the-card-game-core-set
@@ -41,6 +40,7 @@ sources:
     url: https://www.fandompulse.com/p/fantasy-flight-games-resets-marvel
   - name: The Board Game Collection – Marvel Champions Is Getting a New Core Set in May 2027
     url: https://theboardgamecollection.com/marvel-champions-new-core-set-volume-2/
+jelzes: 💬 1
 ---
 
 Hét évvel a megjelenése után teljesen új alapdobozt kap a Fantasy Flight Games kooperatív szuperhősös kártyajátéka, a Marvel Champions: The Card Game. A bejelentés a kiadó december 4-i, a philadelphiai [PAX Unplugged](/hirek/2026-12-04-pax-unplugged-2026-philadelphia-ujdonsagok-elozetesek/) rendezvényen tartott éves bemutatóján (In-Flight Report) hangzott el, ahol a cég [a Rettegés Arkhamban: A kártyajáték digitális változatát](/hirek/2026-12-06-arkham-horror-kartyajatek-digitalis-kiadas-steam-2027/) is bejelentette. Az ICv2 beszámolója szerint az új alapdoboz 2027. május 21-én kerül a boltokba, 69,99 dolláros ajánlott áron.
