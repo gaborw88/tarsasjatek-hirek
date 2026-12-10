@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Társasjáték készült a Frieren animéből: a KessCo még decemberben boltokba küldi a Replica Ruinst"
 description: "A KessCo a Crunchyroll licencével kiadja a Frieren: Replica Ruins című, 2–4 fős társasjátékot, amely az anime első évadának záró eseményeit, a király sírjában zajló mágusvizsgát dolgozza fel. A játék az ICv2 szerint még decemberben kerül az amerikai boltokba."
 date: 2026-12-10T18:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "KessCo", "Frieren", "Anime-adaptáció", "Megjelenések"]
-jatekok: ["Frieren: Replica Ruins"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - KessCo
+  - Frieren
+  - Anime-adaptáció
+  - Megjelenések
+jatekok:
+  - "Frieren: Replica Ruins"
 imageSuggestion: "Hivatalos sajtóképet nem találtam: a KessCo saját termékoldala a keresőben nem jelent meg, a dobozkép csak webáruházaknál (Miniature Market, Noble Knight) látható, azokat nem javaslom. Kérj képet a KessCótól, vagy nézd meg a kiadó honlapját – kép nélkül is rendben van."
 sources:
   - name: "ICv2 – KessCo Sends 'Frieren: Replica Ruins' Board Game to Retail Soon"
-    url: "https://icv2.com/articles/news/view/64075/kessco-sends-frieren-replica-ruins-board-game-retail-soon"
+    url: https://icv2.com/articles/news/view/64075/kessco-sends-frieren-replica-ruins-board-game-retail-soon
   - name: "Noble Knight Games – Frieren: Replica Ruins (termékadatlap)"
-    url: "https://www.nobleknight.com/P/2148523545/Frieren---Replica-Ruins"
+    url: https://www.nobleknight.com/P/2148523545/Frieren---Replica-Ruins
   - name: "Miniature Market – Frieren: Replica Ruins (termékadatlap)"
-    url: "https://www.miniaturemarket.com/Frieren-Replica-Ruins-Preorder/KES3171"
+    url: https://www.miniaturemarket.com/Frieren-Replica-Ruins-Preorder/KES3171
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 19:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Asztalra költözik a *Frieren: Beyond Journey's End* című népszerű fantasy-anime egyik legemlékezetesebb története. Az amerikai KessCo a Crunchyroll licencével adja ki a **Frieren: Replica Ruins** című társasjátékot, amely az ICv2 december 10-i beszámolója szerint még ebben a hónapban megjelenik az amerikai boltokban. A kiadó nemrég a [Final Fantasy-társasjátékának sikeres Kickstarter-kampányával](/hirek/2026-11-20-final-fantasy-origins-of-light-kickstarter-1-7-millio-zarult/) hívta fel magára a figyelmet.
