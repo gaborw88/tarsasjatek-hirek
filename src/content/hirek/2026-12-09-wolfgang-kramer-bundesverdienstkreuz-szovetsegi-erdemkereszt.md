@@ -1,16 +1,15 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 23:03
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 10. 13:42
+approvedBy: Horányi Zsolt · 2026. 12. 10. 13:42
+chiefApprovedBy: ""
 title: Szövetségi Érdemkeresztet kapott Wolfgang Kramer, a 6 nimmt! és a Heimlich & Co. szerzője
-description: 'A 84 éves német játéktervezőt nem a díjnyertes játékaiért, hanem önkéntes munkájáért tüntették ki: játékszemináriumokat tart, iskolákban és idősotthonban szervez játékdélutánokat, és társalapítója volt a német játékszerzők szövetségének.'
+description: "A 84 éves német játéktervezőt nem a díjnyertes játékaiért, hanem önkéntes munkájáért tüntették ki: játékszemináriumokat tart, iskolákban és idősotthonban szervez játékdélutánokat, és társalapítója volt a német játékszerzők szövetségének."
 date: 2026-12-09T18:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -33,11 +32,11 @@ magyarCimek: |-
   El Grande → VAN MAGYAR KIADÁS (Gémklub, 2024), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #93)
   Tikal → VAN MAGYAR KIADÁS (Gémklub, Rio Grande Games, 2005), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #54)
   Torres: a BGG szerint nincs magyar kiadása (BGG #88)
-youtube: ''
+youtube: ""
 image: /images/uploads/Gr_Verdienstkreuz_BVK.jpg
 imageAlt: Der Verdienstorden der Bundesrepublik Deutschland
-imageCredit: 'Kép: Wikipedia'
-imageSuggestion: 'Hivatalos sajtókép (a kitüntetés tárgyáról, személy nélkül) Baden-Württemberg tartomány sajtóoldalán: https://www.baden-wuerttemberg.de/de/service/media/mid/oezdemir-wuerdigt-herausragendes-ehrenamtliches-engagement – javasolt forrásmegjelölés: Kép: Staatsministerium Baden-Württemberg / Franziska Kraufmann. (A csoportképet valódi személyek miatt ne használjuk.) Kép nélkül is rendben van.'
+imageCredit: "Kép: Wikipedia"
+imageSuggestion: "Hivatalos sajtókép (a kitüntetés tárgyáról, személy nélkül) Baden-Württemberg tartomány sajtóoldalán: https://www.baden-wuerttemberg.de/de/service/media/mid/oezdemir-wuerdigt-herausragendes-ehrenamtliches-engagement – javasolt forrásmegjelölés: Kép: Staatsministerium Baden-Württemberg / Franziska Kraufmann. (A csoportképet valódi személyek miatt ne használjuk.) Kép nélkül is rendben van."
 sources:
   - name: Staatsministerium Baden-Württemberg – Herausragendes ehrenamtliches Engagement gewürdigt
     url: https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/herausragendes-ehrenamtliches-engagement-gewuerdigt
