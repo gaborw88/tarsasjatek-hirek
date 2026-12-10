@@ -1,20 +1,31 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 10:58
+approvedBy: ''
+chiefApprovedBy: ''
 title: Kirúgták társalapítóját a The Command Zone Magic-podcastból
-description: "A népszerű Magic: The Gathering Commander-podcast, a The Command Zone azonnali hatállyal megvált társalapítójától, Jimmy Wongtól, miután a műsor szerint rasszista kijelentéseket tett egy New York-i gyilkosság kapcsán. A rajongótábor megosztott."
+description: 'A népszerű Magic: The Gathering Commander-podcast, a The Command Zone azonnali hatállyal megvált társalapítójától, Jimmy Wongtól, miután a műsor szerint rasszista kijelentéseket tett egy New York-i gyilkosság kapcsán. A rajongótábor megosztott.'
 date: 2026-12-09T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
 tags:
   - Iparági hírek
-  - "Magic: The Gathering"
+  - 'Magic: The Gathering'
   - The Command Zone
   - Podcast
 jatekok:
-  - "Magic: The Gathering"
+  - 'Magic: The Gathering'
+magyarCimek: 'Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)'
+youtube: ''
+image: /images/uploads/Magig the Gatering.jpg
+imageAlt: ''
+imageCredit: ''
 imageSuggestion: Személyes ügyről szóló iparági hír, hivatalos sajtókép nincs (valódi személyről készült fotót ne használjunk). Kép nélkül is rendben van; legfeljebb egy semleges, saját Magic-kártyás illusztráció jöhet szóba.
 sources:
   - name: GamesRadar+ – MTG podcast Command Zone fires Jimmy Wong over "racist rhetoric"
@@ -25,10 +36,6 @@ sources:
     url: https://mtginsider.com/jimmy-wong-removed-command-zone/
   - name: Jimmy Wong bejegyzése az X-en
     url: https://x.com/jfwong/status/2130351742957330629
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 09. 10:58
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
 ---
 
 A Magic: The Gathering egyik legnézettebb tartalomgyártója, a **The Command Zone** hétfőn, december 7-én bejelentette, hogy azonnali hatállyal megvált társalapítójától és műsorvezetőjétől, **Jimmy Wongtól**. A 2014-ben indult heti podcast a kártyajáték Commander nevű, többszemélyes játékmódjával foglalkozik; YouTube-csatornájának az MTG Insider szerint több mint 900 ezer feliratkozója van, *Game Knights* című, hírességeket is felvonultató játéksorozatát pedig rendszeresen százezrek nézik. A műsort Wong Josh Lee Kwai-jal közösen alapította.
