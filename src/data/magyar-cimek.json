@@ -1511,6 +1511,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-09"
   },
+  "Flamebound #484103": {
+    "id": "484103",
+    "nev": "FlameBound",
+    "tipus": "boardgame",
+    "ev": 2028,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
   "Flamecraft": {
     "id": "336986",
     "nev": "Flamecraft",
@@ -1551,6 +1563,71 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Flamecraft #336986": {
+    "id": "336986",
+    "nev": "Flamecraft",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian deluxe edition",
+        "kiadok": [
+          "Cardboard Alchemy",
+          "Lucky Duck Games"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Cardboard Alchemy",
+          "Lucky Duck Games"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Lángművesek"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
+  "Flamecraft Duals": {
+    "id": "439305",
+    "nev": "Flamecraft Duals",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
+  },
+  "Flamecraft Party #484105": {
+    "id": "484105",
+    "nev": "Flamecraft Party",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-10"
   },
   "Florafiora": {
     "id": "286270",

@@ -26,6 +26,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 11:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Flamecraft → Lángművesek (Cardboard Alchemy, Lucky Duck Games, Gémklub, 2022; BGG #336986)
+  Flamebound: a BGG szerint nincs magyar kiadása (BGG #484103)
+  Flamecraft Party: a BGG szerint nincs magyar kiadása (BGG #484105)
+  Flamecraft Duals: a BGG szerint nincs magyar kiadása (BGG #439305)
 ---
 
 Két új játékkal bővül a 2022-es sikerjáték, a Flamecraft (magyarul: *Lángművesek*) sárkányos világa. A brit **Cardboard Alchemy** december elején hivatalosan is bejelentette a **Flamebound** című kooperatív folytatást, emellett egy könnyed partijáték, a **Flamecraft Party** is készül.
