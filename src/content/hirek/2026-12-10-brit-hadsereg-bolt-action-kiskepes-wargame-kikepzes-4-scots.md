@@ -2,20 +2,28 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "A brit hadsereg is asztalhoz ül: Bolt Action-alapú játékkal képzik a fiatal parancsnokokat"
-description: "A Royal Regiment of Scotland 4. zászlóalja a Warlord Games segítségével a Bolt Action második világháborús figurás játék leegyszerűsített változatát használja kiképzési eszközként."
+description: A Royal Regiment of Scotland 4. zászlóalja a Warlord Games segítségével a Bolt Action második világháborús figurás játék leegyszerűsített változatát használja kiképzési eszközként.
 date: 2026-12-10T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Wargame", "Warlord Games", "Bolt Action", "Iparági hírek"]
-jatekok: ["Bolt Action"]
+author: Szerkesztőség
+tags:
+  - Wargame
+  - Warlord Games
+  - Bolt Action
+  - Iparági hírek
+jatekok:
+  - Bolt Action
 sources:
   - name: "Tabletop Sentinel – In The Army Now: From Tabletop to Training Ground... The British Army Turns to Bolt Action"
-    url: "https://www.tabletopsentinel.com/news/historical/in-the-army-now-from-tabletop-to-training-ground-the-british-army-turns-to-bolt-action"
-  - name: "Backseat Gamer – British Army Battalion Trains Junior Leaders With Bolt Action"
-    url: "https://www.backseatgamer.com/news/british-army-battalion-trains-junior-leaders-with-bolt-action"
+    url: https://www.tabletopsentinel.com/news/historical/in-the-army-now-from-tabletop-to-training-ground-the-british-army-turns-to-bolt-action
+  - name: Backseat Gamer – British Army Battalion Trains Junior Leaders With Bolt Action
+    url: https://www.backseatgamer.com/news/british-army-battalion-trains-junior-leaders-with-bolt-action
 imageSuggestion: "A Warlord Games december 8-i közösségi bejegyzéséhez (https://warlord-community.warlordgames.com/wargaming-with-the-professionals/) a kiadó saját képeket közölt, de az oldalt ebben a futásban nem sikerült megnyitni, ezért a kép linkjét nem tudtam ellenőrizni. Javaslat: a bejegyzés fejlécképe vagy a Bolt Action harmadik kiadásának hivatalos dobozképe a warlordgames.com oldalról – javasolt forrásmegjelölés: Kép: Warlord Games. Katonákról készült fotót ne használjunk."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 15:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A második világháborús csatákat kis figurákkal felidéző **Bolt Action** a hobbiasztalok után most egy valódi laktanyába is bekerült. A brit Warlord Games december 8-án közösségi oldalán számolt be arról, hogy a brit hadsereg egyik alakulata a játék átdolgozott változatát kiképzési eszközként használja.
