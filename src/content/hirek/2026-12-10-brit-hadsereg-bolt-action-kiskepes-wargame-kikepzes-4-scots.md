@@ -24,6 +24,7 @@ imageSuggestion: "A Warlord Games december 8-i közösségi bejegyzéséhez (htt
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 10. 15:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Bolt Action: a BGG szerint nincs magyar kiadása (BGG #127493)"
 ---
 
 A második világháborús csatákat kis figurákkal felidéző **Bolt Action** a hobbiasztalok után most egy valódi laktanyába is bekerült. A brit Warlord Games december 8-án közösségi oldalán számolt be arról, hogy a brit hadsereg egyik alakulata a játék átdolgozott változatát kiképzési eszközként használja.
