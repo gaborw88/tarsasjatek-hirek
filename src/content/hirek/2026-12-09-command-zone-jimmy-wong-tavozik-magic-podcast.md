@@ -5,7 +5,7 @@ chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-lastEditedBy: Horányi Zsolt · 2026. 12. 10. 15:02
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 11:04
 approvedBy: Horányi Zsolt · 2026. 12. 10. 15:02
 chiefApprovedBy: ""
 title: Kirúgták társalapítóját a The Command Zone Magic-podcastból
