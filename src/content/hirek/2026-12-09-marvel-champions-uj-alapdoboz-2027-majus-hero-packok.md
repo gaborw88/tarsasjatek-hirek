@@ -1,5 +1,5 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 12. 05:24"
 approved: true
 chiefApproved: true
 azonnal: false
@@ -10,13 +10,13 @@ egyeztetes:
     szerzo: Horányi Zsolt
     ido: 2026. 12. 10. 12:31
 jelzes: 💬 1
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 10. 12:31
+published: true
+publishedAt: 2026-12-12T04:24:31.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 11. 23:16
 approvedBy: Horányi Zsolt · 2026. 12. 10. 12:31
-chiefApprovedBy: ''
-title: 'Új alapdobozzal indul újra a Marvel Champions: Wolverine, Black Widow, Miles Morales és Ms. Marvel nyitja a második kötetet'
-description: 'Hét év után új alapdobozt kap a Fantasy Flight Games kooperatív kártyajátéka: 2027 májusában négy új hőssel és kampánnyal jön a „második kötet”, a régi lapok továbbra is használhatók maradnak.'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 11. 23:16
+title: "Új alapdobozzal indul újra a Marvel Champions: Wolverine, Black Widow, Miles Morales és Ms. Marvel nyitja a második kötetet"
+description: "Hét év után új alapdobozt kap a Fantasy Flight Games kooperatív kártyajátéka: 2027 májusában négy új hőssel és kampánnyal jön a „második kötet”, a régi lapok továbbra is használhatók maradnak."
 date: 2026-12-09T19:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -26,13 +26,13 @@ tags:
   - Marvel Champions
   - Kártyajáték
 jatekok:
-  - 'Marvel Champions: The Card Game'
-magyarCimek: 'Marvel Champions: The Card Game: a BGG szerint nincs magyar kiadása (BGG #285774)'
-youtube: ''
+  - "Marvel Champions: The Card Game"
+magyarCimek: "Marvel Champions: The Card Game: a BGG szerint nincs magyar kiadása (BGG #285774)"
+youtube: ""
 image: /images/uploads/Marvel Champions.jpg
-imageAlt: ''
-imageCredit: 'Kép: Fantasy Flight Games - Marvel Champions The Card Game and Expansions'
-imageSuggestion: 'Hivatalos kiadói termékoldal (dobozkép, hősképek): https://www.fantasyflightgames.com/product/marvel-champions-core-set/ – javasolt forrásmegjelölés: Kép: Fantasy Flight Games'
+imageAlt: ""
+imageCredit: "Kép: Fantasy Flight Games - Marvel Champions The Card Game and Expansions"
+imageSuggestion: "Hivatalos kiadói termékoldal (dobozkép, hősképek): https://www.fantasyflightgames.com/product/marvel-champions-core-set/ – javasolt forrásmegjelölés: Kép: Fantasy Flight Games"
 sources:
   - name: "ICv2 – Fantasy Flight Games Unveils Refreshed 'Marvel Champions: The Card Game' Core Set"
     url: https://icv2.com/articles/news/view/64070/fantasy-flight-games-unveils-refreshed-marvel-champions-the-card-game-core-set
