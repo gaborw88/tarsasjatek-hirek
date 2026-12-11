@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 12. 07:24"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 11. 14:48
+published: true
+publishedAt: 2026-12-12T06:24:31.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 11. 23:34
 approvedBy: Horányi Zsolt · 2026. 12. 11. 14:48
-chiefApprovedBy: ''
-title: 'Természettudósok versenye: magyarul is megjelent a Carl von Linné'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 11. 23:34
+title: "Természettudósok versenye: magyarul is megjelent a Carl von Linné"
 description: A Vagabund Kiadó gondozásában magyar nyelven is kapható Michal Peichl 2026-os stratégiai játéka, amelyben a játékosok a svéd botanikus nyomdokain járó természettudósokként gyűjtenek és rendszereznek.
 date: 2026-12-10T21:00:00+01:00
 type: gyujtott
@@ -20,13 +20,13 @@ tags:
   - Pink Troubadour
   - Carl von Linné
 jatekok:
-  - 'Carl von Linné #462012'
-magyarCimek: 'Carl von Linné → VAN MAGYAR KIADÁS (Vagabund, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #462012)'
-youtube: ''
+  - "Carl von Linné #462012"
+magyarCimek: "Carl von Linné → VAN MAGYAR KIADÁS (Vagabund, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #462012)"
+youtube: ""
 image: /images/uploads/Carl von Linné borítókép.jpg
-imageAlt: ''
-imageCredit: 'Kép: Vagabund Kiadó'
-imageSuggestion: 'Hivatalos dobozkép a magyar kiadó, a Vagabund Kiadó termékoldaláról: https://jojatekjoaron.hu/wp-content/uploads/carl-linne-2026-.jpg (termékoldal: https://jojatekjoaron.hu/termek/carl-linne-magyar-kiadas/) – javasolt forrásmegjelölés: Kép: Vagabund Kiadó. Alternatíva a Delta Vision termékoldalának képe: https://www.deltavision.hu/images/detailed/15/Carl_v_Linne.png (Kép: Vagabund Kiadó / Delta Vision).'
+imageAlt: ""
+imageCredit: "Kép: Vagabund Kiadó"
+imageSuggestion: "Hivatalos dobozkép a magyar kiadó, a Vagabund Kiadó termékoldaláról: https://jojatekjoaron.hu/wp-content/uploads/carl-linne-2026-.jpg (termékoldal: https://jojatekjoaron.hu/termek/carl-linne-magyar-kiadas/) – javasolt forrásmegjelölés: Kép: Vagabund Kiadó. Alternatíva a Delta Vision termékoldalának képe: https://www.deltavision.hu/images/detailed/15/Carl_v_Linne.png (Kép: Vagabund Kiadó / Delta Vision)."
 sources:
   - name: Vagabund Kiadó webshop – Carl von Linné (magyar kiadás)
     url: https://jojatekjoaron.hu/termek/carl-linne-magyar-kiadas/
