@@ -2,6 +2,11 @@
 status: ✅ megjelent
 approved: true
 chiefApproved: true
+azonnal: false
+egyeztetes:
+  - uzenet: Kicseréltem a képet jól méretezett képre.
+    szerzo: ''
+    ido: ''
 published: true
 publishedAt: 2026-11-22T01:23:49.000Z
 lastEditedBy: Weszprémy Gábor · 2026. 11. 22. 02:23
@@ -19,16 +24,16 @@ tags:
   - Mesterséges intelligencia
   - Szerzői jog
 jatekok: []
-magyarCimek: ""
-youtube: ""
-image: /images/uploads/pasted-image-1793794154054.png
-imageAlt: ""
-imageCredit: "Kép: Wizards of the Coast"
-imageSuggestion: "Iparági, jogi hír, hivatalos sajtókép nincs hozzá. Ha kell kép, a Wizards of the Coast vagy a Dungeons & Dragons hivatalos logója jöhet szóba a cég sajtó- vagy arculati oldaláról (a szerkesztőnek kell megkeresnie) – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
+magyarCimek: ''
+youtube: ''
+image: /images/uploads/Wizards of the coasts.jpg
+imageAlt: ''
+imageCredit: 'Kép: Wizards of the Coast'
+imageSuggestion: 'Iparági, jogi hír, hivatalos sajtókép nincs hozzá. Ha kell kép, a Wizards of the Coast vagy a Dungeons & Dragons hivatalos logója jöhet szóba a cég sajtó- vagy arculati oldaláról (a szerkesztőnek kell megkeresnie) – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van.'
 sources:
   - name: "Wargamer – Mollie Russell: Wizards of the Coast shares AI copyright settlement money with D&D's authors"
     url: https://www.wargamer.com/dnd/anthropic-settlement
-  - name: "EN World – Christian Hoffer: Wizards of the Coast to share payout of Anthropic copyright settlement with authors of stolen work"
+  - name: 'EN World – Christian Hoffer: Wizards of the Coast to share payout of Anthropic copyright settlement with authors of stolen work'
     url: https://www.enworld.org/threads/wizards-of-the-coast-to-share-payout-of-anthropic-copyright-settlement-with-authors-of-stolen-work.721447/
   - name: NBC News – AI company Anthropic agrees to pay $1.5B to settle lawsuit with authors
     url: https://www.nbcnews.com/tech/tech-news/anthropic-settlement-lawsuit-authors-rcna229422
