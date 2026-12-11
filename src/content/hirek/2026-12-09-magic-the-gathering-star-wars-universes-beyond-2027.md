@@ -1,42 +1,42 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 11. 23:24"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 11. 16:17
+published: true
+publishedAt: 2026-12-11T22:24:31.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 11. 22:27
 approvedBy: Horányi Zsolt · 2026. 12. 11. 16:17
-chiefApprovedBy: ''
-title: 'Egy messzi-messzi galaxisban is lehet lapot húzni: 2027-ben érkezik a Magic: The Gathering – Star Wars'
-description: 'A Wizards of the Coast többéves együttműködést kötött a Lucasfilmmel: 2027-ben Universes Beyond-készlet jelenik meg a Magic: The Gatheringhez a Star Wars világából. A bejelentés azért is érdekes, mert a Star Wars-licencnek már van egy sikeres gyűjtögetős kártyajátéka, a Fantasy Flight Star Wars: Unlimitedje.'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 11. 22:27
+title: "Egy messzi-messzi galaxisban is lehet lapot húzni: 2027-ben érkezik a Magic: The Gathering – Star Wars"
+description: "A Wizards of the Coast többéves együttműködést kötött a Lucasfilmmel: 2027-ben Universes Beyond-készlet jelenik meg a Magic: The Gatheringhez a Star Wars világából. A bejelentés azért is érdekes, mert a Star Wars-licencnek már van egy sikeres gyűjtögetős kártyajátéka, a Fantasy Flight Star Wars: Unlimitedje."
 date: 2026-12-09T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
 tags:
   - Kiadói hírek
   - Wizards of the Coast
-  - 'Magic: The Gathering'
+  - "Magic: The Gathering"
   - Gyűjtögetős kártyajáték
   - Star Wars
 jatekok:
-  - 'Magic: The Gathering'
-  - 'Star Wars: Unlimited'
+  - "Magic: The Gathering"
+  - "Star Wars: Unlimited"
 magyarCimek: |-
   Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
   Star Wars: Unlimited: a BGG szerint nincs magyar kiadása (BGG #387866)
-youtube: ''
+youtube: ""
 image: /images/uploads/Star Wars Unlimited.jpg
-imageAlt: ''
-imageCredit: 'Kép: Fantasy Flight Publishing, Inc.'
-imageSuggestion: 'Hivatalos sajtókép egyelőre nincs: a bejelentés egy 45 másodperces előzetes és közösségi médiás bejegyzések formájában jelent meg (Magic Bluesky-poszt: https://bsky.app/profile/magic.wizards.com/post/3n46d4zyasw26). A starwars.com bejelentését nem sikerült megnyitni, ott lehet hivatalos kulcskép. Ha nincs, a korábbi cikkeinknél feltöltött Wizards of the Coast-logó újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Fantasy Flight Publishing, Inc."
+imageSuggestion: "Hivatalos sajtókép egyelőre nincs: a bejelentés egy 45 másodperces előzetes és közösségi médiás bejegyzések formájában jelent meg (Magic Bluesky-poszt: https://bsky.app/profile/magic.wizards.com/post/3n46d4zyasw26). A starwars.com bejelentését nem sikerült megnyitni, ott lehet hivatalos kulcskép. Ha nincs, a korábbi cikkeinknél feltöltött Wizards of the Coast-logó újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
 sources:
   - name: "ICv2 – Can Two 'Star Wars' TCGs Coexist? WotC Will Release 'Magic: The Gathering – Star Wars'"
     url: https://icv2.com/articles/news/view/64057/can-two-star-wars-tcgs-coexist-wotc-will-release-magic-the-gathering-star-wars
   - name: Star City Games – Star Wars Announced As Magic's Next Universes Beyond Collaboration
     url: https://articles.starcitygames.com/magic-the-gathering/star-wars-announced-as-magics-next-universes-beyond-collaboration/
-  - name: 'Draftsim – Magic: The Gathering Announces Official Star Wars Crossover Set for 2027'
+  - name: "Draftsim – Magic: The Gathering Announces Official Star Wars Crossover Set for 2027"
     url: https://draftsim.com/mtg-star-wars-announcement/
 ---
 
