@@ -1,31 +1,31 @@
 ---
-status: 👀 főszerkesztőre vár
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 08. 17:08
+published: true
+publishedAt: 2026-12-11T10:00:58.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 11. 11:00
 approvedBy: Horányi Zsolt · 2026. 12. 08. 17:08
-chiefApprovedBy: ''
-title: '159 156 darab ugyanabból a lapból: Guinness-rekordot állított fel egy Magic-gyűjtő'
-description: 'Dan Barnard, a wisconsini Green Bay gyűjtője évtizedek óta egyetlen Magic: The Gathering-lapot, a Stone Raint gyűjti; a hétvégén egy Guinness-hitelesítő jelenlétében megszámolt 159 156 példánnyal hivatalos világrekordot állított fel.'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 11. 11:00
+title: "159 156 darab ugyanabból a lapból: Guinness-rekordot állított fel egy Magic-gyűjtő"
+description: "Dan Barnard, a wisconsini Green Bay gyűjtője évtizedek óta egyetlen Magic: The Gathering-lapot, a Stone Raint gyűjti; a hétvégén egy Guinness-hitelesítő jelenlétében megszámolt 159 156 példánnyal hivatalos világrekordot állított fel."
 date: 2026-12-08T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
 tags:
-  - 'Magic: The Gathering'
+  - "Magic: The Gathering"
   - Gyűjtögetős kártyajáték
   - Gyűjtői piac
   - Rekord
 jatekok:
-  - 'Magic: The Gathering'
-magyarCimek: 'Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)'
-youtube: ''
+  - "Magic: The Gathering"
+magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
+youtube: ""
 image: /images/uploads/Magig the gatering logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: Wizards of the Coast'
+imageAlt: ""
+imageCredit: "Kép: Wizards of the Coast"
 imageSuggestion: Gyűjtői hír egy magánszemélyről, hivatalos sajtókép nincs (a beszámolók saját és helyi tévés fotókat közölnek, valódi személyről – ezeket ne használjuk). Kép nélkül is rendben van; ha mégis kell, a Wizards of the Coast általános Magic-logóját vagy -sajtóképét lehet kérni a kiadótól.
 sources:
   - name: "ICv2 – 'Magic: The Gathering' Collector Sets Guinness World Record with 159,156 Copies of a Single Card"
