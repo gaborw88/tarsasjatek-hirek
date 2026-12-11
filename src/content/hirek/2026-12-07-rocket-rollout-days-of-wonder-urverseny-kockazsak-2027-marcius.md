@@ -5,14 +5,14 @@ chiefApproved: true
 azonnal: false
 egyeztetes:
   - uzenet: Átméreteztem a képet. remélem így jó lesz.
-    szerzo: ''
-    ido: ''
+    szerzo: Horányi Zsolt
+    ido: 2026. 12. 11. 18:08
 published: true
 publishedAt: 2026-12-08T21:32:22.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 08. 20:36
+lastEditedBy: Horányi Zsolt · 2026. 12. 11. 18:08
 approvedBy: Horányi Zsolt · 2026. 12. 07. 23:17
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 08. 20:36
-title: 'Kockazsákos űrverseny: márciusban érkezik a Days of Wonder új játéka, a Rocket Rollout'
+title: "Kockazsákos űrverseny: márciusban érkezik a Days of Wonder új játéka, a Rocket Rollout"
 description: A Ticket to Ride kiadója 2027. március 26-ra ígéri a Rocket Rollout megjelenését. A két–négyfős űrkalandban saját kockakészletet épít a zsákjába minden játékos.
 date: 2026-12-07T15:00:00+01:00
 type: gyujtott
@@ -28,20 +28,21 @@ jatekok:
 magyarCimek: |-
   Rocket Rollout: a BGG szerint nincs magyar kiadása (BGG #471986)
   Ticket to Ride: a BGG szerint nincs magyar kiadása (BGG #9209)
-youtube: ''
+youtube: ""
 image: /images/uploads/Rocket Rollout.jpg
-imageAlt: ''
-imageCredit: 'Kép: Days of Wonder'
-imageSuggestion: 'Hivatalos dobozkép az Asmodee amerikai webáruházának termékoldaláról: https://store.asmodee.com/cdn/shop/files/DOWRRT0101EN-image0_2000.jpg – javasolt forrásmegjelölés: Kép: Days of Wonder / Asmodee'
+imageAlt: ""
+imageCredit: "Kép: Days of Wonder"
+imageSuggestion: "Hivatalos dobozkép az Asmodee amerikai webáruházának termékoldaláról: https://store.asmodee.com/cdn/shop/files/DOWRRT0101EN-image0_2000.jpg – javasolt forrásmegjelölés: Kép: Days of Wonder / Asmodee"
 sources:
   - name: Asmodee Store – Rocket Rollout (termékoldal)
     url: https://store.asmodee.com/products/rocket-rollout
-  - name: 'Gus&Co – Rocket Rollout : Days of Wonder rallume les moteurs, dés dans le sac'
+  - name: "Gus&Co – Rocket Rollout : Days of Wonder rallume les moteurs, dés dans le sac"
     url: https://gusandco.net/2026/11/23/rocket-rollout-days-of-wonder/
   - name: Backseat Gamer – Days of Wonder's Rocket Rollout Is a Dice-Bag Space Race for 2027
     url: https://www.backseatgamer.com/news/days-of-wonders-rocket-rollout-is-a-dice-bag-space-race-for-2027
-  - name: 'Board Game Beat – Game Preview: Rocket Rollout'
+  - name: "Board Game Beat – Game Preview: Rocket Rollout"
     url: https://www.wericmartin.com/game-preview-rocket-rollout/
+jelzes: 💬 1
 ---
 
 A _Ticket to Ride_ kiadójaként ismert **Days of Wonder** jövő tavasszal új, az eddigieknél harcosabb hangulatú játékkal jelentkezik. Az Asmodee – amelynek a stúdió is a része – amerikai és brit webáruháza szerint a **Rocket Rollout** 2027. március 26-án jelenik meg. A játékról vasárnap W. Eric Martin is előzetest közölt a Board Game Beat oldalán, az idei nagy rendezvényeken pedig már prototípusként is ki lehetett próbálni.
