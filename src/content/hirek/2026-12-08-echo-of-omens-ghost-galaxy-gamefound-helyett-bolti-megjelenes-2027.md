@@ -1,16 +1,16 @@
 ---
-status: 👀 főszerkesztőre vár
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 08. 20:28
+published: true
+publishedAt: 2026-12-11T21:24:31.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 11. 22:24
 approvedBy: Horányi Zsolt · 2026. 12. 08. 20:28
-chiefApprovedBy: ''
-title: 'Közösségi gyűjtés helyett egyenesen a boltokba: lemondott a Gamefoundról az Echo of Omens kiadója'
-description: 'A Ghost Galaxy mégsem Gamefound-kampánnyal indítja aszimmetrikus, kétszemélyes gyűjtögetős kártyajátékát, az Echo of Omenst: a játék 2027-ben közvetlenül a szaküzletekbe kerül. Addig egy kétszemélyes bemutatócsomag és ingyenes, otthon kinyomtatható változat érhető el.'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 11. 22:24
+title: "Közösségi gyűjtés helyett egyenesen a boltokba: lemondott a Gamefoundról az Echo of Omens kiadója"
+description: "A Ghost Galaxy mégsem Gamefound-kampánnyal indítja aszimmetrikus, kétszemélyes gyűjtögetős kártyajátékát, az Echo of Omenst: a játék 2027-ben közvetlenül a szaküzletekbe kerül. Addig egy kétszemélyes bemutatócsomag és ingyenes, otthon kinyomtatható változat érhető el."
 date: 2026-12-08T19:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -22,15 +22,15 @@ tags:
   - Gamefound
 jatekok:
   - Echo of Omens
-  - 'Mindbug: First Contact'
+  - "Mindbug: First Contact"
 magyarCimek: |-
   Echo of Omens: a BGG szerint nincs magyar kiadása (BGG #455230)
   Mindbug: First Contact → Mindbug: Első találkozás (Gémklub, 2025; BGG #345584)
-youtube: ''
+youtube: ""
 image: /images/uploads/Echo of omens.png
-imageAlt: ''
-imageCredit: 'Kép: Ghost Galaxy'
-imageSuggestion: 'Hivatalos kép a kiadó bejelentésében (a bemutatócsomag termékképe): https://cdn.shopify.com/s/files/1/0680/8983/9931/files/EoO_PreviewKit_Right-Square.png – a bejegyzés: https://www.ghostgalaxy.com/blogs/news/the-omenfall-nears – javasolt forrásmegjelölés: Kép: Ghost Galaxy. (Ugyanitt van egy kártyákat bemutató kép is: https://cdn.shopify.com/s/files/1/0680/8983/9931/files/CardSpread_1200px.png)'
+imageAlt: ""
+imageCredit: "Kép: Ghost Galaxy"
+imageSuggestion: "Hivatalos kép a kiadó bejelentésében (a bemutatócsomag termékképe): https://cdn.shopify.com/s/files/1/0680/8983/9931/files/EoO_PreviewKit_Right-Square.png – a bejegyzés: https://www.ghostgalaxy.com/blogs/news/the-omenfall-nears – javasolt forrásmegjelölés: Kép: Ghost Galaxy. (Ugyanitt van egy kártyákat bemutató kép is: https://cdn.shopify.com/s/files/1/0680/8983/9931/files/CardSpread_1200px.png)"
 sources:
   - name: Ghost Galaxy – The Omenfall Nears! (2026. december 4.)
     url: https://www.ghostgalaxy.com/blogs/news/the-omenfall-nears
