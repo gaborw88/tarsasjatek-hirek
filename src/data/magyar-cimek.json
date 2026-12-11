@@ -346,6 +346,10 @@
     "biztos": true,
     "ellenorizve": "2026-12-11"
   },
+  "Birthday Fluxx": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-11"
+  },
   "Blood on the Clocktower": {
     "id": "240980",
     "nev": "Blood on the Clocktower",
@@ -1711,6 +1715,18 @@
     "egyebNevek": [],
     "biztos": false,
     "ellenorizve": "2026-12-04"
+  },
+  "Fluxx": {
+    "id": "314413",
+    "nev": "Fluxx",
+    "tipus": "boardgame",
+    "ev": 2012,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
   },
   "Food Chain Magnate #175914": {
     "id": "175914",
@@ -3244,6 +3260,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-27"
+  },
+  "Star Trek: Lower Decks Fluxx": {
+    "id": "473859",
+    "nev": "Star Trek: Lower Decks Fluxx",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
+  },
+  "Star Wars: Legion": {
+    "id": "233571",
+    "nev": "Star Wars: Legion",
+    "tipus": "boardgame",
+    "ev": 2018,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
   },
   "Star Wars: Unlimited": {
     "id": "387866",

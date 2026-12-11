@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 23:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Star Wars: Legion: a BGG szerint nincs magyar kiadása (BGG #233571)"
 ---
 
 Új egységtípussal bővül a Star Wars-univerzumban játszódó Star Wars: Legion miniatűrös csatajáték: az Atomic Mass Games megnyitotta az első repülő járművek előrendelését. A három készlet – az X-szárnyú (T-65 X-Wing), a birodalmi TIE vadász (TIE/ln) és a klónháborús V-szárnyú vadász – az Asmodee termékoldala és a Bell of Lost Souls szerint 2027. február 5-én kerül a boltokba.
