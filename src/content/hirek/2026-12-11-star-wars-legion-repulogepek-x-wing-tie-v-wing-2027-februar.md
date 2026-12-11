@@ -2,22 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Felszállnak a vadászgépek: X-szárnyú, TIE és V-szárnyú repülők érkeznek a Star Wars: Legionbe"
 description: "Az Atomic Mass Games elindította a Star Wars: Legion első repülő egységeinek előrendelését: az X-szárnyú, a birodalmi TIE vadász és a V-szárnyú vadász 2027. február 5-én jelenik meg."
 date: 2026-12-11T16:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Atomic Mass Games", "Star Wars: Legion", "Miniatűrös játékok"]
-jatekok: ["Star Wars: Legion"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Atomic Mass Games
+  - "Star Wars: Legion"
+  - Miniatűrös játékok
+jatekok:
+  - "Star Wars: Legion"
 imageSuggestion: "Hivatalos dobozkép az Asmodee termékoldalán (V-wing Fighter, SWQ170): https://store.asmodee.com/products/star-wars-legion-v-wing-fighter – javasolt forrásmegjelölés: Kép: Atomic Mass Games / Asmodee"
 sources:
   - name: "ICv2 – Air Support en Route for 'Star Wars: Legion'"
-    url: "https://icv2.com/articles/news/view/64090/air-support-en-route-star-wars-legion"
+    url: https://icv2.com/articles/news/view/64090/air-support-en-route-star-wars-legion
   - name: "Bell of Lost Souls – Star Wars: Legion – New Flyers Coming In Hot"
-    url: "https://www.belloflostsouls.net/2026/12/star-wars-legion-new-flyers-coming-in-hot.html"
+    url: https://www.belloflostsouls.net/2026/12/star-wars-legion-new-flyers-coming-in-hot.html
   - name: "Asmodee – Star Wars: Legion – V-wing Fighter (termékoldal)"
-    url: "https://store.asmodee.com/products/star-wars-legion-v-wing-fighter"
+    url: https://store.asmodee.com/products/star-wars-legion-v-wing-fighter
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 23:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új egységtípussal bővül a Star Wars-univerzumban játszódó Star Wars: Legion miniatűrös csatajáték: az Atomic Mass Games megnyitotta az első repülő járművek előrendelését. A három készlet – az X-szárnyú (T-65 X-Wing), a birodalmi TIE vadász (TIE/ln) és a klónháborús V-szárnyú vadász – az Asmodee termékoldala és a Bell of Lost Souls szerint 2027. február 5-én kerül a boltokba.

@@ -2,20 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Születésnapi kiadást kap a Fluxx: az ünnepelt különleges szabályokkal játszik"
-description: "A Looney Labs 2027. március 2-án jelenteti meg a Birthday Fluxxot, a folyton változó szabályú kártyajáték születésnapi változatát, amelyben az ünnepeltnek saját előnyök járnak."
+description: A Looney Labs 2027. március 2-án jelenteti meg a Birthday Fluxxot, a folyton változó szabályú kártyajáték születésnapi változatát, amelyben az ünnepeltnek saját előnyök járnak.
 date: 2026-12-11T16:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Looney Labs", "Fluxx", "Kártyajátékok", "Családi játékok"]
-jatekok: ["Birthday Fluxx", "Fluxx", "Star Trek: Lower Decks Fluxx"]
-imageSuggestion: "Hivatalos sajtókép vagy dobozkép egyelőre nem található a Looney Labs oldalán (a termékoldal még nem jelent meg) – érdemes később a looneylabs.com-on vagy a kiadótól kérni képet; kép nélkül is rendben van."
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Looney Labs
+  - Fluxx
+  - Kártyajátékok
+  - Családi játékok
+jatekok:
+  - Birthday Fluxx
+  - Fluxx
+  - "Star Trek: Lower Decks Fluxx"
+imageSuggestion: Hivatalos sajtókép vagy dobozkép egyelőre nem található a Looney Labs oldalán (a termékoldal még nem jelent meg) – érdemes később a looneylabs.com-on vagy a kiadótól kérni képet; kép nélkül is rendben van.
 sources:
-  - name: "ICv2 – 'Birthday Fluxx' Adds Special Rules for the Guest of Honor"
-    url: "https://icv2.com/articles/news/view/64083/birthday-fluxx-adds-special-rules-guest-honor"
-  - name: "Looney Labs – Fluxx"
-    url: "https://www.looneylabs.com/fluxx"
+  - name: ICv2 – 'Birthday Fluxx' Adds Special Rules for the Guest of Honor
+    url: https://icv2.com/articles/news/view/64083/birthday-fluxx-adds-special-rules-guest-honor
+  - name: Looney Labs – Fluxx
+    url: https://www.looneylabs.com/fluxx
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 23:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb tematikus változattal bővül a Looney Labs Fluxx-családja: az amerikai kiadó 2027. március 2-án jelenteti meg a Birthday Fluxxot, amelyet kifejezetten születésnapi zsúrokra és családi ünneplésekre szánt. A hírt az ICv2 közölte.
