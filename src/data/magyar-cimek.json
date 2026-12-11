@@ -1690,6 +1690,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-11"
   },
+  "Forbidden Stars #175155": {
+    "id": "175155",
+    "nev": "Forbidden Stars",
+    "tipus": "boardgame",
+    "ev": 2015,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
+  },
   "Forest Shuffle": {
     "id": "391163",
     "nev": "Forest Shuffle",

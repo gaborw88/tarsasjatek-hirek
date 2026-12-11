@@ -33,6 +33,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 14:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Call of Cthulhu: Old Ones Origins: nem található a BGG-n – nézd meg kézzel
+  Forbidden Stars: a BGG szerint nincs magyar kiadása (BGG #175155)
 ---
 
 Pont került a **Call of Cthulhu: Old Ones Origins** ügyének végére: a Chaosium december 9-én hivatalosan törölte a stratégiai társasjáték Gamefound-kampányát, és vállalta, hogy minden támogatónak visszafizeti a teljes befizetett összeget. A Forbidden Stars szellemi örökösének szánt játék [fejlesztését a kiadó november közepén állította le](/hirek/2026-11-16-chaosium-old-ones-origins-fejlesztes-leallitva/), miután a tervezőt, Samuel Bailey-t egy Washington állambeli esküdtszék gyermekek sérelmére elkövetett súlyos szexuális bűncselekményekben bűnösnek mondta ki.
