@@ -35,7 +35,7 @@ jatekok:
   - "The White Castle: Bōeki"
   - Vroom
 magyarCimek: |-
-  EXIT: The Game: a BGG szerint nincs magyar kiadása (BGG #468525, bizonytalan találat – ellenőrizd, jó játék-e)
+  EXIT: The Game: a BGG szerint nincs magyar kiadása (BGG #485239, bizonytalan találat – ellenőrizd, jó játék-e)
   EXIT: Das Spiel – Fourth Wing: Das erste Jahr: a BGG szerint nincs magyar kiadása (BGG #475427)
   Catan → Catan: Základní hra (Piatnik Distribution, KOSMOS, 2005, 2011, 2015; BGG #13)
   The White Castle → A fehér várkastély (Reflexshop, 2024; BGG #371942)

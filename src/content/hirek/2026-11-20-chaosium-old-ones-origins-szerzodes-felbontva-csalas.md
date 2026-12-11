@@ -21,7 +21,7 @@ jatekok:
   - "Call of Cthulhu: Old Ones Origins"
   - Forbidden Stars
 magyarCimek: |-
-  Call of Cthulhu: Old Ones Origins: a BGG szerint nincs magyar kiadása (BGG #474883)
+  Call of Cthulhu: Old Ones Origins: nem található a BGG-n – nézd meg kézzel
   Forbidden Stars: a BGG szerint nincs magyar kiadása (BGG #175155)
 youtube: ""
 image: ""
