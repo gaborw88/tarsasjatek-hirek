@@ -790,6 +790,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-05"
   },
+  "Castle Combo": {
+    "id": "416851",
+    "nev": "Castle Combo",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Királyi kombó"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
+  },
   "Cat Approved": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-28"
@@ -1513,6 +1536,29 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "Faraway #385761": {
+    "id": "385761",
+    "nev": "Faraway",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2024,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Vándortáj"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
+  },
   "Final Titan": {
     "id": "428280",
     "nev": "Final Titan",
@@ -2178,6 +2224,31 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-29"
+  },
+  "It's a Wonderful World": {
+    "id": "271324",
+    "nev": "It&#039;s a Wonderful World",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop",
+          "La Boîte de Jeu",
+          "Origames"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Egy szép új világ"
+    ],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-11"
   },
   "John Company: Second Edition": {
     "id": "332686",

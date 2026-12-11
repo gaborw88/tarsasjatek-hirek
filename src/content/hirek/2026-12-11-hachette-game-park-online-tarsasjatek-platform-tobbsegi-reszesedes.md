@@ -27,6 +27,10 @@ imageSuggestion: "Hivatalos sajtókép: https://www.louishachettegroup.com/wp-co
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 18:54
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Faraway → Vándortáj (Reflexshop, 2024; BGG #385761)
+  Castle Combo → Királyi kombó (Reflexshop, 2025; BGG #416851)
+  It's a Wonderful World → Egy szép új világ (Reflexshop, La Boîte de Jeu, Origames, 2020; BGG #271324, bizonytalan találat – ellenőrizd, jó játék-e)
 ---
 
 A francia Hachette Livre december 8-án bejelentette, hogy megállapodást írt alá a **Game Park** nevű online társasjáték-platform többségi tulajdonának megszerzéséről. A vételárat és a részesedés pontos arányát nem hozták nyilvánosságra.
