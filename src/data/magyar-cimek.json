@@ -2850,6 +2850,42 @@
     "biztos": true,
     "ellenorizve": "2026-11-28"
   },
+  "Potion Explosion": {
+    "id": "180974",
+    "nev": "Potion Explosion",
+    "tipus": "boardgame",
+    "ev": 2015,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing",
+          "Horrible Guild"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Fergeteges elegyek"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
+  },
+  "Potion Explosion: First Class": {
+    "id": "485257",
+    "nev": "Potion Explosion First Class",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-11"
+  },
   "Prestige #444252": {
     "id": "444252",
     "nev": "Prestige",

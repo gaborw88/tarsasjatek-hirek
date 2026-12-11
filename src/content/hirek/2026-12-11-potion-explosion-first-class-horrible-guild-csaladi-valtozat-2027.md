@@ -29,6 +29,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 11:04
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Potion Explosion: First Class: a BGG szerint nincs magyar kiadása (BGG #485257)
+  Potion Explosion → Fergeteges elegyek (Delta Vision Publishing, Horrible Guild, 2022; BGG #180974)
 ---
 
 Az olasz **Horrible Guild** bejelentette a **Potion Explosion: First Class** című családi társasjátékot, amely a 2015-ös, golyókkal játszott kirakós játék, a **Potion Explosion** egyszerűsített, kifejezetten fiatalabb játékosoknak szánt változata. A kiadó termékoldala szerint a játékot 2–4 fő játszhatja 6 éves kortól, egy parti nagyjából 20 percig tart. Az ICv2 beszámolója szerint a játék 2027 áprilisában jelenik meg a boltokban; árat a kiadó még nem közölt.
