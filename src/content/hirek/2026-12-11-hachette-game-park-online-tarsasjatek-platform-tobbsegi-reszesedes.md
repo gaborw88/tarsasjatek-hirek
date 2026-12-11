@@ -2,20 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Az Asmodee nyomában: online társasjáték-platformot vásárol a Hachette"
-description: "A Hachette Livre többségi részesedést szerez a nantes-i Game Parkban, amelyen böngészőből lehet társasjátékozni. A lépés a Board Game Arenát birtokló Asmodee kihívójává teheti a francia kiadói csoportot az online piacon is."
+description: A Hachette Livre többségi részesedést szerez a nantes-i Game Parkban, amelyen böngészőből lehet társasjátékozni. A lépés a Board Game Arenát birtokló Asmodee kihívójává teheti a francia kiadói csoportot az online piacon is.
 date: 2026-12-11T19:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Hachette Boardgames", "Felvásárlás", "Online játék", "Asmodee"]
-jatekok: ["Faraway #385761", "Castle Combo", "It's a Wonderful World"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Hachette Boardgames
+  - Felvásárlás
+  - Online játék
+  - Asmodee
+jatekok:
+  - "Faraway #385761"
+  - Castle Combo
+  - It's a Wonderful World
 sources:
-  - name: "Louis Hachette Group – Hachette Livre acquires a majority stake in the online board game platform Game Park (sajtóközlemény)"
-    url: "https://www.louishachettegroup.com/en/press-releases-lhg/hachette-livre-acquires-a-majority-stake-in-the-online-board-game-platform-game-park/"
-  - name: "BoardGameWire – Hachette follows Asmodee into online board gaming with deal for majority stake in Game Park"
-    url: "https://boardgamewire.com/index.php/2026/12/10/hachette-follows-asmodee-into-online-board-gaming-with-deal-for-majority-stake-in-game-park/"
+  - name: Louis Hachette Group – Hachette Livre acquires a majority stake in the online board game platform Game Park (sajtóközlemény)
+    url: https://www.louishachettegroup.com/en/press-releases-lhg/hachette-livre-acquires-a-majority-stake-in-the-online-board-game-platform-game-park/
+  - name: BoardGameWire – Hachette follows Asmodee into online board gaming with deal for majority stake in Game Park
+    url: https://boardgamewire.com/index.php/2026/12/10/hachette-follows-asmodee-into-online-board-gaming-with-deal-for-majority-stake-in-game-park/
 imageSuggestion: "Hivatalos sajtókép: https://www.louishachettegroup.com/wp-content/uploads/2026/12/GamePark_carrousel.jpg – javasolt forrásmegjelölés: Kép: Hachette Livre / Game Park (alternatíva a Hachette Boardgames logója: https://www.louishachettegroup.com/wp-content/uploads/2026/12/logo_hachetteboardgames_196x196-e1796743696374.png – Kép: Hachette Boardgames)"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 18:54
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A francia Hachette Livre december 8-án bejelentette, hogy megállapodást írt alá a **Game Park** nevű online társasjáték-platform többségi tulajdonának megszerzéséről. A vételárat és a részesedés pontos arányát nem hozták nyilvánosságra.
