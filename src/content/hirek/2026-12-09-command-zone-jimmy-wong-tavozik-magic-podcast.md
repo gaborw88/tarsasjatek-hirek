@@ -1,30 +1,31 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 11:04
 approvedBy: Horányi Zsolt · 2026. 12. 10. 15:02
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Kirúgták társalapítóját a The Command Zone Magic-podcastból
-description: "A népszerű Magic: The Gathering Commander-podcast, a The Command Zone azonnali hatállyal megvált társalapítójától, Jimmy Wongtól, miután a műsor szerint rasszista kijelentéseket tett egy New York-i gyilkosság kapcsán. A rajongótábor megosztott. Frissítve – Wong december 10-én nyilatkozatot tett közzé."
+description: 'A népszerű Magic: The Gathering Commander-podcast, a The Command Zone azonnali hatállyal megvált társalapítójától, Jimmy Wongtól, miután a műsor szerint rasszista kijelentéseket tett egy New York-i gyilkosság kapcsán. A rajongótábor megosztott.'
 date: 2026-12-09T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
 tags:
   - Iparági hírek
-  - "Magic: The Gathering"
+  - 'Magic: The Gathering'
   - The Command Zone
   - Podcast
 jatekok:
-  - "Magic: The Gathering"
-magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
-youtube: ""
+  - 'Magic: The Gathering'
+magyarCimek: 'Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)'
+youtube: ''
 image: /images/uploads/Magig the Gatering.jpg
-imageAlt: ""
-imageCredit: ""
+imageAlt: ''
+imageCredit: 'Kép: Wizards of the Coast'
 imageSuggestion: Személyes ügyről szóló iparági hír, hivatalos sajtókép nincs (valódi személyről készült fotót ne használjunk). Kép nélkül is rendben van; legfeljebb egy semleges, saját Magic-kártyás illusztráció jöhet szóba.
 sources:
   - name: GamesRadar+ – MTG podcast Command Zone fires Jimmy Wong over "racist rhetoric"
@@ -45,7 +46,7 @@ sources:
     url: https://www.thegamer.com/jimmy-wong-statement-on-command-zone-removal/
 ---
 
-A Magic: The Gathering egyik legnézettebb tartalomgyártója, a **The Command Zone** hétfőn, december 7-én bejelentette, hogy azonnali hatállyal megvált társalapítójától és műsorvezetőjétől, **Jimmy Wongtól**. A 2014-ben indult heti podcast a kártyajáték Commander nevű, többszemélyes játékmódjával foglalkozik; YouTube-csatornájának az MTG Insider szerint több mint 900 ezer feliratkozója van, *Game Knights* című, hírességeket is felvonultató játéksorozatát pedig rendszeresen százezrek nézik. A műsort Wong Josh Lee Kwai-jal közösen alapította.
+A Magic: The Gathering egyik legnézettebb tartalomgyártója, a **The Command Zone** hétfőn, december 7-én bejelentette, hogy azonnali hatállyal megvált társalapítójától és műsorvezetőjétől, **Jimmy Wongtól**. A 2014-ben indult heti podcast a kártyajáték Commander nevű, többszemélyes játékmódjával foglalkozik; YouTube-csatornájának az MTG Insider szerint több mint 900 ezer feliratkozója van, _Game Knights_ című, hírességeket is felvonultató játéksorozatát pedig rendszeresen százezrek nézik. A műsort Wong Josh Lee Kwai-jal közösen alapította.
 
 ## Mi vezetett a döntéshez?
 
@@ -59,8 +60,8 @@ Az ICv2 szerint a rajongók megosztottak: sokan támogatják a döntést, mások
 
 Wong a kirúgásra a hétfői beszámolók idején még nem reagált, kedden pedig X-fiókján arra kérte követőit, hogy ne zaklassák a The Command Zone munkatársait.
 
-## Frissítés: Jimmy Wong nyilatkozata
+## Jimmy Wong nyilatkozata
 
 Wong csütörtökön, december 10-én X-fiókján tette közzé részletes nyilatkozatát. Ebben azt írta, hogy szavai gyászában és dühében hangzottak el, és ezek miatt veszítette el helyét a cégben, amelynek felépítésén tizenkét évig dolgozott. Elutasította, hogy bárki az ő szavaival igazolja a rasszizmust, elismerte, hogy embereket – köztük régi támogatóit – megbántott, és hogy kijelentései nem voltak tekintettel a fekete amerikaiakat ért igazságtalanságok történetére. Hozzátette, hogy azt szerette volna, ha a The Command Zone-nál töltött ideje másként ér véget, és arra kérte követőit, hogy egy adománygyűjtéssel Liang Jie Cai családját támogassák. Arról, hogy a jövőben mivel foglalkozik, azt írta: nem tudja, mi következik.
 
-Az ICv2 és a TheGamer szerint a nyilatkozat nem tartalmaz bocsánatkérést a videókban elhangzottakért; a közösségi médiában a fogadtatása vegyes. Az MTG Insider megkérdezte Wongot, folytatja-e a Magic-tartalomgyártást, a The Command Zone-t pedig Wong tulajdonosi részesedéséről és a *Game Knights* jövőjéről; a lap cikkének megjelenéséig egyik fél sem válaszolt.
+Az ICv2 és a TheGamer szerint a nyilatkozat nem tartalmaz bocsánatkérést a videókban elhangzottakért; a közösségi médiában a fogadtatása vegyes. Az MTG Insider megkérdezte Wongot, folytatja-e a Magic-tartalomgyártást, a The Command Zone-t pedig Wong tulajdonosi részesedéséről és a _Game Knights_ jövőjéről; a lap cikkének megjelenéséig egyik fél sem válaszolt.
