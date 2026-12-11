@@ -1,5 +1,5 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 12. 04:24"
 approved: true
 chiefApproved: true
 azonnal: false
@@ -8,11 +8,11 @@ egyeztetes:
     szerzo: Horányi Zsolt
     ido: 2026. 12. 10. 14:28
 jelzes: 💬 1
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 10. 14:28
+published: true
+publishedAt: 2026-12-12T03:24:31.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 11. 22:57
 approvedBy: Horányi Zsolt · 2026. 12. 10. 14:28
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 11. 22:57
 title: Richard Garfield titánjai már magyarul is harcolnak, januárra csúszik az utolsó Arnak-kiegészítő
 description: A Gémklubnál megjelent Richard Garfield és Christian Kudahl kockás párbajjátéka, a Final Titan Az utolsó titán címmel. Az Arnak elveszett romjai utolsó kiegészítője, a Meglepetés szállítmány viszont az eredetileg ígért október helyett a kiadó listája szerint csak januárban érkezik.
 date: 2026-12-09T19:00:00+01:00
@@ -25,27 +25,27 @@ tags:
   - Czech Games Edition
 jatekok:
   - Final Titan
-  - 'Lost Ruins of Arnak: Surprise Shipment'
+  - "Lost Ruins of Arnak: Surprise Shipment"
   - Lost Ruins of Arnak
 magyarCimek: |-
   Final Titan → Az utolsó titán (Gémklub, 2026; BGG #428280)
   Lost Ruins of Arnak: Surprise Shipment → Arnak elveszett romjai: Meglepetés szállítmány (Gémklub, 2026; BGG #475207)
   Lost Ruins of Arnak → Arnak elveszett romjai (Gémklub, 2021; BGG #312484)
-youtube: ''
+youtube: ""
 image: /images/uploads/Arnak elveszett romjai Meglepetés Szállitmány és Az Utolsó Titán.jpg
-imageAlt: 'Arnak elveszett romjai: Meglepetés szállítmány és Az utolsó Titán dobozképei'
-imageCredit: 'Képek: Gémklub'
-imageSuggestion: 'Hivatalos dobozkép (Meglepetés szállítmány): https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P24758_1.jpg – javasolt forrásmegjelölés: Kép: Gémklub. Az utolsó titán dobozképe a Gémklub termékoldalán érhető el (https://www.gemklub.hu/az-utolso-titan-15873), ezt a futás nem tudta megnyitni – a szerkesztő onnan választhat.'
+imageAlt: "Arnak elveszett romjai: Meglepetés szállítmány és Az utolsó Titán dobozképei"
+imageCredit: "Képek: Gémklub"
+imageSuggestion: "Hivatalos dobozkép (Meglepetés szállítmány): https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/data/product/P24758_1.jpg – javasolt forrásmegjelölés: Kép: Gémklub. Az utolsó titán dobozképe a Gémklub termékoldalán érhető el (https://www.gemklub.hu/az-utolso-titan-15873), ezt a futás nem tudta megnyitni – a szerkesztő onnan választhat."
 sources:
   - name: Gémklub – Új megjelenések listája (2026)
     url: https://ujmegjelenesek.gemklub.hu/
-  - name: 'Gémklub – Új megjelenés: Arnak elveszett romjai: Meglepetés szállítmány kiegészítő'
+  - name: "Gémklub – Új megjelenés: Arnak elveszett romjai: Meglepetés szállítmány kiegészítő"
     url: https://www.gemklub.hu/uj-megjelenes-arnak-elveszett-romjai-meglepetes-szallitmany-kiegeszito-2810
-  - name: 'Gémklub – Arnak elveszett romjai: Meglepetés szállítmány kiegészítő (termékoldal)'
+  - name: "Gémklub – Arnak elveszett romjai: Meglepetés szállítmány kiegészítő (termékoldal)"
     url: https://www.gemklub.hu/arnak-elveszett-romjai-meglepetes-szallitmany-kiegeszito-16326
   - name: ICv2 – Czech Games Edition Announces Final 'Lost Ruins of Arnak' Expansion
     url: https://icv2.com/articles/news/view/62923/czech-edition-games-announces-final-lost-ruins-arnak-expansion
-  - name: 'Opinionated Gamers – Dale Yu: Review of Final Titan'
+  - name: "Opinionated Gamers – Dale Yu: Review of Final Titan"
     url: https://opinionatedgamers.com/2026/12/06/dale-yu-review-of-final-titan/
 ---
 
