@@ -1,16 +1,15 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 18:54
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 12. 12:28
+approvedBy: Horányi Zsolt · 2026. 12. 12. 12:28
+chiefApprovedBy: ""
 title: Rekordot döntött a PAX Unplugged, jövő júniusban Houstonban is megrendezik
-description: 'Legalább tíz százalékkal több látogató és kiállító volt idén a philadelphiai PAX Unplugged társasjátékos fesztiválon a szervezők szerint. 2027-ben már két helyszínen lesz a rendezvény: júniusban Houstonban, novemberben ismét Philadelphiában.'
+description: "Legalább tíz százalékkal több látogató és kiállító volt idén a philadelphiai PAX Unplugged társasjátékos fesztiválon a szervezők szerint. 2027-ben már két helyszínen lesz a rendezvény: júniusban Houstonban, novemberben ismét Philadelphiában."
 date: 2026-12-11T19:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,12 +18,12 @@ tags:
   - PAX Unplugged
   - Iparági hírek
 jatekok: []
-magyarCimek: ''
-youtube: ''
+magyarCimek: ""
+youtube: ""
 image: /images/uploads/Pax Unplugged logó méretezve.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Rendezvényhír, hivatalos sajtóképet a források nem közöltek; a PAX Unplugged logója a rendezvény sajtóoldaláról kérhető (Kép: PAX / Penny Arcade). Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Rendezvényhír, hivatalos sajtóképet a források nem közöltek; a PAX Unplugged logója a rendezvény sajtóoldaláról kérhető (Kép: PAX / Penny Arcade). Kép nélkül is rendben van."
 sources:
   - name: GamesBeat – Pax Unplugged draws record attendance and exhibitor numbers in 2026
     url: https://gamesbeat.com/pax-unplugged-draws-record-attendance-and-exhibitor-numbers-in-2026/
