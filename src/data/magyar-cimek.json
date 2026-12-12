@@ -131,7 +131,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-21"
+    "ellenorizve": "2026-12-12"
   },
   "Alhambra": {
     "id": "6249",
@@ -2108,7 +2108,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-11-21"
+    "ellenorizve": "2026-12-12"
   },
   "Hearts of Iron: The Board Game": {
     "id": "254928",
@@ -2277,6 +2277,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-03"
+  },
+  "John Company: Second Edition #332686": {
+    "id": "332686",
+    "nev": "John Company: Second Edition",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
   },
   "LAND&SEA Tactical Miniatures Game": {
     "hiba": "nincs találat",
@@ -2673,6 +2685,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-03"
+  },
+  "My Gold Mine #331571": {
+    "id": "331571",
+    "nev": "My Gold Mine",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
   },
   "Namiji": {
     "id": "275215",
@@ -3562,6 +3586,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-10"
   },
+  "The Old King's Crown #357873": {
+    "id": "357873",
+    "nev": "The Old King&#039;s Crown",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
+  },
   "The Werewolves of Miller's Hollow #25821": {
     "id": "25821",
     "nev": "The Werewolves of Miller&#039;s Hollow",
@@ -4174,7 +4210,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-21"
+    "ellenorizve": "2026-12-12"
   },
   "Wonderland's War #227935": {
     "id": "227935",

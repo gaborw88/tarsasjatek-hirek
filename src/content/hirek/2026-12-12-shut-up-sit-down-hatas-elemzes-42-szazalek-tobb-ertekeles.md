@@ -28,6 +28,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  The Old King's Crown: a BGG szerint nincs magyar kiadása (BGG #357873)
+  John Company: Second Edition: a BGG szerint nincs magyar kiadása (BGG #332686)
+  My Gold Mine: a BGG szerint nincs magyar kiadása (BGG #331571)
 ---
 
 Mennyit ér egy jó kritika? Markus Shepherd, a Finnországban élő matematikus és MI-fejlesztő, aki a Recommend.Games ajánlórendszert és az Analysis Paralysis blogot is működteti, december 9-én tette közzé a **Shut Up & Sit Down** (SU&SD) brit kritikusoldal hatásáról szóló elemzésének második részét. A német Brettspiel-News.de összefoglalója szerint Shepherd a csatorna 2017 és 2026 közötti 206 ismertetőjét vizsgálta meg, és arra jutott, hogy egy-egy videó után a játék átlagosan (mediánban) **42 százalékkal több új értékelést** kap a BoardGameGeeken, mint amennyit a videó nélkül várni lehetett volna.
