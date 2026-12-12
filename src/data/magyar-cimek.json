@@ -350,6 +350,10 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
   },
+  "Blister Critters": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-12"
+  },
   "Blood on the Clocktower": {
     "id": "240980",
     "nev": "Blood on the Clocktower",
@@ -3183,6 +3187,10 @@
     "biztos": true,
     "ellenorizve": "2026-12-10"
   },
+  "ReBoot: The Roleplaying Game": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-12"
+  },
   "Rising Sun": {
     "id": "205896",
     "nev": "Rising Sun",
@@ -3434,6 +3442,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-03"
+  },
+  "Stillfleet": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-12"
   },
   "Stormbringer": {
     "id": "37800",

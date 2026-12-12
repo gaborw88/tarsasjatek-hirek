@@ -30,6 +30,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 19:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  ReBoot: The Roleplaying Game: nem található a BGG-n – nézd meg kézzel
+  Stillfleet: nem található a BGG-n – nézd meg kézzel
+  Blister Critters: nem található a BGG-n – nézd meg kézzel
 ---
 
 Asztali szerepjáték készül a **ReBoot** című kanadai számítógépes animációs sorozatból. A **Stillfleet Studio** és az **Arkangel Wulf** december elején jelentette be a **ReBoot: The Roleplaying Game**-et, amely a sorozat jogait birtokló **Mainframe Studios** hivatalos licencével, a stúdió közreműködésével készül. A bejelentés a philadelphiai PAX Unplugged idején, december 4-én jelent meg, a Mainframe ugyanekkor tette közzé a játék előzetesét. A fesztiválról, amely idén [rekordlátogatottságot hozott](/hirek/2026-12-11-pax-unplugged-2026-rekord-latogatottsag-houston-2027/), korábban már írtunk.
