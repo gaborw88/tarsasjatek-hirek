@@ -2,21 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Kevesebb néző, ugyanakkora hatás: adatelemzés mérte meg, mennyit lendít egy játékon a Shut Up & Sit Down kritikája"
-description: "Egy finn adatelemző 206 videó alapján kiszámolta, hogy a brit kritikusoldal ismertetői után átlagosan 42 százalékkal több új értékelés érkezik a BoardGameGeekre, mint várható lett volna. A hatás a szerkesztőség cseréi során sem gyengült, csak a nézőszám csökkent."
+description: Egy finn adatelemző 206 videó alapján kiszámolta, hogy a brit kritikusoldal ismertetői után átlagosan 42 százalékkal több új értékelés érkezik a BoardGameGeekre, mint várható lett volna. A hatás a szerkesztőség cseréi során sem gyengült, csak a nézőszám csökkent.
 date: 2026-12-12T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Shut Up & Sit Down", "Kritika", "BoardGameGeek", "YouTube"]
-jatekok: ["The Old King's Crown #357873", "John Company: Second Edition #332686", "My Gold Mine #331571"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Shut Up & Sit Down
+  - Kritika
+  - BoardGameGeek
+  - YouTube
+jatekok:
+  - "The Old King's Crown #357873"
+  - "John Company: Second Edition #332686"
+  - "My Gold Mine #331571"
 image: ""
-imageSuggestion: "Iparági, adatelemzésről szóló hír, hivatalos sajtókép nincs (a kritikusokról készült fotót ne használjunk). Legfeljebb a Shut Up & Sit Down hivatalos logója jöhet szóba, ha az oldal arculati anyagként közzéteszi – kép nélkül is rendben van."
+imageSuggestion: Iparági, adatelemzésről szóló hír, hivatalos sajtókép nincs (a kritikusokról készült fotót ne használjunk). Legfeljebb a Shut Up & Sit Down hivatalos logója jöhet szóba, ha az oldal arculati anyagként közzéteszi – kép nélkül is rendben van.
 sources:
   - name: "Brettspiel-News.de – Der SU&SD-Effekt, nachgemessen: 42 Prozent mehr Wertungen, egal wer rezensiert (Daniel Krause)"
-    url: "https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16680-der-su-amp-sd-effekt-nachgemessen-42-prozent-mehr-wertungen-egal-wer-rezensiert"
+    url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16680-der-su-amp-sd-effekt-nachgemessen-42-prozent-mehr-wertungen-egal-wer-rezensiert
   - name: "Analysis Paralysis – Markus Shepherd: Measuring the Shut Up & Sit Down effect (az első rész, 2024)"
-    url: "https://analysisparalysis.games/posts/susd-effect/"
+    url: https://analysisparalysis.games/posts/susd-effect/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 07:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Mennyit ér egy jó kritika? Markus Shepherd, a Finnországban élő matematikus és MI-fejlesztő, aki a Recommend.Games ajánlórendszert és az Analysis Paralysis blogot is működteti, december 9-én tette közzé a **Shut Up & Sit Down** (SU&SD) brit kritikusoldal hatásáról szóló elemzésének második részét. A német Brettspiel-News.de összefoglalója szerint Shepherd a csatorna 2017 és 2026 közötti 206 ismertetőjét vizsgálta meg, és arra jutott, hogy egy-egy videó után a játék átlagosan (mediánban) **42 százalékkal több új értékelést** kap a BoardGameGeeken, mint amennyit a videó nélkül várni lehetett volna.
