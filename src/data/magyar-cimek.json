@@ -2385,6 +2385,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-09"
   },
+  "Lost Ruins of Arnak #312484": {
+    "id": "312484",
+    "nev": "Lost Ruins of Arnak",
+    "tipus": "boardgame",
+    "ev": 2020,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Arnak elveszett romjai"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
+  },
   "Lost Ruins of Arnak: Surprise Shipment": {
     "id": "475207",
     "nev": "Lost Ruins of Arnak: Surprise Shipment",
@@ -2407,6 +2430,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-09"
+  },
+  "Lost Ruins of Arnak: Surprise Shipment #475207": {
+    "id": "475207",
+    "nev": "Lost Ruins of Arnak: Surprise Shipment",
+    "tipus": "boardgameexpansion",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Arnak elveszett romjai: Meglepetés szállítmány"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
   },
   "Love Potion Factory": {
     "hiba": "nincs találat",
@@ -2490,6 +2536,34 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Magical Athlete #454103": {
+    "id": "454103",
+    "nev": "Magical Athlete",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Kerge futam",
+      "Magico Atleta",
+      "Magiczni Atleci",
+      "Superatleții",
+      "Turbo-Flitzpiepen 2000",
+      "ליגת המטורללים"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
+  },
   "Magical Athlete: Second Wind": {
     "id": "482837",
     "nev": "Magical Athlete: Second Wind",
@@ -2501,6 +2575,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-10"
+  },
+  "Magical Athlete: Second Wind #482837": {
+    "id": "482837",
+    "nev": "Magical Athlete: Second Wind",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
   },
   "Maple Valley": {
     "id": "361958",
@@ -3573,6 +3659,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-02"
+  },
+  "The King is Dead": {
+    "id": "172996",
+    "nev": "The King Is Dead",
+    "tipus": "boardgame",
+    "ev": 2015,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-12"
   },
   "The Lord of the Rings: Circle of Conflict": {
     "id": "462620",

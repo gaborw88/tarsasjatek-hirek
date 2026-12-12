@@ -30,6 +30,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 14:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Magical Athlete → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Kerge futam / Magico Atleta / Magiczni Atleci / Superatleții / Turbo-Flitzpiepen 2000 / ליגת המטורללים (BGG #454103)
+  Magical Athlete: Second Wind: a BGG szerint nincs magyar kiadása (BGG #482837)
+  The King is Dead: a BGG szerint nincs magyar kiadása (BGG #172996)
+  Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
 ---
 
 Az amerikai CMYK kiadó a következő nyomástól a **Magical Athlete: Second Wind** dobozának hátoldalára is kiírja: „Original game by Takashi Ishida”, vagyis hogy az eredeti játékot a japán tervező alkotta. A döntést a Wargamer december 11-i cikke szerint a cég vezérigazgatója, Alex Hague jelentette be, miután több ismert tervező is szóvá tette, hogy Ishida neve hiányzik a dobozról.

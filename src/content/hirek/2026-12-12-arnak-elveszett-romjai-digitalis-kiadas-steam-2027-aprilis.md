@@ -31,6 +31,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 14:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Lost Ruins of Arnak → Arnak elveszett romjai (Gémklub, 2021; BGG #312484)
+  Lost Ruins of Arnak: Surprise Shipment → Arnak elveszett romjai: Meglepetés szállítmány (Gémklub, 2026; BGG #475207)
+  Codenames → Fedőnevek (Czech Games Edition (CGE), Gémklub, 2016, 2025; BGG #178900)
 ---
 
 Megvan a megjelenési dátum: **2027. április 13-án** jelenik meg Steamen a Lost Ruins of Arnak (magyarul: Arnak elveszett romjai) digitális változata. A Mín és Elwen tervezőpáros 2020-as pakliépítő-munkáslehelyező játékát a cseh kiadó, a Czech Games Edition (CGE) saját digitális részlege, a CGE Digital ültette át számítógépre – ugyanaz a csapat, amely a Codenames (magyarul: Fedőnevek) alkalmazáson is dolgozott. A kiadó korábban azzal indokolta a házon belüli fejlesztést, hogy teljes alkotói kontrollt szeretne a játék felett.
