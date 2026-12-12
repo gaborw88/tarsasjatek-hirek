@@ -2,25 +2,35 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Áprilisban érkezik Steamre az Arnak elveszett romjai digitális változata"
-description: "A Czech Games Edition saját digitális csapata 2027. április 13-án adja ki Steamen a Lost Ruins of Arnak számítógépes változatát. Februárban ingyenes demó jön, a korai vásárlók pedig ajándékba kapják a Meglepetés szállítmány kiegészítőt."
+status: ⏳ tervezet
+title: Áprilisban érkezik Steamre az Arnak elveszett romjai digitális változata
+description: A Czech Games Edition saját digitális csapata 2027. április 13-án adja ki Steamen a Lost Ruins of Arnak számítógépes változatát. Februárban ingyenes demó jön, a korai vásárlók pedig ajándékba kapják a Meglepetés szállítmány kiegészítőt.
 date: 2026-12-12T18:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Digitális társasjáték", "Czech Games Edition", "Arnak elveszett romjai", "Steam"]
-jatekok: ["Lost Ruins of Arnak #312484", "Lost Ruins of Arnak: Surprise Shipment #475207", "Codenames"]
+author: Szerkesztőség
+tags:
+  - Digitális társasjáték
+  - Czech Games Edition
+  - Arnak elveszett romjai
+  - Steam
+jatekok:
+  - "Lost Ruins of Arnak #312484"
+  - "Lost Ruins of Arnak: Surprise Shipment #475207"
+  - Codenames
 youtube: ""
 imageSuggestion: "Hivatalos sajtókép a CGE sajtóoldaláról (dobozkép): https://cdn.prod.website-files.com/67d17a45b4e1484b40ea8869/67d17a45b4e1484b40ea8ca0_Box%20image.webp, illetve a teljes sajtócsomag: https://www.czechgames.com/for-press-games/lost-ruins-of-arnak – javasolt forrásmegjelölés: Kép: Czech Games Edition"
 sources:
-  - name: "Wargamer – Revered deck-building board game Lost Ruins of Arnak comes to Steam in Spring"
-    url: "https://www.wargamer.com/board-games/lost-ruins-of-arnak-digital-edition"
-  - name: "Backseat Gamer – Lost Ruins of Arnak Lands on Steam on 13 April 2027"
-    url: "https://www.backseatgamer.com/news/lost-ruins-of-arnak-lands-on-steam-on-13-april-2027"
-  - name: "Czech Games Edition – Digital adaptation of Lost Ruins of Arnak"
-    url: "https://www.czechgames.com/news/digital-adaptation-of-lost-ruins-of-arnak"
-  - name: "Steam – Lost Ruins of Arnak"
-    url: "https://store.steampowered.com/app/3387300/Lost_Ruins_of_Arnak/"
+  - name: Wargamer – Revered deck-building board game Lost Ruins of Arnak comes to Steam in Spring
+    url: https://www.wargamer.com/board-games/lost-ruins-of-arnak-digital-edition
+  - name: Backseat Gamer – Lost Ruins of Arnak Lands on Steam on 13 April 2027
+    url: https://www.backseatgamer.com/news/lost-ruins-of-arnak-lands-on-steam-on-13-april-2027
+  - name: Czech Games Edition – Digital adaptation of Lost Ruins of Arnak
+    url: https://www.czechgames.com/news/digital-adaptation-of-lost-ruins-of-arnak
+  - name: Steam – Lost Ruins of Arnak
+    url: https://store.steampowered.com/app/3387300/Lost_Ruins_of_Arnak/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 14:56
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Megvan a megjelenési dátum: **2027. április 13-án** jelenik meg Steamen a Lost Ruins of Arnak (magyarul: Arnak elveszett romjai) digitális változata. A Mín és Elwen tervezőpáros 2020-as pakliépítő-munkáslehelyező játékát a cseh kiadó, a Czech Games Edition (CGE) saját digitális részlege, a CGE Digital ültette át számítógépre – ugyanaz a csapat, amely a Codenames (magyarul: Fedőnevek) alkalmazáson is dolgozott. A kiadó korábban azzal indokolta a házon belüli fejlesztést, hogy teljes alkotói kontrollt szeretne a játék felett.

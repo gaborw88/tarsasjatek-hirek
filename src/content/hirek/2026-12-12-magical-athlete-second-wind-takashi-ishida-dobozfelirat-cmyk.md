@@ -2,23 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Kritikák után a dobozra is felkerül a Kerge futam eredeti tervezőjének neve"
+status: ⏳ tervezet
+title: Kritikák után a dobozra is felkerül a Kerge futam eredeti tervezőjének neve
 description: "A CMYK a Magical Athlete: Second Wind következő nyomásától a doboz hátoldalán is feltünteti, hogy az eredeti játékot a japán Takashi Ishida tervezte. A változtatást tervezőtársak nyilvános bírálata előzte meg."
 date: 2026-12-12T18:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "CMYK", "Magical Athlete", "Tervezők"]
-jatekok: ["Magical Athlete #454103", "Magical Athlete: Second Wind #482837", "The King is Dead", "Wingspan"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - CMYK
+  - Magical Athlete
+  - Tervezők
+jatekok:
+  - "Magical Athlete #454103"
+  - "Magical Athlete: Second Wind #482837"
+  - The King is Dead
+  - Wingspan
 youtube: ""
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.cmyk.games/cdn/shop/files/Packshot72382_e59b111a-f701-400c-882e-0131f5878b32_1024x1024.jpg (termékoldal: https://www.cmyk.games/products/magical-athlete-second-wind) – javasolt forrásmegjelölés: Kép: CMYK"
 sources:
-  - name: "Wargamer – Hit racing board game Magical Athlete changes credits on Second Wind sequel after backlash online (Mollie Russell)"
-    url: "https://www.wargamer.com/magical-athlete/second-wind-reprint"
+  - name: Wargamer – Hit racing board game Magical Athlete changes credits on Second Wind sequel after backlash online (Mollie Russell)
+    url: https://www.wargamer.com/magical-athlete/second-wind-reprint
   - name: "CMYK – Magical Athlete: Second Wind (termékoldal)"
-    url: "https://www.cmyk.games/products/magical-athlete-second-wind"
-  - name: "BoardGameGeek – Kerge futam (Hungarian edition)"
-    url: "https://boardgamegeek.com/boardgameversion/790920/hungarian-edition"
+    url: https://www.cmyk.games/products/magical-athlete-second-wind
+  - name: BoardGameGeek – Kerge futam (Hungarian edition)
+    url: https://boardgamegeek.com/boardgameversion/790920/hungarian-edition
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 14:56
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az amerikai CMYK kiadó a következő nyomástól a **Magical Athlete: Second Wind** dobozának hátoldalára is kiírja: „Original game by Takashi Ishida”, vagyis hogy az eredeti játékot a japán tervező alkotta. A döntést a Wargamer december 11-i cikke szerint a cég vezérigazgatója, Alex Hague jelentette be, miután több ismert tervező is szóvá tette, hogy Ishida neve hiányzik a dobozról.
