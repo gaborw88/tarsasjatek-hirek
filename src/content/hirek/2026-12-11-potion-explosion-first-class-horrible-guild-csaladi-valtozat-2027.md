@@ -1,16 +1,16 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 13. 00:22"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 11. 17:08
+published: true
+publishedAt: 2026-12-12T23:22:07.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 12. 22:37
 approvedBy: Horányi Zsolt · 2026. 12. 11. 17:08
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 12. 22:37
 title: Gyerekeknek szóló, egyszerűsített változatot kap a Potion Explosion
-description: 'A Horrible Guild bejelentette a Potion Explosion: First Class című családi társasjátékot, a golyós bájitalkeverő játék áramvonalasabb, 6 éves kortól ajánlott kiadását. Az ICv2 szerint 2027 áprilisában kerül a boltokba.'
+description: "A Horrible Guild bejelentette a Potion Explosion: First Class című családi társasjátékot, a golyós bájitalkeverő játék áramvonalasabb, 6 éves kortól ajánlott kiadását. Az ICv2 szerint 2027 áprilisában kerül a boltokba."
 date: 2026-12-11T11:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,22 +20,22 @@ tags:
   - Potion Explosion
   - Családi játékok
 jatekok:
-  - 'Potion Explosion: First Class'
+  - "Potion Explosion: First Class"
   - Potion Explosion
 magyarCimek: |-
   Potion Explosion: First Class: a BGG szerint nincs magyar kiadása (BGG #485257)
   Potion Explosion → Fergeteges elegyek (Delta Vision Publishing, Horrible Guild, 2022; BGG #180974)
 youtube: https://www.youtube.com/watch?v=tXuimz11gXo&t=260s
 image: /images/uploads/Potion Explosion.jpg
-imageAlt: ''
-imageCredit: 'Kép: Horrible Guild'
-imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldaláról: https://horribleguild.com/us/wp-content/uploads/2026/12/PEF_WEB_Core_Box3D.webp (termékoldal: https://horribleguild.com/us/product/potion-explosion-first-class/) – javasolt forrásmegjelölés: Kép: Horrible Guild'
+imageAlt: ""
+imageCredit: "Kép: Horrible Guild"
+imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://horribleguild.com/us/wp-content/uploads/2026/12/PEF_WEB_Core_Box3D.webp (termékoldal: https://horribleguild.com/us/product/potion-explosion-first-class/) – javasolt forrásmegjelölés: Kép: Horrible Guild"
 sources:
   - name: "ICv2 – Create a Marble Chain-Reaction in 'Potion Explosion: First Class'"
     url: https://icv2.com/articles/news/view/64080/create-marble-chain-reaction-potion-explosion-first-class
   - name: Horrible Guild – Potion Explosion First Class (termékoldal)
     url: https://horribleguild.com/us/product/potion-explosion-first-class/
-  - name: 'Co-op Board Games – Horrible Guild Announces Family Board Game Potion Explosion: First Class'
+  - name: "Co-op Board Games – Horrible Guild Announces Family Board Game Potion Explosion: First Class"
     url: https://coopboardgames.com/news/horrible-guild-announces-family-board-game-potion-explosion-first-class/
 ---
 
