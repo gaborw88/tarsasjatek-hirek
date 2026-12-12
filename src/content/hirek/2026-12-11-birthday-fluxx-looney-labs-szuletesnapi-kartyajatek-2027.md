@@ -1,9 +1,20 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Születésnapi kiadást kap a Fluxx: az ünnepelt különleges szabályokkal játszik"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes:
+  - uzenet: |-
+      https://www.youtube.com/watch?v=L7y1h7BQCZw&t=23s
+      Ez a videó bemutatja, hogyan lehet játszani egy Fluxx játékkal. Ha gondolod ez is bekerülhet valahova a cikkbe. Nincs ötletem, hova tegyem. Ezúton kérek szépen tőled tanácsot.
+    szerzo: ''
+    ido: ''
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 23:02
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Születésnapi kiadást kap a Fluxx: az ünnepelt különleges szabályokkal játszik'
 description: A Looney Labs 2027. március 2-án jelenteti meg a Birthday Fluxxot, a folyton változó szabályú kártyajáték születésnapi változatát, amelyben az ünnepeltnek saját előnyök járnak.
 date: 2026-12-11T16:30:00+01:00
 type: gyujtott
@@ -17,20 +28,21 @@ tags:
 jatekok:
   - Birthday Fluxx
   - Fluxx
-  - "Star Trek: Lower Decks Fluxx"
+  - 'Star Trek: Lower Decks Fluxx'
+magyarCimek: |-
+  Birthday Fluxx: nem található a BGG-n – nézd meg kézzel
+  Fluxx: a BGG szerint nincs magyar kiadása (BGG #314413)
+  Star Trek: Lower Decks Fluxx: a BGG szerint nincs magyar kiadása (BGG #473859)
+youtube: https://www.youtube.com/watch?v=Z67bYZLRnwY
+image: /images/uploads/Looney Labs logo.jpg
+imageAlt: ''
+imageCredit: 'Kép: Looney Labs'
 imageSuggestion: Hivatalos sajtókép vagy dobozkép egyelőre nem található a Looney Labs oldalán (a termékoldal még nem jelent meg) – érdemes később a looneylabs.com-on vagy a kiadótól kérni képet; kép nélkül is rendben van.
 sources:
   - name: ICv2 – 'Birthday Fluxx' Adds Special Rules for the Guest of Honor
     url: https://icv2.com/articles/news/view/64083/birthday-fluxx-adds-special-rules-guest-honor
   - name: Looney Labs – Fluxx
     url: https://www.looneylabs.com/fluxx
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 23:02
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Birthday Fluxx: nem található a BGG-n – nézd meg kézzel
-  Fluxx: a BGG szerint nincs magyar kiadása (BGG #314413)
-  Star Trek: Lower Decks Fluxx: a BGG szerint nincs magyar kiadása (BGG #473859)
 ---
 
 Újabb tematikus változattal bővül a Looney Labs Fluxx-családja: az amerikai kiadó 2027. március 2-án jelenteti meg a Birthday Fluxxot, amelyet kifejezetten születésnapi zsúrokra és családi ünneplésekre szánt. A hírt az ICv2 közölte.
