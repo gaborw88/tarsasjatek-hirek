@@ -23,6 +23,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 23:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
 ---
 
 Két maszkos férfi tört be szerda (december 9.) hajnalban, fél kettő körül egy kaliforniai, anaheimi gyűjtögetős kártyákat árusító boltba, és Pokémon-kártyákkal, gyűjtői termékekkel teli dobozokat vitt el a polcokról. A rendőrség szerint az ellopott áru és a betöréssel okozott kár együtt nagyjából 10 ezer dollárt tesz ki. A bolt nevét a beszámolók nem közölték.
