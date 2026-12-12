@@ -1,5 +1,5 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 13. 01:22"
 approved: true
 chiefApproved: true
 azonnal: false
@@ -8,13 +8,13 @@ egyeztetes:
     szerzo: Horányi Zsolt
     ido: 2026. 12. 11. 17:56
 jelzes: 💬 1
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 11. 17:56
+published: true
+publishedAt: 2026-12-13T00:22:07.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 12. 22:38
 approvedBy: Horányi Zsolt · 2026. 12. 11. 17:56
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 12. 22:38
 title: Végleg törölte a Chaosium az Old Ones Origins kampányát, márciusig visszaadja a 770 ezer dollárt
-description: 'A Chaosium hivatalosan lefújta az elítélt tervezőhöz kötődő Call of Cthulhu: Old Ones Origins Gamefound-kampányát. A közel 3000 támogató a teljes befizetését visszakapja, de részletekben: a kiadó havonta nagyjából a gyűjtött összeg negyedét fizeti vissza 2027 márciusáig.'
+description: "A Chaosium hivatalosan lefújta az elítélt tervezőhöz kötődő Call of Cthulhu: Old Ones Origins Gamefound-kampányát. A közel 3000 támogató a teljes befizetését visszakapja, de részletekben: a kiadó havonta nagyjából a gyűjtött összeg negyedét fizeti vissza 2027 márciusáig."
 date: 2026-12-11T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,22 +24,22 @@ tags:
   - Közösségi finanszírozás
   - Gamefound
 jatekok:
-  - 'Call of Cthulhu: Old Ones Origins'
-  - 'Forbidden Stars #175155'
+  - "Call of Cthulhu: Old Ones Origins"
+  - "Forbidden Stars #175155"
 magyarCimek: |-
   Call of Cthulhu: Old Ones Origins: nem található a BGG-n – nézd meg kézzel
   Forbidden Stars: a BGG szerint nincs magyar kiadása (BGG #175155)
-youtube: ''
+youtube: ""
 image: /images/uploads/Chaosium inc logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: chaosium.com'
+imageAlt: ""
+imageCredit: "Kép: chaosium.com"
 imageSuggestion: A hír jellege (egy gyermekek elleni bűncselekmény miatt törölt játék) miatt dobozképet nem javaslok. Kép nélkül is rendben van; ha mégis kell, a Chaosium hivatalos logója jöhet szóba a kiadó arculati/sajtóoldaláról (ilyet most nem találtam).
 sources:
-  - name: 'Gamefound – Call of Cthulhu: Old Ones Origins: Update 35: Project Cancellation and Full Refund Plan for Backers'
+  - name: "Gamefound – Call of Cthulhu: Old Ones Origins: Update 35: Project Cancellation and Full Refund Plan for Backers"
     url: https://gamefound.com/en/projects/chaosium/call-of-cthulhu-old-ones-origins/updates/35
   - name: BoardGameWire – Chaosium scraps $770,000 Old Ones Origins crowdfund following designer's conviction for child sex offences
     url: https://boardgamewire.com/index.php/2026/12/11/chaosium-scraps-770000-old-ones-origins-crowdfund-following-designers-conviction-for-child-sex-offences/
-  - name: 'Wargamer – Timothy Linward: Chaosium fully cancels Cthulhu board game from sex offender designer, pledges 100% refund to backers'
+  - name: "Wargamer – Timothy Linward: Chaosium fully cancels Cthulhu board game from sex offender designer, pledges 100% refund to backers"
     url: https://www.wargamer.com/board-games/cthulhu-old-ones-origins-canceled
   - name: "ICv2 – Chaosium Shelves 'Call of Cthulhu: Old Ones Origins'; Promises to Refund $770,000 to Backers"
     url: https://icv2.com/articles/news/view/64084/chaosium-shelves-call-cthulhu-old-ones-origins-promises-refund-770-000-backers
