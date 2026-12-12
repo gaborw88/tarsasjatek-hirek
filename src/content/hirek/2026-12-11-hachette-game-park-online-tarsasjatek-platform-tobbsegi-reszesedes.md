@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 11. 18:54
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Az Asmodee nyomában: online társasjáték-platformot vásárol a Hachette'
+lastEditedBy: Horányi Zsolt · 2026. 12. 12. 12:16
+approvedBy: Horányi Zsolt · 2026. 12. 12. 12:16
+chiefApprovedBy: ""
+title: "Az Asmodee nyomában: online társasjáték-platformot vásárol a Hachette"
 description: A Hachette Livre többségi részesedést szerez a nantes-i Game Parkban, amelyen böngészőből lehet társasjátékozni. Ez a lépés a Board Game Arenát birtokló Asmodee kihívójává teheti a francia kiadói csoportot az online piacon is.
 date: 2026-12-11T19:00:00+01:00
 type: gyujtott
@@ -21,18 +20,18 @@ tags:
   - Online játék
   - Asmodee
 jatekok:
-  - 'Faraway #385761'
+  - "Faraway #385761"
   - Castle Combo
   - It's a Wonderful World
 magyarCimek: |-
   Faraway → Vándortáj (Reflexshop, 2024; BGG #385761)
   Castle Combo → Királyi kombó (Reflexshop, 2025; BGG #416851)
   It's a Wonderful World → Egy szép új világ (Reflexshop, La Boîte de Jeu, Origames, 2020; BGG #271324, bizonytalan találat – ellenőrizd, jó játék-e)
-youtube: ''
+youtube: ""
 image: /images/uploads/GamePark.jpg
-imageAlt: 'Kép: Hachette Livre / Game Park'
-imageCredit: ''
-imageSuggestion: 'Hivatalos sajtókép: https://www.louishachettegroup.com/wp-content/uploads/2026/12/GamePark_carrousel.jpg – javasolt forrásmegjelölés: Kép: Hachette Livre / Game Park (alternatíva a Hachette Boardgames logója: https://www.louishachettegroup.com/wp-content/uploads/2026/12/logo_hachetteboardgames_196x196-e1796743696374.png – Kép: Hachette Boardgames)'
+imageAlt: "Kép: Hachette Livre / Game Park"
+imageCredit: ""
+imageSuggestion: "Hivatalos sajtókép: https://www.louishachettegroup.com/wp-content/uploads/2026/12/GamePark_carrousel.jpg – javasolt forrásmegjelölés: Kép: Hachette Livre / Game Park (alternatíva a Hachette Boardgames logója: https://www.louishachettegroup.com/wp-content/uploads/2026/12/logo_hachetteboardgames_196x196-e1796743696374.png – Kép: Hachette Boardgames)"
 sources:
   - name: Louis Hachette Group – Hachette Livre acquires a majority stake in the online board game platform Game Park (sajtóközlemény)
     url: https://www.louishachettegroup.com/en/press-releases-lhg/hachette-livre-acquires-a-majority-stake-in-the-online-board-game-platform-game-park/
