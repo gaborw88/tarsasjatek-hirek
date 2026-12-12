@@ -1,16 +1,15 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 19:01
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 12. 23:05
+approvedBy: Horányi Zsolt · 2026. 12. 12. 23:05
+chiefApprovedBy: ""
 title: Szerepjáték készül a ReBoot című kilencvenes évekbeli rajzfilmsorozatból
-description: 'A Stillfleet Studio és az Arkangel Wulf a Mainframe Studios hivatalos licencével készíti el a ReBoot: The Roleplaying Game-et. A játékosok a számítógép belsejében élő programokat alakítanak; a teljes játékot 2027-ben vinnék közösségi finanszírozásra.'
+description: "A Stillfleet Studio és az Arkangel Wulf a Mainframe Studios hivatalos licencével készíti el a ReBoot: The Roleplaying Game-et. A játékosok a számítógép belsejében élő programokat alakítanak; a teljes játékot 2027-ben vinnék közösségi finanszírozásra."
 date: 2026-12-12T20:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,20 +19,20 @@ tags:
   - Közösségi finanszírozás
   - PAX Unplugged
 jatekok:
-  - 'ReBoot: The Roleplaying Game'
+  - "ReBoot: The Roleplaying Game"
   - Stillfleet
   - Blister Critters
 magyarCimek: |-
   ReBoot: The Roleplaying Game: nem található a BGG-n – nézd meg kézzel
   Stillfleet: nem található a BGG-n – nézd meg kézzel
   Blister Critters: nem található a BGG-n – nézd meg kézzel
-youtube: ''
+youtube: ""
 image: /images/uploads/Reboot the rolePlaying game.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos sajtókép: a kiadó sajtóközleményéhez csatolt kulcsgrafika (Megabyte és Bob küzdelme): https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/ReBootRPG-Keyart-1600x900.jpg – javasolt forrásmegjelölés: Kép: Stillfleet Studio / Mainframe Studios. A projektoldal (https://stillfleet.com/pages/reboot) is érdemes megnézni; licences grafika, ezért felhasználás előtt érdemes a kiadótól megerősítést kérni.'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos sajtókép: a kiadó sajtóközleményéhez csatolt kulcsgrafika (Megabyte és Bob küzdelme): https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/ReBootRPG-Keyart-1600x900.jpg – javasolt forrásmegjelölés: Kép: Stillfleet Studio / Mainframe Studios. A projektoldal (https://stillfleet.com/pages/reboot) is érdemes megnézni; licences grafika, ezért felhasználás előtt érdemes a kiadótól megerősítést kérni."
 sources:
-  - name: 'Rascal News – ReBoot: The Roleplaying Game (a kiadó sajtóközleménye)'
+  - name: "Rascal News – ReBoot: The Roleplaying Game (a kiadó sajtóközleménye)"
     url: https://www.rascal.news/reboot-the-roleplaying-game/
   - name: Tabletop Sentinel – Mainframe needs new defenders in the officially licensed ReBoot RPG
     url: https://www.tabletopsentinel.com/news/scifi/mainframe-needs-new-defenders-in-the-officially-licensed-reboot-rpg
