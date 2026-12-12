@@ -2,20 +2,27 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Pokémon-kártyákat loptak egy kaliforniai boltból, a tolvajokat szembeforgalmas autópályás üldözés után fogták el"
-description: "Két fiatal férfi éjszaka betört egy anaheimi kártyaboltba, majd egy lopott autóval menekült a rendőrök elől. Az üldözés Irvine-ben ért véget, a gyanúsítottak ellen hat rendbeli bűncselekmény miatt emeltek vádat."
+status: ⏳ tervezet
+title: Pokémon-kártyákat loptak egy kaliforniai boltból, a tolvajokat szembeforgalmas autópályás üldözés után fogták el
+description: Két fiatal férfi éjszaka betört egy anaheimi kártyaboltba, majd egy lopott autóval menekült a rendőrök elől. Az üldözés Irvine-ben ért véget, a gyanúsítottak ellen hat rendbeli bűncselekmény miatt emeltek vádat.
 date: 2026-12-12T23:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Gyűjtögetős kártyajátékok", "Pokémon"]
-jatekok: ["Pokémon Trading Card Game #2165"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Gyűjtögetős kártyajátékok
+  - Pokémon
+jatekok:
+  - "Pokémon Trading Card Game #2165"
 imageSuggestion: "Bűnügyi hír, hivatalos sajtókép nincs: a rendőrségi videók és a hírportálok fotói nem használhatók. Kép nélkül is rendben van; ha mégis kell, kérj képet az Anaheimi Rendőrségtől (Anaheim Police Department) vagy a The Pokémon Company sajtóosztályától."
 sources:
-  - name: "CBS Los Angeles – Pokemon card thieves lead Anaheim police on pursuit through Orange County"
-    url: "https://www.cbsnews.com/losangeles/news/pokemon-card-thieves-anaheim-police-pursuit/"
-  - name: "ABC7 Los Angeles – Anaheim Pokemon card shop burglary caught on video leads to freeway chase"
-    url: "https://abc7.com/story/anaheim-pokemon-card-shop-burglary-caught-video-leads-freeway-chase/20143695/"
+  - name: CBS Los Angeles – Pokemon card thieves lead Anaheim police on pursuit through Orange County
+    url: https://www.cbsnews.com/losangeles/news/pokemon-card-thieves-anaheim-police-pursuit/
+  - name: ABC7 Los Angeles – Anaheim Pokemon card shop burglary caught on video leads to freeway chase
+    url: https://abc7.com/story/anaheim-pokemon-card-shop-burglary-caught-video-leads-freeway-chase/20143695/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 12. 23:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Két maszkos férfi tört be szerda (december 9.) hajnalban, fél kettő körül egy kaliforniai, anaheimi gyűjtögetős kártyákat árusító boltba, és Pokémon-kártyákkal, gyűjtői termékekkel teli dobozokat vitt el a polcokról. A rendőrség szerint az ellopott áru és a betöréssel okozott kár együtt nagyjából 10 ezer dollárt tesz ki. A bolt nevét a beszámolók nem közölték.
