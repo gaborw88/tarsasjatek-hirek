@@ -2,22 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Új kiadónál a Flickering Stars: Matt Leacock pöckölős űrjátéka 2027-ben, Essenben debütál"
-description: "A Pandemic tervezőjének és Josh Cappelnek a pöckölős űrcsatás játékát a ciprusi PIKA Games adja ki; a tervezett Kickstarter-kampány helyett a játék a 2027-es SPIEL Essenen mutatkozik be, és az év végén kerül a boltokba."
+description: A Pandemic tervezőjének és Josh Cappelnek a pöckölős űrcsatás játékát a ciprusi PIKA Games adja ki; a tervezett Kickstarter-kampány helyett a játék a 2027-es SPIEL Essenen mutatkozik be, és az év végén kerül a boltokba.
 date: 2026-12-13T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "PIKA Games", "Matt Leacock", "Essen Spiel", "Ügyességi játékok"]
-jatekok: ["Flickering Stars #419960", "Pandemic"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - PIKA Games
+  - Matt Leacock
+  - Essen Spiel
+  - Ügyességi játékok
+jatekok:
+  - "Flickering Stars #419960"
+  - Pandemic
 sources:
   - name: "Board Game Beat (W. Eric Martin) – Game Preview: Flickering Stars"
-    url: "https://www.wericmartin.com/game-preview-flickering-stars/"
-  - name: "Matt Leacock Games – Flickering Stars"
-    url: "https://www.leacock.com/flickering-stars"
-  - name: "Leacock's Lab – Flickering Stars Update"
-    url: "https://mattleacock.substack.com/p/flickering-stars-update"
+    url: https://www.wericmartin.com/game-preview-flickering-stars/
+  - name: Matt Leacock Games – Flickering Stars
+    url: https://www.leacock.com/flickering-stars
+  - name: Leacock's Lab – Flickering Stars Update
+    url: https://mattleacock.substack.com/p/flickering-stars-update
 imageSuggestion: "A tervező hivatalos oldalán látható a játék új, Vincent Dutrait által rajzolt borítója: https://www.leacock.com/flickering-stars – javasolt forrásmegjelölés: Kép: PIKA Games / Matt Leacock. Kiadói sajtócsomagot nem találtam; ha kell, a felhasználásról érdemes a PIKA Gamest megkérdezni."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 11:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Hosszú kitérő után végleges otthonra talált Matt Leacock és Josh Cappel közös ügyességi játéka, a **Flickering Stars**. A pöckölős űrcsatás játékot a ciprusi **Fantasia Games** kiadó **PIKA Games** nevű márkája adja ki, és a jelenlegi terv szerint a 2027 októberi **SPIEL Essenen** mutatkozik be, mielőtt az év utolsó negyedévében a boltokba kerül – számolt be W. Eric Martin a Board Game Beaten.
