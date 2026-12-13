@@ -2,22 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Magyarul is megjelent a Ponyva Cthulhu, a Cthulhu hívása akciódúsabb kiegészítője"
+status: ⏳ tervezet
+title: Magyarul is megjelent a Ponyva Cthulhu, a Cthulhu hívása akciódúsabb kiegészítője
 description: "A Delta Vision kiadásában megjelent a Cthulhu hívása szerepjáték Ponyva Cthulhu című kiegészítő szabálykönyve, amely a Chaosium Pulp Cthulhu című kötetének magyar változata: kalandregényekbe illő hősökkel, gonosztevőkkel és négy kalanddal."
 date: 2026-12-13T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Delta Vision", "Szerepjáték", "Cthulhu hívása", "Chaosium"]
-jatekok: ["Pulp Cthulhu", "Call of Cthulhu"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Delta Vision
+  - Szerepjáték
+  - Cthulhu hívása
+  - Chaosium
+jatekok:
+  - Pulp Cthulhu
+  - Call of Cthulhu
 sources:
-  - name: "Delta Vision – Megjelent a Cthulhu hívásának legújabb szerepjátékos kiadványa, a Ponyva Cthulhu!"
-    url: "https://www.deltavision.hu/kiadoi-terv/hirek/megjelent-a-cthulu-hivasanak-legujabb-szerepjatekos-kiadvanya-a-ponyva-cthulhu-nyeremenyjatek/"
-  - name: "Delta Vision – Cthulhu hívása – Ponyva Cthulhu (termékoldal)"
-    url: "https://www.deltavision.hu/cthulhu-hivasa-ponyva-cthulhu/"
-  - name: "Noble Knight Games – Pulp Cthulhu (Chaosium, 2016)"
-    url: "https://www.nobleknight.com/P/2147650761/Pulp-Cthulhu"
+  - name: Delta Vision – Megjelent a Cthulhu hívásának legújabb szerepjátékos kiadványa, a Ponyva Cthulhu!
+    url: https://www.deltavision.hu/kiadoi-terv/hirek/megjelent-a-cthulu-hivasanak-legujabb-szerepjatekos-kiadvanya-a-ponyva-cthulhu-nyeremenyjatek/
+  - name: Delta Vision – Cthulhu hívása – Ponyva Cthulhu (termékoldal)
+    url: https://www.deltavision.hu/cthulhu-hivasa-ponyva-cthulhu/
+  - name: Noble Knight Games – Pulp Cthulhu (Chaosium, 2016)
+    url: https://www.nobleknight.com/P/2147650761/Pulp-Cthulhu
 imageSuggestion: "Hivatalos sajtókép (a kiadói termékoldal borítóképe): https://www.deltavision.hu/images/detailed/14/Ponyva_Chtulhu_3D__1_.png – javasolt forrásmegjelölés: Kép: Delta Vision"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 06:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb kötettel bővült a Call of Cthulhu (magyarul: Cthulhu hívása) szerepjáték magyar kiadása: a Delta Vision gondozásában november 30-án megjelent a **Ponyva Cthulhu**, a Chaosium 2016-os Pulp Cthulhu című kiegészítőjének magyar változata. A kiadó december 2-án jelentette be hivatalosan az újdonságot.
