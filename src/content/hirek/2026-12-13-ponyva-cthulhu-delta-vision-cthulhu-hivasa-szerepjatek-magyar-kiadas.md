@@ -28,6 +28,9 @@ imageSuggestion: "Hivatalos sajtókép (a kiadói termékoldal borítóképe): h
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 06:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Pulp Cthulhu: nem található a BGG-n – nézd meg kézzel
+  Call of Cthulhu: a BGG szerint nincs magyar kiadása (BGG #342867, bizonytalan találat – ellenőrizd, jó játék-e)
 ---
 
 Újabb kötettel bővült a Call of Cthulhu (magyarul: Cthulhu hívása) szerepjáték magyar kiadása: a Delta Vision gondozásában november 30-án megjelent a **Ponyva Cthulhu**, a Chaosium 2016-os Pulp Cthulhu című kiegészítőjének magyar változata. A kiadó december 2-án jelentette be hivatalosan az újdonságot.

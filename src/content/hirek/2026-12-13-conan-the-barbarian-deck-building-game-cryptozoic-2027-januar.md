@@ -24,6 +24,7 @@ imageSuggestion: "A Cryptozoic hivatalos játékoldalán (https://cryptozoic.com
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 06:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Conan the Barbarian: Deck-Building Game: a BGG szerint nincs magyar kiadása (BGG #483720)"
 ---
 
 A Cryptozoic Entertainment 2027 januárjában a kereskedelmi forgalomba juttatja a **Conan the Barbarian: Deck-Building Game** című kártyajátékot – számolt be az ICv2. A játékot a kiadó még a nyáron, a 2026-os Gen Conon mutatta be, ahol a standjánál ki is lehetett próbálni.

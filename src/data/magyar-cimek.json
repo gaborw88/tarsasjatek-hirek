@@ -60,7 +60,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-22"
+    "ellenorizve": "2026-12-13"
   },
   "Age of Empires III: The Age of Discovery": {
     "id": "22545",
@@ -630,6 +630,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Call of Cthulhu": {
+    "id": "342867",
+    "nev": "Call of Cthulhu: Terror Paths",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-13"
+  },
   "Call of Cthulhu: Old Ones Origins": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
@@ -1063,6 +1075,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-29"
   },
+  "Conan the Barbarian: Deck-Building Game": {
+    "id": "483720",
+    "nev": "Conan the Barbarian Deck-Building Game",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-13"
+  },
   "Condottiere": {
     "id": "112",
     "nev": "Condottiere",
@@ -1278,7 +1302,7 @@
   },
   "Dungeon Crawler Carl Roleplaying Game": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-22"
+    "ellenorizve": "2026-12-13"
   },
   "Dungeon Crawler Carl: Unstoppable": {
     "id": "459928",
@@ -1290,7 +1314,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-22"
+    "ellenorizve": "2026-12-13"
   },
   "Dungeons & Dragons": {
     "id": "140509",
@@ -3109,7 +3133,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-22"
+    "ellenorizve": "2026-12-13"
   },
   "Public Enemy": {
     "id": "484037",
@@ -3122,6 +3146,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-30"
+  },
+  "Pulp Cthulhu": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-13"
   },
   "Push 'Em": {
     "id": "480358",
@@ -4100,7 +4128,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-22"
+    "ellenorizve": "2026-12-13"
   },
   "Vantage": {
     "id": "420033",
