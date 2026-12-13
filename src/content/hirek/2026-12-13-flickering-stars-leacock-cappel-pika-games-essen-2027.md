@@ -28,6 +28,9 @@ imageSuggestion: "A tervező hivatalos oldalán látható a játék új, Vincent
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Flickering Stars: a BGG szerint nincs magyar kiadása (BGG #419960)
+  Pandemic → Pandemic, Edición 10º Aniversario (Gémklub, 2014; BGG #30549)
 ---
 
 Hosszú kitérő után végleges otthonra talált Matt Leacock és Josh Cappel közös ügyességi játéka, a **Flickering Stars**. A pöckölős űrcsatás játékot a ciprusi **Fantasia Games** kiadó **PIKA Games** nevű márkája adja ki, és a jelenlegi terv szerint a 2027 októberi **SPIEL Essenen** mutatkozik be, mielőtt az év utolsó negyedévében a boltokba kerül – számolt be W. Eric Martin a Board Game Beaten.

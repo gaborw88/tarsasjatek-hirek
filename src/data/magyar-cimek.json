@@ -1732,6 +1732,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-10"
   },
+  "Flickering Stars #419960": {
+    "id": "419960",
+    "nev": "Flickering Stars",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-13"
+  },
   "Florafiora": {
     "id": "286270",
     "nev": "Florafiora: The Storytelling Card Game",
@@ -3019,6 +3031,29 @@
     ],
     "biztos": true,
     "ellenorizve": "2026-12-05"
+  },
+  "Pandemic": {
+    "id": "30549",
+    "nev": "Pandemic",
+    "tipus": "boardgame",
+    "ev": 2008,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2014,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Pandemic, Edición 10º Aniversario"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-13"
   },
   "Pathfinder Roleplaying Game (Second Edition)": {
     "hiba": "nincs találat",
