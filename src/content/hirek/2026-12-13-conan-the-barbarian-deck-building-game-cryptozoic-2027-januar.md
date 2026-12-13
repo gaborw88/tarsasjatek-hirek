@@ -1,16 +1,15 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 06:57
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 13. 17:24
+approvedBy: Horányi Zsolt · 2026. 12. 13. 17:24
+chiefApprovedBy: ""
 title: Januárban érkezik a boltokba Conan pakliépítő kártyajátéka
-description: 'A Cryptozoic 2027 januárjában adja ki a Conan the Barbarian: Deck-Building Game-et, amelyben a játékosok Conan, Valeria vagy Bêlit egy-egy változatával járják a hyboriai kort. A 2–4 fős játék ára 54,99 dollár lesz.'
+description: "A Cryptozoic 2027 januárjában adja ki a Conan the Barbarian: Deck-Building Game-et, amelyben a játékosok Conan, Valeria vagy Bêlit egy-egy változatával járják a hyboriai kort. A 2–4 fős játék ára 54,99 dollár lesz."
 date: 2026-12-13T10:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,17 +19,17 @@ tags:
   - Pakliépítő játékok
   - Conan
 jatekok:
-  - 'Conan the Barbarian: Deck-Building Game'
-magyarCimek: 'Conan the Barbarian: Deck-Building Game: a BGG szerint nincs magyar kiadása (BGG #483720)'
+  - "Conan the Barbarian: Deck-Building Game"
+magyarCimek: "Conan the Barbarian: Deck-Building Game: a BGG szerint nincs magyar kiadása (BGG #483720)"
 youtube: https://www.youtube.com/watch?v=3i_JtlEpVP0
 image: /images/uploads/Conan the Barbarian Deck Building Game.jpg
-imageAlt: ''
-imageCredit: 'Kép: Cryptozoic Entertainment'
-imageSuggestion: 'A Cryptozoic hivatalos játékoldalán (https://cryptozoic.com/pages/conan-dbg) lehet dobozkép vagy promóciós kép – a szerkesztő ellenőrizze; javasolt forrásmegjelölés: Kép: Cryptozoic Entertainment. Ha ott nincs megfelelő kép, kérj sajtóképet a kiadótól.'
+imageAlt: ""
+imageCredit: "Kép: Cryptozoic Entertainment"
+imageSuggestion: "A Cryptozoic hivatalos játékoldalán (https://cryptozoic.com/pages/conan-dbg) lehet dobozkép vagy promóciós kép – a szerkesztő ellenőrizze; javasolt forrásmegjelölés: Kép: Cryptozoic Entertainment. Ha ott nincs megfelelő kép, kérj sajtóképet a kiadótól."
 sources:
   - name: "ICv2 – Cryptozoic's 'Conan the Barbarian: Deck-Building Game' Heads for Retail Launch"
     url: https://icv2.com/articles/news/view/64074/cryptozoics-conan-barbarian-deck-building-game-heads-retail-launch
-  - name: 'Graphic Policy – Gen Con 2026: Adventure Awaits in the Hyborian Age! Conan the Barbarian gets a Deck-Building Game'
+  - name: "Graphic Policy – Gen Con 2026: Adventure Awaits in the Hyborian Age! Conan the Barbarian gets a Deck-Building Game"
     url: https://graphicpolicy.com/2026/07/31/gen-con-2026-adventure-awaits-in-the-hyborian-age-conan-the-barbarian-gets-a-deck-building-game/
 ---
 
