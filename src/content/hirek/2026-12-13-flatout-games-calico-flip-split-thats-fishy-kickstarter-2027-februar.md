@@ -32,6 +32,14 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Calico Flip: a BGG szerint nincs magyar kiadása (BGG #484812)
+  Split: a BGG szerint nincs magyar kiadása (BGG #484816)
+  That's Fishy!: a BGG szerint nincs magyar kiadása (BGG #484817, bizonytalan találat – ellenőrizd, jó játék-e)
+  Calico → Calico: Foltok, cicák, takarók (Alderac Entertainment Group, Flatout Games, Gémklub, 2021; BGG #283155)
+  Cascadia → Cascadia vadvilága (Gémklub, 2021; BGG #295947)
+  Cascadia: Alpine Lakes → Cascadia: Tengerszemek (Gémklub, 2026; BGG #446815)
+  Perennial: a BGG szerint nincs magyar kiadása (BGG #471962)
 ---
 
 A *Calico* (magyarul: *Calico – Foltok, cicák, takarók*) és a *Cascadia* (magyarul: *Cascadia vadvilága*) mögött álló amerikai **Flatout Games** egyszerre három új játékot jelentett be. A kiadó honlapja szerint mindhárom cím **2027 februárjában** egy közös **Kickstarter**-kampányban indul; az előoldal már elérhető, ahol fel lehet iratkozni az indulásról szóló értesítésre. Árakat a kiadó egyelőre nem közölt.

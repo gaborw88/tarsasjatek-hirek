@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Aster: a BGG szerint nincs magyar kiadása (BGG #446560)"
 ---
 
 Sikerrel zárult az **Aster** közösségi finanszírozási kampánya: az edinburgh-i **Midnight Trading Co.** absztrakt stratégiai játéka a Backseat Gamer beszámolója szerint **653 támogatótól 49 064 fontot** gyűjtött a **Kickstarteren**, ami a 6842 fontos cél több mint hétszerese.
