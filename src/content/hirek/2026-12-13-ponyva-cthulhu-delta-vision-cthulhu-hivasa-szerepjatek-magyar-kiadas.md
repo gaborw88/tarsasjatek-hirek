@@ -1,13 +1,14 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 13. 17:10
 approvedBy: Horányi Zsolt · 2026. 12. 13. 17:10
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Magyarul is megjelent a Ponyva Cthulhu, a Cthulhu hívása akciódúsabb kiegészítője
 description: A Delta Vision kiadásában megjelent a Cthulhu hívása szerepjáték Ponyva Cthulhu című kiegészítő szabálykönyve, amely a Chaosium Pulp Cthulhu című kötetének magyar változata kalandregényekbe illő hősökkel, gonosztevőkkel és négy kalanddal.
 date: 2026-12-13T09:00:00+01:00
@@ -25,11 +26,11 @@ jatekok:
 magyarCimek: |-
   Pulp Cthulhu: nem található a BGG-n – nézd meg kézzel
   Call of Cthulhu: a BGG szerint nincs magyar kiadása (BGG #342867, bizonytalan találat – ellenőrizd, jó játék-e)
-youtube: ""
+youtube: ''
 image: /images/uploads/Ponyva Cthulhu.jpg
-imageAlt: ""
-imageCredit: "Kép: Delta Vision"
-imageSuggestion: "Hivatalos sajtókép (a kiadói termékoldal borítóképe): https://www.deltavision.hu/images/detailed/14/Ponyva_Chtulhu_3D__1_.png – javasolt forrásmegjelölés: Kép: Delta Vision"
+imageAlt: ''
+imageCredit: 'Kép: Delta Vision'
+imageSuggestion: 'Hivatalos sajtókép (a kiadói termékoldal borítóképe): https://www.deltavision.hu/images/detailed/14/Ponyva_Chtulhu_3D__1_.png – javasolt forrásmegjelölés: Kép: Delta Vision'
 sources:
   - name: Delta Vision – Megjelent a Cthulhu hívásának legújabb szerepjátékos kiadványa, a Ponyva Cthulhu!
     url: https://www.deltavision.hu/kiadoi-terv/hirek/megjelent-a-cthulu-hivasanak-legujabb-szerepjatekos-kiadvanya-a-ponyva-cthulhu-nyeremenyjatek/
