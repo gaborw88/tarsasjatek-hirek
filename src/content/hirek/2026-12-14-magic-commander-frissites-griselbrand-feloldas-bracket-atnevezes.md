@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 18:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
 ---
 
 A Magic: The Gathering legnépszerűbb, négyfős Commander-formátumát felügyelő testület december 14-én az elmúlt időszak egyik legnagyobb frissítését jelentette be. A változásokat Gavin Verhey, a Wizards of the Coast vezető Magic-tervezője, a Commander-testület tagja ismertette.
