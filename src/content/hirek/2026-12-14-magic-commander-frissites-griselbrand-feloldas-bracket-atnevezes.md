@@ -2,24 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Feloldották Griselbrand tiltását, átnevezték a szinteket: nagy frissítést kapott a Magic Commander-formátuma"
-description: "A Commander-formátum testülete december 14-én két régóta tiltott lapot engedett vissza, nyolc új lapot sorolt a „Game Changer” kategóriába, és átdolgozta a pakliszinteket jelző bracket-rendszert. 2027-re fix frissítési naptár is jár."
+description: A Commander-formátum testülete december 14-én két régóta tiltott lapot engedett vissza, nyolc új lapot sorolt a „Game Changer” kategóriába, és átdolgozta a pakliszinteket jelző bracket-rendszert. 2027-re fix frissítési naptár is jár.
 date: 2026-12-14T19:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magic: The Gathering", "Wizards of the Coast", "Commander", "Gyűjtögetős kártyajátékok"]
-jatekok: ["Magic: The Gathering"]
+author: Szerkesztőség
+tags:
+  - "Magic: The Gathering"
+  - Wizards of the Coast
+  - Commander
+  - Gyűjtögetős kártyajátékok
+jatekok:
+  - "Magic: The Gathering"
 imageSuggestion: "Hivatalos sajtókép nem került elő (a Wizards of the Coast bejelentésének oldala nem volt megnyitható). Javaslat: a Wizards of the Coast december 14-i Commander-bejelentésének fejlécképe a magic.wizards.com oldalon, Kép: Wizards of the Coast – vagy kép nélkül is rendben van."
 sources:
-  - name: "EDHREC – Bracket System Sees Overhaul (Nick Wolf)"
-    url: "https://edhrec.com/articles/bracket-system-sees-overhaul"
-  - name: "Nacionale – What changed in the MTG Commander update? Griselbrand and Sylvan Primordial unbanned, brackets renamed"
-    url: "https://www.nacionale.com/en/articles/mtg-commander-update-december-14-2026-what-got-unbanned-banned"
-  - name: "MTG Rocks – Major MTG Commander Update Unbans Two Cards And Introduces 8 More Game Changers"
-    url: "https://mtgrocks.com/mtg-commander-update-december-14th/"
-  - name: "Wizards of the Coast – Commander Brackets Beta Update (2026. december 14.)"
-    url: "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
+  - name: EDHREC – Bracket System Sees Overhaul (Nick Wolf)
+    url: https://edhrec.com/articles/bracket-system-sees-overhaul
+  - name: Nacionale – What changed in the MTG Commander update? Griselbrand and Sylvan Primordial unbanned, brackets renamed
+    url: https://www.nacionale.com/en/articles/mtg-commander-update-december-14-2026-what-got-unbanned-banned
+  - name: MTG Rocks – Major MTG Commander Update Unbans Two Cards And Introduces 8 More Game Changers
+    url: https://mtgrocks.com/mtg-commander-update-december-14th/
+  - name: Wizards of the Coast – Commander Brackets Beta Update (2026. december 14.)
+    url: https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 18:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Magic: The Gathering legnépszerűbb, négyfős Commander-formátumát felügyelő testület december 14-én az elmúlt időszak egyik legnagyobb frissítését jelentette be. A változásokat Gavin Verhey, a Wizards of the Coast vezető Magic-tervezője, a Commander-testület tagja ismertette.
