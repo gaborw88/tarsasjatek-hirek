@@ -1,14 +1,13 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 14:57
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 14. 18:15
+approvedBy: Horányi Zsolt · 2026. 12. 14. 18:15
+chiefApprovedBy: ""
 title: Knizia-zsebjáték, kristályos hegyek és szörnyetetés – ezek a Piatnik 2027-es tavaszi újdonságai
 description: Az osztrák Piatnik februárban és májusban nyolc új játékkal jelentkezik a német nyelvű piacon, köztük Reiner Knizia Aperitivo című reakciójátékával és Florian Maas Crystal Peaks című draftolós játékával.
 date: 2026-12-14T15:30:00+01:00
@@ -18,7 +17,7 @@ tags:
   - Kiadói hírek
   - Piatnik
   - Reiner Knizia
-  - '2027'
+  - "2027"
 jatekok:
   - Aperitivo
   - Crystal Peaks
@@ -39,13 +38,13 @@ magyarCimek: |-
   Salamandra → VAN MAGYAR KIADÁS (GRRRE Games, Piatnik, 2027, többnyelvű dobozban), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #451994)
   Smart10 Kids: a BGG szerint nincs magyar kiadása (BGG #477822)
   Project Skyline → VAN MAGYAR KIADÁS (Piatnik, Piatnik Distribution, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #451846)
-youtube: ''
+youtube: ""
 image: /images/uploads/Piatnik.jpg
-imageAlt: ''
-imageCredit: 'Kép: Piatnik'
-imageSuggestion: 'Hivatalos sajtókép a 2027-es tavaszi játékokhoz még nem találtam. A Piatnik a sajtóanyagait a Presseportal sajtószobájában teszi közzé (https://www.presseportal.de/nr/167641/bild) – ha a tavaszi újdonságok képei felkerülnek, onnan választható dobozkép, javasolt forrásmegjelölés: Kép: Piatnik. Addig kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Piatnik"
+imageSuggestion: "Hivatalos sajtókép a 2027-es tavaszi játékokhoz még nem találtam. A Piatnik a sajtóanyagait a Presseportal sajtószobájában teszi közzé (https://www.presseportal.de/nr/167641/bild) – ha a tavaszi újdonságok képei felkerülnek, onnan választható dobozkép, javasolt forrásmegjelölés: Kép: Piatnik. Addig kép nélkül is rendben van."
 sources:
-  - name: 'Brettspielbox – Brettspiel Neuheiten Frühjahr 2027: Piatnik'
+  - name: "Brettspielbox – Brettspiel Neuheiten Frühjahr 2027: Piatnik"
     url: https://brettspielbox.de/brettspiel-neuheiten-fruehjahr-2027-piatnik/
   - name: Brettspielbox – Brettspiel News 51/2026
     url: https://brettspielbox.de/brettspielbox-brettspiel-news-51-2026/
