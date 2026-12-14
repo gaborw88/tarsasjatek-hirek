@@ -2,25 +2,38 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Digitális változatot kap a Ködszerzet pakliépítő játéka – a Dire Wolf Digital fejleszti"
+status: ⏳ tervezet
+title: Digitális változatot kap a Ködszerzet pakliépítő játéka – a Dire Wolf Digital fejleszti
 description: "A Brotherwise Games és a Dire Wolf Digital bejelentette a Mistborn: The Deckbuilding Game digitális adaptációját telefonra, táblagépre és számítógépre. A kiadó szerint a társasjáték kiegészítői is folytatódnak."
 date: 2026-12-14T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Digitális társasjátékok", "Brotherwise Games", "Dire Wolf Digital", "Brandon Sanderson", "Ködszerzet"]
-jatekok: ["Mistborn: The Deckbuilding Game #422780", "Mistborn: The Well of Ascension", "Stormlight: War for Roshar #478965", "Dune: Imperium #316554", "Everdell #199792"]
+author: Szerkesztőség
+tags:
+  - Digitális társasjátékok
+  - Brotherwise Games
+  - Dire Wolf Digital
+  - Brandon Sanderson
+  - Ködszerzet
+jatekok:
+  - "Mistborn: The Deckbuilding Game #422780"
+  - "Mistborn: The Well of Ascension"
+  - "Stormlight: War for Roshar #478965"
+  - "Dune: Imperium #316554"
+  - "Everdell #199792"
 image: ""
 imageSuggestion: "Hivatalos bejelentő kép a Dire Wolf Digital hírében: https://news.direwolfdigital.com/wp-content/uploads/2026/12/MB_Digital_Announce_11-30-26.jpg – javasolt forrásmegjelölés: Kép: Dire Wolf Digital / Brotherwise Games"
 sources:
   - name: "Dire Wolf Digital – Mistborn: The Deckbuilding Game is Getting a Digital Adaptation!"
-    url: "https://news.direwolfdigital.com/mistborn-the-deckbuilding-game-is-getting-a-digital-adaptation/"
-  - name: "Brotherwise Games – State of Games in the Cosmere Panel 2026"
-    url: "https://www.brotherwisegames.com/news/state-of-games-in-the-cosmere-panel-dragonsteel-nexus-2026"
+    url: https://news.direwolfdigital.com/mistborn-the-deckbuilding-game-is-getting-a-digital-adaptation/
+  - name: Brotherwise Games – State of Games in the Cosmere Panel 2026
+    url: https://www.brotherwisegames.com/news/state-of-games-in-the-cosmere-panel-dragonsteel-nexus-2026
   - name: "Backseat Gamer – Mistborn: The Deckbuilding Game Is Going Digital in 2027"
-    url: "https://www.backseatgamer.com/news/mistborn-the-deckbuilding-game-is-going-digital-in-2027"
-  - name: "Screen Rant – Brandon Sanderson's Mistborn Is Back, But There's A Catch"
-    url: "https://screenrant.com/mistborn-deckbuilder-well-of-ascension-expansion-2026/"
+    url: https://www.backseatgamer.com/news/mistborn-the-deckbuilding-game-is-going-digital-in-2027
+  - name: Screen Rant – Brandon Sanderson's Mistborn Is Back, But There's A Catch
+    url: https://screenrant.com/mistborn-deckbuilder-well-of-ascension-expansion-2026/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 06:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Digitális kiadást kap John D. Clair Brandon Sanderson regényvilágára épülő pakliépítő játéka, a *Mistborn: The Deckbuilding Game* (magyarul: *Ködszerzet: A pakliépítő játék*). A programot a társasjáték-adaptációiról ismert **Dire Wolf Digital** fejleszti a **Brotherwise Games**szel közösen. A bejelentés december elején, Sanderson rajongói rendezvényén, a Dragonsteel Nexuson hangzott el.
