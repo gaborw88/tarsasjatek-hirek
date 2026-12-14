@@ -34,6 +34,12 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 06:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Mistborn: The Deckbuilding Game → Ködszerzet: A pakliépítő játék (Gémklub, 2025; BGG #422780)
+  Mistborn: The Well of Ascension: a BGG szerint nincs magyar kiadása (BGG #472577)
+  Stormlight: War for Roshar: a BGG szerint nincs magyar kiadása (BGG #478965)
+  Dune: Imperium → Dűne: Impérium (Dire Wolf, Reflexshop, 2022; BGG #316554)
+  Everdell → Everdell: Az Örökfa Árnyékában (Gémklub, 2019; BGG #199792)
 ---
 
 Digitális kiadást kap John D. Clair Brandon Sanderson regényvilágára épülő pakliépítő játéka, a *Mistborn: The Deckbuilding Game* (magyarul: *Ködszerzet: A pakliépítő játék*). A programot a társasjáték-adaptációiról ismert **Dire Wolf Digital** fejleszti a **Brotherwise Games**szel közösen. A bejelentés december elején, Sanderson rajongói rendezvényén, a Dragonsteel Nexuson hangzott el.

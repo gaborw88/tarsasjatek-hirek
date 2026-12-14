@@ -175,7 +175,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Ancient Hands": {
     "hiba": "nincs találat",
@@ -332,7 +332,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Aster #446560": {
     "id": "446560",
@@ -570,7 +570,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Bus": {
     "id": "164159",
@@ -1348,6 +1348,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-27"
+  },
+  "Dune: Imperium #316554": {
+    "id": "316554",
+    "nev": "Dune: Imperium",
+    "tipus": "boardgame",
+    "ev": 2020,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Dire Wolf",
+          "Reflexshop"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Dűne: Impérium"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-14"
   },
   "Dungeon Crawler Carl Roleplaying Game": {
     "hiba": "nincs találat",
@@ -2173,7 +2197,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Hanami": {
     "id": "450860",
@@ -2584,7 +2608,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Magic: The Gathering": {
     "id": "463",
@@ -2710,7 +2734,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Marvel Champions: The Card Game": {
     "id": "285774",
@@ -2756,7 +2780,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Mindbug: Dinopunk Ice #470135": {
     "id": "470135",
@@ -2768,7 +2792,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Mindbug: First Contact": {
     "id": "345584",
@@ -2815,6 +2839,41 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-05"
+  },
+  "Mistborn: The Deckbuilding Game #422780": {
+    "id": "422780",
+    "nev": "Mistborn: The Deckbuilding Game",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Ködszerzet: A pakliépítő játék"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-14"
+  },
+  "Mistborn: The Well of Ascension": {
+    "id": "472577",
+    "nev": "Mistborn: The Well of Ascension",
+    "tipus": "boardgameexpansion",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-14"
   },
   "Monster Hunter World: Iceborne - The Board Game": {
     "id": "385319",
@@ -2907,7 +2966,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-23"
+    "ellenorizve": "2026-12-14"
   },
   "Nokosu Dice #294693": {
     "id": "294693",
@@ -3606,6 +3665,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-05"
+  },
+  "Stormlight: War for Roshar #478965": {
+    "id": "478965",
+    "nev": "Stormlight: War for Roshar",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-14"
   },
   "Sword World 2.5": {
     "hiba": "nincs találat",
