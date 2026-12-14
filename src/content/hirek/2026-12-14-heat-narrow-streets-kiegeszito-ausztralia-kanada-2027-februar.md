@@ -28,6 +28,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Heat: Narrow Streets: a BGG szerint nincs magyar kiadása (BGG #485278)
+  Heat: Pedal to the Metal → Heat: Padlógáz (Days of Wonder, Gémklub, 2023; BGG #366013)
+  Rocket Rollout: a BGG szerint nincs magyar kiadása (BGG #471986)
 ---
 
 Újabb kiegészítőt kap a **Heat: Pedal to the Metal**, Asger Harding Granerud és Daniel Skjold Pedersen kártyavezérelt autóversenyes játéka. A **Heat: Narrow Streets** az Asmodee amerikai webáruházában már szerepel: a kiadó, a Days of Wonder 2027. február 19-re ígéri a megjelenést, az ára 37,99 dollár. Az alapjátékhoz eddig négy kiegészítő jelent meg (Heavy Rain, Tunnel Vision, Rocky Roads, Heat Legends); a Narrow Streets a sorban az ötödik, és – mint a többi – csak az alapdobozzal együtt játszható.

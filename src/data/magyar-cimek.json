@@ -2235,6 +2235,42 @@
     "biztos": true,
     "ellenorizve": "2026-11-24"
   },
+  "Heat: Narrow Streets": {
+    "id": "485278",
+    "nev": "Heat: Narrow Streets",
+    "tipus": "boardgameexpansion",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-14"
+  },
+  "Heat: Pedal to the Metal": {
+    "id": "366013",
+    "nev": "Heat: Pedal to the Metal",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Days of Wonder",
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Heat: Padlógáz"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-14"
+  },
   "Heimlich & Co.": {
     "id": "382",
     "nev": "Heimlich & Co.",
