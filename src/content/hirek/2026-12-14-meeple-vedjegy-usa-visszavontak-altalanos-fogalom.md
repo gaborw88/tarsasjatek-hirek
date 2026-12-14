@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Carcassonne → VAN MAGYAR KIADÁS (Hans im Glück, Piatnik Distribution, 2000, 2015, 2017), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Carcassonne da viaggio / Carcassonne de voyage / Carcassonne Jubilee Edition / Carcassonne: Plus / Carcassonne: Reiseditie / Domínio de Carcassonne / Reise-Carcassonne / Travel Carcassonne / קרקסון / كاركاسون (BGG #822)
+  Tabletop Inc: a BGG szerint nincs magyar kiadása (BGG #405719)
 ---
 
 Az Egyesült Államokban továbbra sem tartozik senkihez a **„meeple”** szó, amellyel a társasjátékosok világszerte az emberforma fa bábukat nevezik. **Marian McBrine** (a Gen Con rendezvényszervezője) és **Corey Thompson** (az Above Board TV videócsatorna társtulajdonosa) 2024 májusában nyújtott be rá védjegykérelmet az amerikai szabadalmi és védjegyhivatalnál (USPTO), novemberben azonban feladták – a pólókra vonatkozó részt decemberig tartották fenn. Az esetet W. Eric Martin, a Board Game Beat szerzője foglalta össze december 14-én.
