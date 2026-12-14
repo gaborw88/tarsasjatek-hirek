@@ -18,10 +18,13 @@ jatekok:
   - "Tabletop Inc #405719"
 imageSuggestion: "Jogi-iparági hír, hivatalos sajtókép nincs hozzá. Lehetőség: a Hans im Glück sajtóoldaláról egy Carcassonne-sajtókép a bábukkal (Kép: Hans im Glück), de mivel a cikk részben a kiadó védjegyügyeiről szól, érdemes inkább kép nélkül vagy saját fotóval (általános fa bábukról) közölni."
 sources:
-  - name: "Board Game Beat – W. Eric Martin: \"Meeple\" Cannot Be Trademarked in the U.S."
+  - name: 'Board Game Beat – W. Eric Martin: "Meeple" Cannot Be Trademarked in the U.S.'
     url: https://www.wericmartin.com/meeple-cannot-be-trademarked-in-the-u-s/
-  - name: "BoardGameWire – The word 'meeple' is being trademarked in the US in reaction to 'cease and desist' activity from Carcassonne publisher Hans Im Glueck (2024)"
+  - name: BoardGameWire – The word 'meeple' is being trademarked in the US in reaction to 'cease and desist' activity from Carcassonne publisher Hans Im Glueck (2024)
     url: https://boardgamewire.com/index.php/2024/06/14/the-word-meeple-is-being-trademarked-in-the-us-in-reaction-to-cease-and-desist-activity-from-carcassonne-publisher-hans-im-glueck/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 22:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az Egyesült Államokban továbbra sem tartozik senkihez a **„meeple”** szó, amellyel a társasjátékosok világszerte az emberforma fa bábukat nevezik. **Marian McBrine** (a Gen Con rendezvényszervezője) és **Corey Thompson** (az Above Board TV videócsatorna társtulajdonosa) 2024 májusában nyújtott be rá védjegykérelmet az amerikai szabadalmi és védjegyhivatalnál (USPTO), novemberben azonban feladták – a pólókra vonatkozó részt decemberig tartották fenn. Az esetet W. Eric Martin, a Board Game Beat szerzője foglalta össze december 14-én.
