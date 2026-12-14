@@ -1,16 +1,16 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 14. 23:31"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 12. 22:44
+published: true
+publishedAt: 2026-12-14T22:31:44.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 14. 21:40
 approvedBy: Horányi Zsolt · 2026. 12. 12. 22:44
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 14. 21:40
 title: Kritikák után a dobozra is felkerül a Kerge futam eredeti tervezőjének neve
-description: 'A CMYK a Magical Athlete: Second Wind következő nyomásától a doboz hátoldalán is feltünteti, hogy az eredeti játékot a japán Takashi Ishida tervezte. A változtatást tervezőtársak nyilvános bírálata előzte meg.'
+description: "A CMYK a Magical Athlete: Second Wind következő nyomásától a doboz hátoldalán is feltünteti, hogy az eredeti játékot a japán Takashi Ishida tervezte. A változtatást tervezőtársak nyilvános bírálata előzte meg."
 date: 2026-12-12T18:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,8 +20,8 @@ tags:
   - Magical Athlete
   - Tervezők
 jatekok:
-  - 'Magical Athlete #454103'
-  - 'Magical Athlete: Second Wind #482837'
+  - "Magical Athlete #454103"
+  - "Magical Athlete: Second Wind #482837"
   - The King is Dead
   - Wingspan
 magyarCimek: |-
@@ -31,13 +31,13 @@ magyarCimek: |-
   Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
 youtube: https://www.youtube.com/watch?v=-JllOCtWdvk&t=16s
 image: /images/uploads/Magical Athlete Second Wind.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldaláról: https://www.cmyk.games/cdn/shop/files/Packshot72382_e59b111a-f701-400c-882e-0131f5878b32_1024x1024.jpg (termékoldal: https://www.cmyk.games/products/magical-athlete-second-wind) – javasolt forrásmegjelölés: Kép: CMYK'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.cmyk.games/cdn/shop/files/Packshot72382_e59b111a-f701-400c-882e-0131f5878b32_1024x1024.jpg (termékoldal: https://www.cmyk.games/products/magical-athlete-second-wind) – javasolt forrásmegjelölés: Kép: CMYK"
 sources:
   - name: Wargamer – Hit racing board game Magical Athlete changes credits on Second Wind sequel after backlash online (Mollie Russell)
     url: https://www.wargamer.com/magical-athlete/second-wind-reprint
-  - name: 'CMYK – Magical Athlete: Second Wind (termékoldal)'
+  - name: "CMYK – Magical Athlete: Second Wind (termékoldal)"
     url: https://www.cmyk.games/products/magical-athlete-second-wind
   - name: BoardGameGeek – Kerge futam (Hungarian edition)
     url: https://boardgamegeek.com/boardgameversion/790920/hungarian-edition
