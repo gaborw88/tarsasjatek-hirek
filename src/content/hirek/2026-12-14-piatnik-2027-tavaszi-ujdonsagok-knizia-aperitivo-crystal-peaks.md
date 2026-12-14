@@ -34,6 +34,16 @@ imageSuggestion: "Hivatalos sajtókép a 2027-es tavaszi játékokhoz még nem t
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 14:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Aperitivo: a BGG szerint nincs magyar kiadása (BGG #44558)
+  Crystal Peaks → VAN MAGYAR KIADÁS (Piatnik, 2027, többnyelvű dobozban), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #482787)
+  Double Check → VAN MAGYAR KIADÁS (Piatnik, 2027, többnyelvű dobozban), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #482699)
+  How to Feed a Monster → VAN MAGYAR KIADÁS (Piatnik, 2027, többnyelvű dobozban), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #482801)
+  One More → VAN MAGYAR KIADÁS (Piatnik, 2027, többnyelvű dobozban), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #483112)
+  Pongoi: nem található a BGG-n – nézd meg kézzel
+  Salamandra → VAN MAGYAR KIADÁS (GRRRE Games, Piatnik, 2027, többnyelvű dobozban), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #451994)
+  Smart10 Kids: a BGG szerint nincs magyar kiadása (BGG #477822)
+  Project Skyline → VAN MAGYAR KIADÁS (Piatnik, Piatnik Distribution, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #451846)
 ---
 
 A bécsi székhelyű Piatnik, amely itthon is jelen van saját forgalmazójával, bemutatta 2027 tavaszi kínálatát a német nyelvű piacra. A játékok két hullámban, februárban és májusban jelennek meg; a német Brettspielbox összesítése szerint nyolc nagyobb újdonság mellett számos kisebb családi és partijáték, valamint az Activity átdolgozott alapváltozata is érkezik. Hasonló tavaszi listát nemrég a [KOSMOS](/hirek/2026-11-20-kosmos-2027-eleje-exit-ujdonsagok-catan-japan/) és az [AMIGO](/hirek/2026-11-28-amigo-kosmos-2027-bohnanza-30-eves-andor-kiegeszitok/) is közzétett.
