@@ -1,16 +1,15 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 11:01
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Szűk utcák, hetedik autó: februárban érkezik a Heat új kiegészítője, a Narrow Streets'
-description: 'A Days of Wonder autóversenyes játéka, a Heat: Pedal to the Metal (magyarul: Heat: Padlógáz) ötödik kiegészítője egy ausztráliai és egy kanadai pályát, az 1967-es bajnoki szezont és egy hetedik versenyautót hoz. Az amerikai megjelenés 2027. február 19-én várható.'
+lastEditedBy: Horányi Zsolt · 2026. 12. 14. 18:33
+approvedBy: Horányi Zsolt · 2026. 12. 14. 18:33
+chiefApprovedBy: ""
+title: "Szűk utcák, hetedik autó: februárban érkezik a Heat új kiegészítője, a Narrow Streets"
+description: "A Days of Wonder autóversenyes játéka, a Heat: Pedal to the Metal (magyarul: Heat: Padlógáz) ötödik kiegészítője egy ausztráliai és egy kanadai pályát, az 1967-es bajnoki szezont és egy hetedik versenyautót hoz. Az amerikai megjelenés 2027. február 19-én várható."
 date: 2026-12-14T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,24 +19,24 @@ tags:
   - Asmodee
   - Kiegészítők
 jatekok:
-  - 'Heat: Narrow Streets'
-  - 'Heat: Pedal to the Metal'
+  - "Heat: Narrow Streets"
+  - "Heat: Pedal to the Metal"
   - Rocket Rollout
 magyarCimek: |-
   Heat: Narrow Streets: a BGG szerint nincs magyar kiadása (BGG #485278)
   Heat: Pedal to the Metal → Heat: Padlógáz (Days of Wonder, Gémklub, 2023; BGG #366013)
   Rocket Rollout: a BGG szerint nincs magyar kiadása (BGG #471986)
-youtube: ''
+youtube: ""
 image: /images/uploads/HEAT Narrow Streets.jpg
-imageAlt: ''
-imageCredit: 'Kép: Days of Wonder / Asmodee'
-imageSuggestion: 'Hivatalos dobozkép az Asmodee USA termékoldaláról: https://store.asmodee.com/cdn/shop/files/DOW9105-image0_2000.jpg?v=1796767431 – javasolt forrásmegjelölés: Kép: Days of Wonder / Asmodee'
+imageAlt: ""
+imageCredit: "Kép: Days of Wonder / Asmodee"
+imageSuggestion: "Hivatalos dobozkép az Asmodee USA termékoldaláról: https://store.asmodee.com/cdn/shop/files/DOW9105-image0_2000.jpg?v=1796767431 – javasolt forrásmegjelölés: Kép: Days of Wonder / Asmodee"
 sources:
-  - name: 'Asmodee USA – Heat: Narrow Streets (termékoldal)'
+  - name: "Asmodee USA – Heat: Narrow Streets (termékoldal)"
     url: https://store.asmodee.com/products/heat-narrow-streets
-  - name: 'Backseat Gamer – Heat: Narrow Streets Races Through Australia and Canada in 2027'
+  - name: "Backseat Gamer – Heat: Narrow Streets Races Through Australia and Canada in 2027"
     url: https://www.backseatgamer.com/news/heat-narrow-streets-races-through-australia-and-canada-in-2027
-  - name: 'Cardhaus Games – Heat: Narrow Streets'
+  - name: "Cardhaus Games – Heat: Narrow Streets"
     url: https://www.cardhaus.com/heat-narrow-streets/
 ---
 
