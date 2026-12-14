@@ -1,14 +1,13 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 13. 22:57
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 14. 17:44
+approvedBy: Horányi Zsolt · 2026. 12. 14. 17:44
+chiefApprovedBy: ""
 title: Hétszeresen túlteljesítette célját az Aster, az edinburgh-i kiadó absztrakt űrjátéka
 description: A skót Midnight Trading Co. 2–3 személyes, napvitorlás hajókról szóló absztrakt stratégiai játéka közel 50 ezer fontot gyűjtött a Kickstarteren; a kiszállítás 2027 decemberére várható.
 date: 2026-12-13T23:35:00+01:00
@@ -20,19 +19,19 @@ tags:
   - Midnight Trading Co.
   - Absztrakt játékok
 jatekok:
-  - 'Aster #446560'
-magyarCimek: 'Aster: a BGG szerint nincs magyar kiadása (BGG #446560)'
+  - "Aster #446560"
+magyarCimek: "Aster: a BGG szerint nincs magyar kiadása (BGG #446560)"
 youtube: https://www.youtube.com/watch?v=MdJa9ljzkmM&t=6s
 image: /images/uploads/Aster.jpg
-imageAlt: ''
-imageCredit: 'Kép: Midnight Trading Co.'
-imageSuggestion: 'Hivatalos kiadói kép: a Midnight Trading Co. saját Kickstarter-kampányoldalán (https://www.kickstarter.com/projects/midnighttradingco/aster-a-game-of-skysails-strategy-and-stellar-influence) a kiadó által feltöltött doboz- és játékképek láthatók – javasolt forrásmegjelölés: Kép: Midnight Trading Co.'
+imageAlt: ""
+imageCredit: "Kép: Midnight Trading Co."
+imageSuggestion: "Hivatalos kiadói kép: a Midnight Trading Co. saját Kickstarter-kampányoldalán (https://www.kickstarter.com/projects/midnighttradingco/aster-a-game-of-skysails-strategy-and-stellar-influence) a kiadó által feltöltött doboz- és játékképek láthatók – javasolt forrásmegjelölés: Kép: Midnight Trading Co."
 sources:
-  - name: 'Backseat Gamer – Aster: Edinburgh Space Game Raises Seven Times Its Goal'
+  - name: "Backseat Gamer – Aster: Edinburgh Space Game Raises Seven Times Its Goal"
     url: https://www.backseatgamer.com/news/aster-edinburgh-space-game-raises-seven-times-its-goal
   - name: Wargamer – Meet Aster, the abstract space age board game with hidden depths
     url: https://www.wargamer.com/board-games/aster-preview
-  - name: 'Kickstarter – Aster: A Game of Skysails, Strategy and Stellar Influence'
+  - name: "Kickstarter – Aster: A Game of Skysails, Strategy and Stellar Influence"
     url: https://www.kickstarter.com/projects/midnighttradingco/aster-a-game-of-skysails-strategy-and-stellar-influence
 ---
 
