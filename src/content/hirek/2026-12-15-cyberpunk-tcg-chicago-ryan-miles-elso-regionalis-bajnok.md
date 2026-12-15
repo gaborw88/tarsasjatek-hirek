@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel"
 ---
 
 Megvan a **Cyberpunk TCG** első regionális bajnoka: az amerikai **Ryan Miles** nyerte az Edgerunner Open Regionals chicagói állomását, miután a döntőben legyőzte a lengyel Maksymilian Mlodnickit. A december 11–13-i hétvégén, a McCormick Place kongresszusi központban tartott verseny volt a kiadó WeirdCo [hét várost érintő versenysorozatának](/hirek/2026-12-03-cyberpunk-tcg-edgerunner-open-regionals-varso-menetrend/) nyitánya.

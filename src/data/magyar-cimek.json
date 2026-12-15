@@ -50,6 +50,38 @@
     "biztos": true,
     "ellenorizve": "2026-12-09"
   },
+  "7 Wonders #68448": {
+    "id": "68448",
+    "nev": "7 Wonders",
+    "tipus": "boardgame",
+    "ev": 2010,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Repos Hungarian edition",
+        "kiadok": [
+          "Gémklub",
+          "Repos Production"
+        ],
+        "ev": 2011,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Repos multilingual EL/HU/JP/KO edition 2011",
+        "kiadok": [
+          "Repos Production"
+        ],
+        "ev": 2011,
+        "tobbnyelvu": true
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "7 csoda"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Adventures in Neverland #260143": {
     "id": "260143",
     "nev": "Adventures in Neverland",
@@ -3641,6 +3673,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-30"
+  },
+  "Public Enemy #484037": {
+    "id": "484037",
+    "nev": "Public Enemy",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "Pulp Cthulhu": {
     "hiba": "nincs találat",

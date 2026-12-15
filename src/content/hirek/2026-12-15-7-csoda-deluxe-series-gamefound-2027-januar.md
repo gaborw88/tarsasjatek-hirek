@@ -29,6 +29,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "7 Wonders → VAN MAGYAR KIADÁS (Gémklub, Repos Production, 2011), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: 7 csoda (BGG #68448)"
 ---
 
 Díszkiadást kap a modern társasjátékok egyik alapműve, a **7 Wonders** (magyarul: 7 Csoda). A kiadó **Repos Production** 2027 januárjában indítja a Gamefoundon a *7 Wonders – Deluxe Series* kampányát, december 7-i bejegyzésében pedig részletesen bemutatta a tervezett alkatrészeket. A kampány pontos kezdőnapját egyelőre nem ismerjük.

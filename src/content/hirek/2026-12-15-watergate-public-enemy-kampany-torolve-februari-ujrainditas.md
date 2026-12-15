@@ -26,6 +26,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Watergate → A Watergate-ügy (Gémklub, 2021; BGG #274364)
+  Public Enemy: a BGG szerint nincs magyar kiadása (BGG #484037)
 ---
 
 Idő előtt véget ért a **Watergate** (magyarul: A Watergate-ügy) új kiadásának és Matthias Cramer új játékának, a **Public Enemynek** a közös Gamefound-kampánya. A projekt gazdája december 7-én a francia Cwowd fórumon jelentette be, hogy leállították a gyűjtést, mert nem közeledett a kitűzött célhoz. A [november végén elindult kampány](/hirek/2026-11-30-watergate-public-enemy-historius-games-gamefound/) eredetileg december 15-ig tartott volna.
