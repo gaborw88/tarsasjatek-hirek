@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 15. 13:09
 approvedBy: Horányi Zsolt · 2026. 12. 15. 13:09
-chiefApprovedBy: ""
-title: "Merlin és Morgana között: 2027 elején jelenik meg Turczi Dávid lovagi stratégiai játéka, a Chivalry"
+chiefApprovedBy: ''
+title: 'Merlin és Morgana között: 2027 elején jelenik meg Turczi Dávid lovagi stratégiai játéka, a Chivalry'
 description: Az Anachrony magyar tervezője Artúr király Britanniájába viszi a játékosokat. A német dlp games az első negyedévre ígéri az 1–4 fős játékot, németül és angolul.
 date: 2026-12-15T12:00:00+01:00
 type: gyujtott
@@ -18,22 +19,22 @@ tags:
   - dlp games
   - Turczi Dávid
   - Magyar tervezők
-  - "2027"
+  - '2027'
 jatekok:
   - Chivalry
   - Anachrony
 magyarCimek: |-
   Chivalry: a BGG szerint nincs magyar kiadása (BGG #472579)
   Anachrony → Anachrony: A jövő útjai (Reflexshop, 2021; BGG #185343)
-youtube: ""
+youtube: ''
 image: /images/uploads/Chivalry.jpg
-imageAlt: ""
-imageCredit: "Kép: dlp games"
-imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról (https://www.dlp-games.de/en/spiele/chivalry): https://cdn02.plentyone.com/9gjbo7zbn9p8/frontend/Spiele/Chivalry/3D_Box_MOCKUP_003.png – javasolt forrásmegjelölés: Kép: dlp games"
+imageAlt: ''
+imageCredit: 'Kép: dlp games'
+imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldaláról (https://www.dlp-games.de/en/spiele/chivalry): https://cdn02.plentyone.com/9gjbo7zbn9p8/frontend/Spiele/Chivalry/3D_Box_MOCKUP_003.png – javasolt forrásmegjelölés: Kép: dlp games'
 sources:
   - name: dlp games – Chivalry (termékoldal)
     url: https://www.dlp-games.de/en/spiele/chivalry
-  - name: "Brettspielbox – Brettspiel Neuheiten Frühjahr 2027: dlp games"
+  - name: 'Brettspielbox – Brettspiel Neuheiten Frühjahr 2027: dlp games'
     url: https://brettspielbox.de/brettspiel-neuheiten-fruehjahr-2027-dlp-games/
   - name: Philibert – Chivalry (bolti adatlap)
     url: https://www.philibertnet.com/en/dlp-games/180540-chivalry-4260184331130.html
