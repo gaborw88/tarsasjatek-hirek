@@ -56,7 +56,7 @@ A tulajdonos nem programozó: vele mindig magyarul, egyszerűen, szakzsargon né
   The Lord of the Rings: Fate of the Fellowship → A Gyűrűk Ura: A Szövetség útja · Flamecraft → Lángművesek ·
   Just One → Csak egy · In the Footsteps of Darwin / Auf den Wegen von Darwin → Darwin nyomában ·
   Bomb Busters → Bombairtók · Calico → Calico – Foltok, cicák, takarók · Endeavor: Deep Sea → Endeavor: A mélység felfedezői ·
-  Dune: Imperium → Dűne: Impérium · 7 Wonders Architects → 7 Csoda: Építészek ·
+  Dune: Imperium → Dűne: Impérium · 7 Wonders → 7 Csoda · 7 Wonders Architects → 7 Csoda: Építészek ·
   Wyrmspan → Reptáv · West Kingdom-trilógia → A Nyugati Királyság · South Tigris-trilógia → Dél-Tigris · Architects of the West Kingdom → A nyugati királyság építőmesterei ·
   Paladins of the West Kingdom → A Nyugati Királyság Lovagjai · Viscounts of the West Kingdom → A nyugati királyság várgrófjai ·
   SETI: Search for Extraterrestrial Intelligence → SETI: Kutatás a földön kívüli élet után ·
