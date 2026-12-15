@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 12. 14:47
+published: true
+publishedAt: 2026-12-15T22:34:45.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 15. 23:34
 approvedBy: Horányi Zsolt · 2026. 12. 12. 14:47
-chiefApprovedBy: ''
-title: 'Kevesebb néző, ugyanakkora hatás: adatelemzés mérte meg, mennyit lendít egy játékon a Shut Up & Sit Down kritikája'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 15. 23:34
+title: "Kevesebb néző, ugyanakkora hatás: adatelemzés mérte meg, mennyit lendít egy játékon a Shut Up & Sit Down kritikája"
 description: Egy finn adatelemző 206 videó alapján kiszámolta, hogy a brit kritikusoldal ismertetői után átlagosan 42 százalékkal több új értékelés érkezik a BoardGameGeekre, mint várható lett volna. A hatás a szerkesztőség cseréi során sem gyengült, csak a nézőszám csökkent.
 date: 2026-12-12T15:00:00+01:00
 type: gyujtott
@@ -22,21 +22,21 @@ tags:
   - YouTube
 jatekok:
   - "The Old King's Crown #357873"
-  - 'John Company: Second Edition #332686'
-  - 'My Gold Mine #331571'
+  - "John Company: Second Edition #332686"
+  - "My Gold Mine #331571"
 magyarCimek: |-
   The Old King's Crown: a BGG szerint nincs magyar kiadása (BGG #357873)
   John Company: Second Edition: a BGG szerint nincs magyar kiadása (BGG #332686)
   My Gold Mine: a BGG szerint nincs magyar kiadása (BGG #331571)
-youtube: ''
+youtube: ""
 image: /images/uploads/ShutUP & SitDOWN logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: shutupandsitdown.com'
+imageAlt: ""
+imageCredit: "Kép: shutupandsitdown.com"
 imageSuggestion: Iparági, adatelemzésről szóló hír, hivatalos sajtókép nincs (a kritikusokról készült fotót ne használjunk). Legfeljebb a Shut Up & Sit Down hivatalos logója jöhet szóba, ha az oldal arculati anyagként közzéteszi – kép nélkül is rendben van.
 sources:
-  - name: 'Brettspiel-News.de – Der SU&SD-Effekt, nachgemessen: 42 Prozent mehr Wertungen, egal wer rezensiert (Daniel Krause)'
+  - name: "Brettspiel-News.de – Der SU&SD-Effekt, nachgemessen: 42 Prozent mehr Wertungen, egal wer rezensiert (Daniel Krause)"
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16680-der-su-amp-sd-effekt-nachgemessen-42-prozent-mehr-wertungen-egal-wer-rezensiert
-  - name: 'Analysis Paralysis – Markus Shepherd: Measuring the Shut Up & Sit Down effect (az első rész, 2024)'
+  - name: "Analysis Paralysis – Markus Shepherd: Measuring the Shut Up & Sit Down effect (az első rész, 2024)"
     url: https://analysisparalysis.games/posts/susd-effect/
 ---
 
