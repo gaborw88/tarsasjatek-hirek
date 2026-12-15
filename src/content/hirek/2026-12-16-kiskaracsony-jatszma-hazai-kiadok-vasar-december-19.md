@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: true
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 00:06
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Kiskarácsony a Játsz/Mában: öt hazai kiadó játékait lehet kipróbálni és megvenni szombaton'
+published: true
+publishedAt: 2026-12-15T23:10:44.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 00:10
+approvedBy: Weszprémy Gábor · 2026. 12. 16. 00:10
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 00:10
+title: "Kiskarácsony a Játsz/Mában: öt hazai kiadó játékait lehet kipróbálni és megvenni szombaton"
 description: December 19-én, szombaton 10 és 20 óra között öt magyar társasjáték-kiadó várja a látogatókat a budapesti Játsz/Ma Társasjáték Kávézóban. A játékokat ki lehet próbálni, a szerzőkkel dedikáltatni, és helyben, közvetlenül a kiadótól megvenni.
 date: 2026-12-16T09:00:00+01:00
 type: gyujtott
@@ -20,14 +20,14 @@ tags:
   - Pihári Games
   - Private Moon Studios
 jatekok: []
-magyarCimek: ''
-youtube: ''
+magyarCimek: ""
+youtube: ""
 image: /images/uploads/kiskaracsony-jatszma-2026-plakat.jpg
-imageAlt: 'A Kiskarácsony társasjáték-vásár plakátja: karácsonyi illusztráció társasjátékozó emberekkel, a dátum és a résztvevő kiadók logói'
-imageCredit: 'Kép: Játsz/Ma Társasjáték Kávézó'
+imageAlt: "A Kiskarácsony társasjáték-vásár plakátja: karácsonyi illusztráció társasjátékozó emberekkel, a dátum és a résztvevő kiadók logói"
+imageCredit: "Kép: Játsz/Ma Társasjáték Kávézó"
 imageSuggestion: A plakátot a főszerkesztő küldte (az esemény hivatalos plakátja).
 sources:
-  - name: 'We Love Budapest – Szabadidő: helyek társasjátékozáshoz (Játsz/Ma Társasjáték Kávézó)'
+  - name: "We Love Budapest – Szabadidő: helyek társasjátékozáshoz (Játsz/Ma Társasjáték Kávézó)"
     url: https://welovebudapest.com/toplista/2023/02/03/szabadido-helyek-tarsasjatekozashoz-budapest-gamebar/
   - name: A rendezvény Facebok-eseménye
     url: https://www.facebook.com/events/2233330034286326/
