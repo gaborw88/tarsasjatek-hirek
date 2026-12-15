@@ -1,15 +1,16 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 14. 16:02
 approvedBy: Horányi Zsolt · 2026. 12. 14. 16:02
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Digitális változatot kap a Ködszerzet pakliépítő játéka – a Dire Wolf Digital fejleszti
-description: "A Brotherwise Games és a Dire Wolf Digital bejelentette a Mistborn: The Deckbuilding Game digitális adaptációját telefonra, táblagépre és számítógépre. A kiadó szerint a társasjáték kiegészítői is folytatódnak."
+description: 'A Brotherwise Games és a Dire Wolf Digital bejelentette a Mistborn: The Deckbuilding Game digitális adaptációját telefonra, táblagépre és számítógépre. A kiadó szerint a társasjáték kiegészítői is folytatódnak.'
 date: 2026-12-14T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,28 +21,28 @@ tags:
   - Brandon Sanderson
   - Ködszerzet
 jatekok:
-  - "Mistborn: The Deckbuilding Game #422780"
-  - "Mistborn: The Well of Ascension"
-  - "Stormlight: War for Roshar #478965"
-  - "Dune: Imperium #316554"
-  - "Everdell #199792"
+  - 'Mistborn: The Deckbuilding Game #422780'
+  - 'Mistborn: The Well of Ascension'
+  - 'Stormlight: War for Roshar #478965'
+  - 'Dune: Imperium #316554'
+  - 'Everdell #199792'
 magyarCimek: |-
   Mistborn: The Deckbuilding Game → Ködszerzet: A pakliépítő játék (Gémklub, 2025; BGG #422780)
   Mistborn: The Well of Ascension: a BGG szerint nincs magyar kiadása (BGG #472577)
   Stormlight: War for Roshar: a BGG szerint nincs magyar kiadása (BGG #478965)
   Dune: Imperium → Dűne: Impérium (Dire Wolf, Reflexshop, 2022; BGG #316554)
   Everdell → Everdell: Az Örökfa Árnyékában (Gémklub, 2019; BGG #199792)
-youtube: ""
+youtube: ''
 image: /images/uploads/Mistborn Digital.jpg
-imageAlt: ""
-imageCredit: "Kép: Dire Wolf Digital / Brotherwise Games"
-imageSuggestion: "Hivatalos bejelentő kép a Dire Wolf Digital hírében: https://news.direwolfdigital.com/wp-content/uploads/2026/12/MB_Digital_Announce_11-30-26.jpg – javasolt forrásmegjelölés: Kép: Dire Wolf Digital / Brotherwise Games"
+imageAlt: ''
+imageCredit: 'Kép: Dire Wolf Digital / Brotherwise Games'
+imageSuggestion: 'Hivatalos bejelentő kép a Dire Wolf Digital hírében: https://news.direwolfdigital.com/wp-content/uploads/2026/12/MB_Digital_Announce_11-30-26.jpg – javasolt forrásmegjelölés: Kép: Dire Wolf Digital / Brotherwise Games'
 sources:
-  - name: "Dire Wolf Digital – Mistborn: The Deckbuilding Game is Getting a Digital Adaptation!"
+  - name: 'Dire Wolf Digital – Mistborn: The Deckbuilding Game is Getting a Digital Adaptation!'
     url: https://news.direwolfdigital.com/mistborn-the-deckbuilding-game-is-getting-a-digital-adaptation/
   - name: Brotherwise Games – State of Games in the Cosmere Panel 2026
     url: https://www.brotherwisegames.com/news/state-of-games-in-the-cosmere-panel-dragonsteel-nexus-2026
-  - name: "Backseat Gamer – Mistborn: The Deckbuilding Game Is Going Digital in 2027"
+  - name: 'Backseat Gamer – Mistborn: The Deckbuilding Game Is Going Digital in 2027'
     url: https://www.backseatgamer.com/news/mistborn-the-deckbuilding-game-is-going-digital-in-2027
   - name: Screen Rant – Brandon Sanderson's Mistborn Is Back, But There's A Catch
     url: https://screenrant.com/mistborn-deckbuilder-well-of-ascension-expansion-2026/
