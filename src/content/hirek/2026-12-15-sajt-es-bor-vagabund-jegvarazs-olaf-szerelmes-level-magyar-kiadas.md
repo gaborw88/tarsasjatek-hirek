@@ -33,6 +33,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 19:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Wine & Cheese → Sajt és bor (Vagabund, 2026; BGG #461919)
+  Beer & Bread → Sör és kenyér (Vagabund, 2023; BGG #369880)
+  Disney Frozen: Olaf Mix-Up!: nem található a BGG-n – nézd meg kézzel
+  Love Letter → Szerelmes Levél (Delta Vision Publishing, 2020; BGG #277085)
 ---
 
 Két, egymástól nagyon különböző játék magyar kiadása is elérhető már a karácsonyi bevásárláshoz: egy kétszemélyes gazdasági párbaj és egy Jégvarázs-témájú családi kártyajáték. A Delta Vision webáruháza mindkettőt november 20-i megjelenéssel, készleten tünteti fel.

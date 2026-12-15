@@ -437,6 +437,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-11"
   },
+  "Beer & Bread #369880": {
+    "id": "369880",
+    "nev": "Beer & Bread",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Vagabund"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Sör és kenyér"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Birthday Fluxx": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
@@ -1430,6 +1453,10 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
   },
+  "Disney Frozen: Olaf Mix-Up!": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-15"
+  },
   "Divine Right": {
     "id": "23",
     "nev": "Divine Right",
@@ -1584,6 +1611,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-11"
+  },
+  "Dust in the Wind": {
+    "id": "473249",
+    "nev": "Dust in the Wind",
+    "tipus": "boardgame",
+    "ev": 2028,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "Echo of Omens": {
     "id": "455230",
@@ -2892,6 +2931,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-12"
   },
+  "Love Letter": {
+    "id": "277085",
+    "nev": "Love Letter",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Szerelmes Levél"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Love Potion Factory": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
@@ -3934,6 +3996,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "Scoundrels #465820": {
+    "id": "465820",
+    "nev": "Scoundrels",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Shackleton Base: A Journey to the Moon #408180": {
     "id": "408180",
     "nev": "Shackleton Base: A Journey to the Moon",
@@ -4297,6 +4371,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-30"
+  },
+  "The Breach": {
+    "id": "359927",
+    "nev": "The Breach",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "The Danes": {
     "id": "450923",
@@ -4980,6 +5066,29 @@
     "magyarKiadas": false,
     "magyarKiadasok": [],
     "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
+  "Wine & Cheese": {
+    "id": "461919",
+    "nev": "Wine & Cheese",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Vagabund"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Sajt és bor"
+    ],
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-15"

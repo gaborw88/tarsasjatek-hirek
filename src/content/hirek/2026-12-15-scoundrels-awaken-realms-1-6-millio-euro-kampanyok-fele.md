@@ -30,6 +30,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 19:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Scoundrels: a BGG szerint nincs magyar kiadása (BGG #465820)
+  S.T.A.L.K.E.R. The Board Game → S.T.A.L.K.E.R.: A társasjáték (Delta Vision Publishing, 2026; BGG #381246)
+  The Breach: a BGG szerint nincs magyar kiadása (BGG #359927)
+  Dust in the Wind: a BGG szerint nincs magyar kiadása (BGG #473249)
 ---
 
 Két héttel a rajt után is magasan vezeti a közösségi finanszírozású társasjátékok mezőnyét a **Scoundrels**. Az **Awaken Realms** [lopakodós tolvajkalandja](/hirek/2026-11-30-scoundrels-awaken-realms-gamefound-december-1/) a Crowdscout december 15-i adatai szerint **1 634 003 eurónál** jár, 6012 támogatóval. A kitűzött cél 50 ezer euró volt, ezt a Backseat Gamer szerint 1 perc 50 másodperc alatt érte el a kampány.
