@@ -1,13 +1,14 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 15. 14:06
 approvedBy: Horányi Zsolt · 2026. 12. 15. 14:06
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Öt Allplay-játékot hoz ki németül a HABA, köztük a Halmazállapotot
 description: A gyerekjátékairól ismert német HABA 2027-ben öt kis dobozos játékot ad ki német nyelven az amerikai Allplay kínálatából. Az egyik, a Things in Rings magyarul már Halmazállapot címmel jelent meg.
 date: 2026-12-15T07:30:00+01:00
@@ -19,11 +20,11 @@ tags:
   - Allplay
   - Halmazállapot
 jatekok:
-  - "Things in Rings #408547"
-  - "Waddle #435360"
-  - "French Toast #312633"
-  - "Torchlit #433205"
-  - "Ruins #428635"
+  - 'Things in Rings #408547'
+  - 'Waddle #435360'
+  - 'French Toast #312633'
+  - 'Torchlit #433205'
+  - 'Ruins #428635'
   - Obstgarten 1875
   - Through the Mountains
 magyarCimek: |-
@@ -34,11 +35,11 @@ magyarCimek: |-
   Ruins: a BGG szerint nincs magyar kiadása (BGG #428635)
   Obstgarten 1875: a BGG szerint nincs magyar kiadása (BGG #483330)
   Through the Mountains: a BGG szerint nincs magyar kiadása (BGG #475595)
-youtube: ""
+youtube: ''
 image: /images/uploads/Haba 5.jpg
-imageAlt: ""
-imageCredit: "Képek: HABA"
-imageSuggestion: "A HABA német dobozképei a Würfelreich cikkében „Bild: HABA” jelöléssel szerepelnek (https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/), de ez nem a kiadó saját oldala: a képet a HABA sajtóoldaláról (https://habermaass.de/de/newsroom) érdemes letölteni vagy a kiadótól kérni – javasolt forrásmegjelölés: Kép: HABA. Alternatíva a magyar kiadás dobozképe a Gémklub termékoldaláról: https://www.gemklub.hu/halmazallapot-14057 (Kép: Gémklub)."
+imageAlt: ''
+imageCredit: 'Képek: HABA'
+imageSuggestion: 'A HABA német dobozképei a Würfelreich cikkében „Bild: HABA” jelöléssel szerepelnek (https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/), de ez nem a kiadó saját oldala: a képet a HABA sajtóoldaláról (https://habermaass.de/de/newsroom) érdemes letölteni vagy a kiadótól kérni – javasolt forrásmegjelölés: Kép: HABA. Alternatíva a magyar kiadás dobozképe a Gémklub termékoldaláról: https://www.gemklub.hu/halmazallapot-14057 (Kép: Gémklub).'
 sources:
   - name: Würfelreich – HABA bringt fünf AllPlay-Spiele 2027 auf Deutsch (Tim Friedrich)
     url: https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/
@@ -66,4 +67,4 @@ A HABA-t sokan elsősorban gyerekjátékairól ismerik, a most bejelentett címe
 
 A Brettspielbox szerint egyelőre nem tudni, hogy az öt játék után folytatódik-e a közös munka.
 
-A Halmazállapot magyar kiadását a Gémklub jelentette meg; a kiadó webáruházában cikkünk írásakor nincs készleten. A másik négy játék magyar kiadásáról nem találtunk információt.
+A Halmazállapot magyar kiadását a Gémklub jelentette meg. A másik négy játék magyar kiadásáról nem találtunk információt.
