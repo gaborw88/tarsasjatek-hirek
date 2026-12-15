@@ -1,7 +1,7 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes:
   - uzenet: |-
@@ -12,10 +12,11 @@ egyeztetes:
     ido: 2026. 12. 14. 15:54
 jelzes: 💬 1
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 14. 16:03
 approvedBy: Horányi Zsolt · 2026. 12. 14. 15:54
-chiefApprovedBy: ""
-title: "Cicás lapkafordítás, kétszemélyes városépítés és halas blöffölés: három új játékot jelentett be a Cascadia kiadója"
+chiefApprovedBy: ''
+title: 'Cicás lapkafordítás, kétszemélyes városépítés és halas blöffölés: három új játékot jelentett be a Cascadia kiadója'
 description: A Flatout Games 2027 februárjában egyetlen Kickstarter-kampányban indítja a Calico Flip, a Split és a That's Fishy! című játékait. Az utóbbit a Cascadia egyik tervezője jegyzi, és tíznél több játékossal is működik.
 date: 2026-12-13T23:30:00+01:00
 type: gyujtott
@@ -29,9 +30,9 @@ jatekok:
   - Calico Flip
   - Split
   - That's Fishy!
-  - "Calico #283155"
-  - "Cascadia #295947"
-  - "Cascadia: Alpine Lakes #446815"
+  - 'Calico #283155'
+  - 'Cascadia #295947'
+  - 'Cascadia: Alpine Lakes #446815'
   - Perennial
 magyarCimek: |-
   Calico Flip: a BGG szerint nincs magyar kiadása (BGG #484812)
@@ -41,15 +42,15 @@ magyarCimek: |-
   Cascadia → Cascadia vadvilága (Gémklub, 2021; BGG #295947)
   Cascadia: Alpine Lakes → Cascadia: Tengerszemek (Gémklub, 2026; BGG #446815)
   Perennial: a BGG szerint nincs magyar kiadása (BGG #471962)
-youtube: ""
+youtube: ''
 image: /images/uploads/Split Calico Thats fishy.jpg
-imageAlt: ""
-imageCredit: "Kép: Flatout Games"
-imageSuggestion: "Hivatalos kiadói képek: https://www.flatout.games/ – a kiadó honlapján mindhárom játéknak van hivatalos borító- és termékképe, a közös Kickstarter-előoldalon (https://www.kickstarter.com/projects/flatoutgames/calico-flip-split-and-thats-fishy) szintén a kiadó által feltöltött képek láthatók – javasolt forrásmegjelölés: Kép: Flatout Games"
+imageAlt: ''
+imageCredit: 'Kép: Flatout Games'
+imageSuggestion: 'Hivatalos kiadói képek: https://www.flatout.games/ – a kiadó honlapján mindhárom játéknak van hivatalos borító- és termékképe, a közös Kickstarter-előoldalon (https://www.kickstarter.com/projects/flatoutgames/calico-flip-split-and-thats-fishy) szintén a kiadó által feltöltött képek láthatók – javasolt forrásmegjelölés: Kép: Flatout Games'
 sources:
   - name: Flatout Games – hivatalos oldal (Calico Flip, Split, That's Fishy!)
     url: https://www.flatout.games/#/cascadia/
-  - name: "Spel op Tafel – Flatout Games: Flippende katten, Split in de split en bluffen met vissen!"
+  - name: 'Spel op Tafel – Flatout Games: Flippende katten, Split in de split en bluffen met vissen!'
     url: https://www.speloptafel.nl/flatout-games-flippende-katten-split-in-de-split-en-bluffen-met-vissen/
   - name: Brettspielbox – Brettspiel News 50/2026
     url: https://brettspielbox.de/brettspielbox-brettspiel-news-50-2026/
