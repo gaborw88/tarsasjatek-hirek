@@ -2,28 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Egyetlen tolvajbandához folyik a pénz csaknem fele: 1,6 millió euró felett a Scoundrels"
-description: "A Gus&Co december 13-i összesítése szerint a vizsgált, futó társasjátékos kampányokban összegyűlt pénz 48 százaléka az Awaken Realms új játékánál van. A magas arány mögött azonban főleg az áll, hogy más nagy kampányok lekerültek a listáról."
+description: A Gus&Co december 13-i összesítése szerint a vizsgált, futó társasjátékos kampányokban összegyűlt pénz 48 százaléka az Awaken Realms új játékánál van. A magas arány mögött azonban főleg az áll, hogy más nagy kampányok lekerültek a listáról.
 date: 2026-12-15T20:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gamefound", "Awaken Realms"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gamefound
+  - Awaken Realms
 jatekok:
   - "Scoundrels #465820"
   - "S.T.A.L.K.E.R. The Board Game #381246"
-  - "The Breach"
-  - "Dust in the Wind"
+  - The Breach
+  - Dust in the Wind
 imageSuggestion: "A november 30-i Scoundrels-cikkhez már feltöltött kép újrahasználható (/images/uploads/pasted-image-1796131003265.jpg); forrása a kiadó saját kampányoldala: https://gamefound.com/en/projects/awaken-realms/scoundrels – javasolt forrásmegjelölés: Kép: Awaken Realms"
 sources:
   - name: "Gus&Co – Crowdfunding jeux de société : les 48 % de Scoundrels expliqués"
-    url: "https://gusandco.net/2026/12/14/crowdfunding-jeux-de-societe-scoundrels-48-pour-cent/"
-  - name: "Co-op Board Games – Awaken Realms' Scoundrels Holds About 48% Of Live Board Game Crowdfunding Money"
-    url: "https://coopboardgames.com/news/awaken-realms-scoundrels-holds-about-48-of-live-board-game-crowdfunding-money/"
-  - name: "Crowdscout – Scoundrels (kampányadatok)"
-    url: "https://crowdscout.io/project/688127/scoundrels"
-  - name: "Backseat Gamer – Scoundrels Funds in Under Two Minutes and Passes €590,000"
-    url: "https://www.backseatgamer.com/news/scoundrels-funds-in-under-two-minutes-and-passes-590000"
+    url: https://gusandco.net/2026/12/14/crowdfunding-jeux-de-societe-scoundrels-48-pour-cent/
+  - name: Co-op Board Games – Awaken Realms' Scoundrels Holds About 48% Of Live Board Game Crowdfunding Money
+    url: https://coopboardgames.com/news/awaken-realms-scoundrels-holds-about-48-of-live-board-game-crowdfunding-money/
+  - name: Crowdscout – Scoundrels (kampányadatok)
+    url: https://crowdscout.io/project/688127/scoundrels
+  - name: Backseat Gamer – Scoundrels Funds in Under Two Minutes and Passes €590,000
+    url: https://www.backseatgamer.com/news/scoundrels-funds-in-under-two-minutes-and-passes-590000
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 19:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Két héttel a rajt után is magasan vezeti a közösségi finanszírozású társasjátékok mezőnyét a **Scoundrels**. Az **Awaken Realms** [lopakodós tolvajkalandja](/hirek/2026-11-30-scoundrels-awaken-realms-gamefound-december-1/) a Crowdscout december 15-i adatai szerint **1 634 003 eurónál** jár, 6012 támogatóval. A kitűzött cél 50 ezer euró volt, ezt a Backseat Gamer szerint 1 perc 50 másodperc alatt érte el a kampány.

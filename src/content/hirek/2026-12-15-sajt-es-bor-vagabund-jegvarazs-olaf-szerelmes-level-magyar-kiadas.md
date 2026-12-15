@@ -2,30 +2,37 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Burgundi párbaj és szétesett hóember: magyarul is kapható a Sajt és bor és a Jégvarázs-os Szerelmes levél"
-description: "Megjelent a Sör és kenyér szellemi utódja a Vagabund Kiadónál, a Delta Vision pedig Olaf köré épülő, családi Szerelmes levél-változatot hozott. Mindkét magyar kiadás készleten van."
+description: Megjelent a Sör és kenyér szellemi utódja a Vagabund Kiadónál, a Delta Vision pedig Olaf köré épülő, családi Szerelmes levél-változatot hozott. Mindkét magyar kiadás készleten van.
 date: 2026-12-15T20:10:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Vagabund Kiadó", "Delta Vision", "Scott Almes"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Vagabund Kiadó
+  - Delta Vision
+  - Scott Almes
 jatekok:
-  - "Wine & Cheese"
+  - Wine & Cheese
   - "Beer & Bread #369880"
   - "Disney Frozen: Olaf Mix-Up!"
-  - "Love Letter"
+  - Love Letter
 imageSuggestion: "Hivatalos dobozkép a magyar kiadó termékoldaláról: https://jojatekjoaron.hu/wp-content/uploads/2026-sajt-es-bor-HU-.jpg – javasolt forrásmegjelölés: Kép: Vagabund Kiadó. Az Olaf-játék dobozképe: https://www.deltavision.hu/images/detailed/14/Olaf_a_bajkevero_1_zrim-fh.png – Kép: Delta Vision"
 sources:
-  - name: "Vagabund Kiadó webshop – Sajt és bor (magyar kiadás)"
-    url: "https://jojatekjoaron.hu/termek/sajt-es-bor/"
-  - name: "Delta Vision – Sajt és bor (termékoldal)"
-    url: "https://www.deltavision.hu/sajt-es-bor/"
-  - name: "Pegasus Spiele – The next Culinary Showdown is served"
-    url: "https://news.pegasus.de/en/wine-and-cheese-game/"
+  - name: Vagabund Kiadó webshop – Sajt és bor (magyar kiadás)
+    url: https://jojatekjoaron.hu/termek/sajt-es-bor/
+  - name: Delta Vision – Sajt és bor (termékoldal)
+    url: https://www.deltavision.hu/sajt-es-bor/
+  - name: Pegasus Spiele – The next Culinary Showdown is served
+    url: https://news.pegasus.de/en/wine-and-cheese-game/
   - name: "Delta Vision – Jégvarázs: Olaf, a bajkeverő (termékoldal)"
-    url: "https://www.deltavision.hu/jegvarazs-olaf-a-bajkevero-egy-szerelmes-level-jatek/"
-  - name: "ICv2 – Z-Man Games Will Release Disney Frozen Love Letter Game"
-    url: "https://icv2.com/articles/news/view/63681/z-man-games-will-release-disney-frozen-love-letter-game"
+    url: https://www.deltavision.hu/jegvarazs-olaf-a-bajkevero-egy-szerelmes-level-jatek/
+  - name: ICv2 – Z-Man Games Will Release Disney Frozen Love Letter Game
+    url: https://icv2.com/articles/news/view/63681/z-man-games-will-release-disney-frozen-love-letter-game
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 19:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Két, egymástól nagyon különböző játék magyar kiadása is elérhető már a karácsonyi bevásárláshoz: egy kétszemélyes gazdasági párbaj és egy Jégvarázs-témájú családi kártyajáték. A Delta Vision webáruháza mindkettőt november 20-i megjelenéssel, készleten tünteti fel.
