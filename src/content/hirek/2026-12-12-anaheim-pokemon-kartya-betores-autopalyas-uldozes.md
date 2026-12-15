@@ -1,14 +1,14 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 16. 00:34"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 12. 23:29
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-12-15T23:34:45.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 15. 23:35
+approvedBy: ""
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 15. 23:35
 title: Pokémon-kártyákat loptak egy kaliforniai boltból, a tolvajokat forgalommal szembeni autópályás üldözés után fogták el
 description: Két fiatal férfi éjszaka betört egy anaheimi kártyaboltba, majd egy lopott autóval menekült a rendőrök elől. Az üldözés Irvine-ben ért véget, a gyanúsítottak ellen hat rendbeli bűncselekmény miatt emeltek vádat.
 date: 2026-12-12T23:30:00+01:00
@@ -19,13 +19,13 @@ tags:
   - Gyűjtögetős kártyajátékok
   - Pokémon
 jatekok:
-  - 'Pokémon Trading Card Game #2165'
-magyarCimek: 'Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)'
-youtube: ''
+  - "Pokémon Trading Card Game #2165"
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
+youtube: ""
 image: /images/uploads/Pokémon logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: The Pokémon Company'
-imageSuggestion: 'Bűnügyi hír, hivatalos sajtókép nincs: a rendőrségi videók és a hírportálok fotói nem használhatók. Kép nélkül is rendben van; ha mégis kell, kérj képet az Anaheimi Rendőrségtől (Anaheim Police Department) vagy a The Pokémon Company sajtóosztályától.'
+imageAlt: ""
+imageCredit: "Kép: The Pokémon Company"
+imageSuggestion: "Bűnügyi hír, hivatalos sajtókép nincs: a rendőrségi videók és a hírportálok fotói nem használhatók. Kép nélkül is rendben van; ha mégis kell, kérj képet az Anaheimi Rendőrségtől (Anaheim Police Department) vagy a The Pokémon Company sajtóosztályától."
 sources:
   - name: CBS Los Angeles – Pokemon card thieves lead Anaheim police on pursuit through Orange County
     url: https://www.cbsnews.com/losangeles/news/pokemon-card-thieves-anaheim-police-pursuit/
