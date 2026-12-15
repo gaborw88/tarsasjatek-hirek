@@ -1,21 +1,32 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Feloldották Griselbrand tiltását, átnevezték a szinteket: nagy frissítést kapott a Magic Commander-formátuma"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 18:55
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Feloldották Griselbrand tiltását, átnevezték a szinteket: nagy frissítést kapott a Magic Commander-formátuma'
 description: A Commander-formátum testülete december 14-én két régóta tiltott lapot engedett vissza, nyolc új lapot sorolt a „Game Changer” kategóriába, és átdolgozta a pakliszinteket jelző bracket-rendszert. 2027-re fix frissítési naptár is jár.
 date: 2026-12-14T19:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
 tags:
-  - "Magic: The Gathering"
+  - 'Magic: The Gathering'
   - Wizards of the Coast
   - Commander
   - Gyűjtögetős kártyajátékok
 jatekok:
-  - "Magic: The Gathering"
-imageSuggestion: "Hivatalos sajtókép nem került elő (a Wizards of the Coast bejelentésének oldala nem volt megnyitható). Javaslat: a Wizards of the Coast december 14-i Commander-bejelentésének fejlécképe a magic.wizards.com oldalon, Kép: Wizards of the Coast – vagy kép nélkül is rendben van."
+  - 'Magic: The Gathering'
+magyarCimek: 'Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)'
+youtube: ''
+image: /images/uploads/Magig the Gatering.jpg
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Hivatalos sajtókép nem került elő (a Wizards of the Coast bejelentésének oldala nem volt megnyitható). Javaslat: a Wizards of the Coast december 14-i Commander-bejelentésének fejlécképe a magic.wizards.com oldalon, Kép: Wizards of the Coast – vagy kép nélkül is rendben van.'
 sources:
   - name: EDHREC – Bracket System Sees Overhaul (Nick Wolf)
     url: https://edhrec.com/articles/bracket-system-sees-overhaul
@@ -25,10 +36,6 @@ sources:
     url: https://mtgrocks.com/mtg-commander-update-december-14th/
   - name: Wizards of the Coast – Commander Brackets Beta Update (2026. december 14.)
     url: https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 14. 18:55
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
 ---
 
 A Magic: The Gathering legnépszerűbb, négyfős Commander-formátumát felügyelő testület december 14-én az elmúlt időszak egyik legnagyobb frissítését jelentette be. A változásokat Gavin Verhey, a Wizards of the Coast vezető Magic-tervezője, a Commander-testület tagja ismertette.
@@ -41,6 +48,8 @@ A két visszatérő lap egyből a „Game Changer” listára került, vagyis az
 
 ## Új nevek, szigorúbb harmadik szint
 
-Átalakult a paklik erejét jelző, ötszintű bracket-rendszer is: a második szint neve Battlecruiser, a harmadiké Clash, a negyediké High-Power, az ötödiké Unlimited lett; a korábbi negyedik és ötödik szint az új, korlátozás nélküli ötödikben olvadt össze, a negyedik pedig egy új, „erős” szintként jött létre. A harmadik szinten mostantól semmikor nem lehet kétlapos kombót használni, és tilosak a tartós gyorsítómana-csoportba sorolt Game Changerek is; az új negyedik szinten legfeljebb hat Game Changer fér egy pakliba. A testület hangsúlyozza: a szintek elvárásokat írnak le, nem szigorú szabálykönyvet.
+Átalakult a paklik erejét jelző, ötszintű bracket-rendszer is. A második szint neve Battlecruiser, a harmadiké Clash, a negyediké High-Power, az ötödiké Unlimited lett. A korábbi negyedik és ötödik szint az új, korlátozás nélküli ötödikben olvadt össze, a negyedik pedig egy új, „erős” szintként jött létre. A harmadik szinten mostantól semmikor nem lehet kétlapos kombót használni, és tilosak a tartós gyorsítómana-csoportba sorolt Game Changerek is. Az új negyedik szinten legfeljebb hat Game Changer fér egy pakliba. A testület hangsúlyozza, hogy a szintek elvárásokat írnak le, nem szigorú szabálykönyvet.
+
+[https://media.wizards.com/2026/images/daily/Commander%20Brackets_12.14.2026_Hsdj38dhhD.pdf](https://media.wizards.com/2026/images/daily/Commander%20Brackets_12.14.2026_Hsdj38dhhD.pdf)
 
 A [Magic 2027-es versenynaptárához](/hirek/2026-11-16-magic-versenyrendszer-2027-pioneer-negyedik-pro-tour/) hasonlóan a Commander is előre rögzített menetrendet kap: 2027-ben március 8-án, június 21-én, október 4-én és december 13-án várhatók a következő frissítések.
