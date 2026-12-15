@@ -1,8 +1,14 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 07:03
+approvedBy: ''
+chiefApprovedBy: ''
 title: Öt Allplay-játékot hoz ki németül a HABA, köztük a Halmazállapotot
 description: A gyerekjátékairól ismert német HABA 2027-ben öt kis dobozos játékot ad ki német nyelven az amerikai Allplay kínálatából. Az egyik, a Things in Rings magyarul már Halmazállapot címmel jelent meg.
 date: 2026-12-15T07:30:00+01:00
@@ -14,14 +20,26 @@ tags:
   - Allplay
   - Halmazállapot
 jatekok:
-  - "Things in Rings #408547"
-  - "Waddle #435360"
-  - "French Toast #312633"
-  - "Torchlit #433205"
-  - "Ruins #428635"
+  - 'Things in Rings #408547'
+  - 'Waddle #435360'
+  - 'French Toast #312633'
+  - 'Torchlit #433205'
+  - 'Ruins #428635'
   - Obstgarten 1875
   - Through the Mountains
-imageSuggestion: "A HABA német dobozképei a Würfelreich cikkében „Bild: HABA” jelöléssel szerepelnek (https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/), de ez nem a kiadó saját oldala: a képet a HABA sajtóoldaláról (https://habermaass.de/de/newsroom) érdemes letölteni vagy a kiadótól kérni – javasolt forrásmegjelölés: Kép: HABA. Alternatíva a magyar kiadás dobozképe a Gémklub termékoldaláról: https://www.gemklub.hu/halmazallapot-14057 (Kép: Gémklub)."
+magyarCimek: |-
+  Things in Rings → VAN MAGYAR KIADÁS (Gémklub, 2025); lehetséges magyar cím: Cosas en círculos / Halmazállapot / Hlutir í hringjum (BGG #408547)
+  Waddle: a BGG szerint nincs magyar kiadása (BGG #435360)
+  French Toast: a BGG szerint nincs magyar kiadása (BGG #312633)
+  Torchlit: a BGG szerint nincs magyar kiadása (BGG #433205)
+  Ruins: a BGG szerint nincs magyar kiadása (BGG #428635)
+  Obstgarten 1875: a BGG szerint nincs magyar kiadása (BGG #483330)
+  Through the Mountains: a BGG szerint nincs magyar kiadása (BGG #475595)
+youtube: ''
+image: /images/uploads/Haba 5.jpg
+imageAlt: ''
+imageCredit: 'Képek: HABA'
+imageSuggestion: 'A HABA német dobozképei a Würfelreich cikkében „Bild: HABA” jelöléssel szerepelnek (https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/), de ez nem a kiadó saját oldala: a képet a HABA sajtóoldaláról (https://habermaass.de/de/newsroom) érdemes letölteni vagy a kiadótól kérni – javasolt forrásmegjelölés: Kép: HABA. Alternatíva a magyar kiadás dobozképe a Gémklub termékoldaláról: https://www.gemklub.hu/halmazallapot-14057 (Kép: Gémklub).'
 sources:
   - name: Würfelreich – HABA bringt fünf AllPlay-Spiele 2027 auf Deutsch (Tim Friedrich)
     url: https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/
@@ -31,17 +49,6 @@ sources:
     url: https://www.gemklub.hu/halmazallapot-14057
   - name: Allplay – Ruins (termékoldal)
     url: https://www.allplay.com/board-games/ruins
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 07:03
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Things in Rings → VAN MAGYAR KIADÁS (Gémklub, 2025); lehetséges magyar cím: Cosas en círculos / Halmazállapot / Hlutir í hringjum (BGG #408547)
-  Waddle: a BGG szerint nincs magyar kiadása (BGG #435360)
-  French Toast: a BGG szerint nincs magyar kiadása (BGG #312633)
-  Torchlit: a BGG szerint nincs magyar kiadása (BGG #433205)
-  Ruins: a BGG szerint nincs magyar kiadása (BGG #428635)
-  Obstgarten 1875: a BGG szerint nincs magyar kiadása (BGG #483330)
-  Through the Mountains: a BGG szerint nincs magyar kiadása (BGG #475595)
 ---
 
 Öt játékot ad ki német nyelven 2027-ben a **HABA** az amerikai **Allplay** kínálatából. A Würfelreich beszámolója szerint a német kiadó december 11-i sajtóközleményében jelentette be az együttműködést, amelynek keretében a **Things in Rings** (magyarul: Halmazállapot), a **Waddle**, a **French Toast**, a **Torchlit** és a **Ruins** jelenik meg. Mind az öt megtartja az Allplay-játékokra jellemző kis dobozt; pontos megjelenési dátumot és árat a HABA egyelőre nem közölt.
@@ -56,7 +63,7 @@ magyarCimek: |-
 
 ## Nyitás a gyerekjátékokon túl
 
-A HABA-t sokan elsősorban gyerekjátékairól ismerik, a most bejelentett címek között azonban idősebbeknek szóló is akad: a Torchlitot 10, a Ruinst 13 éves kortól ajánlják. A kiadó a családi játékok felé is lépett már: a közelmúltban [az Obstgarten 1875-ről](/hirek/2026-12-01-obstgarten-1875-haba-michael-menzel-csaladi-jatek/) írtunk, amely a klasszikus gyümölcsöskertes játékból készül. Az Allplay neve pedig [Reiner Knizia Through the Mountains című játékának kampánya](/hirek/2026-11-11-through-the-mountains-knizia-kickstarter/) kapcsán került elő portálunkon.
+A HABA-t sokan elsősorban gyerekjátékairól ismerik, a most bejelentett címek között azonban idősebbeknek szóló is akad: a Torchlitot 10, a Ruinst 13 éves kortól ajánlják. A kiadó a családi játékok felé is lépett már. A közelmúltban [az Obstgarten 1875-ről](/hirek/2026-12-01-obstgarten-1875-haba-michael-menzel-csaladi-jatek/) írtunk, amely a klasszikus gyümölcsöskertes játékból készül. Az Allplay neve pedig [Reiner Knizia Through the Mountains című játékának kampánya](/hirek/2026-11-11-through-the-mountains-knizia-kickstarter/) kapcsán került elő portálunkon.
 
 A Brettspielbox szerint egyelőre nem tudni, hogy az öt játék után folytatódik-e a közös munka.
 
