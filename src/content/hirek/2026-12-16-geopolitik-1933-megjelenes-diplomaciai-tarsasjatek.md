@@ -21,6 +21,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 00:04
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Geopolitik 1933: nem található a BGG-n – nézd meg kézzel"
 ---
 
 Megjelent a **Geopolitik 1933**, a két világháború közötti Európa diplomáciáját feldolgozó magyar fejlesztésű társasjáték. Alkotói 2023-ban, a [Társasjátékok Ünnepén](/hirek/2026-11-17-tarsasjatekok-unnepe-2026-hungexpo/) mutatták be először a nagyközönségnek. Az azóta eltelt három év a tesztelésről szólt: a grafika és a szabályok sokat változtak, a történelmi hűség azonban a fejlesztés végig fő szempont maradt.
