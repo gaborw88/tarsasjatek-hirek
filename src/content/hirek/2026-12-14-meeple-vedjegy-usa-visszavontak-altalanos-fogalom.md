@@ -1,5 +1,5 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 16. 09:34"
 approved: true
 chiefApproved: true
 azonnal: false
@@ -8,13 +8,13 @@ egyeztetes:
     szerzo: Horányi Zsolt
     ido: 2026. 12. 15. 12:12
 jelzes: 💬 1
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 15. 12:12
+published: true
+publishedAt: 2026-12-16T08:34:45.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 15. 23:54
 approvedBy: Horányi Zsolt · 2026. 12. 15. 12:12
-chiefApprovedBy: ''
-title: 'Senkié marad a „meeple”: visszavonták az amerikai védjegykérelmet, amely a szót mindenki számára szabaddá akarta tenni'
-description: 'Két amerikai társasjátékos szakember 2024-ben azért jelentette be védjegyként a „meeple” szót az Egyesült Államokban, hogy egyetlen cég se sajátíthassa ki. Most feladták a kérelmet: arra jutottak, hogy a szó a társasjáték-bábuk általános neve, így védjegyként nem is oltalmazható.'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 15. 23:54
+title: "Senkié marad a „meeple”: visszavonták az amerikai védjegykérelmet, amely a szót mindenki számára szabaddá akarta tenni"
+description: "Két amerikai társasjátékos szakember 2024-ben azért jelentette be védjegyként a „meeple” szót az Egyesült Államokban, hogy egyetlen cég se sajátíthassa ki. Most feladták a kérelmet: arra jutottak, hogy a szó a társasjáték-bábuk általános neve, így védjegyként nem is oltalmazható."
 date: 2026-12-14T23:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,16 +24,16 @@ tags:
   - Hans im Glück
   - Carcassonne
 jatekok:
-  - 'Carcassonne #822'
-  - 'Tabletop Inc #405719'
+  - "Carcassonne #822"
+  - "Tabletop Inc #405719"
 magyarCimek: |-
   Carcassonne → VAN MAGYAR KIADÁS (Hans im Glück, Piatnik Distribution, 2000, 2015, 2017), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Carcassonne da viaggio / Carcassonne de voyage / Carcassonne Jubilee Edition / Carcassonne: Plus / Carcassonne: Reiseditie / Domínio de Carcassonne / Reise-Carcassonne / Travel Carcassonne / קרקסון / كاركاسون (BGG #822)
   Tabletop Inc: a BGG szerint nincs magyar kiadása (BGG #405719)
-youtube: ''
+youtube: ""
 image: /images/uploads/meeples.jpg
-imageAlt: ''
-imageCredit: 'Kép: Júlio Reis/Wikipedia'
-imageSuggestion: 'Jogi-iparági hír, hivatalos sajtókép nincs hozzá. Lehetőség: a Hans im Glück sajtóoldaláról egy Carcassonne-sajtókép a bábukkal (Kép: Hans im Glück), de mivel a cikk részben a kiadó védjegyügyeiről szól, érdemes inkább kép nélkül vagy saját fotóval (általános fa bábukról) közölni.'
+imageAlt: ""
+imageCredit: "Kép: Júlio Reis/Wikipedia"
+imageSuggestion: "Jogi-iparági hír, hivatalos sajtókép nincs hozzá. Lehetőség: a Hans im Glück sajtóoldaláról egy Carcassonne-sajtókép a bábukkal (Kép: Hans im Glück), de mivel a cikk részben a kiadó védjegyügyeiről szól, érdemes inkább kép nélkül vagy saját fotóval (általános fa bábukról) közölni."
 sources:
   - name: 'Board Game Beat – W. Eric Martin: "Meeple" Cannot Be Trademarked in the U.S.'
     url: https://www.wericmartin.com/meeple-cannot-be-trademarked-in-the-u-s/
