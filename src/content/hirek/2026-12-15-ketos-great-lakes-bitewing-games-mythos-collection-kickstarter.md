@@ -2,26 +2,38 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Tengeri szörny Bruno Cathalától: januárban indul a Bitewing Games új kétszemélyes játékainak kampánya"
-description: "A Ketos és a Great Lakes mellett egy harmadik, egyelőre titkolt cím is szerepel a Mythos Collection következő Kickstarter-kampányában, amely a hírek szerint január 12-én rajtol."
+description: A Ketos és a Great Lakes mellett egy harmadik, egyelőre titkolt cím is szerepel a Mythos Collection következő Kickstarter-kampányában, amely a hírek szerint január 12-én rajtol.
 date: 2026-12-15T12:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Kickstarter", "Bitewing Games", "Bruno Cathala", "Kétszemélyes játékok"]
-jatekok: ["Ketos #485163", "Great Lakes #485161", "Iliad", "Ichor"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Kickstarter
+  - Bitewing Games
+  - Bruno Cathala
+  - Kétszemélyes játékok
+jatekok:
+  - "Ketos #485163"
+  - "Great Lakes #485161"
+  - Iliad
+  - Ichor
 imageSuggestion: "Hivatalos dobozképet még nem találtam: a Bitewing Games honlapján (https://bitewinggames.com/) csak elmosott előzetes kép látható. A játékok képei a kiadó Kickstarter-előzetesén lehetnek (https://www.kickstarter.com/projects/bitewinggamesnick/mythos-wave-3), ezt az oldalt nem tudtam megnyitni – javasolt forrásmegjelölés: Kép: Bitewing Games"
 sources:
-  - name: "Brettspielbox – Brettspiel News 51/2026"
-    url: "https://brettspielbox.de/brettspielbox-brettspiel-news-51-2026/"
-  - name: "Bitewing Games – a kiadó honlapja"
-    url: "https://bitewinggames.com/"
+  - name: Brettspielbox – Brettspiel News 51/2026
+    url: https://brettspielbox.de/brettspielbox-brettspiel-news-51-2026/
+  - name: Bitewing Games – a kiadó honlapja
+    url: https://bitewinggames.com/
   - name: "Board Gaming with Bapter – PAX Unplugged 2026: Day 3 & Wrap-Up"
-    url: "https://baptergames.substack.com/p/pax-unplugged-2026-day-3-and-wrap"
-  - name: "Bitewing Games – Ichor (termékoldal)"
-    url: "https://bitewinggames.com/ichor/"
-  - name: "Allplay – Iliad (termékoldal)"
-    url: "https://allplay.com/board-games/iliad"
+    url: https://baptergames.substack.com/p/pax-unplugged-2026-day-3-and-wrap
+  - name: Bitewing Games – Ichor (termékoldal)
+    url: https://bitewinggames.com/ichor/
+  - name: Allplay – Iliad (termékoldal)
+    url: https://allplay.com/board-games/iliad
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 11:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb játékokkal bővül a Bitewing Games mitológiai témájú, kétszemélyes sorozata, a Mythos Collection. Az amerikai kiadó a **Ketos** és a **Great Lakes** című játékot jelentette be, a közösségi finanszírozási kampány előzetes oldala már él a Kickstarteren. A német Brettspielbox értesülése szerint a gyűjtés **2027. január 12-én** indul.

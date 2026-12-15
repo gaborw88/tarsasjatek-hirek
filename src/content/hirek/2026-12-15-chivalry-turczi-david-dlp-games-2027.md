@@ -2,26 +2,36 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Merlin és Morgana között: 2027 elején jelenik meg Turczi Dávid lovagi stratégiai játéka, a Chivalry"
-description: "Az Anachrony magyar tervezője Artúr király Britanniájába viszi a játékosokat. A német dlp games az első negyedévre ígéri az 1–4 fős játékot, németül és angolul."
+description: Az Anachrony magyar tervezője Artúr király Britanniájába viszi a játékosokat. A német dlp games az első negyedévre ígéri az 1–4 fős játékot, németül és angolul.
 date: 2026-12-15T12:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Megjelenések", "dlp games", "Turczi Dávid", "Magyar tervezők", "2027"]
-jatekok: ["Chivalry", "Anachrony"]
+author: Szerkesztőség
+tags:
+  - Megjelenések
+  - dlp games
+  - Turczi Dávid
+  - Magyar tervezők
+  - "2027"
+jatekok:
+  - Chivalry
+  - Anachrony
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról (https://www.dlp-games.de/en/spiele/chivalry): https://cdn02.plentyone.com/9gjbo7zbn9p8/frontend/Spiele/Chivalry/3D_Box_MOCKUP_003.png – javasolt forrásmegjelölés: Kép: dlp games"
 sources:
-  - name: "dlp games – Chivalry (termékoldal)"
-    url: "https://www.dlp-games.de/en/spiele/chivalry"
+  - name: dlp games – Chivalry (termékoldal)
+    url: https://www.dlp-games.de/en/spiele/chivalry
   - name: "Brettspielbox – Brettspiel Neuheiten Frühjahr 2027: dlp games"
-    url: "https://brettspielbox.de/brettspiel-neuheiten-fruehjahr-2027-dlp-games/"
-  - name: "Philibert – Chivalry (bolti adatlap)"
-    url: "https://www.philibertnet.com/en/dlp-games/180540-chivalry-4260184331130.html"
-  - name: "Tarsasjatekok.com – Chivalry (adatlap)"
-    url: "https://tarsasjatekok.com/tarsasjatek/chivalry-2026"
-  - name: "Telex – A társasjáték soha nem fog kihalni (interjú Turczi Dáviddal, 2021)"
-    url: "https://telex.hu/interju/2021/02/11/a-tarsasjatek-soha-nem-fog-meghalni"
+    url: https://brettspielbox.de/brettspiel-neuheiten-fruehjahr-2027-dlp-games/
+  - name: Philibert – Chivalry (bolti adatlap)
+    url: https://www.philibertnet.com/en/dlp-games/180540-chivalry-4260184331130.html
+  - name: Tarsasjatekok.com – Chivalry (adatlap)
+    url: https://tarsasjatekok.com/tarsasjatek/chivalry-2026
+  - name: Telex – A társasjáték soha nem fog kihalni (interjú Turczi Dáviddal, 2021)
+    url: https://telex.hu/interju/2021/02/11/a-tarsasjatek-soha-nem-fog-meghalni
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 11:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyar tervező játékával indítja 2027-et a német dlp games: a kiadó az év elejére ígéri a **Chivalry** című stratégiai játékot, amelyet **Turczi Dávid** tervezett. A német Brettspielbox és a francia Philibert webáruház egyaránt az első negyedévet jelöli meg a megjelenés idejeként.
