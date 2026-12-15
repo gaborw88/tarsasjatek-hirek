@@ -1,32 +1,32 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 16. 08:34"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 15. 12:29
+published: true
+publishedAt: 2026-12-16T07:34:45.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 15. 23:51
 approvedBy: Horányi Zsolt · 2026. 12. 15. 12:29
-chiefApprovedBy: ''
-title: 'Feloldották Griselbrand tiltását, átnevezték a szinteket: nagy frissítést kapott a Magic Commander-formátuma'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 15. 23:51
+title: "Feloldották Griselbrand tiltását, átnevezték a szinteket: nagy frissítést kapott a Magic Commander-formátuma"
 description: A Commander-formátum testülete december 14-én két régóta tiltott lapot engedett vissza, nyolc új lapot sorolt a „Game Changer” kategóriába, és átdolgozta a pakliszinteket jelző bracket-rendszert. 2027-re fix frissítési naptár is jár.
 date: 2026-12-14T19:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
 tags:
-  - 'Magic: The Gathering'
+  - "Magic: The Gathering"
   - Wizards of the Coast
   - Commander
   - Gyűjtögetős kártyajátékok
 jatekok:
-  - 'Magic: The Gathering'
-magyarCimek: 'Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)'
-youtube: ''
+  - "Magic: The Gathering"
+magyarCimek: "Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)"
+youtube: ""
 image: /images/uploads/Magig the Gatering.jpg
-imageAlt: ''
-imageCredit: 'Kép: Wizards of the Coast'
-imageSuggestion: 'Hivatalos sajtókép nem került elő (a Wizards of the Coast bejelentésének oldala nem volt megnyitható). Javaslat: a Wizards of the Coast december 14-i Commander-bejelentésének fejlécképe a magic.wizards.com oldalon, Kép: Wizards of the Coast – vagy kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Wizards of the Coast"
+imageSuggestion: "Hivatalos sajtókép nem került elő (a Wizards of the Coast bejelentésének oldala nem volt megnyitható). Javaslat: a Wizards of the Coast december 14-i Commander-bejelentésének fejlécképe a magic.wizards.com oldalon, Kép: Wizards of the Coast – vagy kép nélkül is rendben van."
 sources:
   - name: EDHREC – Bracket System Sees Overhaul (Nick Wolf)
     url: https://edhrec.com/articles/bracket-system-sees-overhaul
