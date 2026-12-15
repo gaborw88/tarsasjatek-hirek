@@ -34,6 +34,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 11:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Ketos: a BGG szerint nincs magyar kiadása (BGG #485163)
+  Great Lakes: a BGG szerint nincs magyar kiadása (BGG #485161)
+  Iliad: a BGG szerint nincs magyar kiadása (BGG #420914)
+  Ichor: a BGG szerint nincs magyar kiadása (BGG #420915)
 ---
 
 Újabb játékokkal bővül a Bitewing Games mitológiai témájú, kétszemélyes sorozata, a Mythos Collection. Az amerikai kiadó a **Ketos** és a **Great Lakes** című játékot jelentette be, a közösségi finanszírozási kampány előzetes oldala már él a Kickstarteren. A német Brettspielbox értesülése szerint a gyűjtés **2027. január 12-én** indul.

@@ -32,6 +32,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 11:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Chivalry: a BGG szerint nincs magyar kiadása (BGG #472579)
+  Anachrony → Anachrony: A jövő útjai (Reflexshop, 2021; BGG #185343)
 ---
 
 Magyar tervező játékával indítja 2027-et a német dlp games: a kiadó az év elejére ígéri a **Chivalry** című stratégiai játékot, amelyet **Turczi Dávid** tervezett. A német Brettspielbox és a francia Philibert webáruház egyaránt az első negyedévet jelöli meg a megjelenés idejeként.

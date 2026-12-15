@@ -177,6 +177,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-14"
   },
+  "Anachrony": {
+    "id": "185343",
+    "nev": "Anachrony",
+    "tipus": "boardgame",
+    "ev": 2017,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Anachrony: A jövő útjai"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Ancient Hands": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
@@ -1024,6 +1047,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-04"
+  },
+  "Chivalry": {
+    "id": "472579",
+    "nev": "Chivalry",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "Chocobo's Scout Frenzy": {
     "hiba": "nincs találat",
@@ -2203,6 +2238,18 @@
     "biztos": false,
     "ellenorizve": "2026-11-28"
   },
+  "Great Lakes #485161": {
+    "id": "485161",
+    "nev": "Great Lakes",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Great Western Trail: Argentina": {
     "id": "364011",
     "nev": "Great Western Trail: Argentina",
@@ -2505,6 +2552,30 @@
     "biztos": true,
     "ellenorizve": "2026-11-30"
   },
+  "Ichor": {
+    "id": "420915",
+    "nev": "Ichor",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
+  "Iliad": {
+    "id": "420914",
+    "nev": "Iliad",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Ironwood #407343": {
     "id": "407343",
     "nev": "Ironwood",
@@ -2588,6 +2659,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-12"
+  },
+  "Ketos #485163": {
+    "id": "485163",
+    "nev": "Ketos",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "La Cuenta": {
     "id": "437581",
