@@ -2,24 +2,38 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Öt Allplay-játékot hoz ki németül a HABA, köztük a Halmazállapotot"
-description: "A gyerekjátékairól ismert német HABA 2027-ben öt kis dobozos játékot ad ki német nyelven az amerikai Allplay kínálatából. Az egyik, a Things in Rings magyarul már Halmazállapot címmel jelent meg."
+status: ⏳ tervezet
+title: Öt Allplay-játékot hoz ki németül a HABA, köztük a Halmazállapotot
+description: A gyerekjátékairól ismert német HABA 2027-ben öt kis dobozos játékot ad ki német nyelven az amerikai Allplay kínálatából. Az egyik, a Things in Rings magyarul már Halmazállapot címmel jelent meg.
 date: 2026-12-15T07:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "HABA", "Allplay", "Halmazállapot"]
-jatekok: ["Things in Rings #408547", "Waddle #435360", "French Toast #312633", "Torchlit #433205", "Ruins #428635", "Obstgarten 1875", "Through the Mountains"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - HABA
+  - Allplay
+  - Halmazállapot
+jatekok:
+  - "Things in Rings #408547"
+  - "Waddle #435360"
+  - "French Toast #312633"
+  - "Torchlit #433205"
+  - "Ruins #428635"
+  - Obstgarten 1875
+  - Through the Mountains
 imageSuggestion: "A HABA német dobozképei a Würfelreich cikkében „Bild: HABA” jelöléssel szerepelnek (https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/), de ez nem a kiadó saját oldala: a képet a HABA sajtóoldaláról (https://habermaass.de/de/newsroom) érdemes letölteni vagy a kiadótól kérni – javasolt forrásmegjelölés: Kép: HABA. Alternatíva a magyar kiadás dobozképe a Gémklub termékoldaláról: https://www.gemklub.hu/halmazallapot-14057 (Kép: Gémklub)."
 sources:
-  - name: "Würfelreich – HABA bringt fünf AllPlay-Spiele 2027 auf Deutsch (Tim Friedrich)"
-    url: "https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/"
-  - name: "Brettspielbox – Brettspiel News 51/2026"
-    url: "https://brettspielbox.de/brettspielbox-brettspiel-news-51-2026/"
-  - name: "Gémklub – Halmazállapot (termékoldal)"
-    url: "https://www.gemklub.hu/halmazallapot-14057"
-  - name: "Allplay – Ruins (termékoldal)"
-    url: "https://www.allplay.com/board-games/ruins"
+  - name: Würfelreich – HABA bringt fünf AllPlay-Spiele 2027 auf Deutsch (Tim Friedrich)
+    url: https://wuerfelreich.de/haba-allplay-fuenf-spiele-deutsch-2027/
+  - name: Brettspielbox – Brettspiel News 51/2026
+    url: https://brettspielbox.de/brettspielbox-brettspiel-news-51-2026/
+  - name: Gémklub – Halmazállapot (termékoldal)
+    url: https://www.gemklub.hu/halmazallapot-14057
+  - name: Allplay – Ruins (termékoldal)
+    url: https://www.allplay.com/board-games/ruins
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 07:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Öt játékot ad ki német nyelven 2027-ben a **HABA** az amerikai **Allplay** kínálatából. A Würfelreich beszámolója szerint a német kiadó december 11-i sajtóközleményében jelentette be az együttműködést, amelynek keretében a **Things in Rings** (magyarul: Halmazállapot), a **Waddle**, a **French Toast**, a **Torchlit** és a **Ruins** jelenik meg. Mind az öt megtartja az Allplay-játékokra jellemző kis dobozt; pontos megjelenési dátumot és árat a HABA egyelőre nem közölt.

@@ -2,26 +2,37 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Atomháború utáni mentőakció és csapdás kazamaták: három magyar kiadás a Vagabundtól 2027 elején"
 description: "Magyarul érkezik az ASHES: Blackout Protocol H.A.M.U. Kimenekítési protokoll címmel, a Lairs Rejtek néven, a La Cuenta pedig Ki fizeti a számlát? címmel. A Vagabund Kiadó mindhármat 2027 első felére ígéri."
 date: 2026-12-15T08:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Vagabund Kiadó", "Perro Loko Games", "Előrendelés"]
-jatekok: ["ASHES: Blackout Protocol #455933", "Lairs", "La Cuenta", "Carl von Linné #462012"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Vagabund Kiadó
+  - Perro Loko Games
+  - Előrendelés
+jatekok:
+  - "ASHES: Blackout Protocol #455933"
+  - Lairs
+  - La Cuenta
+  - "Carl von Linné #462012"
 imageSuggestion: "Hivatalos dobozkép a magyar kiadó, a Vagabund Kiadó termékoldaláról: https://jojatekjoaron.hu/wp-content/uploads/HAMU-HU-box-.jpg (H.A.M.U.) – javasolt forrásmegjelölés: Kép: Vagabund Kiadó. További dobozképek: https://jojatekjoaron.hu/wp-content/uploads/2026-lairs-.jpg (Rejtek), https://jojatekjoaron.hu/wp-content/uploads/la-cuenta-ki-fizeeti-a-szamlat-HU-box-.jpg (Ki fizeti a számlát?)."
 sources:
-  - name: "Vagabund Kiadó webshop – H.A.M.U. Kimenekítési protokoll"
-    url: "https://jojatekjoaron.hu/termek/h-a-m-u-kimenekitesi-protokoll-magyar-kiadas/"
-  - name: "Vagabund Kiadó webshop – Lairs/Rejtek"
-    url: "https://jojatekjoaron.hu/termek/lairs-rejtek/"
-  - name: "Vagabund Kiadó webshop – Ki fizeti a számlát? (La Cuenta)"
-    url: "https://jojatekjoaron.hu/termek/la-cuenta/"
+  - name: Vagabund Kiadó webshop – H.A.M.U. Kimenekítési protokoll
+    url: https://jojatekjoaron.hu/termek/h-a-m-u-kimenekitesi-protokoll-magyar-kiadas/
+  - name: Vagabund Kiadó webshop – Lairs/Rejtek
+    url: https://jojatekjoaron.hu/termek/lairs-rejtek/
+  - name: Vagabund Kiadó webshop – Ki fizeti a számlát? (La Cuenta)
+    url: https://jojatekjoaron.hu/termek/la-cuenta/
   - name: "tabletopping.games – ASHES: Blackout Protocol"
-    url: "https://tabletopping.games/2026/09/05/ashes-blackout-protocol/"
+    url: https://tabletopping.games/2026/09/05/ashes-blackout-protocol/
   - name: "The Opinionated Gamers – Dale Yu: Review of La Cuenta"
-    url: "https://opinionatedgamers.com/2025/11/28/dale-yu-review-of-la-cuenta/"
+    url: https://opinionatedgamers.com/2025/11/28/dale-yu-review-of-la-cuenta/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 07:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Három játék magyar kiadását is 2027 első felére ígéri a **Vagabund Kiadó**, amely legutóbb a [Carl von Linnét](/hirek/2026-12-10-carl-von-linne-vagabund-magyar-kiadas/) hozta el a hazai boltokba. A kiadó webáruházában egy összetett stratégiai játék, egy kétszemélyes kazamataépítő és egy gyors partijáték is szerepel a készülő címek között.
