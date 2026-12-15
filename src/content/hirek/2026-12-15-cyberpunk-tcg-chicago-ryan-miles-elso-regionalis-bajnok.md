@@ -2,25 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Ryan Miles a Cyberpunk TCG első regionális bajnoka, lengyel ellenfelet győzött le a döntőben"
-description: "Chicagóban lezajlott a Cyberpunk TCG első nagy versenye, több mint 1700 indulóval. A győztes a világbajnokságra is meghívót kapott, a sorozat január végén Varsóban folytatódik."
+status: ⏳ tervezet
+title: Ryan Miles a Cyberpunk TCG első regionális bajnoka, lengyel ellenfelet győzött le a döntőben
+description: Chicagóban lezajlott a Cyberpunk TCG első nagy versenye, több mint 1700 indulóval. A győztes a világbajnokságra is meghívót kapott, a sorozat január végén Varsóban folytatódik.
 date: 2026-12-15T16:20:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Gyűjtögetős kártyajátékok", "Cyberpunk", "Versenyek", "WeirdCo"]
+author: Szerkesztőség
+tags:
+  - Gyűjtögetős kártyajátékok
+  - Cyberpunk
+  - Versenyek
+  - WeirdCo
 jatekok:
-  - "Cyberpunk TCG"
+  - Cyberpunk TCG
 imageSuggestion: "Hivatalos kép: https://cyberpunktcg.com/images/logos/cyberpunk-tcg-logo-yellow.webp (a játék logója a kiadó WeirdCo oldaláról) – javasolt forrásmegjelölés: Kép: WeirdCo / CD Projekt Red. A versenyről hivatalos sajtóképet nem találtam; a játékosokról készült fotót ne használjunk."
 sources:
-  - name: "ICv2 – First 'Cyberpunk TCG' Edgerunner Event is in the Books; 'Burn Bright' Cards Previewed"
-    url: "https://icv2.com/articles/news/view/64107/first-cyberpunk-tcg-edgerunner-event-books-burn-bright-cards-previewed"
-  - name: "Kanto Post – Cyberpunk TCG's first Regional champion takes the crown with a Program-heavy control deck"
-    url: "https://www.kantopost.com/cyberpunk-tcg/eor-chicago-first-champion/"
-  - name: "Kanto Post – Cyberpunk TCG's first Regional champion gets to take home Cyberpunk 2077's best gun"
-    url: "https://www.kantopost.com/cyberpunk-tcg/first-eor-champion-trophy/"
-  - name: "Night City Tracker – EOR Chicago 2026"
-    url: "https://nightcitytracker.com/en/eor/chicago-2026"
+  - name: ICv2 – First 'Cyberpunk TCG' Edgerunner Event is in the Books; 'Burn Bright' Cards Previewed
+    url: https://icv2.com/articles/news/view/64107/first-cyberpunk-tcg-edgerunner-event-books-burn-bright-cards-previewed
+  - name: Kanto Post – Cyberpunk TCG's first Regional champion takes the crown with a Program-heavy control deck
+    url: https://www.kantopost.com/cyberpunk-tcg/eor-chicago-first-champion/
+  - name: Kanto Post – Cyberpunk TCG's first Regional champion gets to take home Cyberpunk 2077's best gun
+    url: https://www.kantopost.com/cyberpunk-tcg/first-eor-champion-trophy/
+  - name: Night City Tracker – EOR Chicago 2026
+    url: https://nightcitytracker.com/en/eor/chicago-2026
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 15:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Megvan a **Cyberpunk TCG** első regionális bajnoka: az amerikai **Ryan Miles** nyerte az Edgerunner Open Regionals chicagói állomását, miután a döntőben legyőzte a lengyel Maksymilian Mlodnickit. A december 11–13-i hétvégén, a McCormick Place kongresszusi központban tartott verseny volt a kiadó WeirdCo [hét várost érintő versenysorozatának](/hirek/2026-12-03-cyberpunk-tcg-edgerunner-open-regionals-varso-menetrend/) nyitánya.
