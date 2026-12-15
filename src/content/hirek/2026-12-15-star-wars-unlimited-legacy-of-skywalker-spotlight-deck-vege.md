@@ -28,6 +28,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 23:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Star Wars: Unlimited: a BGG szerint nincs magyar kiadása (BGG #387866)
+  Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
 ---
 
 **2027. február 12-én** jelenik meg a **Star Wars: Unlimited** tizedik készlete, a **Legacy of Skywalker**. A Fantasy Flight Games új kiegészítője a Skywalker családot és a kilenc fő Star Wars-film történetét dolgozza fel, több mint 260 új lappal. Az ICv2 szerint a készlettel jönnek az „inherit” (öröklés) képességek és a Bolster kulcsszó is.

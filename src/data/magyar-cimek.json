@@ -3009,6 +3009,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-10"
   },
+  "Magic: The Gathering #463": {
+    "id": "463",
+    "nev": "Magic: The Gathering",
+    "tipus": "boardgame",
+    "ev": 1993,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Magical Athlete": {
     "id": "454103",
     "nev": "Magical Athlete",
@@ -4113,6 +4125,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-09"
+  },
+  "Star Wars: Unlimited #387866": {
+    "id": "387866",
+    "nev": "Star Wars: Unlimited",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "StarCraft: Tabletop Miniatures Game": {
     "id": "456520",
