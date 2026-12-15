@@ -2,22 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Rey és Kylo Ren zárja a sort: februárban jön a Star Wars: Unlimited utolsó Spotlight Deckes készlete"
-description: "A Legacy of Skywalker 2027. február 12-én jelenik meg több mint 260 új lappal. A Fantasy Flight Games ezután megszünteti az előre összeállított Spotlight Deckeket, helyettük májustól Twin Suns paklik érkeznek."
+description: A Legacy of Skywalker 2027. február 12-én jelenik meg több mint 260 új lappal. A Fantasy Flight Games ezután megszünteti az előre összeállított Spotlight Deckeket, helyettük májustól Twin Suns paklik érkeznek.
 date: 2026-12-15T23:05:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Fantasy Flight Games", "Star Wars: Unlimited", "Gyűjtögetős kártyajáték", "Star Wars"]
-jatekok: ["Star Wars: Unlimited #387866", "Magic: The Gathering #463"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Fantasy Flight Games
+  - "Star Wars: Unlimited"
+  - Gyűjtögetős kártyajáték
+  - Star Wars
+jatekok:
+  - "Star Wars: Unlimited #387866"
+  - "Magic: The Gathering #463"
 imageSuggestion: "Hivatalos termékkép (Kylo Ren Spotlight Deck): https://store.asmodee.com/cdn/shop/files/SWH1010EN-image2_2000.jpg?v=1796401979 (termékoldal: https://store.asmodee.com/products/star-wars-unlimited-legacy-of-skywalker-spotlight-deck-kylo-ren) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games"
 sources:
-  - name: "ICv2 – Kylo Ren and Rey Carry on the 'Legacy of Skywalker' (Jeffrey Dohm-Sanchez)"
-    url: "https://icv2.com/articles/news/view/64113/kylo-ren-rey-carry-legacy-skywalker"
-  - name: "Fantasy Flight Games – 2026 In-Flight Report Recap"
-    url: "https://www.fantasyflightgames.com/2026-in-flight-report-recap/"
+  - name: ICv2 – Kylo Ren and Rey Carry on the 'Legacy of Skywalker' (Jeffrey Dohm-Sanchez)
+    url: https://icv2.com/articles/news/view/64113/kylo-ren-rey-carry-legacy-skywalker
+  - name: Fantasy Flight Games – 2026 In-Flight Report Recap
+    url: https://www.fantasyflightgames.com/2026-in-flight-report-recap/
   - name: "Asmodee – Legacy of Skywalker: Spotlight Deck Kylo Ren (termékoldal)"
-    url: "https://store.asmodee.com/products/star-wars-unlimited-legacy-of-skywalker-spotlight-deck-kylo-ren"
+    url: https://store.asmodee.com/products/star-wars-unlimited-legacy-of-skywalker-spotlight-deck-kylo-ren
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 23:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 **2027. február 12-én** jelenik meg a **Star Wars: Unlimited** tizedik készlete, a **Legacy of Skywalker**. A Fantasy Flight Games új kiegészítője a Skywalker családot és a kilenc fő Star Wars-film történetét dolgozza fel, több mint 260 új lappal. Az ICv2 szerint a készlettel jönnek az „inherit” (öröklés) képességek és a Bolster kulcsszó is.
