@@ -2,20 +2,27 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Kiskarácsony a Játsz/Mában: öt hazai kiadó játékait lehet kipróbálni és megvenni szombaton"
-description: "December 19-én, szombaton 10 és 20 óra között öt magyar társasjáték-kiadó várja a látogatókat a budapesti Játsz/Ma Társasjáték Kávézóban. A játékokat ki lehet próbálni, a szerzőkkel dedikáltatni, és helyben, közvetlenül a kiadótól megvenni."
+description: December 19-én, szombaton 10 és 20 óra között öt magyar társasjáték-kiadó várja a látogatókat a budapesti Játsz/Ma Társasjáték Kávézóban. A játékokat ki lehet próbálni, a szerzőkkel dedikáltatni, és helyben, közvetlenül a kiadótól megvenni.
 date: 2026-12-16T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Rendezvények", "Magyar megjelenések", "Pihári Games", "Private Moon Studios"]
-image: "/images/uploads/kiskaracsony-jatszma-2026-plakat.jpg"
+author: Szerkesztőség
+tags:
+  - Rendezvények
+  - Magyar megjelenések
+  - Pihári Games
+  - Private Moon Studios
+image: /images/uploads/kiskaracsony-jatszma-2026-plakat.jpg
 imageAlt: "A Kiskarácsony társasjáték-vásár plakátja: karácsonyi illusztráció társasjátékozó emberekkel, a dátum és a résztvevő kiadók logói"
 imageCredit: "Kép: Játsz/Ma Társasjáték Kávézó"
-imageSuggestion: "A plakátot a főszerkesztő küldte (az esemény hivatalos plakátja)."
+imageSuggestion: A plakátot a főszerkesztő küldte (az esemény hivatalos plakátja).
 sources:
   - name: "We Love Budapest – Szabadidő: helyek társasjátékozáshoz (Játsz/Ma Társasjáték Kávézó)"
-    url: "https://welovebudapest.com/toplista/2023/02/03/szabadido-helyek-tarsasjatekozashoz-budapest-gamebar/"
+    url: https://welovebudapest.com/toplista/2023/02/03/szabadido-helyek-tarsasjatekozashoz-budapest-gamebar/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 00:06
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Aki még nem tudja, milyen társasjáték kerüljön a fa alá, a karácsony előtti szombaton választhat olyat, amit előtte ki is próbált. **December 19-én, szombaton 10 és 20 óra között** öt hazai társasjáték-kiadó tart közös bemutatót és vásárt **Kiskarácsony** néven a budapesti **Játsz/Ma Társasjáték Kávézóban** (V. kerület, Reáltanoda utca 16., az Astoria közelében).
