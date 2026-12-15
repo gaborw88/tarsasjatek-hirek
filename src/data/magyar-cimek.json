@@ -334,6 +334,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "ASHES: Blackout Protocol #455933": {
+    "id": "455933",
+    "nev": "ASHES: Blackout Protocol",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Assassin's Creed - Animus": {
     "id": "445690",
     "nev": "Assassin&#039;s Creed: Animus",
@@ -446,7 +458,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Bohnanza #11": {
     "id": "11",
@@ -1541,7 +1553,7 @@
   },
   "Elden Ring: Rot & Sorcery": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Empires: Age of Discovery": {
     "id": "173442",
@@ -2052,6 +2064,18 @@
     "biztos": false,
     "ellenorizve": "2026-12-09"
   },
+  "French Toast #312633": {
+    "id": "312633",
+    "nev": "French Toast",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Frieren: Replica Ruins": {
     "id": "473696",
     "nev": "Frieren: Replica Ruins",
@@ -2338,7 +2362,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Heat: Narrow Streets": {
     "id": "485278",
@@ -2398,7 +2422,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Herding Cats": {
     "id": "355642",
@@ -2564,6 +2588,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-12"
+  },
+  "La Cuenta": {
+    "id": "437581",
+    "nev": "La Cuenta",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
+  "Lairs": {
+    "id": "404883",
+    "nev": "Lairs",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "LAND&SEA Tactical Miniatures Game": {
     "hiba": "nincs találat",
@@ -3047,7 +3095,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Monsters! Monsters!": {
     "id": "481533",
@@ -3561,7 +3609,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Ranma 1/2: The Board Game": {
     "hiba": "nincs találat",
@@ -3666,6 +3714,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-04"
+  },
+  "Ruins #428635": {
+    "id": "428635",
+    "nev": "Ruins",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "S.T.A.L.K.E.R. The Board Game #381246": {
     "id": "381246",
@@ -4121,7 +4181,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "The Happiest Cat in the World": {
     "id": "463717",
@@ -4282,6 +4342,43 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Things in Rings #408547": {
+    "id": "408547",
+    "nev": "Things in Rings",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Cosas en círculos",
+      "Halmazállapot",
+      "Hlutir í hringjum"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
+  "Through the Mountains": {
+    "id": "475595",
+    "nev": "Through The Mountains",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "Ticket to Ride": {
     "id": "9209",
@@ -4447,6 +4544,18 @@
     ],
     "biztos": true,
     "ellenorizve": "2026-12-01"
+  },
+  "Torchlit #433205": {
+    "id": "433205",
+    "nev": "Torchlit",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
   },
   "Torres": {
     "id": "88",
@@ -4621,6 +4730,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-27"
   },
+  "Waddle #435360": {
+    "id": "435360",
+    "nev": "Waddle",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-15"
+  },
   "Wardens": {
     "id": "435535",
     "nev": "Wardens",
@@ -4663,7 +4784,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Watergate #274364": {
     "id": "274364",
@@ -4722,19 +4843,19 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Wilderness: A Game of Survival (Second Edition) #454967": {
     "id": "454967",
     "nev": "Wilderness: A Game of Survival (Second Edition)",
     "tipus": "boardgame",
-    "ev": 2025,
+    "ev": 2026,
     "magyarKiadas": false,
     "magyarKiadasok": [],
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-24"
+    "ellenorizve": "2026-12-15"
   },
   "Wingspan": {
     "id": "266192",

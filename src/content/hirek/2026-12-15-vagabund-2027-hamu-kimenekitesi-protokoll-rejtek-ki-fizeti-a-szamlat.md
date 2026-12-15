@@ -33,6 +33,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  ASHES: Blackout Protocol: a BGG szerint nincs magyar kiadása (BGG #455933)
+  Lairs: a BGG szerint nincs magyar kiadása (BGG #404883)
+  La Cuenta: a BGG szerint nincs magyar kiadása (BGG #437581)
+  Carl von Linné → VAN MAGYAR KIADÁS (Vagabund, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #462012)
 ---
 
 Három játék magyar kiadását is 2027 első felére ígéri a **Vagabund Kiadó**, amely legutóbb a [Carl von Linnét](/hirek/2026-12-10-carl-von-linne-vagabund-magyar-kiadas/) hozta el a hazai boltokba. A kiadó webáruházában egy összetett stratégiai játék, egy kétszemélyes kazamataépítő és egy gyors partijáték is szerepel a készülő címek között.

@@ -34,6 +34,14 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Things in Rings → VAN MAGYAR KIADÁS (Gémklub, 2025); lehetséges magyar cím: Cosas en círculos / Halmazállapot / Hlutir í hringjum (BGG #408547)
+  Waddle: a BGG szerint nincs magyar kiadása (BGG #435360)
+  French Toast: a BGG szerint nincs magyar kiadása (BGG #312633)
+  Torchlit: a BGG szerint nincs magyar kiadása (BGG #433205)
+  Ruins: a BGG szerint nincs magyar kiadása (BGG #428635)
+  Obstgarten 1875: a BGG szerint nincs magyar kiadása (BGG #483330)
+  Through the Mountains: a BGG szerint nincs magyar kiadása (BGG #475595)
 ---
 
 Öt játékot ad ki német nyelven 2027-ben a **HABA** az amerikai **Allplay** kínálatából. A Würfelreich beszámolója szerint a német kiadó december 11-i sajtóközleményében jelentette be az együttműködést, amelynek keretében a **Things in Rings** (magyarul: Halmazállapot), a **Waddle**, a **French Toast**, a **Torchlit** és a **Ruins** jelenik meg. Mind az öt megtartja az Allplay-játékokra jellemző kis dobozt; pontos megjelenési dátumot és árat a HABA egyelőre nem közölt.
