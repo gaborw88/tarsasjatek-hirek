@@ -1,10 +1,16 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Vége a csapatmunkának: mindenki mindenki ellen pókerezik a The Gang új változatában"
-description: "Februárban jelenik meg Németországban a The Gang: Rivals, a kooperatív pókerjáték versengő testvére. A KOSMOS egy alpakás családi játékot és egy megújult Ubongo 3D-t is hoz."
+approved: true
+chiefApproved: true
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 11:01
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Vége a csapatmunkának: mindenki mindenki ellen pókerezik a The Gang új változatában'
+description: 'Februárban jelenik meg Németországban a The Gang: Rivals, a kooperatív pókerjáték versengő testvére. A KOSMOS egy alpakás családi játékot és egy megújult Ubongo 3D-t is hoz.'
 date: 2026-12-16T11:20:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -14,22 +20,12 @@ tags:
   - The Gang
   - Ubongo
 jatekok:
-  - "Legends of Andor #127398"
+  - 'Legends of Andor #127398'
   - The Gang
-  - "The Gang: Rivals"
+  - 'The Gang: Rivals'
   - Ubongo 3D
   - Alpaka Tours
-  - "Tricky Teams: Fiese Brise"
-youtube: ""
-imageSuggestion: "A kiadó saját oldalán a The Gang: Rivals dobozképét még nem találtam meg (a KOSMOS újdonságlistájának megnézett oldalán nem szerepel). Javaslat: kérj sajtóképet a KOSMOS-tól, vagy nézd meg később a kosmos.de termékoldalát – javasolt forrásmegjelölés: Kép: KOSMOS. Az alapjáték hivatalos termékoldala, dobozképpel: https://www.kosmos.de/en/products/the-gang"
-sources:
-  - name: Board Game Beat (W. Eric Martin) – Now It's Time to Fight The Gang
-    url: https://www.wericmartin.com/kosmos-the-gang-rivals-alpaka-tours-ubongo-3d/
-  - name: Szellemlovas – The Gang (magyar kiadás, termékoldal)
-    url: https://www.szellemlovas.hu/index.php?r=webboltTermekValtozat%2Fview&termek_valtozat_id=33989&uj_termek=1
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 11:01
-approvedBy: ""
-chiefApprovedBy: ""
+  - 'Tricky Teams: Fiese Brise'
 magyarCimek: |-
   Legends of Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)
   The Gang: a BGG szerint nincs magyar kiadása (BGG #411567)
@@ -37,6 +33,16 @@ magyarCimek: |-
   Ubongo 3D: a BGG szerint nincs magyar kiadása (BGG #46396)
   Alpaka Tours: a BGG szerint nincs magyar kiadása (BGG #485823)
   Tricky Teams: Fiese Brise: nem található a BGG-n – nézd meg kézzel
+youtube: ''
+image: /images/uploads/pasted-image-1797431195135.png
+imageAlt: ''
+imageCredit: 'Kép: KOSMOS'
+imageSuggestion: 'A kiadó saját oldalán a The Gang: Rivals dobozképét még nem találtam meg (a KOSMOS újdonságlistájának megnézett oldalán nem szerepel). Javaslat: kérj sajtóképet a KOSMOS-tól, vagy nézd meg később a kosmos.de termékoldalát – javasolt forrásmegjelölés: Kép: KOSMOS. Az alapjáték hivatalos termékoldala, dobozképpel: https://www.kosmos.de/en/products/the-gang'
+sources:
+  - name: Board Game Beat (W. Eric Martin) – Now It's Time to Fight The Gang
+    url: https://www.wericmartin.com/kosmos-the-gang-rivals-alpaka-tours-ubongo-3d/
+  - name: Szellemlovas – The Gang (magyar kiadás, termékoldal)
+    url: https://www.szellemlovas.hu/index.php?r=webboltTermekValtozat%2Fview&termek_valtozat_id=33989&uj_termek=1
 ---
 
 Versengő változatot kap a **The Gang**, a KOSMOS kooperatív pókerjátéka. A **The Gang: Rivals** februárban jelenik meg Németországban – írta meg kedden W. Eric Martin, a Board Game Beat szerzője, aki a német kiadó több 2027 eleji újdonságát is bemutatta.
