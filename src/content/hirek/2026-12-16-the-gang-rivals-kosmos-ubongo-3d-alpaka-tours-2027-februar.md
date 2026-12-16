@@ -30,6 +30,13 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Legends of Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)
+  The Gang: a BGG szerint nincs magyar kiadása (BGG #411567)
+  The Gang: Rivals: a BGG szerint nincs magyar kiadása (BGG #485828)
+  Ubongo 3D: a BGG szerint nincs magyar kiadása (BGG #46396)
+  Alpaka Tours: a BGG szerint nincs magyar kiadása (BGG #485823)
+  Tricky Teams: Fiese Brise: nem található a BGG-n – nézd meg kézzel
 ---
 
 Versengő változatot kap a **The Gang**, a KOSMOS kooperatív pókerjátéka. A **The Gang: Rivals** februárban jelenik meg Németországban – írta meg kedden W. Eric Martin, a Board Game Beat szerzője, aki a német kiadó több 2027 eleji újdonságát is bemutatta.

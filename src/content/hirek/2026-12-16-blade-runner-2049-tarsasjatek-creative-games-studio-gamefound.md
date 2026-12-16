@@ -30,6 +30,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Blade Runner 2049: The Board Game: a BGG szerint nincs magyar kiadása (BGG #482078)"
 ---
 
 Decemberi bejegyzésében először mutatta be részletesebben a **Blade Runner 2049: The Board Game** működését a Creative Games Studio. A 2017-es *Szárnyas fejvadász 2049* című filmen alapuló társasjátékot októberben jelentették be, és a Gamefoundon gyűjtenek majd rá. A kampány kezdőnapját még nem közölték.

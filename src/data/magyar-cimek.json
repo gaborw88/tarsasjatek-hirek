@@ -197,6 +197,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-23"
   },
+  "Alpaka Tours": {
+    "id": "485823",
+    "nev": "Alpaka Tours",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
   "Amsterdam": {
     "id": "314582",
     "nev": "Amsterdam",
@@ -463,6 +475,18 @@
   "Birthday Fluxx": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
+  },
+  "Blade Runner 2049: The Board Game": {
+    "id": "482078",
+    "nev": "Blade Runner 2049: The Board Game",
+    "tipus": "boardgame",
+    "ev": 2028,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
   },
   "Blister Critters": {
     "hiba": "nincs találat",
@@ -4519,6 +4543,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-15"
   },
+  "The Gang": {
+    "id": "411567",
+    "nev": "The Gang",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
+  "The Gang: Rivals": {
+    "id": "485828",
+    "nev": "The Gang: Rivals",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
   "The Happiest Cat in the World": {
     "id": "463717",
     "nev": "The Happiest Cat in the World",
@@ -4917,6 +4965,10 @@
     "biztos": true,
     "ellenorizve": "2026-12-03"
   },
+  "Tricky Teams: Fiese Brise": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-16"
+  },
   "Trinket Trove": {
     "id": "436931",
     "nev": "Trinket Trove",
@@ -4960,6 +5012,18 @@
   "Tunnels & Trolls": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-10"
+  },
+  "Ubongo 3D": {
+    "id": "46396",
+    "nev": "Ubongo 3D",
+    "tipus": "boardgame",
+    "ev": 2009,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
   },
   "Unmatched Adventures: Teenage Mutant Ninja Turtles #425276": {
     "id": "425276",
