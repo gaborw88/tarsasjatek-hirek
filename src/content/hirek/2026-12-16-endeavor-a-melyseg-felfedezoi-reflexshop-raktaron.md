@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Már rendelhető magyarul az Endeavor: A mélység felfedezői, a 2025-ös Kennerspiel-győztes"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Már rendelhető magyarul az Endeavor: A mélység felfedezői, a 2025-ös Kennerspiel-győztes'
 description: A Reflexshop webáruházában raktáron van a díjnyertes óceánkutató stratégiai játék magyar kiadása. Az ára 24 990 forint.
 date: 2026-12-16T08:20:00+01:00
 type: gyujtott
@@ -11,23 +17,23 @@ author: Szerkesztőség
 tags:
   - Magyar megjelenések
   - Reflexshop
-  - "Endeavor: Deep Sea"
+  - 'Endeavor: Deep Sea'
 jatekok:
-  - "Endeavor: Deep Sea #367966"
-  - "Endeavor: Deep Sea – Uncharted Waters #446892"
-youtube: ""
-imageSuggestion: "Hivatalos magyar dobozkép a kiadó termékoldaláról: https://reflexshop.hu/img/51636/BIGENDSRS/0x0,r,1797348442/BIGENDSRS.webp – javasolt forrásmegjelölés: Kép: Reflexshop"
-sources:
-  - name: "Reflexshop – Endeavor: A mélység felfedezői (termékoldal)"
-    url: https://reflexshop.hu/endeavor-deep-sea
-  - name: Reflexshop – Hamarosan érkező társasjátékok
-    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
-approvedBy: ""
-chiefApprovedBy: ""
+  - 'Endeavor: Deep Sea #367966'
+  - 'Endeavor: Deep Sea – Uncharted Waters #446892'
 magyarCimek: |-
   Endeavor: Deep Sea → Endeavor: A mélység felfedezői (Reflexshop, 2026; BGG #367966)
   Endeavor: Deep Sea – Uncharted Waters: a BGG szerint nincs magyar kiadása (BGG #446892)
+youtube: ''
+image: /images/uploads/Endeavor A mélység felfedezői.jpg
+imageAlt: ''
+imageCredit: 'Kép: Reflexshop'
+imageSuggestion: 'Hivatalos magyar dobozkép a kiadó termékoldaláról: https://reflexshop.hu/img/51636/BIGENDSRS/0x0,r,1797348442/BIGENDSRS.webp – javasolt forrásmegjelölés: Kép: Reflexshop'
+sources:
+  - name: 'Reflexshop – Endeavor: A mélység felfedezői (termékoldal)'
+    url: https://reflexshop.hu/endeavor-deep-sea
+  - name: Reflexshop – Hamarosan érkező társasjátékok
+    url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
 ---
 
 Raktáron van a **Reflexshop** webáruházában az **Endeavor: A mélység felfedezői**, az Endeavor: Deep Sea magyar kiadása. A [novemberben még decemberi érkezéssel beharangozott](/hirek/2026-11-13-reflexshop-hamarosan-erkezo-unmatched-lee-vs-ali-endeavor/) játék ára 24 990 forint. A termékoldal szerint a főraktárban és a debreceni átvevőponton van készleten, a két budapesti üzletbe rendelhető.
@@ -38,7 +44,7 @@ A játék a kiadó „hamarosan érkező” listáján is szerepel még, decembe
 
 Carl de Visser és Jarratt Gray játéka 2025-ben nyerte el a Kennerspiel des Jahres díjat, a Deutscher Spiele Preisen pedig második lett. A játékosok egy-egy kutatóintézet élén fedezik fel az óceán egyre mélyebb zónáit. Hat fordulón át szakembereket vesznek fel és léptetnek elő, közben pedig öt akcióból válogatnak: hajóznak, szonárral kutatnak, merülnek, élőhelyeket védenek és tanulmányokat készítenek.
 
-A térkép felépítését és a pontozást a választott küldetés határozza meg. Ezekből tíz van a dobozban, öt kétoldalas lapon. A játék versengő, kooperatív és egyszemélyes módban is játszható, 1–4 fővel, 10 éves kortól; egy parti 60–120 perc.
+A térkép felépítését és a pontozást a választott küldetés határozza meg. Ezekből tíz van a dobozban, öt kétoldalas lapon. A játék versengő, kooperatív és egyszemélyes módban is játszható, 1–4 fővel, 10 éves kortól. Egy parti 60–120 perc.
 
 ## A kiegészítő még várat magára
 
