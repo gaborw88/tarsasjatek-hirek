@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Nyomozás a replikánsok városában: új részletek derültek ki a Blade Runner 2049 társasjátékról"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 11:01
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Nyomozás a replikánsok városában: új részletek derültek ki a Blade Runner 2049 társasjátékról'
 description: Hat összefüggő ügyet ígér a Creative Games Studio kooperatív nyomozós játéka, amelyben a döntések későbbi partikra is kihatnak. A Gamefound-kampány időpontja még nem ismert.
 date: 2026-12-16T11:25:00+01:00
 type: gyujtott
@@ -15,22 +21,22 @@ tags:
   - Blade Runner
   - Filmes licenc
 jatekok:
-  - "Blade Runner 2049: The Board Game"
-youtube: ""
-imageSuggestion: "Hivatalos kampánykép a kiadó saját Gamefound-oldaláról: https://imgcdn.gamefound.com/og-image-fb/projects/13244/642562e5-57df-4563-a0b8-74d2fe33d647.png (kampányoldal: https://gamefound.com/en/projects/wearecgs/blade-runner-2049) – javasolt forrásmegjelölés: Kép: Creative Games Studio. Filmkockát ne használj."
+  - 'Blade Runner 2049: The Board Game'
+magyarCimek: 'Blade Runner 2049: The Board Game: a BGG szerint nincs magyar kiadása (BGG #482078)'
+youtube: ''
+image: /images/uploads/Blade Runner The Boardgame.jpg
+imageAlt: Blade Runner 2049 The Boardgame
+imageCredit: 'Kép: Creative Games Studio'
+imageSuggestion: 'Hivatalos kampánykép a kiadó saját Gamefound-oldaláról: https://imgcdn.gamefound.com/og-image-fb/projects/13244/642562e5-57df-4563-a0b8-74d2fe33d647.png (kampányoldal: https://gamefound.com/en/projects/wearecgs/blade-runner-2049) – javasolt forrásmegjelölés: Kép: Creative Games Studio. Filmkockát ne használj.'
 sources:
-  - name: "AvP Central – Blade Runner 2049 Board Game Announced: Cases & ESPER"
+  - name: 'AvP Central – Blade Runner 2049 Board Game Announced: Cases & ESPER'
     url: https://www.avpcentral.com/blade-runner/blade-runner-2049-board-game
   - name: Screen Rant (Yahoo) – Blade Runner 2049 Tabletop RPG Officially Unveiled
     url: https://www.yahoo.com/entertainment/movies/articles/blade-runner-2049-tabletop-rpg-070018891.html
   - name: Softonic – Blade Runner 2049 board game announced
     url: https://en.softonic.com/articles/blade-runner-2049-board-game-announced-your-choices-have-lasting-consequences
-  - name: "Gamefound – Blade Runner 2049: The Board Game (Creative Games Studio)"
+  - name: 'Gamefound – Blade Runner 2049: The Board Game (Creative Games Studio)'
     url: https://gamefound.com/en/projects/wearecgs/blade-runner-2049
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 11:01
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Blade Runner 2049: The Board Game: a BGG szerint nincs magyar kiadása (BGG #482078)"
 ---
 
 Decemberi bejegyzésében először mutatta be részletesebben a **Blade Runner 2049: The Board Game** működését a Creative Games Studio. A 2017-es *Szárnyas fejvadász 2049* című filmen alapuló társasjátékot októberben jelentették be, és a Gamefoundon gyűjtenek majd rá. A kampány kezdőnapját még nem közölték.
