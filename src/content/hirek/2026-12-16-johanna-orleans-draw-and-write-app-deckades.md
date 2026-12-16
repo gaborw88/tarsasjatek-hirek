@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Papír és ceruza helyett telefon: alkalmazásként is játszható a Johanna, az Orléans rajzolós változata"
-description: "A deckades digitális átiratában gépi ellenfelek, online szobák és egy készüléken játszható mód is van. Öt nyelven használható, de magyarul nem."
+description: A deckades digitális átiratában gépi ellenfelek, online szobák és egy készüléken játszható mód is van. Öt nyelven használható, de magyarul nem.
 date: 2026-12-16T19:25:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Digitális társasjátékok", "dlp games", "deckades", "Orléans"]
-jatekok: ["Joan of Arc: Orléans Draw & Write", "Orléans"]
+author: Szerkesztőség
+tags:
+  - Digitális társasjátékok
+  - dlp games
+  - deckades
+  - Orléans
+jatekok:
+  - "Joan of Arc: Orléans Draw & Write"
+  - Orléans
 imageSuggestion: "Hivatalos képek a fejlesztő saját áruházi oldalán: https://play.google.com/store/apps/details?id=net.deckades.joan (ikon és képernyőképek) – javasolt forrásmegjelölés: Kép: deckades / dlp games"
 sources:
-  - name: "Würfelreich (Tim Friedrich) – Johanna (Orléans Draw & Write) erscheint als App"
-    url: "https://wuerfelreich.de/johanna-orleans-draw-and-write-app/"
-  - name: "Google Play – Joan of Arc (deckades)"
-    url: "https://play.google.com/store/apps/details?id=net.deckades.joan"
-  - name: "Brettspielbox – Brettspiel News 50/2026"
-    url: "https://brettspielbox.de/brettspielbox-brettspiel-news-50-2026/"
+  - name: Würfelreich (Tim Friedrich) – Johanna (Orléans Draw & Write) erscheint als App
+    url: https://wuerfelreich.de/johanna-orleans-draw-and-write-app/
+  - name: Google Play – Joan of Arc (deckades)
+    url: https://play.google.com/store/apps/details?id=net.deckades.joan
+  - name: Brettspielbox – Brettspiel News 50/2026
+    url: https://brettspielbox.de/brettspielbox-brettspiel-news-50-2026/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 19:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Telefonra és táblagépre költözött a **Johanna**, az Orléans világában játszódó rajzolós társasjáték. A **deckades** alkalmazásának megjelenését december 12-re hirdették meg Apple- és Google-készülékekre; a Google Playen nemzetközi címén, *Joan of Arc* néven érhető el.
