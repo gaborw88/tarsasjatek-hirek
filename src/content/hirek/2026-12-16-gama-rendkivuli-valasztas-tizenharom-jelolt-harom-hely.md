@@ -2,22 +2,27 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Tizenhárom jelölt, három szék: csütörtökig szavaznak a GAMA megüresedett igazgatósági helyeiről"
-description: "Nyilvánosságra hozta rendkívüli választásának jelöltjeit az amerikai társasjáték-ipari szövetség, a GAMA. Kiadói, nagykereskedői és alkotói képviselőt keresnek, az eredmény december 18-ig várható."
+description: Nyilvánosságra hozta rendkívüli választásának jelöltjeit az amerikai társasjáték-ipari szövetség, a GAMA. Kiadói, nagykereskedői és alkotói képviselőt keresnek, az eredmény december 18-ig várható.
 date: 2026-12-16T23:10:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "GAMA"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - GAMA
 jatekok: []
 imageSuggestion: "Iparági hír, hivatalos sajtókép nincs (személyekről készült fotót nem javaslunk). A korábbi GAMA-cikkekhez már feltöltött GAMA-logó újra felhasználható – javasolt forrásmegjelölés: Kép: GAMA. Kép nélkül is rendben van."
 sources:
-  - name: "ICv2 – Who Will Be Next Up to Join the GAMA Board Post-Director Shake Up?"
-    url: "https://icv2.com/articles/news/view/64122/who-will-be-next-up-join-gama-board-post-director-shake-up"
-  - name: "ICv2 – GAMA Calls for a Board of Directors Special Election"
-    url: "https://icv2.com/articles/news/view/63990/gama-calls-board-directors-special-election"
-  - name: "BoardGameWire – GAMA pledges to rebuild member confidence after almost half its board resigns in less than a month"
-    url: "https://boardgamewire.com/index.php/2026/11/25/gama-pledges-to-rebuild-member-confidence-after-almost-half-its-board-resigns-in-less-than-a-month/"
+  - name: ICv2 – Who Will Be Next Up to Join the GAMA Board Post-Director Shake Up?
+    url: https://icv2.com/articles/news/view/64122/who-will-be-next-up-join-gama-board-post-director-shake-up
+  - name: ICv2 – GAMA Calls for a Board of Directors Special Election
+    url: https://icv2.com/articles/news/view/63990/gama-calls-board-directors-special-election
+  - name: BoardGameWire – GAMA pledges to rebuild member confidence after almost half its board resigns in less than a month
+    url: https://boardgamewire.com/index.php/2026/11/25/gama-pledges-to-rebuild-member-confidence-after-almost-half-its-board-resigns-in-less-than-a-month/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 23:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Összesen tizenhárman pályáznak a **GAMA**, az amerikai társasjáték-ipar szakmai szövetsége igazgatóságának három megüresedett helyére. A jelöltek névsorát az ICv2 ismertette december 16-án. A lap szerint a rendkívüli választás december 17-én, csütörtökön zárul, az új igazgatósági tagok nevét pedig legkésőbb december 18-án közlik.
