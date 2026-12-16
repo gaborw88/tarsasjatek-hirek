@@ -1,7 +1,7 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes:
   - uzenet: |-
@@ -11,10 +11,11 @@ egyeztetes:
     ido: 2026. 12. 16. 18:57
 jelzes: 💬 1
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 16. 19:06
 approvedBy: Horányi Zsolt · 2026. 12. 16. 18:57
-chiefApprovedBy: ""
-title: "Diplomácia a háború előtt: megjelent a magyar fejlesztésű Geopolitik 1933"
+chiefApprovedBy: ''
+title: 'Diplomácia a háború előtt: megjelent a magyar fejlesztésű Geopolitik 1933'
 description: Három év tesztelés után megjelent a Geopolitik 1933, amelyben öt európai nagyhatalom versenyez a befolyásért az 1930-as években – elsősorban egyezményekkel és szövetségekkel, nem fegyverrel. A játék a kiadó webshopjában rendelhető, a szállítás december 16-án indult.
 date: 2026-12-16T08:00:00+01:00
 type: gyujtott
@@ -25,12 +26,12 @@ tags:
   - Történelmi játékok
 jatekok:
   - Geopolitik 1933
-magyarCimek: "Geopolitik 1933: nem található a BGG-n – nézd meg kézzel"
-youtube: ""
+magyarCimek: 'Geopolitik 1933: nem található a BGG-n – nézd meg kézzel'
+youtube: ''
 image: /images/uploads/geopolitik 1933 repülő kártyákkal.jpg
-imageAlt: ""
-imageCredit: "Kép: Geopolitik Games"
-imageSuggestion: "Hivatalos dobozkép a játék honlapjáról: http://geopolitik1933.hu/wp-content/uploads/2026/10/TU1933-borito-jatekido-1536x1152_1.png_2K_20261003134756-1024x765.jpeg – javasolt forrásmegjelölés: Kép: Geopolitik Games. (A honlapon a térkép és egy asztali fotó is elérhető.)"
+imageAlt: ''
+imageCredit: 'Kép: Geopolitik Games'
+imageSuggestion: 'Hivatalos dobozkép a játék honlapjáról: http://geopolitik1933.hu/wp-content/uploads/2026/10/TU1933-borito-jatekido-1536x1152_1.png_2K_20261003134756-1024x765.jpeg – javasolt forrásmegjelölés: Kép: Geopolitik Games. (A honlapon a térkép és egy asztali fotó is elérhető.)'
 sources:
   - name: Geopolitik 1933 – a játék hivatalos honlapja
     url: https://geopolitik1933.hu/
