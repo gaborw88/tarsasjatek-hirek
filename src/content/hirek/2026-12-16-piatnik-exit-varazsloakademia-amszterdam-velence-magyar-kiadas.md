@@ -2,31 +2,42 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Van Gogh rejtett festménye és egy felforgatott varázslóakadémia: új EXIT-részek magyarul a Piatniktól"
-description: "A varázslóakadémia, a Hajtóvadászat Amszterdamban és a Velencei összeesküvés is felkerült a Piatnik Budapest újdonságai közé. A rejtvényjátékok ára egyenként 6990 forint."
+description: A varázslóakadémia, a Hajtóvadászat Amszterdamban és a Velencei összeesküvés is felkerült a Piatnik Budapest újdonságai közé. A rejtvényjátékok ára egyenként 6990 forint.
 date: 2026-12-16T08:10:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "Piatnik", "EXIT", "KOSMOS"]
-jatekok: ["EXIT: Das Spiel – Die Akademie der Zauberkünste", "EXIT: Das Spiel – Die Jagd durch Amsterdam", "EXIT: Das Spiel – Die Venedig-Verschwörung", "Exit: The Game – The Professor's Last Riddle"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - Piatnik
+  - EXIT
+  - KOSMOS
+jatekok:
+  - "EXIT: Das Spiel – Die Akademie der Zauberkünste"
+  - "EXIT: Das Spiel – Die Jagd durch Amsterdam"
+  - "EXIT: Das Spiel – Die Venedig-Verschwörung"
+  - "Exit: The Game – The Professor's Last Riddle"
 youtube: ""
 imageSuggestion: "A magyar dobozképek a Piatnik újdonságoldaláról érhetők el: https://www.piatnik.hu/ujdonsagok – javasolt forrásmegjelölés: Kép: Piatnik. Alternatíva az amszterdami rész német dobozképe az eredeti kiadótól: https://www.kosmos.de/cdn/shop/files/4002051683696.png – Kép: KOSMOS"
 sources:
-  - name: "Piatnik – Újdonságok"
-    url: "https://www.piatnik.hu/ujdonsagok"
-  - name: "Piatnik – Stratégiai társasjátékok"
-    url: "https://www.piatnik.hu/strategiai-tarsasjatekok"
+  - name: Piatnik – Újdonságok
+    url: https://www.piatnik.hu/ujdonsagok
+  - name: Piatnik – Stratégiai társasjátékok
+    url: https://www.piatnik.hu/strategiai-tarsasjatekok
   - name: "KOSMOS – EXIT: The Hunt Through Amsterdam (termékoldal)"
-    url: "https://www.kosmos.de/en/products/exit%C2%AE-das-spiel-die-jagd-durch-amsterdam"
+    url: https://www.kosmos.de/en/products/exit%C2%AE-das-spiel-die-jagd-durch-amsterdam
   - name: "tarsasjatekok.com – EXIT: A varázslóakadémia"
-    url: "https://tarsasjatekok.com/tarsasjatek/exit-das-spiel-die-akademie-der-zauberkunste-2023"
+    url: https://tarsasjatekok.com/tarsasjatek/exit-das-spiel-die-akademie-der-zauberkunste-2023
   - name: "tarsasjatekok.com – EXIT: Velencei összeesküvés"
-    url: "https://tarsasjatekok.com/tarsasjatek/exit-das-spiel-die-venedig-verschworung-2024"
+    url: https://tarsasjatekok.com/tarsasjatek/exit-das-spiel-die-venedig-verschworung-2024
   - name: "Game Nerdz – Exit: The Professor's Last Riddle"
-    url: "https://www.gamenerdz.com/exit-the-professors-last-riddle"
-  - name: "Szellemlovas – Hamarosan megjelenő társasjátékok"
-    url: "https://www.szellemlovas.hu/index.php?r=webboltTermekValtozat%2Findex&termek_tipus_id=1&filter=hamarosan"
+    url: https://www.gamenerdz.com/exit-the-professors-last-riddle
+  - name: Szellemlovas – Hamarosan megjelenő társasjátékok
+    url: https://www.szellemlovas.hu/index.php?r=webboltTermekValtozat%2Findex&termek_tipus_id=1&filter=hamarosan
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Három magyar nyelvű EXIT-rész is szerepel a **Piatnik** magyarországi honlapjának újdonságai között. A KOSMOS szabadulószobás sorozatát Inka és Markus Brand tervezi; a részek 1–4 fővel játszhatók, a Piatnik 90 perces játékidőt ad meg, és mindegyiket 6990 forintért kínálja.
