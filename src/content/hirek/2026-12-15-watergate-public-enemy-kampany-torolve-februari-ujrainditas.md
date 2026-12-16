@@ -1,14 +1,14 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 16. 14:34"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 15:02
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2026-12-16T13:34:45.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 11:07
+approvedBy: Weszprémy Gábor · 2026. 12. 16. 11:07
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 11:07
 title: Leállította a Watergate és a Public Enemy kampányát a Historius Games, februárban újrakezdi
 description: A francia kiadó december 7-én, bő egy héttel a tervezett zárás előtt megszakította a Gamefound-gyűjtést. A kudarc okai között a magas belépési árat, a zavaros kommunikációt és az MI-vel készült illusztrációkat is megnevezte.
 date: 2026-12-15T16:00:00+01:00
@@ -21,18 +21,18 @@ tags:
   - Kétszemélyes játékok
   - Mesterséges intelligencia
 jatekok:
-  - 'Watergate #274364'
-  - 'Public Enemy #484037'
+  - "Watergate #274364"
+  - "Public Enemy #484037"
 magyarCimek: |-
   Watergate → A Watergate-ügy (Gémklub, 2021; BGG #274364)
   Public Enemy: a BGG szerint nincs magyar kiadása (BGG #484037)
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1796140099536.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'A kiadó saját Gamefound-kampányoldalának fő képe (a Historius Games töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/13412/c324873f-649d-4251-87b3-6b1c391225bd.jpg – javasolt forrásmegjelölés: Kép: Historius Games. (Ugyanez a kép szerepelt a november 30-i cikkhez javasolva is.)'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "A kiadó saját Gamefound-kampányoldalának fő képe (a Historius Games töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/13412/c324873f-649d-4251-87b3-6b1c391225bd.jpg – javasolt forrásmegjelölés: Kép: Historius Games. (Ugyanez a kép szerepelt a november 30-i cikkhez javasolva is.)"
 sources:
-  - name: 'Cwowd-fórum – Watergate et Public Enemy: a projekt gazdájának bejegyzései (december 4. és 7.)'
+  - name: "Cwowd-fórum – Watergate et Public Enemy: a projekt gazdájának bejegyzései (december 4. és 7.)"
     url: https://forum.cwowd.com/t/watergate-et-public-enemy-vf-par-historius-games-annule-reboot-en-fevrier-2027/83452?page=4
   - name: Brettspielbox – Brettspiel Crowdfunding News 50/26
     url: https://brettspielbox.de/brettspiel-crowdfunding-news-50-26/
