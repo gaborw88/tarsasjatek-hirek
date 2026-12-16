@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 16. 19:15
 approvedBy: Horányi Zsolt · 2026. 12. 16. 19:15
-chiefApprovedBy: ""
-title: "Rey és Kylo Ren zárja a sort: februárban jön a Star Wars: Unlimited utolsó Spotlight Deckes készlete"
+chiefApprovedBy: ''
+title: 'Rey és Kylo Ren zárja a sort: februárban jön a Star Wars: Unlimited utolsó Spotlight Deckes készlete'
 description: A Legacy of Skywalker 2027. február 12-én jelenik meg több mint 260 új lappal. A Fantasy Flight Games ezután megszünteti az előre összeállított Spotlight Deckeket, helyettük májustól Twin Suns paklik érkeznek.
 date: 2026-12-15T23:05:00+01:00
 type: gyujtott
@@ -16,26 +17,26 @@ author: Szerkesztőség
 tags:
   - Kiadói hírek
   - Fantasy Flight Games
-  - "Star Wars: Unlimited"
+  - 'Star Wars: Unlimited'
   - Gyűjtögetős kártyajáték
   - Star Wars
 jatekok:
-  - "Star Wars: Unlimited #387866"
-  - "Magic: The Gathering #463"
+  - 'Star Wars: Unlimited #387866'
+  - 'Magic: The Gathering #463'
 magyarCimek: |-
   Star Wars: Unlimited: a BGG szerint nincs magyar kiadása (BGG #387866)
   Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
-youtube: ""
+youtube: ''
 image: /images/uploads/StarWars Unlimited Kylo Ren.jpg
-imageAlt: ""
-imageCredit: "Kép: Fantasy Flight Games"
-imageSuggestion: "Hivatalos termékkép (Kylo Ren Spotlight Deck): https://store.asmodee.com/cdn/shop/files/SWH1010EN-image2_2000.jpg?v=1796401979 (termékoldal: https://store.asmodee.com/products/star-wars-unlimited-legacy-of-skywalker-spotlight-deck-kylo-ren) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games"
+imageAlt: ''
+imageCredit: 'Kép: Fantasy Flight Games'
+imageSuggestion: 'Hivatalos termékkép (Kylo Ren Spotlight Deck): https://store.asmodee.com/cdn/shop/files/SWH1010EN-image2_2000.jpg?v=1796401979 (termékoldal: https://store.asmodee.com/products/star-wars-unlimited-legacy-of-skywalker-spotlight-deck-kylo-ren) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games'
 sources:
   - name: ICv2 – Kylo Ren and Rey Carry on the 'Legacy of Skywalker' (Jeffrey Dohm-Sanchez)
     url: https://icv2.com/articles/news/view/64113/kylo-ren-rey-carry-legacy-skywalker
   - name: Fantasy Flight Games – 2026 In-Flight Report Recap
     url: https://www.fantasyflightgames.com/2026-in-flight-report-recap/
-  - name: "Asmodee – Legacy of Skywalker: Spotlight Deck Kylo Ren (termékoldal)"
+  - name: 'Asmodee – Legacy of Skywalker: Spotlight Deck Kylo Ren (termékoldal)'
     url: https://store.asmodee.com/products/star-wars-unlimited-legacy-of-skywalker-spotlight-deck-kylo-ren
 ---
 
