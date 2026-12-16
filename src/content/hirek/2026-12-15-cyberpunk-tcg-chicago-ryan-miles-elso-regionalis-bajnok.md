@@ -1,13 +1,14 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 16. 19:05
 approvedBy: Horányi Zsolt · 2026. 12. 16. 19:05
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Ryan Miles a Cyberpunk TCG első regionális bajnoka, lengyel ellenfelet győzött le a döntőben
 description: Chicagóban lezajlott a Cyberpunk TCG első nagy versenye, több mint 1700 indulóval. A győztes a világbajnokságra is meghívót kapott, a sorozat január végén Varsóban folytatódik.
 date: 2026-12-15T16:20:00+01:00
@@ -20,12 +21,12 @@ tags:
   - WeirdCo
 jatekok:
   - Cyberpunk TCG
-magyarCimek: "Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel"
-youtube: ""
+magyarCimek: 'Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel'
+youtube: ''
 image: /images/uploads/Cyberpunk TCG logo.jpg
-imageAlt: ""
-imageCredit: "Kép: WeirdCo"
-imageSuggestion: "Hivatalos kép: https://cyberpunktcg.com/images/logos/cyberpunk-tcg-logo-yellow.webp (a játék logója a kiadó WeirdCo oldaláról) – javasolt forrásmegjelölés: Kép: WeirdCo / CD Projekt Red. A versenyről hivatalos sajtóképet nem találtam; a játékosokról készült fotót ne használjunk."
+imageAlt: ''
+imageCredit: 'Kép: WeirdCo'
+imageSuggestion: 'Hivatalos kép: https://cyberpunktcg.com/images/logos/cyberpunk-tcg-logo-yellow.webp (a játék logója a kiadó WeirdCo oldaláról) – javasolt forrásmegjelölés: Kép: WeirdCo / CD Projekt Red. A versenyről hivatalos sajtóképet nem találtam; a játékosokról készült fotót ne használjunk.'
 sources:
   - name: ICv2 – First 'Cyberpunk TCG' Edgerunner Event is in the Books; 'Burn Bright' Cards Previewed
     url: https://icv2.com/articles/news/view/64107/first-cyberpunk-tcg-edgerunner-event-books-burn-bright-cards-previewed
