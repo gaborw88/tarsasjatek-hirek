@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Hamis akciók a TikTokon: a Gémklub nevével visszaélő webáruházakra figyelmeztet a kiadó"
+approved: true
+chiefApproved: true
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 23:02
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Hamis akciók a TikTokon: a Gémklub nevével visszaélő webáruházakra figyelmeztet a kiadó'
 description: A karácsonyi bevásárlási időszakban ismét a Gémklub webáruházát másoló csaló oldalak terjednek, ezúttal főként TikTok-hirdetésekben. A cég szerint az ott leadott rendelések és befizetések nem hozzá érkeznek.
 date: 2026-12-15T23:00:00+01:00
 type: gyujtott
@@ -14,7 +20,13 @@ tags:
   - Magyar hírek
   - Webáruház
   - Fogyasztóvédelem
-imageSuggestion: "Iparági hír, hivatalos sajtókép nincs. Megoldás lehet a Gémklub logója, amelyet érdemes a cégtől elkérni (info@gemklub.hu) – javasolt forrásmegjelölés: Kép: Gémklub. A hamis hirdetésekről készült képernyőképet ne használjunk; kép nélkül is rendben van."
+jatekok: []
+magyarCimek: ''
+youtube: ''
+image: /images/uploads/pasted-image-1797434436575.png
+imageAlt: ''
+imageCredit: 'Kép: Gémklub'
+imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs. Megoldás lehet a Gémklub logója, amelyet érdemes a cégtől elkérni (info@gemklub.hu) – javasolt forrásmegjelölés: Kép: Gémklub. A hamis hirdetésekről készült képernyőképet ne használjunk; kép nélkül is rendben van.'
 sources:
   - name: Képernyőidő – Megint a Gémklub nevében próbálják átverni a vásárlókat, a TikTokon terjednek a hamis akciók (Horváth Péter)
     url: https://kepernyoido.hu/gemklub-csalas-tiktok-hamis-webaruhaz-1099
@@ -22,9 +34,6 @@ sources:
     url: https://www.gsplus.hu/tarsasjatekok/gemklub-hamis-webaruhaz-atveres-373381.html
   - name: Gamer.hu (Origo) – Népszerű magyar társasjátékbolt nevében terjed csalás a TikTokon (2025. december 11.)
     url: https://gamer.origo.hu/2025/12/11/nepszeru-magyar-tarsasjatekbolt-neveben-terjed-csalas-a-tiktokon/
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 23:02
-approvedBy: ""
-chiefApprovedBy: ""
 ---
 
 Újra a **Gémklub** nevével próbálnak pénzt kicsalni a társasjáték-vásárlóktól. A Képernyőidő december 15-i cikke szerint a csalók ezúttal főleg a TikTokon hirdetnek: rendkívüli kedvezményeket ígérnek, a hirdetés pedig olyan oldalra visz, amely a hazai kiadó és bolthálózat webáruházának logóját, termékfotóit és játékleírásait másolja.
