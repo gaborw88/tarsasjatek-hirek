@@ -6,7 +6,7 @@ azonnal: true
 egyeztetes: []
 published: true
 publishedAt: 2026-12-15T23:10:44.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 00:10
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 09:59
 approvedBy: Weszprémy Gábor · 2026. 12. 16. 00:10
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 00:10
 title: "Kiskarácsony a Játsz/Mában: öt hazai kiadó játékait lehet kipróbálni és megvenni szombaton"
