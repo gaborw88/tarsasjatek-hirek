@@ -24,6 +24,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
 ---
 
 Újabb nagy kártyaértékelő cég zárkózik el a Pokémon gyűjtögetős kártyajáték aranyszínű ritkaságaitól. A **Beckett** nem fogad be több angol, német és olasz nyelvű Mega Hyper Rare lapot osztályozásra – írta meg szerdán az ICv2.

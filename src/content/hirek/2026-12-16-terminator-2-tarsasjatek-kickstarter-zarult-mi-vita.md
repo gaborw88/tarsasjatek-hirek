@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Terminator 2: The Board Game: a BGG szerint nincs magyar kiadása (BGG #462779)"
 ---
 
 Szerdán, magyar idő szerint 13 óra 1 perckor járt le a **Terminator 2: The Board Game** Kickstarter-kampánya. A Cation Arts játéka egy órával a zárás előtt a 25 ezer dolláros cél 688 százalékánál tartott, ami mintegy 172 ezer dollár. A végleges összeget cikkünk írásakor még nem tudtuk ellenőrizni.
