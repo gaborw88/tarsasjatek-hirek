@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "„Ember készítette”: ikon jelzi a Stonemaier dobozain, hogy nem használtak generatív MI-t"
+approved: true
+chiefApproved: true
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
+approvedBy: ''
+chiefApprovedBy: ''
+title: '„Ember készítette”: ikon jelzi a Stonemaier dobozain, hogy nem használtak generatív MI-t'
 description: A Fesztáv kiadója új jelölést tesz játékai dobozára, amely szerint a grafikától a szabályszövegig mindent emberek készítettek. Az ikont bármelyik kiadó átveheti, de a használatát senki sem ellenőrzi.
 date: 2026-12-16T08:00:00+01:00
 type: gyujtott
@@ -13,25 +19,25 @@ tags:
   - Stonemaier Games
   - Mesterséges intelligencia
 jatekok:
-  - "Wingspan #266192"
+  - 'Wingspan #266192'
   - Red Rising
-  - "Namiji #275215"
+  - 'Namiji #275215'
   - Braided Skies
-youtube: ""
-imageSuggestion: "Hivatalos kép a kiadó bejegyzéséből, a Human Made ikon: https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-14_09-14-20.png – javasolt forrásmegjelölés: Kép: Stonemaier Games (a bejegyzés fejlécképe: https://stonemaiergames.com/wp-content/uploads/2026/12/IMG_1481.jpeg)"
-sources:
-  - name: "Stonemaier Games – New Icons for Game Boxes: “Human Made” and “Language Independent”"
-    url: https://stonemaiergames.com/new-icons-for-game-boxes-human-made-and-language-independent/
-  - name: Backseat Gamer – Stonemaier Adds a "Human Made" Icon to Its Game Boxes
-    url: https://www.backseatgamer.com/news/stonemaier-adds-a-human-made-icon-to-its-game-boxes
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
-approvedBy: ""
-chiefApprovedBy: ""
 magyarCimek: |-
   Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
   Red Rising → Vörös lázadás (Delta Vision Publishing, 2021; BGG #329465)
   Namiji: a BGG szerint nincs magyar kiadása (BGG #275215)
   Braided Skies: a BGG szerint nincs magyar kiadása (BGG #479457)
+youtube: ''
+image: /images/uploads/pasted-image-1797432187631.png
+imageAlt: ''
+imageCredit: 'Kép: Stonemaier Games'
+imageSuggestion: 'Hivatalos kép a kiadó bejegyzéséből, a Human Made ikon: https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-14_09-14-20.png – javasolt forrásmegjelölés: Kép: Stonemaier Games (a bejegyzés fejlécképe: https://stonemaiergames.com/wp-content/uploads/2026/12/IMG_1481.jpeg)'
+sources:
+  - name: 'Stonemaier Games – New Icons for Game Boxes: “Human Made” and “Language Independent”'
+    url: https://stonemaiergames.com/new-icons-for-game-boxes-human-made-and-language-independent/
+  - name: Backseat Gamer – Stonemaier Adds a "Human Made" Icon to Its Game Boxes
+    url: https://www.backseatgamer.com/news/stonemaier-adds-a-human-made-icon-to-its-game-boxes
 ---
 
 Új jelölés kerül a **Stonemaier Games** játékainak dobozára: a „Human Made” (ember készítette) ikon azt jelzi, hogy a játék minden eleme, vagyis az illusztráció, a szöveg, a játéktervezés és a grafikai tervezés is emberi munka. A Wingspan (magyarul: Fesztáv) amerikai kiadója december 14-i blogbejegyzésében mutatta be az ikont, amelyet a cég grafikusa, Dave Hewer tervezett.
