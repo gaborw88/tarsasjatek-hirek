@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 19:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Joan of Arc: Orléans Draw & Write: a BGG szerint nincs magyar kiadása (BGG #364641)
+  Orléans: a BGG szerint nincs magyar kiadása (BGG #164928)
 ---
 
 Telefonra és táblagépre költözött a **Johanna**, az Orléans világában játszódó rajzolós társasjáték. A **deckades** alkalmazásának megjelenését december 12-re hirdették meg Apple- és Google-készülékekre; a Google Playen nemzetközi címén, *Joan of Arc* néven érhető el.

@@ -2795,6 +2795,18 @@
     "biztos": false,
     "ellenorizve": "2026-12-11"
   },
+  "Joan of Arc: Orléans Draw & Write": {
+    "id": "364641",
+    "nev": "Joan of Arc: Orléans Draw & Write",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
   "John Company: Second Edition": {
     "id": "332686",
     "nev": "John Company: Second Edition",
@@ -3601,6 +3613,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-11"
+  },
+  "Orléans": {
+    "id": "164928",
+    "nev": "Orléans",
+    "tipus": "boardgame",
+    "ev": 2014,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
   },
   "Outpost": {
     "id": "1491",
