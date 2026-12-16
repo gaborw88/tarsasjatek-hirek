@@ -1,15 +1,15 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 16. 18:34"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 23:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Hamis akciók a TikTokon: a Gémklub nevével visszaélő webáruházakra figyelmeztet a kiadó'
+published: true
+publishedAt: 2026-12-16T17:34:45.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 16:21
+approvedBy: Weszprémy Gábor · 2026. 12. 16. 16:21
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 16:21
+title: "Hamis akciók a TikTokon: a Gémklub nevével visszaélő webáruházakra figyelmeztet a kiadó"
 description: A karácsonyi bevásárlási időszakban ismét a Gémklub webáruházát másoló csaló oldalak terjednek, ezúttal főként TikTok-hirdetésekben. A cég szerint az ott leadott rendelések és befizetések nem hozzá érkeznek.
 date: 2026-12-15T23:00:00+01:00
 type: gyujtott
@@ -21,12 +21,12 @@ tags:
   - Webáruház
   - Fogyasztóvédelem
 jatekok: []
-magyarCimek: ''
-youtube: ''
+magyarCimek: ""
+youtube: ""
 image: /images/uploads/pasted-image-1797434436575.png
-imageAlt: ''
-imageCredit: 'Kép: Gémklub'
-imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs. Megoldás lehet a Gémklub logója, amelyet érdemes a cégtől elkérni (info@gemklub.hu) – javasolt forrásmegjelölés: Kép: Gémklub. A hamis hirdetésekről készült képernyőképet ne használjunk; kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Gémklub"
+imageSuggestion: "Iparági hír, hivatalos sajtókép nincs. Megoldás lehet a Gémklub logója, amelyet érdemes a cégtől elkérni (info@gemklub.hu) – javasolt forrásmegjelölés: Kép: Gémklub. A hamis hirdetésekről készült képernyőképet ne használjunk; kép nélkül is rendben van."
 sources:
   - name: Képernyőidő – Megint a Gémklub nevében próbálják átverni a vásárlókat, a TikTokon terjednek a hamis akciók (Horváth Péter)
     url: https://kepernyoido.hu/gemklub-csalas-tiktok-hamis-webaruhaz-1099
