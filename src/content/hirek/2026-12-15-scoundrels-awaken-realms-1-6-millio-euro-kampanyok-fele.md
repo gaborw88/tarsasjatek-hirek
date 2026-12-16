@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 16. 20:34"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 16. 19:27
+published: true
+publishedAt: 2026-12-16T19:34:45.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 19:33
 approvedBy: Horányi Zsolt · 2026. 12. 16. 19:24
-chiefApprovedBy: ''
-title: 'Egyetlen tolvajbandához folyik a pénz csaknem fele: 1,6 millió euró felett a Scoundrels'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 19:33
+title: "Egyetlen tolvajbandához folyik a pénz csaknem fele: 1,6 millió euró felett a Scoundrels"
 description: A Gus&Co december 13-i összesítése szerint a vizsgált, futó társasjátékos kampányokban összegyűlt pénz 48 százaléka az Awaken Realms új játékánál van. A magas arány mögött azonban főleg az áll, hogy más nagy kampányok lekerültek a listáról.
 date: 2026-12-15T20:00:00+01:00
 type: gyujtott
@@ -19,8 +19,8 @@ tags:
   - Gamefound
   - Awaken Realms
 jatekok:
-  - 'Scoundrels #465820'
-  - 'S.T.A.L.K.E.R. The Board Game #381246'
+  - "Scoundrels #465820"
+  - "S.T.A.L.K.E.R. The Board Game #381246"
   - The Breach
   - Dust in the Wind
 magyarCimek: |-
@@ -28,13 +28,13 @@ magyarCimek: |-
   S.T.A.L.K.E.R. The Board Game → S.T.A.L.K.E.R.: A társasjáték (Delta Vision Publishing, 2026; BGG #381246)
   The Breach: a BGG szerint nincs magyar kiadása (BGG #359927)
   Dust in the Wind: a BGG szerint nincs magyar kiadása (BGG #473249)
-youtube: ''
+youtube: ""
 image: /images/uploads/Scoundrels méretezve.jpg
-imageAlt: ''
-imageCredit: 'Kép: Awaken Realms'
-imageSuggestion: 'A november 30-i Scoundrels-cikkhez már feltöltött kép újrahasználható (/images/uploads/pasted-image-1796131003265.jpg); forrása a kiadó saját kampányoldala: https://gamefound.com/en/projects/awaken-realms/scoundrels – javasolt forrásmegjelölés: Kép: Awaken Realms'
+imageAlt: ""
+imageCredit: "Kép: Awaken Realms"
+imageSuggestion: "A november 30-i Scoundrels-cikkhez már feltöltött kép újrahasználható (/images/uploads/pasted-image-1796131003265.jpg); forrása a kiadó saját kampányoldala: https://gamefound.com/en/projects/awaken-realms/scoundrels – javasolt forrásmegjelölés: Kép: Awaken Realms"
 sources:
-  - name: 'Gus&Co – Crowdfunding jeux de société : les 48 % de Scoundrels expliqués'
+  - name: "Gus&Co – Crowdfunding jeux de société : les 48 % de Scoundrels expliqués"
     url: https://gusandco.net/2026/12/14/crowdfunding-jeux-de-societe-scoundrels-48-pour-cent/
   - name: Co-op Board Games – Awaken Realms' Scoundrels Holds About 48% Of Live Board Game Crowdfunding Money
     url: https://coopboardgames.com/news/awaken-realms-scoundrels-holds-about-48-of-live-board-game-crowdfunding-money/
