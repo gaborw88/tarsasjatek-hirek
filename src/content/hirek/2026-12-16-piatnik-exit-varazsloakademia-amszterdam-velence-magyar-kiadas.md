@@ -3,12 +3,16 @@ status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
-egyeztetes: []
+egyeztetes:
+  - uzenet: a Piatnik oldaláról nem tudtam képeket levenni vagy a gépem beállításai, vagy az oldal miatt, ezért fordultam az eredeti kiadóhoz.
+    szerzo: ''
+    ido: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 16. 21:17
 approvedBy: Horányi Zsolt · 2026. 12. 16. 21:17
-chiefApprovedBy: ""
-title: "Van Gogh rejtett festménye és egy felforgatott varázslóakadémia: új EXIT-részek magyarul a Piatniktól"
+chiefApprovedBy: ''
+title: 'Van Gogh rejtett festménye és egy felforgatott varázslóakadémia: új EXIT-részek magyarul a Piatniktól'
 description: A varázslóakadémia, a Hajtóvadászat Amszterdamban és a Velencei összeesküvés is felkerült a Piatnik Budapest újdonságai közé. A rejtvényjátékok ára egyenként 6990 forint.
 date: 2026-12-16T08:10:00+01:00
 type: gyujtott
@@ -19,30 +23,30 @@ tags:
   - EXIT
   - KOSMOS
 jatekok:
-  - "EXIT: Das Spiel – Die Akademie der Zauberkünste"
-  - "EXIT: Das Spiel – Die Jagd durch Amsterdam"
-  - "EXIT: Das Spiel – Die Venedig-Verschwörung"
+  - 'EXIT: Das Spiel – Die Akademie der Zauberkünste'
+  - 'EXIT: Das Spiel – Die Jagd durch Amsterdam'
+  - 'EXIT: Das Spiel – Die Venedig-Verschwörung'
   - "Exit: The Game – The Professor's Last Riddle"
 magyarCimek: |-
   EXIT: Das Spiel – Die Akademie der Zauberkünste: a BGG szerint nincs magyar kiadása (BGG #376477)
   EXIT: Das Spiel – Die Jagd durch Amsterdam: a BGG szerint nincs magyar kiadása (BGG #376478)
   EXIT: Das Spiel – Die Venedig-Verschwörung: a BGG szerint nincs magyar kiadása (BGG #406312)
   Exit: The Game – The Professor's Last Riddle: a BGG szerint nincs magyar kiadása (BGG #356313, bizonytalan találat – ellenőrizd, jó játék-e)
-youtube: ""
+youtube: ''
 image: /images/uploads/Új EXIT megjelenések.jpg
-imageAlt: ""
-imageCredit: "Kép: Kosmos"
-imageSuggestion: "A magyar dobozképek a Piatnik újdonságoldaláról érhetők el: https://www.piatnik.hu/ujdonsagok – javasolt forrásmegjelölés: Kép: Piatnik. Alternatíva az amszterdami rész német dobozképe az eredeti kiadótól: https://www.kosmos.de/cdn/shop/files/4002051683696.png – Kép: KOSMOS"
+imageAlt: A varázslóakadémia - Hajtóvadászat Amszterdamban - Velencei összeesküvés német kiadása
+imageCredit: 'Kép: Kosmos'
+imageSuggestion: 'A magyar dobozképek a Piatnik újdonságoldaláról érhetők el: https://www.piatnik.hu/ujdonsagok – javasolt forrásmegjelölés: Kép: Piatnik. Alternatíva az amszterdami rész német dobozképe az eredeti kiadótól: https://www.kosmos.de/cdn/shop/files/4002051683696.png – Kép: KOSMOS'
 sources:
   - name: Piatnik – Újdonságok
     url: https://www.piatnik.hu/ujdonsagok
   - name: Piatnik – Stratégiai társasjátékok
     url: https://www.piatnik.hu/strategiai-tarsasjatekok
-  - name: "KOSMOS – EXIT: The Hunt Through Amsterdam (termékoldal)"
+  - name: 'KOSMOS – EXIT: The Hunt Through Amsterdam (termékoldal)'
     url: https://www.kosmos.de/en/products/exit%C2%AE-das-spiel-die-jagd-durch-amsterdam
-  - name: "tarsasjatekok.com – EXIT: A varázslóakadémia"
+  - name: 'tarsasjatekok.com – EXIT: A varázslóakadémia'
     url: https://tarsasjatekok.com/tarsasjatek/exit-das-spiel-die-akademie-der-zauberkunste-2023
-  - name: "tarsasjatekok.com – EXIT: Velencei összeesküvés"
+  - name: 'tarsasjatekok.com – EXIT: Velencei összeesküvés'
     url: https://tarsasjatekok.com/tarsasjatek/exit-das-spiel-die-venedig-verschworung-2024
   - name: "Game Nerdz – Exit: The Professor's Last Riddle"
     url: https://www.gamenerdz.com/exit-the-professors-last-riddle
