@@ -1,10 +1,16 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Fémérmék, aranyozott csodatáblák: januárban indul a 7 Csoda díszkiadásának kampánya"
-description: "Antoine Bauza klasszikusa prémium változatban tér vissza: a Repos Production a Gamefoundon gyűjt a 7 Wonders – Deluxe Seriesre, és decemberben megmutatta, milyen alkatrészek kerülnek a dobozba."
+approved: true
+chiefApproved: true
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 15:02
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Fémérmék, aranyozott csodatáblák: januárban indul a 7 Csoda díszkiadásának kampánya'
+description: 'Antoine Bauza klasszikusa prémium változatban tér vissza: a Repos Production a Gamefoundon gyűjt a 7 Wonders – Deluxe Seriesre, és decemberben megmutatta, milyen alkatrészek kerülnek a dobozba.'
 date: 2026-12-15T16:10:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -15,8 +21,13 @@ tags:
   - Antoine Bauza
   - Új kiadások
 jatekok:
-  - "7 Wonders #68448"
-imageSuggestion: "Hivatalos kampánykép (a Repos Production töltötte fel a Gamefoundra): https://imgcdn.gamefound.com/og-image-fb/projects/8262/d3fbdb95-9016-472f-af4a-65f2fad2ad8a.png – javasolt forrásmegjelölés: Kép: Repos Production"
+  - '7 Wonders #68448'
+magyarCimek: '7 Wonders → VAN MAGYAR KIADÁS (Gémklub, Repos Production, 2011), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: 7 csoda (BGG #68448)'
+youtube: ''
+image: /images/uploads/pasted-image-1797431061614.png
+imageAlt: ''
+imageCredit: 'Kép: Repos Production'
+imageSuggestion: 'Hivatalos kampánykép (a Repos Production töltötte fel a Gamefoundra): https://imgcdn.gamefound.com/og-image-fb/projects/8262/d3fbdb95-9016-472f-af4a-65f2fad2ad8a.png – javasolt forrásmegjelölés: Kép: Repos Production'
 sources:
   - name: Ludum – Le matériel de 7 Wonders Deluxe Series se dévoile
     url: https://www.ludum.fr/blog/actu-jeux-de-societe/7-wonders-deluxe-series-materiel-edition-collector
@@ -24,12 +35,8 @@ sources:
     url: https://www.backseatgamer.com/news/7-wonders-deluxe-series-brings-metal-coins-to-gamefound
   - name: Wargamer – Classic board game 7 Wonders gets a deluxe edition
     url: https://www.wargamer.com/7-wonders/deluxe-edition-board-game-huge
-  - name: "Gamefound – 7 Wonders: Deluxe Series (a kiadó bejegyzése)"
+  - name: 'Gamefound – 7 Wonders: Deluxe Series (a kiadó bejegyzése)'
     url: https://gamefound.com/en/projects/reposproduction/7-wonders-deluxe-series/updates/1
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 15. 15:02
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "7 Wonders → VAN MAGYAR KIADÁS (Gémklub, Repos Production, 2011), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: 7 csoda (BGG #68448)"
 ---
 
 Díszkiadást kap a modern társasjátékok egyik alapműve, a **7 Wonders** (magyarul: 7 Csoda). A kiadó **Repos Production** 2027 januárjában indítja a Gamefoundon a *7 Wonders – Deluxe Series* kampányát, december 7-i bejegyzésében pedig részletesen bemutatta a tervezett alkatrészeket. A kampány pontos kezdőnapját egyelőre nem ismerjük.
