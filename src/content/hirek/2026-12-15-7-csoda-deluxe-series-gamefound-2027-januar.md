@@ -1,5 +1,5 @@
 ---
-status: "🕒 időzítve – megjelenik: 12. 16. 15:34"
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
