@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Endeavor: Deep Sea → Endeavor: A mélység felfedezői (Reflexshop, 2026; BGG #367966)
+  Endeavor: Deep Sea – Uncharted Waters: a BGG szerint nincs magyar kiadása (BGG #446892)
 ---
 
 Raktáron van a **Reflexshop** webáruházában az **Endeavor: A mélység felfedezői**, az Endeavor: Deep Sea magyar kiadása. A [novemberben még decemberi érkezéssel beharangozott](/hirek/2026-11-13-reflexshop-hamarosan-erkezo-unmatched-lee-vs-ali-endeavor/) játék ára 24 990 forint. A termékoldal szerint a főraktárban és a debreceni átvevőponton van készleten, a két budapesti üzletbe rendelhető.

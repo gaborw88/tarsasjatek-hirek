@@ -38,6 +38,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  EXIT: Das Spiel – Die Akademie der Zauberkünste: a BGG szerint nincs magyar kiadása (BGG #376477)
+  EXIT: Das Spiel – Die Jagd durch Amsterdam: a BGG szerint nincs magyar kiadása (BGG #376478)
+  EXIT: Das Spiel – Die Venedig-Verschwörung: a BGG szerint nincs magyar kiadása (BGG #406312)
+  Exit: The Game – The Professor's Last Riddle: a BGG szerint nincs magyar kiadása (BGG #356313, bizonytalan találat – ellenőrizd, jó játék-e)
 ---
 
 Három magyar nyelvű EXIT-rész is szerepel a **Piatnik** magyarországi honlapjának újdonságai között. A KOSMOS szabadulószobás sorozatát Inka és Markus Brand tervezi; a részek 1–4 fővel játszhatók, a Piatnik 90 perces játékidőt ad meg, és mindegyiket 6990 forintért kínálja.

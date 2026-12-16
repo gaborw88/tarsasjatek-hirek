@@ -27,6 +27,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
+  Red Rising → Vörös lázadás (Delta Vision Publishing, 2021; BGG #329465)
+  Namiji: a BGG szerint nincs magyar kiadása (BGG #275215)
+  Braided Skies: a BGG szerint nincs magyar kiadása (BGG #479457)
 ---
 
 Új jelölés kerül a **Stonemaier Games** játékainak dobozára: a „Human Made” (ember készítette) ikon azt jelzi, hogy a játék minden eleme, vagyis az illusztráció, a szöveg, a játéktervezés és a grafikai tervezés is emberi munka. A Wingspan (magyarul: Fesztáv) amerikai kiadója december 14-i blogbejegyzésében mutatta be az ikont, amelyet a cég grafikusa, Dave Hewer tervezett.

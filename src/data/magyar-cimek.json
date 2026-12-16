@@ -650,6 +650,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-25"
   },
+  "Braided Skies": {
+    "id": "479457",
+    "nev": "Braided Skies",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
   "Brass: Lancashire #28720": {
     "id": "28720",
     "nev": "Brass: Lancashire",
@@ -660,7 +672,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-25"
+    "ellenorizve": "2026-12-16"
   },
   "Bruges": {
     "id": "136888",
@@ -684,7 +696,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-25"
+    "ellenorizve": "2026-12-16"
   },
   "Buttons & Bugs: Pub Crawlers": {
     "id": "473161",
@@ -1239,7 +1251,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-25"
+    "ellenorizve": "2026-12-16"
   },
   "Compile: Main 1": {
     "id": "406652",
@@ -1683,7 +1695,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-25"
+    "ellenorizve": "2026-12-16"
   },
   "Endeavor: Deep Sea #367966": {
     "id": "367966",
@@ -1805,6 +1817,42 @@
     "biztos": true,
     "ellenorizve": "2026-12-02"
   },
+  "EXIT: Das Spiel – Die Akademie der Zauberkünste": {
+    "id": "376477",
+    "nev": "EXIT: The Game – The Magical Academy",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
+  "EXIT: Das Spiel – Die Jagd durch Amsterdam": {
+    "id": "376478",
+    "nev": "EXIT: The Game – The Hunt Through Amsterdam",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
+  "EXIT: Das Spiel – Die Venedig-Verschwörung": {
+    "id": "406312",
+    "nev": "EXIT: The Game – The Venice Conspiracy",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
   "EXIT: Das Spiel – Fourth Wing: Das erste Jahr": {
     "id": "475427",
     "nev": "EXIT: Das Spiel – Fourth Wing: Das erste Jahr",
@@ -1828,6 +1876,18 @@
     "egyebNevek": [],
     "biztos": false,
     "ellenorizve": "2026-12-11"
+  },
+  "Exit: The Game – The Professor's Last Riddle": {
+    "id": "356313",
+    "nev": "EXIT: The Game – The Professor&#039;s Last Riddle",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-16"
   },
   "Fairytale #439745": {
     "id": "439745",
@@ -2074,7 +2134,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-25"
+    "ellenorizve": "2026-12-16"
   },
   "Forbidden Stars": {
     "id": "175155",
@@ -3347,6 +3407,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-10"
   },
+  "Namiji #275215": {
+    "id": "275215",
+    "nev": "Namiji",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
   "Never Have I Ever": {
     "id": "193841",
     "nev": "Never Have I Ever: Expansion Pack One",
@@ -3836,6 +3908,29 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-12"
   },
+  "Red Rising": {
+    "id": "329465",
+    "nev": "Red Rising",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Vörös lázadás"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-16"
+  },
   "Rising Sun": {
     "id": "205896",
     "nev": "Rising Sun",
@@ -4212,7 +4307,7 @@
   },
   "Sword World 2.5": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-25"
+    "ellenorizve": "2026-12-16"
   },
   "Tabletop Inc #405719": {
     "id": "405719",
@@ -4759,7 +4854,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-25"
+    "ellenorizve": "2026-12-16"
   },
   "Top Ten": {
     "id": "300905",
