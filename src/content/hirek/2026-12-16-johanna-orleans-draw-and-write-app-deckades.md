@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 16. 20:41
 approvedBy: Horányi Zsolt · 2026. 12. 16. 20:41
-chiefApprovedBy: ""
-title: "Papír és ceruza helyett telefon: alkalmazásként is játszható a Johanna, az Orléans rajzolós változata"
+chiefApprovedBy: ''
+title: 'Papír és ceruza helyett telefon: alkalmazásként is játszható a Johanna, az Orléans rajzolós változata'
 description: A deckades digitális átiratában gépi ellenfelek, online szobák és egy készüléken játszható mód is van. Öt nyelven használható, de magyarul nem.
 date: 2026-12-16T19:25:00+01:00
 type: gyujtott
@@ -19,16 +20,16 @@ tags:
   - deckades
   - Orléans
 jatekok:
-  - "Joan of Arc: Orléans Draw & Write"
+  - 'Joan of Arc: Orléans Draw & Write'
   - Orléans
 magyarCimek: |-
   Joan of Arc: Orléans Draw & Write: a BGG szerint nincs magyar kiadása (BGG #364641)
   Orléans: a BGG szerint nincs magyar kiadása (BGG #164928)
-youtube: ""
+youtube: ''
 image: /images/uploads/the Orleans Draw and Write.jpg
-imageAlt: ""
-imageCredit: "Kép: deckades / dlp games"
-imageSuggestion: "Hivatalos képek a fejlesztő saját áruházi oldalán: https://play.google.com/store/apps/details?id=net.deckades.joan (ikon és képernyőképek) – javasolt forrásmegjelölés: Kép: deckades / dlp games"
+imageAlt: ''
+imageCredit: 'Kép: deckades / dlp games'
+imageSuggestion: 'Hivatalos képek a fejlesztő saját áruházi oldalán: https://play.google.com/store/apps/details?id=net.deckades.joan (ikon és képernyőképek) – javasolt forrásmegjelölés: Kép: deckades / dlp games'
 sources:
   - name: Würfelreich (Tim Friedrich) – Johanna (Orléans Draw & Write) erscheint als App
     url: https://wuerfelreich.de/johanna-orleans-draw-and-write-app/
