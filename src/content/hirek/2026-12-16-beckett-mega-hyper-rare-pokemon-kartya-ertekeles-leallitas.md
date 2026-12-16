@@ -2,20 +2,28 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "A PSA után a Beckett is nemet mond: sorra zárják ki az aranyszínű Pokémon-kártyákat az értékelők"
-description: "A Beckett sem osztályozza tovább az angol, német és olasz nyelvű Mega Hyper Rare Pokémon-lapokat, mert az arany felület idővel romlik. A CGC és a TAG már korábban lépett."
+description: A Beckett sem osztályozza tovább az angol, német és olasz nyelvű Mega Hyper Rare Pokémon-lapokat, mert az arany felület idővel romlik. A CGC és a TAG már korábban lépett.
 date: 2026-12-16T15:02:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Gyűjtögetős kártyajátékok", "Pokémon", "Kártyaértékelés"]
-jatekok: ["Pokémon Trading Card Game #2165"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Gyűjtögetős kártyajátékok
+  - Pokémon
+  - Kártyaértékelés
+jatekok:
+  - "Pokémon Trading Card Game #2165"
 imageSuggestion: "Iparági hír, hivatalos sajtókép nincs: a hírportálok és az aukciós oldalak kártyafotói nem használhatók. Megoldás lehet a Beckett hivatalos logója (a cégtől kérve), vagy egy saját, semleges kártyás fotó – kép nélkül is rendben van."
 sources:
-  - name: "ICv2 – Another Company Just Banned Grading Certain High-End 'Pokemon TCG' Cards"
-    url: "https://icv2.com/articles/news/view/64118/another-company-just-banned-grading-certain-high-end-pokemon-tcg-cards"
-  - name: "PreGradeCards – This Week in the Hobby (2026. december 11.)"
-    url: "https://pregradecards.com/blog/this-week-in-the-hobby-december-11-2026"
+  - name: ICv2 – Another Company Just Banned Grading Certain High-End 'Pokemon TCG' Cards
+    url: https://icv2.com/articles/news/view/64118/another-company-just-banned-grading-certain-high-end-pokemon-tcg-cards
+  - name: PreGradeCards – This Week in the Hobby (2026. december 11.)
+    url: https://pregradecards.com/blog/this-week-in-the-hobby-december-11-2026
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 15:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb nagy kártyaértékelő cég zárkózik el a Pokémon gyűjtögetős kártyajáték aranyszínű ritkaságaitól. A **Beckett** nem fogad be több angol, német és olasz nyelvű Mega Hyper Rare lapot osztályozásra – írta meg szerdán az ICv2.

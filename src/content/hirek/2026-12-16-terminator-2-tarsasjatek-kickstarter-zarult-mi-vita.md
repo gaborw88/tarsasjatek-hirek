@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Nagyjából a cél hétszeresével zárult a Terminator 2 társasjáték kampánya, a hajrában a grafikáról vitáztak"
+status: ⏳ tervezet
+title: Nagyjából a cél hétszeresével zárult a Terminator 2 társasjáték kampánya, a hajrában a grafikáról vitáztak
 description: "Szerdán lejárt a Terminator 2: The Board Game Kickstarter-gyűjtése. A finisben mesterséges intelligenciát emlegető kritikákra és Schwarzenegger hiányzó arcvonásaira is reagált a kiadó."
 date: 2026-12-16T15:02:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Kickstarter", "Cation Arts", "Terminator 2", "Filmes licenc"]
-jatekok: ["Terminator 2: The Board Game #462779"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Kickstarter
+  - Cation Arts
+  - Terminator 2
+  - Filmes licenc
+jatekok:
+  - "Terminator 2: The Board Game #462779"
 imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/cationarts/terminator-2-the-board-game (a Cation Arts által feltöltött doboz- és játékképek) – javasolt forrásmegjelölés: Kép: Cation Arts"
 sources:
   - name: "Brettspiel-News.de (Daniel Krause) – Terminator 2 auf Platz 7 der BGG-Hotness: Kickstarter-Endspurt und Streit um die Optik"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16707-terminator-2-auf-platz-7-der-bgg-hotness-kickstarter-endspurt-und-streit-um-die-optik"
-  - name: "Backseat Gamer – Terminator 2 Board Game Kickstarter Ends Wednesday 16 December"
-    url: "https://www.backseatgamer.com/news/terminator-2-board-game-kickstarter-ends-wednesday-16-december"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16707-terminator-2-auf-platz-7-der-bgg-hotness-kickstarter-endspurt-und-streit-um-die-optik
+  - name: Backseat Gamer – Terminator 2 Board Game Kickstarter Ends Wednesday 16 December
+    url: https://www.backseatgamer.com/news/terminator-2-board-game-kickstarter-ends-wednesday-16-december
   - name: "Kickstarter – Terminator 2: The Board Game (Cation Arts)"
-    url: "https://www.kickstarter.com/projects/cationarts/terminator-2-the-board-game"
+    url: https://www.kickstarter.com/projects/cationarts/terminator-2-the-board-game
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 16. 15:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Szerdán, magyar idő szerint 13 óra 1 perckor járt le a **Terminator 2: The Board Game** Kickstarter-kampánya. A Cation Arts játéka egy órával a zárás előtt a 25 ezer dolláros cél 688 százalékánál tartott, ami mintegy 172 ezer dollár. A végleges összeget cikkünk írásakor még nem tudtuk ellenőrizni.
