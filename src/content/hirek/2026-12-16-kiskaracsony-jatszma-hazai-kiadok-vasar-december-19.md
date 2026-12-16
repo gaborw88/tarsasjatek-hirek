@@ -47,4 +47,4 @@ A látogatók leülhetnek egy-egy próbajátékra, beszélgethetnek a játékok 
 - **Pihári Games** – a kétszemélyes vonatos kártyajáték, a [Whistlewood Express](/hirek/2026-12-08-whistlewood-express-pihari-games-magyar-vonatos-jatek/) kiadója
 - **Kékjáték**
 
-A szervezők a kipróbálható játékok listáját a rendezvény előtt teszik közzé. Az [esemény](https://www.facebook.com/events/2233330034286326/) nyilvános, bárki ellátogathat.
+A rendezvénynek rajongói oldala is van: Tóth Zoltán ismét remek munkát végezve elkészítette a [fungary.hu/kiskaracsony](http://fungary.hu/kiskaracsony) oldalt. A szervezők a kipróbálható játékok listáját a rendezvény előtt teszik közzé. Az [esemény](https://www.facebook.com/events/2233330034286326/) nyilvános, bárki ellátogathat.
