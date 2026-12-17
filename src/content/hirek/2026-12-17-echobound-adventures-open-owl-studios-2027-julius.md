@@ -2,22 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Expedíció összeomló világokba: jövő júliusban kerül a boltokba az Echobound Adventures"
-description: "Az Open Owl Studios kooperatív kalandjátéka 1931-ben játszódik, és minden alkalommal más térképet rajzol ki. A nyári Kickstarter-kampányt több mint kétezren támogatták."
+description: Az Open Owl Studios kooperatív kalandjátéka 1931-ben játszódik, és minden alkalommal más térképet rajzol ki. A nyári Kickstarter-kampányt több mint kétezren támogatták.
 date: 2026-12-17T11:03:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Megjelenések", "Open Owl Studios", "Kooperatív játékok"]
-jatekok: ["Echobound Adventures"]
+author: Szerkesztőség
+tags:
+  - Megjelenések
+  - Open Owl Studios
+  - Kooperatív játékok
+jatekok:
+  - Echobound Adventures
 imageSuggestion: "Hivatalos kép a kiadó saját kampányoldalán: https://www.kickstarter.com/projects/openowlstudios/echobound-adventures – javasolt forrásmegjelölés: Kép: Open Owl Studios"
 sources:
   - name: "ICv2 – Jeffrey Dohm-Sanchez: Explore Other Dimensions with 'Echobound Adventures'"
-    url: "https://icv2.com/articles/news/view/64108/explore-other-dimensions-echobound-adventures"
+    url: https://icv2.com/articles/news/view/64108/explore-other-dimensions-echobound-adventures
   - name: "Backseat Gamer – Echobound Adventures: Open Owl's Co-op Sandbox Due July 2027"
-    url: "https://www.backseatgamer.com/news/echobound-adventures-open-owls-co-op-sandbox-due-july-2027"
-  - name: "Co-op Board Games – Open Owl Studios Announces Echobound Adventures Sandbox Board Game"
-    url: "https://coopboardgames.com/news/open-owl-studios-announces-echobound-adventures-sandbox-board-game/"
+    url: https://www.backseatgamer.com/news/echobound-adventures-open-owls-co-op-sandbox-due-july-2027
+  - name: Co-op Board Games – Open Owl Studios Announces Echobound Adventures Sandbox Board Game
+    url: https://coopboardgames.com/news/open-owl-studios-announces-echobound-adventures-sandbox-board-game/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 11:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 2027 júliusában kerül a boltokba az **Echobound Adventures**, a kanadai Open Owl Studios új, kooperatív kalandjátéka – írta meg az ICv2. A játékot a Tempest Workshop tervezte; a Backseat Gamer szerint az alkotók Isaias Vallejo, Chris Rowlands és David Iezzi.
