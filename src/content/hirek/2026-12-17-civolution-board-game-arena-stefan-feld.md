@@ -2,26 +2,35 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Istenek vizsgáznak a böngészőben: felkerült a Board Game Arenára a Civolution"
-description: "Stefan Feld nagyszabású civilizációs stratégiai játéka már online is játszható, akár egyedül is. A magyar kiadást a Gémklub gondozza."
+description: Stefan Feld nagyszabású civilizációs stratégiai játéka már online is játszható, akár egyedül is. A magyar kiadást a Gémklub gondozza.
 date: 2026-12-17T08:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Digitális társasjátékok", "Board Game Arena", "Stefan Feld", "Gémklub"]
-jatekok: ["Civolution #400602", "Civolution: Acceptance Letter"]
+author: Szerkesztőség
+tags:
+  - Digitális társasjátékok
+  - Board Game Arena
+  - Stefan Feld
+  - Gémklub
+jatekok:
+  - "Civolution #400602"
+  - "Civolution: Acceptance Letter"
 imageSuggestion: "Hivatalos dobozkép a Gémklub bejelentéséből: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/cache/w500h500q100np1/Marketing/hirek/2025/01_januar/Bejelentes_doboz_civolution.png?v=null.1788504975 (oldal: https://www.gemklub.hu/uj-megjelenes-civolution-2285) – javasolt forrásmegjelölés: Kép: Gémklub"
 sources:
   - name: "Board Game Arena – Civolution: Deity Applications Now Open"
-    url: "https://en.boardgamearena.com/headlines"
-  - name: "Board Game Arena – Civolution (játékoldal)"
-    url: "https://en.boardgamearena.com/gamepanel?game=civolution"
+    url: https://en.boardgamearena.com/headlines
+  - name: Board Game Arena – Civolution (játékoldal)
+    url: https://en.boardgamearena.com/gamepanel?game=civolution
   - name: "Backseat Gamer – Civolution: Stefan Feld's Heavy Dice Euro Lands on BGA"
-    url: "https://www.backseatgamer.com/news/civolution-stefan-felds-heavy-dice-euro-lands-on-bga"
+    url: https://www.backseatgamer.com/news/civolution-stefan-felds-heavy-dice-euro-lands-on-bga
   - name: "Gémklub – Új megjelenés: Civolution"
-    url: "https://www.gemklub.hu/uj-megjelenes-civolution-2285"
-  - name: "GS – A Civolution még több lehetőséget ad a világteremtéshez"
-    url: "https://www.gsplus.hu/tarsasjatekok/a-civolution-meg-tobb-lehetoseget-ad-a-vilagteremteshez-388109.html"
+    url: https://www.gemklub.hu/uj-megjelenes-civolution-2285
+  - name: GS – A Civolution még több lehetőséget ad a világteremtéshez
+    url: https://www.gsplus.hu/tarsasjatekok/a-civolution-meg-tobb-lehetoseget-ad-a-vilagteremteshez-388109.html
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 07:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Online is kipróbálható Stefan Feld egyik legösszetettebb játéka: a **Civolution** felkerült a **Board Game Arena** böngészős társasjáték-platformra. A játékoldal szerint december 15. óta érhető el, a platform hírrovata szerdán, december 16-án mutatta be. A digitális változatot egy Lunalol nevű fejlesztő készítette, a Deep Print Games engedélyével.
