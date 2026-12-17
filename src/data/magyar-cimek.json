@@ -1,4 +1,16 @@
 {
+  "21 Valhalla": {
+    "id": "484679",
+    "nev": "21 Valhalla",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
+  },
   "6 nimmt!": {
     "id": "432",
     "nev": "Take 5",
@@ -81,6 +93,29 @@
     ],
     "biztos": true,
     "ellenorizve": "2026-12-15"
+  },
+  "Ada's Dream #413469": {
+    "id": "413469",
+    "nev": "Ada&#039;s Dream",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "A-Z kiadó"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Ada álma"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
   },
   "Adventures in Neverland #260143": {
     "id": "260143",
@@ -685,6 +720,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-25"
+  },
+  "Bowling Dice Kakao Friends": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
   },
   "Braided Skies": {
     "id": "479457",
@@ -1335,6 +1374,52 @@
     "biztos": true,
     "ellenorizve": "2026-12-16"
   },
+  "Coffee Rush": {
+    "id": "377061",
+    "nev": "Coffee Rush",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Café Barista"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
+  },
+  "Coffee Rush: Winter": {
+    "id": "462564",
+    "nev": "Coffee Rush: Winter",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Coffee Rush: Téli kiadás"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
+  },
   "Compile: Main 1": {
     "id": "406652",
     "nev": "Compile: Main 1",
@@ -1434,6 +1519,18 @@
   "Courage: An Everdell Journeys Expansion": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-02"
+  },
+  "Crazy Toaster": {
+    "id": "171774",
+    "nev": "Crazy Toaster",
+    "tipus": "boardgame",
+    "ev": 2013,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
   },
   "Crystal Peaks": {
     "id": "482787",
@@ -1994,6 +2091,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-29"
+  },
+  "Fantastra": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
   },
   "Faraway": {
     "id": "385761",
@@ -2901,6 +3002,10 @@
     "biztos": true,
     "ellenorizve": "2026-12-12"
   },
+  "Juice Rush": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
+  },
   "Ketos #485163": {
     "id": "485163",
     "nev": "Ketos",
@@ -2912,6 +3017,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-15"
+  },
+  "King of the Savannah": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
   },
   "La Cuenta": {
     "id": "437581",
@@ -3154,6 +3263,29 @@
   "Lumare": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-11-28"
+  },
+  "Luthier": {
+    "id": "371330",
+    "nev": "Luthier",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "A-Z kiadó"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Luthier: Hangszerek művésze"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
   },
   "Macao": {
     "id": "55670",
@@ -3695,6 +3827,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-16"
+  },
+  "OUTchu!": {
+    "id": "467317",
+    "nev": "This is OUTchu!",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-17"
   },
   "Outpost": {
     "id": "1491",

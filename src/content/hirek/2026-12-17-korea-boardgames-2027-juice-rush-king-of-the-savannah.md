@@ -30,6 +30,16 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Juice Rush: nem található a BGG-n – nézd meg kézzel
+  Coffee Rush → Café Barista (Gémklub, 2023; BGG #377061)
+  Coffee Rush: Winter → Coffee Rush: Téli kiadás (Gémklub, 2026; BGG #462564)
+  King of the Savannah: nem található a BGG-n – nézd meg kézzel
+  Fantastra: nem található a BGG-n – nézd meg kézzel
+  21 Valhalla: a BGG szerint nincs magyar kiadása (BGG #484679)
+  Bowling Dice Kakao Friends: nem található a BGG-n – nézd meg kézzel
+  OUTchu!: a BGG szerint nincs magyar kiadása (BGG #467317, bizonytalan találat – ellenőrizd, jó játék-e)
+  Crazy Toaster: a BGG szerint nincs magyar kiadása (BGG #171774)
 ---
 
 Hét játékot visz a Korea Boardgames a 2027-es nürnbergi Spielwarenmessére, amelyet február első hetében tartanak. A kínálatot W. Eric Martin, a Board Game Beat szerzője mutatta be. A kiadó a Gen Conra és az esseni SPIEL-re további újdonságokat is tervez.

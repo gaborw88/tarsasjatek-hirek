@@ -30,6 +30,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
 ---
 
 1 375 000 dollárért kelt el december 11-én a Heritage Auctions árverésén egy bontatlan doboz Pokémon-kártya. A doboz a Pokémon gyűjtögetős kártyajáték első nyugati szettjéből, az 1999 januárjában megjelent **Base Setből** való, annak is az első kiadásából. A Wargamer szerint a megjelenése óta az eredeti fóliájában lehetett.

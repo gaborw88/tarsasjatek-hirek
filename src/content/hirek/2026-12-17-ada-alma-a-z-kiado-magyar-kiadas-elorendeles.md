@@ -31,6 +31,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Ada's Dream → Ada álma (A-Z kiadó, 2026; BGG #413469)
+  Luthier → Luthier: Hangszerek művésze (A-Z kiadó, 2026; BGG #371330)
 ---
 
 Magyarul is megjelenik az **Ada's Dream** (magyarul: **Ada álma**), az Alley Cat Games stratégiai társasjátéka. A hazai kiadást az **A-Z Kiadó** gondozza, a játék már több webáruházban előrendelhető.
