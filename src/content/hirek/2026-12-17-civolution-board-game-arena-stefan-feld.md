@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 17. 11:57
 approvedBy: Horányi Zsolt · 2026. 12. 17. 11:57
-chiefApprovedBy: ""
-title: "Istenek vizsgáznak a böngészőben: felkerült a Board Game Arenára a Civolution"
+chiefApprovedBy: ''
+title: 'Istenek vizsgáznak a böngészőben: felkerült a Board Game Arenára a Civolution'
 description: Stefan Feld nagyszabású civilizációs stratégiai játéka már online is játszható, akár egyedül is. A magyar kiadást a Gémklub gondozza.
 date: 2026-12-17T08:30:00+01:00
 type: gyujtott
@@ -19,24 +20,24 @@ tags:
   - Stefan Feld
   - Gémklub
 jatekok:
-  - "Civolution #400602"
-  - "Civolution: Acceptance Letter"
+  - 'Civolution #400602'
+  - 'Civolution: Acceptance Letter'
 magyarCimek: |-
   Civolution → Civolución (Gémklub, 2025; BGG #400602)
   Civolution: Acceptance Letter → Civolution: Felvételi értesítő (Gémklub, 2026; BGG #450530)
-youtube: ""
+youtube: ''
 image: /images/uploads/Civolution.jpg
-imageAlt: ""
-imageCredit: "Kép: Gémklub"
-imageSuggestion: "Hivatalos dobozkép a Gémklub bejelentéséből: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/cache/w500h500q100np1/Marketing/hirek/2025/01_januar/Bejelentes_doboz_civolution.png?v=null.1788504975 (oldal: https://www.gemklub.hu/uj-megjelenes-civolution-2285) – javasolt forrásmegjelölés: Kép: Gémklub"
+imageAlt: ''
+imageCredit: 'Kép: Gémklub'
+imageSuggestion: 'Hivatalos dobozkép a Gémklub bejelentéséből: https://gemklub.cdn.shoprenter.hu/custom/gemklub/image/cache/w500h500q100np1/Marketing/hirek/2025/01_januar/Bejelentes_doboz_civolution.png?v=null.1788504975 (oldal: https://www.gemklub.hu/uj-megjelenes-civolution-2285) – javasolt forrásmegjelölés: Kép: Gémklub'
 sources:
-  - name: "Board Game Arena – Civolution: Deity Applications Now Open"
+  - name: 'Board Game Arena – Civolution: Deity Applications Now Open'
     url: https://en.boardgamearena.com/headlines
   - name: Board Game Arena – Civolution (játékoldal)
     url: https://en.boardgamearena.com/gamepanel?game=civolution
   - name: "Backseat Gamer – Civolution: Stefan Feld's Heavy Dice Euro Lands on BGA"
     url: https://www.backseatgamer.com/news/civolution-stefan-felds-heavy-dice-euro-lands-on-bga
-  - name: "Gémklub – Új megjelenés: Civolution"
+  - name: 'Gémklub – Új megjelenés: Civolution'
     url: https://www.gemklub.hu/uj-megjelenes-civolution-2285
   - name: GS – A Civolution még több lehetőséget ad a világteremtéshez
     url: https://www.gsplus.hu/tarsasjatekok/a-civolution-meg-tobb-lehetoseget-ad-a-vilagteremteshez-388109.html
