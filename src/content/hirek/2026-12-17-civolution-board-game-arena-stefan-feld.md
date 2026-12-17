@@ -31,6 +31,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 07:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Civolution → Civolución (Gémklub, 2025; BGG #400602)
+  Civolution: Acceptance Letter → Civolution: Felvételi értesítő (Gémklub, 2026; BGG #450530)
 ---
 
 Online is kipróbálható Stefan Feld egyik legösszetettebb játéka: a **Civolution** felkerült a **Board Game Arena** böngészős társasjáték-platformra. A játékoldal szerint december 15. óta érhető el, a platform hírrovata szerdán, december 16-án mutatta be. A digitális változatot egy Lunalol nevű fejlesztő készítette, a Deep Print Games engedélyével.

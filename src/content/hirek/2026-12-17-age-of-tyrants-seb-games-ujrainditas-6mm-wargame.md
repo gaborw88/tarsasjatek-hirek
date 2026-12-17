@@ -28,6 +28,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 07:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Age of Tyrants: a BGG szerint nincs magyar kiadása (BGG #193081)"
 ---
 
 Tíz évvel a közösségi finanszírozása után új gazdánál kap második esélyt az **Age of Tyrants**. A 6 milliméteres léptékű, nagy seregeket felvonultató sci-fi hadijátékot a **Seb Games** indítja újra, amely már előrendelést is nyitott rá. A cég 2027-re új figurákat és új szabálykönyvet ígér.

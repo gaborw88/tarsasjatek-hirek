@@ -106,6 +106,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-04"
   },
+  "Age of Tyrants #193081": {
+    "id": "193081",
+    "nev": "Age of Tyrants",
+    "tipus": "boardgame",
+    "ev": 2018,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
+  },
   "Agent Avenue": {
     "id": "422732",
     "nev": "Agent Avenue",
@@ -1155,6 +1167,52 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-10"
   },
+  "Civolution #400602": {
+    "id": "400602",
+    "nev": "Civolution",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Civolución"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
+  },
+  "Civolution: Acceptance Letter": {
+    "id": "450530",
+    "nev": "Civolution: Acceptance Letter",
+    "tipus": "boardgameexpansion",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Civolution: Felvételi értesítő"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
+  },
   "Clank!: A Deck-Building Adventure #201808": {
     "id": "201808",
     "nev": "Clank!: A Deck-Building Adventure",
@@ -1432,7 +1490,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-26"
+    "ellenorizve": "2026-12-17"
   },
   "Devil's Darling": {
     "hiba": "nincs találat",
