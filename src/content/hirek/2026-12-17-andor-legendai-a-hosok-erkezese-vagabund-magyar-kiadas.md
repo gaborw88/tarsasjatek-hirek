@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Újra magyarul hívnak Andor hősei: a Vagabund kínálatában az Andor legendái: A hősök érkezése"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 11:03
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Újra magyarul hívnak Andor hősei: a Vagabund kínálatában az Andor legendái: A hősök érkezése'
 description: A Vagabund Kiadó új magyar kiadásban kínálja Michael Menzel kooperatív fantasyjátékát. A kiadó webshopjában 19 990 forintért már kosárba tehető.
 date: 2026-12-17T11:03:00+01:00
 type: gyujtott
@@ -13,21 +19,22 @@ tags:
   - Vagabund Kiadó
   - Andor legendái
 jatekok:
-  - "Legends of Andor #127398"
-imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán: https://jojatekjoaron.hu/wp-content/uploads/2026-Andor-legendai-.jpg – javasolt forrásmegjelölés: Kép: Vagabund Kiadó"
+  - 'Legends of Andor #127398'
+magyarCimek: 'Legends of Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)'
+youtube: ''
+image: /images/uploads/Andor Legendái.jpg
+imageAlt: ''
+imageCredit: 'Kép: Vagabund Kiadó'
+imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldalán: https://jojatekjoaron.hu/wp-content/uploads/2026-Andor-legendai-.jpg – javasolt forrásmegjelölés: Kép: Vagabund Kiadó'
 sources:
-  - name: "Vagabund Kiadó webshop – Andor legendái: A hősök érkezése (2026) – magyar kiadás"
+  - name: 'Vagabund Kiadó webshop – Andor legendái: A hősök érkezése (2026) – magyar kiadás'
     url: https://jojatekjoaron.hu/termek/andor-legendai-magyar-kiadas-a-hosok-erkezese/
-  - name: "Delta Vision – Andor legendái: A hősök érkezése"
+  - name: 'Delta Vision – Andor legendái: A hősök érkezése'
     url: https://www.deltavision.hu/andor-legendai-a-hosok-erkezese/
-  - name: "Delta Vision – Andor legendái: Távoli föld (2025)"
+  - name: 'Delta Vision – Andor legendái: Távoli föld (2025)'
     url: https://www.deltavision.hu/andor-legendai-tavoli-fold-2025/
   - name: tarsasjatekok.com – Andor legendái
     url: https://tarsasjatekok.com/tarsasjatek/andor-legendai-2012
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 11:03
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Legends of Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)"
 ---
 
 Új magyar kiadásban kínálja a **Vagabund Kiadó** a Legends of Andort (magyarul: Andor legendái). Az **Andor legendái: A hősök érkezése** a kiadó webshopjában a „Most érkezett!” kategóriában szerepel, **19 990 forintos** áron, a doboz magyar nyelvű szabályt és összefoglalót tartalmaz.
@@ -36,7 +43,7 @@ A boltok adatai egyelőre nem egységesek: a Delta Vision oldalán a játék 16 
 
 ## Brandur király várát kell megvédeni
 
-A játék kooperatív: a hősök – a harcos, a varázsló, az íjász és a törp – közösen védik Andor földjét a Brandur király vára felé közeledő ellenségektől. A leírás szerint közben gyógynövényt keresnek a beteg királynak, szembeszállnak egy sötét mágussal, bejárják az ősi bányákat, végül pedig egy felébredt sárkánnyal is meg kell küzdeniük. A szabályokat játék közben, fokozatosan lehet megtanulni.
+A játék kooperatív. A hősök – a harcos, a varázsló, az íjász és a törp – közösen védik Andor földjét a Brandur király vára felé közeledő ellenségektől. A leírás szerint közben gyógynövényt keresnek a beteg királynak, szembeszállnak egy sötét mágussal, bejárják az ősi bányákat, végül pedig egy felébredt sárkánnyal is meg kell küzdeniük. A szabályokat játék közben, fokozatosan lehet megtanulni.
 
 A kiadó 2–4 játékosnak, 10 éves kortól ajánlja, egy parti nagyjából 60–90 perces.
 
