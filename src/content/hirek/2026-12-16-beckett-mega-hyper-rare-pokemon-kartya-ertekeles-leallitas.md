@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 16. 19:45
+published: true
+publishedAt: 2026-12-17T20:09:07.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 17. 21:09
 approvedBy: Horányi Zsolt · 2026. 12. 16. 19:45
-chiefApprovedBy: ''
-title: 'A PSA után a Beckett is nemet mond: sorra zárják ki az aranyszínű Pokémon-kártyákat az értékelők'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 17. 21:09
+title: "A PSA után a Beckett is nemet mond: sorra zárják ki az aranyszínű Pokémon-kártyákat az értékelők"
 description: A Beckett sem osztályozza tovább az angol, német és olasz nyelvű Mega Hyper Rare Pokémon-lapokat, mert az arany felület idővel romlik. A CGC és a TAG már korábban lépett.
 date: 2026-12-16T15:02:00+01:00
 type: gyujtott
@@ -20,13 +20,13 @@ tags:
   - Pokémon
   - Kártyaértékelés
 jatekok:
-  - 'Pokémon Trading Card Game #2165'
-magyarCimek: 'Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)'
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs: a hírportálok és az aukciós oldalak kártyafotói nem használhatók. Megoldás lehet a Beckett hivatalos logója (a cégtől kérve), vagy egy saját, semleges kártyás fotó – kép nélkül is rendben van.'
+  - "Pokémon Trading Card Game #2165"
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Iparági hír, hivatalos sajtókép nincs: a hírportálok és az aukciós oldalak kártyafotói nem használhatók. Megoldás lehet a Beckett hivatalos logója (a cégtől kérve), vagy egy saját, semleges kártyás fotó – kép nélkül is rendben van."
 sources:
   - name: ICv2 – Another Company Just Banned Grading Certain High-End 'Pokemon TCG' Cards
     url: https://icv2.com/articles/news/view/64118/another-company-just-banned-grading-certain-high-end-pokemon-tcg-cards
