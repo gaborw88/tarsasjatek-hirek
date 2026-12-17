@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 18. 00:09"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 17. 11:44
+published: true
+publishedAt: 2026-12-17T23:09:07.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 17. 21:57
 approvedBy: Horányi Zsolt · 2026. 12. 17. 11:44
-chiefApprovedBy: ''
-title: 'Expedíció összeomló világokba: jövő júliusban kerül a boltokba az Echobound Adventures'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 17. 21:57
+title: "Expedíció összeomló világokba: jövő júliusban kerül a boltokba az Echobound Adventures"
 description: Az Open Owl Studios kooperatív kalandjátéka 1931-ben játszódik, és minden alkalommal más térképet rajzol ki. A nyári Kickstarter-kampányt több mint kétezren támogatták.
 date: 2026-12-17T11:03:00+01:00
 type: gyujtott
@@ -20,12 +20,12 @@ tags:
   - Kooperatív játékok
 jatekok:
   - Echobound Adventures
-magyarCimek: 'Echobound Adventures: a BGG szerint nincs magyar kiadása (BGG #468198)'
+magyarCimek: "Echobound Adventures: a BGG szerint nincs magyar kiadása (BGG #468198)"
 youtube: https://www.youtube.com/watch?v=-orCyexD-Jk&t=86s
 image: /images/uploads/Echobound Adventures.jpg
-imageAlt: ''
-imageCredit: 'Kép: Open Owl Studios'
-imageSuggestion: 'Hivatalos kép a kiadó saját kampányoldalán: https://www.kickstarter.com/projects/openowlstudios/echobound-adventures – javasolt forrásmegjelölés: Kép: Open Owl Studios'
+imageAlt: ""
+imageCredit: "Kép: Open Owl Studios"
+imageSuggestion: "Hivatalos kép a kiadó saját kampányoldalán: https://www.kickstarter.com/projects/openowlstudios/echobound-adventures – javasolt forrásmegjelölés: Kép: Open Owl Studios"
 sources:
   - name: "ICv2 – Jeffrey Dohm-Sanchez: Explore Other Dimensions with 'Echobound Adventures'"
     url: https://icv2.com/articles/news/view/64108/explore-other-dimensions-echobound-adventures
