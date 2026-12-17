@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 19:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Disney Lorcana: a BGG szerint nincs magyar kiadása (BGG #369646)
+  Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
 ---
 
 Új gyűjtögetős kártyajátékon kezd dolgozni a **Ravensburger**, a **Disney Lorcana** kiadója. A hírt nem sajtóközlemény, hanem egy álláshirdetés árulta el, amelyet a Wargamer szúrt ki a cég amerikai karrieroldalán.

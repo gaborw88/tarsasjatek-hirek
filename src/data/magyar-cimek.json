@@ -1648,6 +1648,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-15"
   },
+  "Disney Lorcana": {
+    "id": "369646",
+    "nev": "Disney Lorcana",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
+  },
   "Divine Right": {
     "id": "23",
     "nev": "Divine Right",
@@ -1680,6 +1692,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-14"
+  },
+  "Dragonbane": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
   },
   "Dune: Imperium": {
     "id": "316554",
@@ -1775,6 +1791,10 @@
     "biztos": true,
     "ellenorizve": "2026-12-14"
   },
+  "Dungeon Crawl Classics": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
+  },
   "Dungeon Crawler Carl Roleplaying Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-13"
@@ -1863,6 +1883,10 @@
   "Elden Ring: Rot & Sorcery": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-15"
+  },
+  "Elric Role Playing Game": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
   },
   "Empires: Age of Discovery": {
     "id": "173442",
@@ -3105,6 +3129,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-28"
+  },
+  "Legends of Stormbringer": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-17"
   },
   "Lords of Vegas": {
     "id": "375769",
@@ -4542,6 +4570,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-10"
+  },
+  "Stormbringer #37800": {
+    "id": "37800",
+    "nev": "Stormbringer",
+    "tipus": "boardgame",
+    "ev": 2001,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-17"
   },
   "Stormlight: War for Roshar": {
     "id": "478965",

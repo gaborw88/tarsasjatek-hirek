@@ -36,6 +36,12 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 19:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Legends of Stormbringer: nem található a BGG-n – nézd meg kézzel
+  Elric Role Playing Game: nem található a BGG-n – nézd meg kézzel
+  Dragonbane: nem található a BGG-n – nézd meg kézzel
+  Stormbringer: a BGG szerint nincs magyar kiadása (BGG #37800)
+  Dungeon Crawl Classics: nem található a BGG-n – nézd meg kézzel
 ---
 
 Megvan a kampány kezdőnapja: **2027. február 16-án** indul a BackerKit közösségi finanszírozási oldalon a **Legends of Stormbringer**. A svéd Free League Publishing szerepjátéka Michael Moorcock fantasyregényei alapján készül. Főhőse Elric, Melniboné császára, akinek fekete kardjában, a Stormbringerben lelkekre éhes démon lakik.
