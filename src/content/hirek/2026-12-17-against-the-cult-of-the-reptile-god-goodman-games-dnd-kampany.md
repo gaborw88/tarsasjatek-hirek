@@ -30,6 +30,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 23:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)"
 ---
 
 Új kiadást kap a *Dungeons & Dragons* egyik régi kalandja. A **Goodman Games** december 17-én jelentette be, hogy a **Wizards of the Coasttal** együttműködve a játék legújabb, 5.5-ös szabályaira dolgozza át az 1982-ben megjelent **Against the Cult of the Reptile God** című modult. A közösségi finanszírozási kampány **2027 márciusában** indul a BackerKiten, a projekt oldalán már lehet értesítést kérni a rajtról.
