@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 17. 11:16
 approvedBy: Horányi Zsolt · 2026. 12. 17. 11:16
-chiefApprovedBy: ""
-title: "Tizenhárom jelölt, három szék: csütörtökig szavaznak a GAMA megüresedett igazgatósági helyeiről"
+chiefApprovedBy: ''
+title: 'Tizenhárom jelölt, három szék: csütörtökig szavaznak a GAMA megüresedett igazgatósági helyeiről'
 description: Nyilvánosságra hozta rendkívüli választásának jelöltjeit az amerikai társasjáték-ipari szövetség, a GAMA. Kiadói, nagykereskedői és alkotói képviselőt keresnek, az eredmény december 18-ig várható.
 date: 2026-12-16T23:10:00+01:00
 type: gyujtott
@@ -17,12 +18,12 @@ tags:
   - Iparági hírek
   - GAMA
 jatekok: []
-magyarCimek: ""
-youtube: ""
+magyarCimek: ''
+youtube: ''
 image: /images/uploads/GAMA.jpg
-imageAlt: ""
-imageCredit: "Kép: GAMA"
-imageSuggestion: "Iparági hír, hivatalos sajtókép nincs (személyekről készült fotót nem javaslunk). A korábbi GAMA-cikkekhez már feltöltött GAMA-logó újra felhasználható – javasolt forrásmegjelölés: Kép: GAMA. Kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: GAMA'
+imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs (személyekről készült fotót nem javaslunk). A korábbi GAMA-cikkekhez már feltöltött GAMA-logó újra felhasználható – javasolt forrásmegjelölés: Kép: GAMA. Kép nélkül is rendben van.'
 sources:
   - name: ICv2 – Who Will Be Next Up to Join the GAMA Board Post-Director Shake Up?
     url: https://icv2.com/articles/news/view/64122/who-will-be-next-up-join-gama-board-post-director-shake-up
