@@ -1,14 +1,14 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 17. 22:09"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 17. 11:04
+published: true
+publishedAt: 2026-12-17T21:09:07.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 17. 21:10
 approvedBy: Horányi Zsolt · 2026. 12. 17. 11:04
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 17. 21:10
 title: Évekig tetszhalott volt, most visszatér az Age of Tyrants, a 6 milliméteres sci-fi hadijáték
 description: A 2016-ban Kickstarteren finanszírozott, majd elakadt miniatűrjátékot a Seb Games indítja újra. A kétszemélyes kezdőkészlet már előrendelhető, megjelenése 2027 januárjában várható.
 date: 2026-12-17T08:45:00+01:00
@@ -18,21 +18,21 @@ tags:
   - Megjelenések
   - Miniatűrjátékok
   - Seb Games
-  - '2027'
+  - "2027"
 jatekok:
-  - 'Age of Tyrants #193081'
-magyarCimek: 'Age of Tyrants: a BGG szerint nincs magyar kiadása (BGG #193081)'
-youtube: ''
+  - "Age of Tyrants #193081"
+magyarCimek: "Age of Tyrants: a BGG szerint nincs magyar kiadása (BGG #193081)"
+youtube: ""
 image: /images/uploads/Age of Tyrants.jpg
-imageAlt: ''
-imageCredit: 'Kép: Seb Games'
-imageSuggestion: 'Hivatalos termékkép a kiadó webáruházából: https://www.seb-games.com/wp-content/uploads/2026/12/MWM-3-5-901.png (termékoldal: https://www.seb-games.com/store/ageoftyrants/age-of-tyrants-gamebox/) – javasolt forrásmegjelölés: Kép: Seb Games'
+imageAlt: ""
+imageCredit: "Kép: Seb Games"
+imageSuggestion: "Hivatalos termékkép a kiadó webáruházából: https://www.seb-games.com/wp-content/uploads/2026/12/MWM-3-5-901.png (termékoldal: https://www.seb-games.com/store/ageoftyrants/age-of-tyrants-gamebox/) – javasolt forrásmegjelölés: Kép: Seb Games"
 sources:
-  - name: 'Wargamer – Timothy Linward: Epic sci-fi wargame Age of Tyrants relaunching after years in limbo'
+  - name: "Wargamer – Timothy Linward: Epic sci-fi wargame Age of Tyrants relaunching after years in limbo"
     url: https://www.wargamer.com/miniature-wargames/age-of-tyrants-relaunch
   - name: Seb Games – Age of Tyrants Gamebox (termékoldal)
     url: https://www.seb-games.com/store/ageoftyrants/age-of-tyrants-gamebox/
-  - name: 'Backseat Gamer – Age of Tyrants Returns: 6mm Sci-Fi Wargame Now on Pre-Order'
+  - name: "Backseat Gamer – Age of Tyrants Returns: 6mm Sci-Fi Wargame Now on Pre-Order"
     url: https://www.backseatgamer.com/news/age-of-tyrants-returns-6mm-sci-fi-wargame-now-on-pre-order
   - name: Kickstarter – Age of Tyrants
     url: https://www.kickstarter.com/projects/1520354196/age-of-tyrants
