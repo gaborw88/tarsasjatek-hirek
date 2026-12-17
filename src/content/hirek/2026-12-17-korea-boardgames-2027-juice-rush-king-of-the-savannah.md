@@ -2,18 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Gyümölcslé a kávé után, zsiráf a kormány élén: hét játékkal készül 2027-re a Korea Boardgames"
-description: "Gyerekváltozatot kap a Coffee Rush, és visszatér a pirítósdobáló Crazy Toaster. A koreai kiadó hét játékot mutat be februárban a nürnbergi játékvásáron."
+description: Gyerekváltozatot kap a Coffee Rush, és visszatér a pirítósdobáló Crazy Toaster. A koreai kiadó hét játékot mutat be februárban a nürnbergi játékvásáron.
 date: 2026-12-17T15:05:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Korea Boardgames", "Coffee Rush", "Spielwarenmesse"]
-jatekok: ["Juice Rush", "Coffee Rush", "Coffee Rush: Winter", "King of the Savannah", "Fantastra", "21 Valhalla", "Bowling Dice Kakao Friends", "OUTchu!", "Crazy Toaster"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Korea Boardgames
+  - Coffee Rush
+  - Spielwarenmesse
+jatekok:
+  - Juice Rush
+  - Coffee Rush
+  - "Coffee Rush: Winter"
+  - King of the Savannah
+  - Fantastra
+  - 21 Valhalla
+  - Bowling Dice Kakao Friends
+  - OUTchu!
+  - Crazy Toaster
 imageSuggestion: "Szabadon használható hivatalos képet még nem találtunk az új játékokról (a Board Game Beat képeit ne vegyük át). Kérj képet a Korea Boardgamestől – javasolt forrásmegjelölés: Kép: Korea Boardgames. Kép nélkül is rendben van."
 sources:
   - name: "Board Game Beat – W. Eric Martin: Bowl with Friends, Avoid Fenrir, and Make a Giraffe Head of the Government"
-    url: "https://www.wericmartin.com/korea-boardgames-juice-rush-fantastra-21-valhalla/"
+    url: https://www.wericmartin.com/korea-boardgames-juice-rush-fantastra-21-valhalla/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Hét játékot visz a Korea Boardgames a 2027-es nürnbergi Spielwarenmessére, amelyet február első hetében tartanak. A kínálatot W. Eric Martin, a Board Game Beat szerzője mutatta be. A kiadó a Gen Conra és az esseni SPIEL-re további újdonságokat is tervez.

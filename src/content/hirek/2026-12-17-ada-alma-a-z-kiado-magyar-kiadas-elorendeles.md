@@ -2,26 +2,35 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Számítógép gőzkorszaki módra: előrendelhető magyarul az Ada álma"
-description: "Az A-Z Kiadó magyarul is megjelenteti az Ada's Dream című stratégiai játékot, amelyben Ada Lovelace nyomán az első programozható számítógépet építjük. A megjelenés 2027 elején várható."
+description: Az A-Z Kiadó magyarul is megjelenteti az Ada's Dream című stratégiai játékot, amelyben Ada Lovelace nyomán az első programozható számítógépet építjük. A megjelenés 2027 elején várható.
 date: 2026-12-17T15:05:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Magyar megjelenések", "A-Z Kiadó", "Alley Cat Games", "Stratégiai játékok"]
-jatekok: ["Ada's Dream #413469", "Luthier"]
+author: Szerkesztőség
+tags:
+  - Magyar megjelenések
+  - A-Z Kiadó
+  - Alley Cat Games
+  - Stratégiai játékok
+jatekok:
+  - "Ada's Dream #413469"
+  - Luthier
 imageSuggestion: "Hivatalos magyar dobozkép a kiadó játékait árusító webáruház termékoldalán: https://www.kickstarterek.hu/wp-content/uploads/2026/06/Adas-Dream-Hun-box.jpg – javasolt forrásmegjelölés: Kép: A-Z Kiadó / Alley Cat Games"
 sources:
-  - name: "Kickstarterek.hu – Ada álma (termékoldal)"
-    url: "https://www.kickstarterek.hu/termek/ada-alma/"
-  - name: "Gamewiz – Ada álma társasjáték – előrendelés"
-    url: "https://www.gamewiz.hu/ada-alma-tarsasjatek-elorendeles"
+  - name: Kickstarterek.hu – Ada álma (termékoldal)
+    url: https://www.kickstarterek.hu/termek/ada-alma/
+  - name: Gamewiz – Ada álma társasjáték – előrendelés
+    url: https://www.gamewiz.hu/ada-alma-tarsasjatek-elorendeles
   - name: "Board Game Quest – Victoria Stefanelli: Ada's Dream Review"
-    url: "https://www.boardgamequest.com/adas-dream-review/"
-  - name: "tarsasjatekok.com – Ada álma (adatlap)"
-    url: "https://tarsasjatekok.com/tarsasjatek/ada-alma-2024"
-  - name: "Kickstarterek.hu – Saját játékaink (A-Z Kiadó), hamarosan érkezik"
-    url: "https://www.kickstarterek.hu/termekek/sajat-jatekaink-a-z-kiado-hamarosan-erkezik/"
+    url: https://www.boardgamequest.com/adas-dream-review/
+  - name: tarsasjatekok.com – Ada álma (adatlap)
+    url: https://tarsasjatekok.com/tarsasjatek/ada-alma-2024
+  - name: Kickstarterek.hu – Saját játékaink (A-Z Kiadó), hamarosan érkezik
+    url: https://www.kickstarterek.hu/termekek/sajat-jatekaink-a-z-kiado-hamarosan-erkezik/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Magyarul is megjelenik az **Ada's Dream** (magyarul: **Ada álma**), az Alley Cat Games stratégiai társasjátéka. A hazai kiadást az **A-Z Kiadó** gondozza, a játék már több webáruházban előrendelhető.
