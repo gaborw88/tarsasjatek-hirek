@@ -3,7 +3,7 @@ published: false
 approved: false
 chiefApproved: false
 status: "⏳ tervezet"
-title: "Negyvennégy év után visszatér a Hüllőisten kultusza: klasszikus D&D-kalandot újít fel a Goodman Games"
+title: "Negyvennégy év után új szabályokkal tér vissza egy klasszikus D&D-kaland a Goodman Gamestől"
 description: "A Goodman Games a Wizards of the Coasttal együttműködve dolgozza át az 1982-es Against the Cult of the Reptile God kalandot a D&D mai szabályaira. A kampány 2027 márciusában indul a BackerKiten."
 date: 2026-12-17T23:01:00+01:00
 type: gyujtott
