@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Expedíció összeomló világokba: jövő júliusban kerül a boltokba az Echobound Adventures"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 11:03
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Expedíció összeomló világokba: jövő júliusban kerül a boltokba az Echobound Adventures'
 description: Az Open Owl Studios kooperatív kalandjátéka 1931-ben játszódik, és minden alkalommal más térképet rajzol ki. A nyári Kickstarter-kampányt több mint kétezren támogatták.
 date: 2026-12-17T11:03:00+01:00
 type: gyujtott
@@ -14,7 +20,12 @@ tags:
   - Kooperatív játékok
 jatekok:
   - Echobound Adventures
-imageSuggestion: "Hivatalos kép a kiadó saját kampányoldalán: https://www.kickstarter.com/projects/openowlstudios/echobound-adventures – javasolt forrásmegjelölés: Kép: Open Owl Studios"
+magyarCimek: 'Echobound Adventures: a BGG szerint nincs magyar kiadása (BGG #468198)'
+youtube: https://www.youtube.com/watch?v=-orCyexD-Jk&t=86s
+image: /images/uploads/Echobound Adventures.jpg
+imageAlt: ''
+imageCredit: 'Kép: Open Owl Studios'
+imageSuggestion: 'Hivatalos kép a kiadó saját kampányoldalán: https://www.kickstarter.com/projects/openowlstudios/echobound-adventures – javasolt forrásmegjelölés: Kép: Open Owl Studios'
 sources:
   - name: "ICv2 – Jeffrey Dohm-Sanchez: Explore Other Dimensions with 'Echobound Adventures'"
     url: https://icv2.com/articles/news/view/64108/explore-other-dimensions-echobound-adventures
@@ -22,10 +33,6 @@ sources:
     url: https://www.backseatgamer.com/news/echobound-adventures-open-owls-co-op-sandbox-due-july-2027
   - name: Co-op Board Games – Open Owl Studios Announces Echobound Adventures Sandbox Board Game
     url: https://coopboardgames.com/news/open-owl-studios-announces-echobound-adventures-sandbox-board-game/
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 11:03
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Echobound Adventures: a BGG szerint nincs magyar kiadása (BGG #468198)"
 ---
 
 2027 júliusában kerül a boltokba az **Echobound Adventures**, a kanadai Open Owl Studios új, kooperatív kalandjátéka – írta meg az ICv2. A játékot a Tempest Workshop tervezte; a Backseat Gamer szerint az alkotók Isaias Vallejo, Chris Rowlands és David Iezzi.
