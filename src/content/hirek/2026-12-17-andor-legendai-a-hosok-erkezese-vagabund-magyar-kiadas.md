@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 11:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Legends of Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)"
 ---
 
 Új magyar kiadásban kínálja a **Vagabund Kiadó** a Legends of Andort (magyarul: Andor legendái). Az **Andor legendái: A hősök érkezése** a kiadó webshopjában a „Most érkezett!” kategóriában szerepel, **19 990 forintos** áron, a doboz magyar nyelvű szabályt és összefoglalót tartalmaz.

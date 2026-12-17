@@ -25,6 +25,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 11:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Echobound Adventures: a BGG szerint nincs magyar kiadása (BGG #468198)"
 ---
 
 2027 júliusában kerül a boltokba az **Echobound Adventures**, a kanadai Open Owl Studios új, kooperatív kalandjátéka – írta meg az ICv2. A játékot a Tempest Workshop tervezte; a Backseat Gamer szerint az alkotók Isaias Vallejo, Chris Rowlands és David Iezzi.
