@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 18. 04:09"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 17. 12:35
+published: true
+publishedAt: 2026-12-18T03:09:07.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 17. 22:00
 approvedBy: Horányi Zsolt · 2026. 12. 17. 12:35
-chiefApprovedBy: ''
-title: 'Újra magyarul hívnak Andor hősei: a Vagabund kínálatában az Andor legendái: A hősök érkezése'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 17. 22:00
+title: "Újra magyarul hívnak Andor hősei: a Vagabund kínálatában az Andor legendái: A hősök érkezése"
 description: A Vagabund Kiadó új magyar kiadásban kínálja Michael Menzel kooperatív fantasyjátékát. A kiadó webshopjában 19 990 forintért már kosárba tehető.
 date: 2026-12-17T11:03:00+01:00
 type: gyujtott
@@ -19,19 +19,19 @@ tags:
   - Vagabund Kiadó
   - Andor legendái
 jatekok:
-  - 'Legends of Andor #127398'
-magyarCimek: 'Legends of Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)'
-youtube: ''
+  - "Legends of Andor #127398"
+magyarCimek: "Legends of Andor → Andor legendái (Piatnik Distribution, 2012; BGG #127398)"
+youtube: ""
 image: /images/uploads/Andor Legendái.jpg
-imageAlt: ''
-imageCredit: 'Kép: Vagabund Kiadó'
-imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldalán: https://jojatekjoaron.hu/wp-content/uploads/2026-Andor-legendai-.jpg – javasolt forrásmegjelölés: Kép: Vagabund Kiadó'
+imageAlt: ""
+imageCredit: "Kép: Vagabund Kiadó"
+imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán: https://jojatekjoaron.hu/wp-content/uploads/2026-Andor-legendai-.jpg – javasolt forrásmegjelölés: Kép: Vagabund Kiadó"
 sources:
-  - name: 'Vagabund Kiadó webshop – Andor legendái: A hősök érkezése (2026) – magyar kiadás'
+  - name: "Vagabund Kiadó webshop – Andor legendái: A hősök érkezése (2026) – magyar kiadás"
     url: https://jojatekjoaron.hu/termek/andor-legendai-magyar-kiadas-a-hosok-erkezese/
-  - name: 'Delta Vision – Andor legendái: A hősök érkezése'
+  - name: "Delta Vision – Andor legendái: A hősök érkezése"
     url: https://www.deltavision.hu/andor-legendai-a-hosok-erkezese/
-  - name: 'Delta Vision – Andor legendái: Távoli föld (2025)'
+  - name: "Delta Vision – Andor legendái: Távoli föld (2025)"
     url: https://www.deltavision.hu/andor-legendai-tavoli-fold-2025/
   - name: tarsasjatekok.com – Andor legendái
     url: https://tarsasjatekok.com/tarsasjatek/andor-legendai-2012
