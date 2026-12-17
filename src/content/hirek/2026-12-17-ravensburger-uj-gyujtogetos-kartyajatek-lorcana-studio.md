@@ -2,22 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Álláshirdetés árulkodik: új gyűjtögetős kártyajátékon kezd dolgozni a Disney Lorcana stúdiója"
-description: "A Ravensburger vezető játéktervezőt keres egy vadonatúj gyűjtögetős kártyajátékhoz. Az alapjául szolgáló márka titkos, a hirdetésből csak annyi derül ki, hogy a fantasztikum világából való."
+description: A Ravensburger vezető játéktervezőt keres egy vadonatúj gyűjtögetős kártyajátékhoz. Az alapjául szolgáló márka titkos, a hirdetésből csak annyi derül ki, hogy a fantasztikum világából való.
 date: 2026-12-17T19:10:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Ravensburger", "Disney Lorcana", "Gyűjtögetős kártyajátékok"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Ravensburger
+  - Disney Lorcana
+  - Gyűjtögetős kártyajátékok
 jatekok:
-  - "Disney Lorcana"
+  - Disney Lorcana
   - "Magic: The Gathering"
 imageSuggestion: "Az új játékról hivatalos kép még nincs. Megoldás lehet a Ravensburger logója a cég sajtóoldaláról vagy egy Disney Lorcana-sajtókép a kiadótól kérve (javasolt forrásmegjelölés: Kép: Ravensburger) – kép nélkül is rendben van."
 sources:
   - name: "Wargamer – Timothy Linward: Disney Lorcana creator reveals a mysterious new TCG"
-    url: "https://www.wargamer.com/disney-lorcana/new-tcg-at-ravensburger"
-  - name: "Wikipedia – Disney Lorcana (háttér)"
-    url: "https://en.wikipedia.org/wiki/Disney_Lorcana"
+    url: https://www.wargamer.com/disney-lorcana/new-tcg-at-ravensburger
+  - name: Wikipedia – Disney Lorcana (háttér)
+    url: https://en.wikipedia.org/wiki/Disney_Lorcana
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 19:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új gyűjtögetős kártyajátékon kezd dolgozni a **Ravensburger**, a **Disney Lorcana** kiadója. A hírt nem sajtóközlemény, hanem egy álláshirdetés árulta el, amelyet a Wargamer szúrt ki a cég amerikai karrieroldalán.
