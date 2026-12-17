@@ -1,15 +1,16 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 16. 20:16
 approvedBy: Horányi Zsolt · 2026. 12. 16. 20:16
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Nagyjából a cél hétszeresével zárult a Terminator 2 társasjáték kampánya, a hajrában a grafikáról vitáztak
-description: "Szerdán lejárt a Terminator 2: The Board Game Kickstarter-gyűjtése. A finisben mesterséges intelligenciát emlegető kritikákra és Schwarzenegger hiányzó arcvonásaira is reagált a kiadó."
+description: 'Szerdán lejárt a Terminator 2: The Board Game Kickstarter-gyűjtése. A finisben mesterséges intelligenciát emlegető kritikákra és Schwarzenegger hiányzó arcvonásaira is reagált a kiadó.'
 date: 2026-12-16T15:02:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,19 +21,19 @@ tags:
   - Terminator 2
   - Filmes licenc
 jatekok:
-  - "Terminator 2: The Board Game #462779"
-magyarCimek: "Terminator 2: The Board Game: a BGG szerint nincs magyar kiadása (BGG #462779)"
-youtube: ""
+  - 'Terminator 2: The Board Game #462779'
+magyarCimek: 'Terminator 2: The Board Game: a BGG szerint nincs magyar kiadása (BGG #462779)'
+youtube: ''
 image: /images/uploads/Terminator 2.jpg
-imageAlt: ""
-imageCredit: "Kép: Cation Arts"
-imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/cationarts/terminator-2-the-board-game (a Cation Arts által feltöltött doboz- és játékképek) – javasolt forrásmegjelölés: Kép: Cation Arts"
+imageAlt: ''
+imageCredit: 'Kép: Cation Arts'
+imageSuggestion: 'Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/cationarts/terminator-2-the-board-game (a Cation Arts által feltöltött doboz- és játékképek) – javasolt forrásmegjelölés: Kép: Cation Arts'
 sources:
-  - name: "Brettspiel-News.de (Daniel Krause) – Terminator 2 auf Platz 7 der BGG-Hotness: Kickstarter-Endspurt und Streit um die Optik"
+  - name: 'Brettspiel-News.de (Daniel Krause) – Terminator 2 auf Platz 7 der BGG-Hotness: Kickstarter-Endspurt und Streit um die Optik'
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16707-terminator-2-auf-platz-7-der-bgg-hotness-kickstarter-endspurt-und-streit-um-die-optik
   - name: Backseat Gamer – Terminator 2 Board Game Kickstarter Ends Wednesday 16 December
     url: https://www.backseatgamer.com/news/terminator-2-board-game-kickstarter-ends-wednesday-16-december
-  - name: "Kickstarter – Terminator 2: The Board Game (Cation Arts)"
+  - name: 'Kickstarter – Terminator 2: The Board Game (Cation Arts)'
     url: https://www.kickstarter.com/projects/cationarts/terminator-2-the-board-game
 ---
 
