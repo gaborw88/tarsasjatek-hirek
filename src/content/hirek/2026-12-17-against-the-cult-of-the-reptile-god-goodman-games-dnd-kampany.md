@@ -2,26 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Negyvennégy év után új szabályokkal tér vissza egy klasszikus D&D-kaland a Goodman Gamestől"
-description: "A Goodman Games a Wizards of the Coasttal együttműködve dolgozza át az 1982-es Against the Cult of the Reptile God kalandot a D&D mai szabályaira. A kampány 2027 márciusában indul a BackerKiten."
+status: ⏳ tervezet
+title: Negyvennégy év után új szabályokkal tér vissza egy klasszikus D&D-kaland a Goodman Gamestől
+description: A Goodman Games a Wizards of the Coasttal együttműködve dolgozza át az 1982-es Against the Cult of the Reptile God kalandot a D&D mai szabályaira. A kampány 2027 márciusában indul a BackerKiten.
 date: 2026-12-17T23:01:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Szerepjáték", "Dungeons & Dragons", "Goodman Games", "Közösségi finanszírozás"]
-jatekok: ["Dungeons & Dragons"]
+author: Szerkesztőség
+tags:
+  - Szerepjáték
+  - Dungeons & Dragons
+  - Goodman Games
+  - Közösségi finanszírozás
+jatekok:
+  - Dungeons & Dragons
 imageSuggestion: "A kiadó hivatalos kampányképe a BackerKit-oldal tetején: https://www.backerkit.com/c/projects/goodman-games/dungeons-dragons-against-the-cult-of-the-reptile-god/pre-launch – javasolt forrásmegjelölés: Kép: Goodman Games"
 sources:
   - name: "BackerKit – Dungeons & Dragons: Against the Cult of the Reptile God (a Goodman Games kampányoldala)"
-    url: "https://www.backerkit.com/c/projects/goodman-games/dungeons-dragons-against-the-cult-of-the-reptile-god/pre-launch"
-  - name: "ICv2 – Goodman Games Partners with Wizards of the Coast to Revive 'AD&D' Module for 'D&D 5.5E'"
-    url: "https://icv2.com/articles/news/view/64132/goodman-games-partners-wizards-coast-revive-ad-d-module-d-d-5-5e"
-  - name: "The Gaming Gang – Against the Cult of the Reptile God to Return for 5.5E Dungeons & Dragons"
-    url: "https://thegaminggang.com/game-news/against-the-cult-of-the-reptile-god-to-return-for-5-5e-dungeons-dragons"
-  - name: "Wikipedia – Against the Cult of the Reptile God (háttér)"
-    url: "https://en.wikipedia.org/wiki/Against_the_Cult_of_the_Reptile_God"
-  - name: "CBR – a Goodman Games korábbi D&D-felújításairól (2021)"
-    url: "https://www.cbr.com/dnd-first-adventures-fifth-edition-reprints/"
+    url: https://www.backerkit.com/c/projects/goodman-games/dungeons-dragons-against-the-cult-of-the-reptile-god/pre-launch
+  - name: ICv2 – Goodman Games Partners with Wizards of the Coast to Revive 'AD&D' Module for 'D&D 5.5E'
+    url: https://icv2.com/articles/news/view/64132/goodman-games-partners-wizards-coast-revive-ad-d-module-d-d-5-5e
+  - name: The Gaming Gang – Against the Cult of the Reptile God to Return for 5.5E Dungeons & Dragons
+    url: https://thegaminggang.com/game-news/against-the-cult-of-the-reptile-god-to-return-for-5-5e-dungeons-dragons
+  - name: Wikipedia – Against the Cult of the Reptile God (háttér)
+    url: https://en.wikipedia.org/wiki/Against_the_Cult_of_the_Reptile_God
+  - name: CBR – a Goodman Games korábbi D&D-felújításairól (2021)
+    url: https://www.cbr.com/dnd-first-adventures-fifth-edition-reprints/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 23:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új kiadást kap a *Dungeons & Dragons* egyik régi kalandja. A **Goodman Games** december 17-én jelentette be, hogy a **Wizards of the Coasttal** együttműködve a játék legújabb, 5.5-ös szabályaira dolgozza át az 1982-ben megjelent **Against the Cult of the Reptile God** című modult. A közösségi finanszírozási kampány **2027 márciusában** indul a BackerKiten, a projekt oldalán már lehet értesítést kérni a rajtról.
