@@ -2,22 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Egyetlen éjszaka a Cornwall-kúriában: júniusban érkezik a Rettegés Arkhamban: A kártyajáték új kampánya"
 description: "A Fantasy Flight Games 2027. június 25-re ígéri a The Menagerie of Terror kampánykiegészítőt az Arkham Horror: The Card Game-hez. Az öt forgatókönyvben a nyomozóknak csapdákkal teli kúriából kell kijutniuk."
 date: 2026-12-18T16:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Fantasy Flight Games", "Arkham Horror", "Kiegészítők"]
-jatekok: ["Arkham Horror: The Card Game"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Fantasy Flight Games
+  - Arkham Horror
+  - Kiegészítők
+jatekok:
+  - "Arkham Horror: The Card Game"
 imageSuggestion: "Hivatalos kép a kiadó termékoldaláról: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC109_Product-Image.webp (fekvő változat: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC109_Hero-Slider.webp) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"
 sources:
-  - name: "Fantasy Flight Games – The Menagerie of Terror Campaign Expansion (termékoldal)"
-    url: "https://www.fantasyflightgames.com/product/the-menagerie-of-terror-campaign-expansion/"
+  - name: Fantasy Flight Games – The Menagerie of Terror Campaign Expansion (termékoldal)
+    url: https://www.fantasyflightgames.com/product/the-menagerie-of-terror-campaign-expansion/
   - name: "ICv2 – Escape a Trap-Laden Manor in Next 'Arkham Horror: The Card Game' Expansion"
-    url: "https://icv2.com/articles/news/view/64137/escape-trap-laden-manor-next-arkham-horror-the-card-game-expansion"
-  - name: "GamingTrend – Fantasy Flight Games In-Flight Report"
-    url: "https://gamingtrend.com/news/fantasy-flight-games-in-flight-report/"
+    url: https://icv2.com/articles/news/view/64137/escape-trap-laden-manor-next-arkham-horror-the-card-game-expansion
+  - name: GamingTrend – Fantasy Flight Games In-Flight Report
+    url: https://gamingtrend.com/news/fantasy-flight-games-in-flight-report/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 15:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új kampánykiegészítő érkezik az **Arkham Horror: The Card Game** (magyarul: *Rettegés Arkhamban: A kártyajáték*) kooperatív kártyajátékhoz. A Fantasy Flight Games **The Menagerie of Terror** című dobozát az ICv2 csütörtöki beszámolója szerint 2027. június 25-én kezdik árulni az üzletek, az ajánlott ár 64,99 dollár. A kiadó amerikai webáruházában a termék már 64,99 dolláros áron szerepel.
