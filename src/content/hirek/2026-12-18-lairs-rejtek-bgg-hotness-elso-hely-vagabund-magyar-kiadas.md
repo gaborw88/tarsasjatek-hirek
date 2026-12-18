@@ -1,14 +1,13 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 11:05
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 18. 13:59
+approvedBy: Horányi Zsolt · 2026. 12. 18. 13:59
+chiefApprovedBy: ""
 title: A BoardGameGeek legfelkapottabb játéka lett a Lairs, amely tavasszal Rejtek címmel magyarul is megjelenik
 description: Hónapokig tartó hiány után megérkezett a boltokba a KTBG kétszemélyes kazamataépítő játéka, és az élre ugrott a BGG népszerűségi listáján. Magyarul a Vagabund Kiadó adja ki 2027 tavaszán.
 date: 2026-12-18T12:30:00+01:00
@@ -21,18 +20,18 @@ tags:
   - KTBG
   - BoardGameGeek
 jatekok:
-  - 'Lairs #404883'
+  - "Lairs #404883"
   - "Lairs: Adventurer's Pack #463577"
 magyarCimek: |-
   Lairs: a BGG szerint nincs magyar kiadása (BGG #404883)
   Lairs: Adventurer's Pack: a BGG szerint nincs magyar kiadása (BGG #463577)
-youtube: ''
+youtube: ""
 image: /images/uploads/Lairs.jpg
-imageAlt: ''
-imageCredit: 'Kép: Vagabund Kiadó'
-imageSuggestion: 'Hivatalos magyar dobozkép a Vagabund Kiadó webáruházából: https://jojatekjoaron.hu/wp-content/uploads/2026-lairs-.jpg – javasolt forrásmegjelölés: Kép: Vagabund Kiadó (a december 15-i Vagabund-cikkünkhöz már feltöltöttek egy közös képet, ebből a Rejtek doboza külön is jól mutatna).'
+imageAlt: ""
+imageCredit: "Kép: Vagabund Kiadó"
+imageSuggestion: "Hivatalos magyar dobozkép a Vagabund Kiadó webáruházából: https://jojatekjoaron.hu/wp-content/uploads/2026-lairs-.jpg – javasolt forrásmegjelölés: Kép: Vagabund Kiadó (a december 15-i Vagabund-cikkünkhöz már feltöltöttek egy közös képet, ebből a Rejtek doboza külön is jól mutatna)."
 sources:
-  - name: 'Brettspiel-News.de – Lairs auf Platz 1 der BGG-Hotness: Das Dungeon-Duell kommt endlich bei den Spielenden an'
+  - name: "Brettspiel-News.de – Lairs auf Platz 1 der BGG-Hotness: Das Dungeon-Duell kommt endlich bei den Spielenden an"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16706-lairs-auf-platz-1-der-bgg-hotness-das-dungeon-duell-kommt-endlich-bei-den-spielenden-an
   - name: Vagabund Kiadó webáruház – Lairs/Rejtek
     url: https://jojatekjoaron.hu/termek/lairs-rejtek/
