@@ -342,7 +342,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-27"
+    "ellenorizve": "2026-12-18"
   },
   "Ark Nova": {
     "id": "342942",
@@ -518,6 +518,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-15"
+  },
+  "Behold: Rome": {
+    "id": "431053",
+    "nev": "Behold: Rome",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
   },
   "Birthday Fluxx": {
     "hiba": "nincs találat",
@@ -720,6 +732,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-25"
+  },
+  "Boomtown Builders": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-18"
   },
   "Bowling Dice Kakao Friends": {
     "hiba": "nincs találat",
@@ -1575,7 +1591,7 @@
   },
   "Dark Sun: Edge of Oblivion": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-27"
+    "ellenorizve": "2026-12-18"
   },
   "Defenders of the Realm": {
     "id": "65532",
@@ -1638,7 +1654,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-27"
+    "ellenorizve": "2026-12-18"
   },
   "Disaster Artist": {
     "hiba": "nincs találat",
@@ -2166,6 +2182,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-11"
   },
+  "Farhome": {
+    "id": "483541",
+    "nev": "Farhome",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
+  },
   "Final Titan": {
     "id": "428280",
     "nev": "Final Titan",
@@ -2532,7 +2560,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-11-27"
+    "ellenorizve": "2026-12-18"
   },
   "Gloomhaven": {
     "id": "174430",
@@ -3709,6 +3737,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-14"
   },
+  "Nightbreaker #483351": {
+    "id": "483351",
+    "nev": "Nightbreaker",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
+  },
   "Nokosu Dice #294693": {
     "id": "294693",
     "nev": "Nokosu Dice",
@@ -3719,7 +3759,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-27"
+    "ellenorizve": "2026-12-18"
   },
   "Not Your Grandma's Bingo": {
     "id": "457158",
@@ -4004,6 +4044,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-04"
   },
+  "Pocket Paladin #444915": {
+    "id": "444915",
+    "nev": "Pocket Paladin",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
+  },
   "Pokémon Trading Card Game": {
     "id": "2165",
     "nev": "Pokémon Trading Card Game",
@@ -4280,6 +4332,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-07"
+  },
+  "Rome: Fate of an Empire": {
+    "id": "418542",
+    "nev": "Rome: Fate of an Empire",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
   },
   "Rooms & Roomies #473557": {
     "id": "473557",
@@ -4668,7 +4732,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-27"
+    "ellenorizve": "2026-12-18"
   },
   "Tempo": {
     "id": "341501",
@@ -5418,7 +5482,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-27"
+    "ellenorizve": "2026-12-18"
   },
   "Waddle #435360": {
     "id": "435360",

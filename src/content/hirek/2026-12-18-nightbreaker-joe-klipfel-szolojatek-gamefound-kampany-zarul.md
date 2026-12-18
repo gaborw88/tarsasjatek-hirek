@@ -32,6 +32,14 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 07:07
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Nightbreaker: a BGG szerint nincs magyar kiadása (BGG #483351)
+  Pocket Paladin: a BGG szerint nincs magyar kiadása (BGG #444915)
+  Farhome: a BGG szerint nincs magyar kiadása (BGG #483541)
+  Behold: Rome: a BGG szerint nincs magyar kiadása (BGG #431053)
+  Boomtown Builders: nem található a BGG-n – nézd meg kézzel
+  Rome: Fate of an Empire: a BGG szerint nincs magyar kiadása (BGG #418542)
+  Gloomhaven: Buttons & Bugs → Homályrév: Apró kalandok (Gémklub, 2025; BGG #393672)
 ---
 
 Az egyszemélyes társasjátékokra szakosodott amerikai Best With 1 Games egy hónapon át futó Gamefound-kampánnyal mutatott be négy új szólójátékot. A **Joe Klipfel Presents [Solo Game of the Month]** néven futó projekt december 19-én, szombaton reggel (magyar idő szerint 6 órakor) zárul. A német Brettspiel-News.de csütörtöki beszámolója szerint a kampány addig 173 730 dollárt gyűjtött 2708 támogatótól. Az 5000 dolláros alapcélt alig hat perc alatt érte el.
