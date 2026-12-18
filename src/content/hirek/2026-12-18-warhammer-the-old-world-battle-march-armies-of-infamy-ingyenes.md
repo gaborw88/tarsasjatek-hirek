@@ -2,22 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Hat ingyenes tematikus sereggel bővült a Warhammer: The Old World Battle March játékmódja"
 description: "A Games Workshop karácsonyi visszaszámlálásában december 12-én és 17-én összesen hat új, ingyen letölthető Army of Infamy-listát tett közzé a Warhammer: The Old World gyorsabb, kisebb léptékű Battle March játékmódjához."
 date: 2026-12-18T19:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Miniatűrjátékok", "Games Workshop", "Warhammer"]
-jatekok: ["Warhammer: The Old World"]
+author: Szerkesztőség
+tags:
+  - Miniatűrjátékok
+  - Games Workshop
+  - Warhammer
+jatekok:
+  - "Warhammer: The Old World"
 imageSuggestion: "Hivatalos kép a Warhammer Community cikkéből: https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-2-share-39at3btl8w.jpg (cikk: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/) – javasolt forrásmegjelölés: Kép: Games Workshop. (Felhasználás előtt érdemes ellenőrizni a Games Workshop sajtóképekre vonatkozó feltételeit.)"
 sources:
   - name: "Warhammer Community – Christmas Countdown 12: New Armies of Infamy march on the Old World"
-    url: "https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world/"
+    url: https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world/
   - name: "Warhammer Community – Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes"
-    url: "https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/"
+    url: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/
   - name: "Wargamer – Timothy Linward: Warhammer: The Old World's free Battle March updates are perfect fun-first design"
-    url: "https://www.wargamer.com/warhammer-the-old-world/winter-2026-battle-march"
+    url: https://www.wargamer.com/warhammer-the-old-world/winter-2026-battle-march
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 18:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Games Workshop idei karácsonyi visszaszámlálásának két napján is a **Warhammer: The Old World** játékosai kaptak ajándékot: december 12-én és 17-én összesen hat új, ingyen letölthető **Army of Infamy**, azaz tematikus seregváltozat jelent meg a fantasy-csatajáték **Battle March** játékmódjához. A kiadó szerint a szabályok a Warhammer Community oldaláról tölthetők le.
