@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Két kiadó, egy albínó császár: februárban indul az első új Elric-szerepjáték kampánya"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 19:03
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Két kiadó, egy albínó császár: februárban indul az első új Elric-szerepjáték kampánya'
 description: Február 16-án indul a BackerKiten a Legends of Stormbringer, a Free League szerepjátéka Michael Moorcock Elric-regényei alapján. Nyáron a Goodman Games is kampányt indít a saját Elric-játékára.
 date: 2026-12-17T19:05:00+01:00
 type: gyujtott
@@ -17,9 +23,19 @@ jatekok:
   - Legends of Stormbringer
   - Elric Role Playing Game
   - Dragonbane
-  - "Stormbringer #37800"
+  - 'Stormbringer #37800'
   - Dungeon Crawl Classics
-imageSuggestion: "A kiadó hivatalos kampányképe a BackerKit-oldal tetején: https://www.backerkit.com/c/projects/free-league-publishing/legends-of-stormbringer-roleplaying-in-the-world-of-elric/pre-launch – javasolt forrásmegjelölés: Kép: Free League Publishing"
+magyarCimek: |-
+  Legends of Stormbringer: nem található a BGG-n – nézd meg kézzel
+  Elric Role Playing Game: nem található a BGG-n – nézd meg kézzel
+  Dragonbane: nem található a BGG-n – nézd meg kézzel
+  Stormbringer: a BGG szerint nincs magyar kiadása (BGG #37800)
+  Dungeon Crawl Classics: nem található a BGG-n – nézd meg kézzel
+youtube: ''
+image: /images/uploads/Legend of Stormbringer.jpg
+imageAlt: ''
+imageCredit: 'Kép: Free League Publishing'
+imageSuggestion: 'A kiadó hivatalos kampányképe a BackerKit-oldal tetején: https://www.backerkit.com/c/projects/free-league-publishing/legends-of-stormbringer-roleplaying-in-the-world-of-elric/pre-launch – javasolt forrásmegjelölés: Kép: Free League Publishing'
 sources:
   - name: Games Press – Legends of Stormbringer Coming to BackerKit in February (a Free League közleménye)
     url: https://www.gamespress.com/en-US/Legends-of-Stormbringer-Coming-to-BackerKit-in-February
@@ -33,15 +49,6 @@ sources:
     url: https://www.wargamer.com/legends-of-stormbringer/elric-ttrpgs
   - name: Games Press – Free League Announces Legends of Stormbringer RPG (2026. május)
     url: https://www.gamespress.com/Free-League-Announces-Legends-of-Stormbringer-RPG-Based-On-Dragonbane-
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 19:03
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Legends of Stormbringer: nem található a BGG-n – nézd meg kézzel
-  Elric Role Playing Game: nem található a BGG-n – nézd meg kézzel
-  Dragonbane: nem található a BGG-n – nézd meg kézzel
-  Stormbringer: a BGG szerint nincs magyar kiadása (BGG #37800)
-  Dungeon Crawl Classics: nem található a BGG-n – nézd meg kézzel
 ---
 
 Megvan a kampány kezdőnapja: **2027. február 16-án** indul a BackerKit közösségi finanszírozási oldalon a **Legends of Stormbringer**. A svéd Free League Publishing szerepjátéka Michael Moorcock fantasyregényei alapján készül. Főhőse Elric, Melniboné császára, akinek fekete kardjában, a Stormbringerben lelkekre éhes démon lakik.
