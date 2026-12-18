@@ -1,5 +1,5 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
@@ -7,14 +7,13 @@ egyeztetes:
   - uzenet: |-
       A képeket a Wikipédián találtam és csináltam belőle egy összeállítást.
       https://en.wikipedia.org/wiki/Base_Set_%28Pok%C3%A9mon%29
-    szerzo: ''
-    ido: ''
+    szerzo: Horányi Zsolt
+    ido: 2026. 12. 18. 12:52
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
-approvedBy: ''
-chiefApprovedBy: ''
-title: '1,375 millió dollár egy bontatlan Pokémon-dobozért: két hét alatt dőlt meg a rekord'
+lastEditedBy: Horányi Zsolt · 2026. 12. 18. 12:52
+approvedBy: Horányi Zsolt · 2026. 12. 18. 12:52
+chiefApprovedBy: ""
+title: "1,375 millió dollár egy bontatlan Pokémon-dobozért: két hét alatt dőlt meg a rekord"
 description: A Heritage Auctions december 11-én adott el egy 1999-es, első kiadású Base Set boosterdobozt. Két héttel korábban a Goldinnál egy ugyanilyen doboz még 1,17 millió dollárért kelt el.
 date: 2026-12-17T15:05:00+01:00
 type: gyujtott
@@ -26,23 +25,24 @@ tags:
   - Heritage Auctions
 jatekok:
   - Pokémon Trading Card Game
-magyarCimek: 'Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)'
-youtube: ''
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
+youtube: ""
 image: /images/uploads/Pokemon Base Set 1999 Wikipedia pics.jpg
-imageAlt: ''
-imageCredit: 'Kép: Wikipedia'
-imageSuggestion: 'Gyűjtői piaci hír, szabadon használható hivatalos sajtókép nincs (a cikkek az aukciósház fotóit közlik). Megoldás: képet kérni a Heritage Auctions sajtóosztályától – kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Wikipedia"
+imageSuggestion: "Gyűjtői piaci hír, szabadon használható hivatalos sajtókép nincs (a cikkek az aukciósház fotóit közlik). Megoldás: képet kérni a Heritage Auctions sajtóosztályától – kép nélkül is rendben van."
 sources:
-  - name: 'Wargamer – Timothy Linward: Ancient Pokémon TCG booster box sells for $1.375 million'
+  - name: "Wargamer – Timothy Linward: Ancient Pokémon TCG booster box sells for $1.375 million"
     url: https://www.wargamer.com/pokemon-trading-card-game/sealed-base-set-auction
-  - name: 'Boing Boing – Mark Frauenfelder: Pikachu Illustrator card sells for $1,687,500 at Heritage'
+  - name: "Boing Boing – Mark Frauenfelder: Pikachu Illustrator card sells for $1,687,500 at Heritage"
     url: https://boingboing.net/2026/12/15/pikachu-illustrator-heritage.html
-  - name: 'Sports Illustrated – Lucas Mast: $4 Million Art Academy Pikachu Leads a $10.2 Million Week in TCG Sales'
+  - name: "Sports Illustrated – Lucas Mast: $4 Million Art Academy Pikachu Leads a $10.2 Million Week in TCG Sales"
     url: https://www.si.com/collectibles/4-million-art-academy-pikachu-leads-a-10-2-million-week-in-tcg-sales
   - name: Dexerto – Pikachu card drawn by fan on Nintendo 3DS sells for over $4 million
     url: https://www.dexerto.com/pokemon/pikachu-card-drawn-by-fan-on-nintendo-3ds-sells-for-over-4-million-3435169/
-  - name: 'Stupid Dope – Mason Cash: Sealed Pokémon 1st Edition Booster Box Record'
+  - name: "Stupid Dope – Mason Cash: Sealed Pokémon 1st Edition Booster Box Record"
     url: https://stupiddope.com/2026/12/sealed-1999-pokemon-1st-edition-booster-box-breaks-the-sealed-record-at-goldin-after-33-bids/
+jelzes: 💬 1
 ---
 
 1 375 000 dollárért kelt el december 11-én a Heritage Auctions árverésén egy bontatlan doboz Pokémon-kártya. A doboz a Pokémon gyűjtögetős kártyajáték első nyugati szettjéből, az 1999 januárjában megjelent **Base Setből** való, annak is az első kiadásából. A Wargamer szerint a megjelenése óta az eredeti fóliájában lehetett.
