@@ -2,22 +2,36 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Havonta egy szólójáték: 170 ezer dollár fölött jár Joe Klipfel Gamefound-kampánya"
-description: "Szombat reggel zárul a Best With 1 Games négy egyszemélyes játékot kínáló kampánya. A csomag fő darabja a Nightbreaker, a tavalyi Pocket Paladin továbbfejlesztett változata."
+description: Szombat reggel zárul a Best With 1 Games négy egyszemélyes játékot kínáló kampánya. A csomag fő darabja a Nightbreaker, a tavalyi Pocket Paladin továbbfejlesztett változata.
 date: 2026-12-18T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gamefound", "Best With 1 Games", "Szólójátékok"]
-jatekok: ["Nightbreaker #483351", "Pocket Paladin #444915", "Farhome", "Behold: Rome", "Boomtown Builders", "Rome: Fate of an Empire", "Gloomhaven: Buttons & Bugs"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gamefound
+  - Best With 1 Games
+  - Szólójátékok
+jatekok:
+  - "Nightbreaker #483351"
+  - "Pocket Paladin #444915"
+  - Farhome
+  - "Behold: Rome"
+  - Boomtown Builders
+  - "Rome: Fate of an Empire"
+  - "Gloomhaven: Buttons & Bugs"
 imageSuggestion: "A kiadó saját Gamefound-kampányoldalának képei: https://gamefound.com/en/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month – javasolt forrásmegjelölés: Kép: Best With 1 Games. (Az oldalt most nem sikerült megnyitni, ezért feltöltés előtt nézd meg, melyik kép való a cikkhez – legjobb a Nightbreaker dobozképe.)"
 sources:
   - name: "Brettspiel-News.de – Daniel Krause: Nightbreaker: Aus Pocket Paladin wird ein Solo-Abenteuer für den Feierabend"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16716-nightbreaker-aus-pocket-paladin-wird-ein-solo-abenteuer-f-r-den-feierabend"
-  - name: "Board Game Quest – Crowdfunding Campaigns of the Week – 12/14/26"
-    url: "https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-14-26/"
-  - name: "Gamefound – Joe Klipfel Presents [Solo Game of the Month]"
-    url: "https://gamefound.com/en/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16716-nightbreaker-aus-pocket-paladin-wird-ein-solo-abenteuer-f-r-den-feierabend
+  - name: Board Game Quest – Crowdfunding Campaigns of the Week – 12/14/26
+    url: https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-14-26/
+  - name: Gamefound – Joe Klipfel Presents [Solo Game of the Month]
+    url: https://gamefound.com/en/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 07:07
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az egyszemélyes társasjátékokra szakosodott amerikai Best With 1 Games egy hónapon át futó Gamefound-kampánnyal mutatott be négy új szólójátékot. A **Joe Klipfel Presents [Solo Game of the Month]** néven futó projekt december 19-én, szombaton reggel (magyar idő szerint 6 órakor) zárul. A német Brettspiel-News.de csütörtöki beszámolója szerint a kampány addig 173 730 dollárt gyűjtött 2708 támogatótól. Az 5000 dolláros alapcélt alig hat perc alatt érte el.
