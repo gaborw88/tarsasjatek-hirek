@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 18. 13:35
 approvedBy: Horányi Zsolt · 2026. 12. 18. 13:35
-chiefApprovedBy: ""
-title: "Két kiadó, egy albínó császár: februárban indul az első új Elric-szerepjáték kampánya"
+chiefApprovedBy: ''
+title: 'Két kiadó, egy albínó császár: februárban indul az első új Elric-szerepjáték kampánya'
 description: Február 16-án indul a BackerKiten a Legends of Stormbringer, a Free League szerepjátéka Michael Moorcock Elric-regényei alapján. Nyáron a Goodman Games is kampányt indít a saját Elric-játékára.
 date: 2026-12-17T19:05:00+01:00
 type: gyujtott
@@ -22,7 +23,7 @@ jatekok:
   - Legends of Stormbringer
   - Elric Role Playing Game
   - Dragonbane
-  - "Stormbringer #37800"
+  - 'Stormbringer #37800'
   - Dungeon Crawl Classics
 magyarCimek: |-
   Legends of Stormbringer: nem található a BGG-n – nézd meg kézzel
@@ -30,11 +31,11 @@ magyarCimek: |-
   Dragonbane: nem található a BGG-n – nézd meg kézzel
   Stormbringer: a BGG szerint nincs magyar kiadása (BGG #37800)
   Dungeon Crawl Classics: nem található a BGG-n – nézd meg kézzel
-youtube: ""
+youtube: ''
 image: /images/uploads/Legend of Stormbringer.jpg
-imageAlt: ""
-imageCredit: "Kép: Free League Publishing"
-imageSuggestion: "A kiadó hivatalos kampányképe a BackerKit-oldal tetején: https://www.backerkit.com/c/projects/free-league-publishing/legends-of-stormbringer-roleplaying-in-the-world-of-elric/pre-launch – javasolt forrásmegjelölés: Kép: Free League Publishing"
+imageAlt: ''
+imageCredit: 'Kép: Free League Publishing'
+imageSuggestion: 'A kiadó hivatalos kampányképe a BackerKit-oldal tetején: https://www.backerkit.com/c/projects/free-league-publishing/legends-of-stormbringer-roleplaying-in-the-world-of-elric/pre-launch – javasolt forrásmegjelölés: Kép: Free League Publishing'
 sources:
   - name: Games Press – Legends of Stormbringer Coming to BackerKit in February (a Free League közleménye)
     url: https://www.gamespress.com/en-US/Legends-of-Stormbringer-Coming-to-BackerKit-in-February
