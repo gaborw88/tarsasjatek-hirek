@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 19. 02:03"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 18. 13:05
+published: true
+publishedAt: 2026-12-19T01:03:27.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 19. 00:52
 approvedBy: Horányi Zsolt · 2026. 12. 18. 13:05
-chiefApprovedBy: ''
-title: 'Álláshirdetés árulkodik: új gyűjtögetős kártyajátékon kezd dolgozni a Disney Lorcana stúdiója'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 19. 00:52
+title: "Álláshirdetés árulkodik: új gyűjtögetős kártyajátékon kezd dolgozni a Disney Lorcana stúdiója"
 description: A Ravensburger vezető játéktervezőt keres egy vadonatúj gyűjtögetős kártyajátékhoz. Az alapjául szolgáló márka titkos, a hirdetésből csak annyi derül ki, hogy a fantasztikum világából való.
 date: 2026-12-17T19:10:00+01:00
 type: gyujtott
@@ -21,17 +21,17 @@ tags:
   - Gyűjtögetős kártyajátékok
 jatekok:
   - Disney Lorcana
-  - 'Magic: The Gathering'
+  - "Magic: The Gathering"
 magyarCimek: |-
   Disney Lorcana: a BGG szerint nincs magyar kiadása (BGG #369646)
   Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
-youtube: ''
+youtube: ""
 image: /images/uploads/Disney Lorcana logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: Ravensburger'
-imageSuggestion: 'Az új játékról hivatalos kép még nincs. Megoldás lehet a Ravensburger logója a cég sajtóoldaláról vagy egy Disney Lorcana-sajtókép a kiadótól kérve (javasolt forrásmegjelölés: Kép: Ravensburger) – kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Ravensburger"
+imageSuggestion: "Az új játékról hivatalos kép még nincs. Megoldás lehet a Ravensburger logója a cég sajtóoldaláról vagy egy Disney Lorcana-sajtókép a kiadótól kérve (javasolt forrásmegjelölés: Kép: Ravensburger) – kép nélkül is rendben van."
 sources:
-  - name: 'Wargamer – Timothy Linward: Disney Lorcana creator reveals a mysterious new TCG'
+  - name: "Wargamer – Timothy Linward: Disney Lorcana creator reveals a mysterious new TCG"
     url: https://www.wargamer.com/disney-lorcana/new-tcg-at-ravensburger
   - name: Wikipedia – Disney Lorcana (háttér)
     url: https://en.wikipedia.org/wiki/Disney_Lorcana
