@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Gyümölcslé a kávé után, zsiráf a kormány élén: hét játékkal készül 2027-re a Korea Boardgames"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Gyümölcslé a kávé után, zsiráf a kormány élén: hét játékkal készül 2027-re a Korea Boardgames'
 description: Gyerekváltozatot kap a Coffee Rush, és visszatér a pirítósdobáló Crazy Toaster. A koreai kiadó hét játékot mutat be februárban a nürnbergi játékvásáron.
 date: 2026-12-17T15:05:00+01:00
 type: gyujtott
@@ -16,20 +22,13 @@ tags:
 jatekok:
   - Juice Rush
   - Coffee Rush
-  - "Coffee Rush: Winter"
+  - 'Coffee Rush: Winter'
   - King of the Savannah
   - Fantastra
   - 21 Valhalla
   - Bowling Dice Kakao Friends
   - OUTchu!
   - Crazy Toaster
-imageSuggestion: "Szabadon használható hivatalos képet még nem találtunk az új játékokról (a Board Game Beat képeit ne vegyük át). Kérj képet a Korea Boardgamestől – javasolt forrásmegjelölés: Kép: Korea Boardgames. Kép nélkül is rendben van."
-sources:
-  - name: "Board Game Beat – W. Eric Martin: Bowl with Friends, Avoid Fenrir, and Make a Giraffe Head of the Government"
-    url: https://www.wericmartin.com/korea-boardgames-juice-rush-fantastra-21-valhalla/
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
-approvedBy: ""
-chiefApprovedBy: ""
 magyarCimek: |-
   Juice Rush: nem található a BGG-n – nézd meg kézzel
   Coffee Rush → Café Barista (Gémklub, 2023; BGG #377061)
@@ -40,13 +39,21 @@ magyarCimek: |-
   Bowling Dice Kakao Friends: nem található a BGG-n – nézd meg kézzel
   OUTchu!: a BGG szerint nincs magyar kiadása (BGG #467317, bizonytalan találat – ellenőrizd, jó játék-e)
   Crazy Toaster: a BGG szerint nincs magyar kiadása (BGG #171774)
+youtube: ''
+image: /images/uploads/Korea Board Games logo.jpg
+imageAlt: ''
+imageCredit: 'Kép: Korea Boardgames'
+imageSuggestion: 'Szabadon használható hivatalos képet még nem találtunk az új játékokról (a Board Game Beat képeit ne vegyük át). Kérj képet a Korea Boardgamestől – javasolt forrásmegjelölés: Kép: Korea Boardgames. Kép nélkül is rendben van.'
+sources:
+  - name: 'Board Game Beat – W. Eric Martin: Bowl with Friends, Avoid Fenrir, and Make a Giraffe Head of the Government'
+    url: https://www.wericmartin.com/korea-boardgames-juice-rush-fantastra-21-valhalla/
 ---
 
 Hét játékot visz a Korea Boardgames a 2027-es nürnbergi Spielwarenmessére, amelyet február első hetében tartanak. A kínálatot W. Eric Martin, a Board Game Beat szerzője mutatta be. A kiadó a Gen Conra és az esseni SPIEL-re további újdonságokat is tervez.
 
 ## Juice Rush: kávézó helyett gyümölcslé
 
-A legismertebb név a Coffee Rush családjából érkezik. A **Juice Rush** Euijin Han 2023-as kávézós játékának gyerekváltozata: a vendégek által kért italokhoz kell összegyűjteni a hozzávalókat. A gyümölcsökből a többieknek is jut, de aki gyűjt, az többet tarthat meg magának. A sorozat téli változata [magyarul is megjelent](/hirek/2026-11-16-coffee-rush-teli-kiadas-gemklub/) a Gémklubnál, Coffee Rush: Téli kiadás címmel.
+A legismertebb név a Coffee Rush családjából érkezik. A **Juice Rush** Euijin Han 2023-as kávézós játékának gyerekváltozata, ahol a vendégek által kért italokhoz kell összegyűjteni a hozzávalókat. A gyümölcsökből a többieknek is jut, de aki gyűjt, az többet tarthat meg magának. A sorozat téli változata [magyarul is megjelent](/hirek/2026-11-16-coffee-rush-teli-kiadas-gemklub/) a Gémklubnál, Coffee Rush: Téli kiadás címmel.
 
 ## Választás a szavannán
 
@@ -57,6 +64,6 @@ A legismertebb név a Coffee Rush családjából érkezik. A **Juice Rush** Euij
 
 ## Két régebbi játék új piacon
 
-Az **OUTchu!** Soma Aoyagi 2–8 fős partijátéka, amely 2026-ban Japánban már megjelent. A Korea Boardgames most Koreában és az angol nyelvű piacokon adja ki. Ismerős lehet a **Crazy Toaster** is: ebben egy műanyag pirítóból kirepülő kenyérszeleteket kell elkapni. Először 2013-ban jelent meg, Trap'Tartine címmel.
+Az **OUTchu!** Soma Aoyagi 2–8 fős partijátéka, amely 2026-ban Japánban már megjelent. A Korea Boardgames most Koreában és az angol nyelvű piacokon adja ki. Ismerős lehet a **Crazy Toaster** is,  amiben egy műanyag pirítóból kirepülő kenyérszeleteket kell elkapni. Először 2013-ban jelent meg, Trap'Tartine címmel.
 
 A hét játék magyar kiadásáról egyelőre nem találtunk bejelentést.
