@@ -1,9 +1,15 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Apja utolsó ügyét zárja le a játékos: ma éjjel ér véget a Storyfold: Buried Truths kampánya"
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 11:05
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Apja utolsó ügyét zárja le a játékos: ma éjjel ér véget a Storyfold: Buried Truths kampánya'
 description: Az Open Owl Studios egyszemélyes nyomozós játéka a 25 ezer kanadai dolláros cél tizenötszörösét gyűjtötte össze a Kickstarteren. Az utolsó napon német kiadás és keményfedeles változat is bekerült a kínálatba.
 date: 2026-12-18T12:00:00+01:00
 type: gyujtott
@@ -14,22 +20,23 @@ tags:
   - Open Owl Studios
   - Szólójátékok
 jatekok:
-  - "Storyfold: Buried Truths #478370"
-  - "Storyfold: Wildwoods #425505"
-imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldaláról: https://www.kickstarter.com/projects/openowlstudios/storyfold-buried-truths (a kampány fő képe) – javasolt forrásmegjelölés: Kép: Open Owl Studios"
-sources:
-  - name: "Kickstarter – Storyfold: Buried Truths (Open Owl Studios)"
-    url: https://www.kickstarter.com/projects/openowlstudios/storyfold-buried-truths
-  - name: "Brettspiel-News.de – Storyfold: Buried Truths kommt auf Deutsch – auch als Hardcover"
-    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16721-storyfold-buried-truths-kommt-auf-deutsch-auch-als-hardcover
-  - name: "Cards Realm – Storyfold: Buried Truths Surpasses Kickstarter Goal"
-    url: https://board.cardsrealm.com/en-us/articles/storyfold-buried-truths-surpasses-kickstarter-goal
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 11:05
-approvedBy: ""
-chiefApprovedBy: ""
+  - 'Storyfold: Buried Truths #478370'
+  - 'Storyfold: Wildwoods #425505'
 magyarCimek: |-
   Storyfold: Buried Truths: a BGG szerint nincs magyar kiadása (BGG #478370)
   Storyfold: Wildwoods → Storyfold: Árnyrengeteg (Reflexshop, 2026; BGG #425505)
+youtube: ''
+image: /images/uploads/Storyfold Buried Truth.jpg
+imageAlt: ''
+imageCredit: 'Kép: Open Owl Studios'
+imageSuggestion: 'Hivatalos kép a kiadó saját Kickstarter-kampányoldaláról: https://www.kickstarter.com/projects/openowlstudios/storyfold-buried-truths (a kampány fő képe) – javasolt forrásmegjelölés: Kép: Open Owl Studios'
+sources:
+  - name: 'Kickstarter – Storyfold: Buried Truths (Open Owl Studios)'
+    url: https://www.kickstarter.com/projects/openowlstudios/storyfold-buried-truths
+  - name: 'Brettspiel-News.de – Storyfold: Buried Truths kommt auf Deutsch – auch als Hardcover'
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16721-storyfold-buried-truths-kommt-auf-deutsch-auch-als-hardcover
+  - name: 'Cards Realm – Storyfold: Buried Truths Surpasses Kickstarter Goal'
+    url: https://board.cardsrealm.com/en-us/articles/storyfold-buried-truths-surpasses-kickstarter-goal
 ---
 
 A magyar idő szerint péntekről szombatra virradó éjfélkor zárul a **Storyfold: Buried Truths** Kickstarter-kampánya. A kanadai **Open Owl Studios** egyszemélyes nyomozós játéka 25 ezer kanadai dolláros céllal indult november 24-én, és pénteken reggelre már nagyjából 377 ezer kanadai dollárt (mintegy 3200 támogatótól) gyűjtött, vagyis a kitűzött összeg tizenötszörösét. A célt az indulás után 24 percen belül elérte.
