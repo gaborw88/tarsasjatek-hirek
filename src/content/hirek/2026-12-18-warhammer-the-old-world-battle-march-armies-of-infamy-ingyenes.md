@@ -25,6 +25,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 18:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Warhammer: The Old World: a BGG szerint nincs magyar kiadása (BGG #411400)"
 ---
 
 A Games Workshop idei karácsonyi visszaszámlálásának két napján is a **Warhammer: The Old World** játékosai kaptak ajándékot: december 12-én és 17-én összesen hat új, ingyen letölthető **Army of Infamy**, azaz tematikus seregváltozat jelent meg a fantasy-csatajáték **Battle March** játékmódjához. A kiadó szerint a szabályok a Warhammer Community oldaláról tölthetők le.
