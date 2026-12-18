@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 15:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)"
 ---
 
 Új kampánykiegészítő érkezik az **Arkham Horror: The Card Game** (magyarul: *Rettegés Arkhamban: A kártyajáték*) kooperatív kártyajátékhoz. A Fantasy Flight Games **The Menagerie of Terror** című dobozát az ICv2 csütörtöki beszámolója szerint 2027. június 25-én kezdik árulni az üzletek, az ajánlott ár 64,99 dollár. A kiadó amerikai webáruházában a termék már 64,99 dolláros áron szerepel.
