@@ -24,6 +24,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "DC Heroes Role-Playing Game: nem található a BGG-n – nézd meg kézzel"
 ---
 
 Nagy adag szuperhős-szerepjátékkal érkezik a boltokba 2027 elején a Cryptozoic Entertainment: az amerikai kiadó februárban kereskedelmi forgalomba hozza a **DC Heroes Role-Playing Game** felújított kiadását – számolt be róla az ICv2 iparági hírportál. A Cryptozoic nemrég a [Conan-pakliépítő játékának januári megjelenését](/hirek/2026-12-13-conan-the-barbarian-deck-building-game-cryptozoic-2027-januar/) is bejelentette.
