@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 11:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Storyfold: Buried Truths: a BGG szerint nincs magyar kiadása (BGG #478370)
+  Storyfold: Wildwoods → Storyfold: Árnyrengeteg (Reflexshop, 2026; BGG #425505)
 ---
 
 A magyar idő szerint péntekről szombatra virradó éjfélkor zárul a **Storyfold: Buried Truths** Kickstarter-kampánya. A kanadai **Open Owl Studios** egyszemélyes nyomozós játéka 25 ezer kanadai dolláros céllal indult november 24-én, és pénteken reggelre már nagyjából 377 ezer kanadai dollárt (mintegy 3200 támogatótól) gyűjtött, vagyis a kitűzött összeg tizenötszörösét. A célt az indulás után 24 percen belül elérte.

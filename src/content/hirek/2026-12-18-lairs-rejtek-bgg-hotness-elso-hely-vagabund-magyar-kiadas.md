@@ -26,6 +26,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 11:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Lairs: a BGG szerint nincs magyar kiadása (BGG #404883)
+  Lairs: Adventurer's Pack: a BGG szerint nincs magyar kiadása (BGG #463577)
 ---
 
 A kanadai **KTBG** (Kids Table Board Gaming) kétszemélyes játéka, a **Lairs** (magyarul: Rejtek) a héten a BoardGameGeek népszerűségi listájának, a „Hotness”-nek az élére került. A lista azt mutatja, mely játékok oldalait nézik és keresik a legtöbben az oldalon, így jól jelzi, mi foglalkoztatja éppen a játékosokat.

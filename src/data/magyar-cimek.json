@@ -3098,6 +3098,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-15"
   },
+  "Lairs #404883": {
+    "id": "404883",
+    "nev": "Lairs",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
+  },
+  "Lairs: Adventurer's Pack #463577": {
+    "id": "463577",
+    "nev": "Lairs: Adventurer&#039;s Pack",
+    "tipus": "boardgameexpansion",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
+  },
   "LAND&SEA Tactical Miniatures Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
@@ -4670,6 +4694,41 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-14"
+  },
+  "Storyfold: Buried Truths #478370": {
+    "id": "478370",
+    "nev": "Storyfold: Buried Truths",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
+  },
+  "Storyfold: Wildwoods #425505": {
+    "id": "425505",
+    "nev": "Storyfold: Wildwoods",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Storyfold: Árnyrengeteg"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-18"
   },
   "Sword World 2.5": {
     "hiba": "nincs találat",
