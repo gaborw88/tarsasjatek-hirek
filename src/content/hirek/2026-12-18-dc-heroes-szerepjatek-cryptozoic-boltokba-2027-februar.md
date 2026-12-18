@@ -2,20 +2,28 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Negyven év szuperhős-szerepjáték egyszerre: februárban boltokba kerül a DC Heroes RPG teljes archívuma"
 description: "A Cryptozoic Entertainment 2027 februárjában a kereskedelmi forgalomba is kiadja a DC Heroes Role-Playing Game felújított kiadását: két alapdobozt, nyolc tokos könyvgyűjteményt és öt kockakészletet. A termékeket korábban csak a 2024-es Kickstarter-kampány támogatói kaphatták meg."
 date: 2026-12-18T23:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Szerepjáték", "Cryptozoic Entertainment", "DC", "Kiadói hírek"]
-jatekok: ["DC Heroes Role-Playing Game"]
+author: Szerkesztőség
+tags:
+  - Szerepjáték
+  - Cryptozoic Entertainment
+  - DC
+  - Kiadói hírek
+jatekok:
+  - DC Heroes Role-Playing Game
 imageSuggestion: "Hivatalos kép a Cryptozoic saját sajtóközleményéből (2024-es Kickstarter-bejelentés): https://cryptozoic.com/cdn/shop/articles/unnamed_f26200c8-431c-4841-829a-80b996954b58_1204x630.jpg?v=1731951066 – javasolt forrásmegjelölés: Kép: Cryptozoic Entertainment. (A boltokba kerülő termékekről friss hivatalos képet a kiadótól lehet kérni.)"
 sources:
-  - name: "ICv2 – Cryptozoic Entertainment Sends Massive Wave of 'DC Heroes RPG' Books to Retail"
-    url: "https://icv2.com/articles/news/view/64135/cryptozoic-entertainment-sends-massive-wave-dc-heroes-rpg-books-retail"
-  - name: "Cryptozoic Entertainment – Cryptozoic and Warner Bros. Discovery Global Consumer Products Announce Kickstarter for DC Heroes Role-Playing Game 40th Anniversary"
-    url: "https://cryptozoic.com/blogs/articles/dc-heroes-kickstarter"
+  - name: ICv2 – Cryptozoic Entertainment Sends Massive Wave of 'DC Heroes RPG' Books to Retail
+    url: https://icv2.com/articles/news/view/64135/cryptozoic-entertainment-sends-massive-wave-dc-heroes-rpg-books-retail
+  - name: Cryptozoic Entertainment – Cryptozoic and Warner Bros. Discovery Global Consumer Products Announce Kickstarter for DC Heroes Role-Playing Game 40th Anniversary
+    url: https://cryptozoic.com/blogs/articles/dc-heroes-kickstarter
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 22:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Nagy adag szuperhős-szerepjátékkal érkezik a boltokba 2027 elején a Cryptozoic Entertainment: az amerikai kiadó februárban kereskedelmi forgalomba hozza a **DC Heroes Role-Playing Game** felújított kiadását – számolt be róla az ICv2 iparági hírportál. A Cryptozoic nemrég a [Conan-pakliépítő játékának januári megjelenését](/hirek/2026-12-13-conan-the-barbarian-deck-building-game-cryptozoic-2027-januar/) is bejelentette.
