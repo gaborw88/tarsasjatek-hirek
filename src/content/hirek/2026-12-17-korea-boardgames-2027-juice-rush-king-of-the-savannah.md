@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 15:05
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Gyümölcslé a kávé után, zsiráf a kormány élén: hét játékkal készül 2027-re a Korea Boardgames'
+lastEditedBy: Horányi Zsolt · 2026. 12. 18. 13:20
+approvedBy: Horányi Zsolt · 2026. 12. 18. 13:20
+chiefApprovedBy: ""
+title: "Gyümölcslé a kávé után, zsiráf a kormány élén: hét játékkal készül 2027-re a Korea Boardgames"
 description: Gyerekváltozatot kap a Coffee Rush, és visszatér a pirítósdobáló Crazy Toaster. A koreai kiadó hét játékot mutat be februárban a nürnbergi játékvásáron.
 date: 2026-12-17T15:05:00+01:00
 type: gyujtott
@@ -22,7 +21,7 @@ tags:
 jatekok:
   - Juice Rush
   - Coffee Rush
-  - 'Coffee Rush: Winter'
+  - "Coffee Rush: Winter"
   - King of the Savannah
   - Fantastra
   - 21 Valhalla
@@ -39,13 +38,13 @@ magyarCimek: |-
   Bowling Dice Kakao Friends: nem található a BGG-n – nézd meg kézzel
   OUTchu!: a BGG szerint nincs magyar kiadása (BGG #467317, bizonytalan találat – ellenőrizd, jó játék-e)
   Crazy Toaster: a BGG szerint nincs magyar kiadása (BGG #171774)
-youtube: ''
+youtube: ""
 image: /images/uploads/Korea Board Games logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: Korea Boardgames'
-imageSuggestion: 'Szabadon használható hivatalos képet még nem találtunk az új játékokról (a Board Game Beat képeit ne vegyük át). Kérj képet a Korea Boardgamestől – javasolt forrásmegjelölés: Kép: Korea Boardgames. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Korea Boardgames"
+imageSuggestion: "Szabadon használható hivatalos képet még nem találtunk az új játékokról (a Board Game Beat képeit ne vegyük át). Kérj képet a Korea Boardgamestől – javasolt forrásmegjelölés: Kép: Korea Boardgames. Kép nélkül is rendben van."
 sources:
-  - name: 'Board Game Beat – W. Eric Martin: Bowl with Friends, Avoid Fenrir, and Make a Giraffe Head of the Government'
+  - name: "Board Game Beat – W. Eric Martin: Bowl with Friends, Avoid Fenrir, and Make a Giraffe Head of the Government"
     url: https://www.wericmartin.com/korea-boardgames-juice-rush-fantastra-21-valhalla/
 ---
 
