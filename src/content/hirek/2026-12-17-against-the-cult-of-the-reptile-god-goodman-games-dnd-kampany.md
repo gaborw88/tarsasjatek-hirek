@@ -1,14 +1,13 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 17. 23:02
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 18. 13:52
+approvedBy: Horányi Zsolt · 2026. 12. 18. 13:52
+chiefApprovedBy: ""
 title: Negyvennégy év után új szabályokkal tér vissza egy klasszikus D&D-kaland a Goodman Gamestől
 description: A Goodman Games a Wizards of the Coasttal együttműködve dolgozza át az 1982-es Against the Cult of the Reptile God kalandot a D&D mai szabályaira. A kampány 2027 márciusában indul a BackerKiten.
 date: 2026-12-17T23:01:00+01:00
@@ -21,14 +20,14 @@ tags:
   - Közösségi finanszírozás
 jatekok:
   - Dungeons & Dragons
-magyarCimek: 'Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)'
-youtube: ''
+magyarCimek: "Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)"
+youtube: ""
 image: /images/uploads/DD Reptile God.jpg
-imageAlt: ''
-imageCredit: 'Kép: Goodman Games'
-imageSuggestion: 'A kiadó hivatalos kampányképe a BackerKit-oldal tetején: https://www.backerkit.com/c/projects/goodman-games/dungeons-dragons-against-the-cult-of-the-reptile-god/pre-launch – javasolt forrásmegjelölés: Kép: Goodman Games'
+imageAlt: ""
+imageCredit: "Kép: Goodman Games"
+imageSuggestion: "A kiadó hivatalos kampányképe a BackerKit-oldal tetején: https://www.backerkit.com/c/projects/goodman-games/dungeons-dragons-against-the-cult-of-the-reptile-god/pre-launch – javasolt forrásmegjelölés: Kép: Goodman Games"
 sources:
-  - name: 'BackerKit – Dungeons & Dragons: Against the Cult of the Reptile God (a Goodman Games kampányoldala)'
+  - name: "BackerKit – Dungeons & Dragons: Against the Cult of the Reptile God (a Goodman Games kampányoldala)"
     url: https://www.backerkit.com/c/projects/goodman-games/dungeons-dragons-against-the-cult-of-the-reptile-god/pre-launch
   - name: ICv2 – Goodman Games Partners with Wizards of the Coast to Revive 'AD&D' Module for 'D&D 5.5E'
     url: https://icv2.com/articles/news/view/64132/goodman-games-partners-wizards-coast-revive-ad-d-module-d-d-5-5e
