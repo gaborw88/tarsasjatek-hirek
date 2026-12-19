@@ -1,10 +1,16 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Hat ingyenes tematikus sereggel bővült a Warhammer: The Old World Battle March játékmódja"
-description: "A Games Workshop karácsonyi visszaszámlálásában december 12-én és 17-én összesen hat új, ingyen letölthető Army of Infamy-listát tett közzé a Warhammer: The Old World gyorsabb, kisebb léptékű Battle March játékmódjához."
+approved: true
+chiefApproved: false
+azonnal: false
+egyeztetes: []
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 18:57
+approvedBy: ''
+chiefApprovedBy: ''
+title: 'Hat ingyenes tematikus sereggel bővült a Warhammer: The Old World Battle March játékmódja'
+description: 'A Games Workshop karácsonyi visszaszámlálásában december 12-én és 17-én összesen hat új, ingyen letölthető Army of Infamy-listát tett közzé a Warhammer: The Old World a gyorsabb, kisebb léptékű Battle March játékmódjához.'
 date: 2026-12-18T19:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -13,22 +19,23 @@ tags:
   - Games Workshop
   - Warhammer
 jatekok:
-  - "Warhammer: The Old World"
-imageSuggestion: "Hivatalos kép a Warhammer Community cikkéből: https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-2-share-39at3btl8w.jpg (cikk: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/) – javasolt forrásmegjelölés: Kép: Games Workshop. (Felhasználás előtt érdemes ellenőrizni a Games Workshop sajtóképekre vonatkozó feltételeit.)"
+  - 'Warhammer: The Old World'
+magyarCimek: 'Warhammer: The Old World: a BGG szerint nincs magyar kiadása (BGG #411400)'
+youtube: ''
+image: ''
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Hivatalos kép a Warhammer Community cikkéből: https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-2-share-39at3btl8w.jpg (cikk: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/) – javasolt forrásmegjelölés: Kép: Games Workshop. (Felhasználás előtt érdemes ellenőrizni a Games Workshop sajtóképekre vonatkozó feltételeit.)'
 sources:
-  - name: "Warhammer Community – Christmas Countdown 12: New Armies of Infamy march on the Old World"
+  - name: 'Warhammer Community – Christmas Countdown 12: New Armies of Infamy march on the Old World'
     url: https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world/
-  - name: "Warhammer Community – Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes"
+  - name: 'Warhammer Community – Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes'
     url: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/
   - name: "Wargamer – Timothy Linward: Warhammer: The Old World's free Battle March updates are perfect fun-first design"
     url: https://www.wargamer.com/warhammer-the-old-world/winter-2026-battle-march
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 18. 18:57
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: "Warhammer: The Old World: a BGG szerint nincs magyar kiadása (BGG #411400)"
 ---
 
-A Games Workshop idei karácsonyi visszaszámlálásának két napján is a **Warhammer: The Old World** játékosai kaptak ajándékot: december 12-én és 17-én összesen hat új, ingyen letölthető **Army of Infamy**, azaz tematikus seregváltozat jelent meg a fantasy-csatajáték **Battle March** játékmódjához. A kiadó szerint a szabályok a Warhammer Community oldaláról tölthetők le.
+A Games Workshop idei karácsonyi visszaszámlálásának két napján is a **Warhammer: The Old World** játékosai kaptak ajándékot. December 12-én és 17-én összesen hat új, ingyen letölthető **Army of Infamy**, azaz tematikus seregváltozat jelent meg a fantasy-csatajáték **Battle March** játékmódjához. A kiadó szerint a szabályok a Warhammer Community oldaláról tölthetők le.
 
 ## Mi az a Battle March?
 
@@ -36,8 +43,8 @@ A Battle March a Warhammer: The Old World kisebb léptékű, gyorsabban lejátsz
 
 ## Hat új sereg két hullámban
 
-Az első, december 12-i csomag a *Forces of Fantasy* könyv népeihez készült. A törpök **Guardians of the Underway** listája egyszer egy játék során megpróbálhatja felrobbantani az egyik kincses lelőhelyet, az Empire **Witchfinders' Crusade** serege fanatikus milíciákat hoz, a Wood Elf Realms **Kinbands of Fyr Darric** listája pedig a táncos harcosok gyors mozgására épít.
+Az első, december 12-i csomag a _Forces of Fantasy_ könyv népeihez készült. A törpök **Guardians of the Underway** listája egyszer egy játék során megpróbálhatja felrobbantani az egyik kincses lelőhelyet, az Empire **Witchfinders' Crusade** serege fanatikus milíciákat hoz, a Wood Elf Realms **Kinbands of Fyr Darric** listája pedig a táncos harcosok gyors mozgására épít.
 
-A december 17-i második hullám a *Ravening Hordes* frakcióit bővítette: az orkok **Black Orc Brawlerz**, a Warriors of Chaos **Ruinous Cults**, a Beastmen Brayherd pedig **Centigor Warherds** néven kapott új listát. A Wargamer cikke szerint a frissítések jól mutatják, hogy a Battle March elsősorban a laza, szórakoztató játékra épül.
+A december 17-i második hullám a _Ravening Hordes_ frakcióit bővítette. Az orkok **Black Orc Brawlerz**, a Warriors of Chaos **Ruinous Cults**, a Beastmen Brayherd pedig **Centigor Warherds** néven kapott új listát. A Wargamer cikke szerint a frissítések jól mutatják, hogy a Battle March elsősorban a laza, szórakoztató játékra épül.
 
-A Games Workshop üzleti helyzetéről [nemrég a féléves eredményei kapcsán írtunk](/hirek/2026-12-08-games-workshop-felev-150-millio-font-profit-tozsde-eses/). A letölthető szabályok angol nyelvűek; a kiadó a használatukhoz az adott frakció seregkönyvét (*Forces of Fantasy*, illetve *Ravening Hordes*) ajánlja.
+A Games Workshop üzleti helyzetéről [nemrég a féléves eredményei kapcsán írtunk](/hirek/2026-12-08-games-workshop-felev-150-millio-font-profit-tozsde-eses/). A letölthető szabályok angol nyelvűek; a kiadó a használatukhoz az adott frakció seregkönyvét (_Forces of Fantasy_, illetve _Ravening Hordes_) ajánlja.
