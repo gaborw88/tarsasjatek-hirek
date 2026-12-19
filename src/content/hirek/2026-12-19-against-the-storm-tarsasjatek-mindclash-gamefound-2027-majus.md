@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 19. 06:58
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Viharban épülő városok: a magyar Mindclash Games viszi asztalra az Against the Storm videojátékot'
+lastEditedBy: Horányi Zsolt · 2026. 12. 19. 12:38
+approvedBy: Horányi Zsolt · 2026. 12. 19. 12:38
+chiefApprovedBy: ""
+title: "Viharban épülő városok: a magyar Mindclash Games viszi asztalra az Against the Storm videojátékot"
 description: A hazai Mindclash Games készíti a népszerű lengyel roguelike városépítő, az Against the Storm társasjáték-változatát. Az 1–4 fős, kooperatív játék Gamefound-kampánya 2027 májusában indul, és már a jövő év legvártabb közösségi finanszírozású projektjei között emlegetik.
 date: 2026-12-19T09:00:00+01:00
 type: gyujtott
@@ -21,18 +20,18 @@ tags:
   - Gamefound
   - Videojáték-adaptáció
 jatekok:
-  - 'Against the Storm: The Board Game'
-  - 'Anachrony #185343'
-  - 'Ironwood #407343'
+  - "Against the Storm: The Board Game"
+  - "Anachrony #185343"
+  - "Ironwood #407343"
 magyarCimek: |-
   Against the Storm: The Board Game: a BGG szerint nincs magyar kiadása (BGG #479307)
   Anachrony → Anachrony: A jövő útjai (Reflexshop, 2021; BGG #185343)
   Ironwood → Acélfenyves (Reflexshop, 2025; BGG #407343)
-youtube: ''
+youtube: ""
 image: /images/uploads/Against the Storm.jpg
-imageAlt: ''
-imageCredit: 'Kép: Eremite Games / Mindclash Games.'
-imageSuggestion: 'Hivatalos bejelentő kép a videojáték fejlesztőjének közleménye mellől: https://eremitegames.com/wp-content/uploads/2026/09/1920x1080-1.jpg (a bejelentés: https://eremitegames.com/rebel-hideout-update-1-11/, ugyanitt sajtócsomag-link is van) – javasolt forrásmegjelölés: Kép: Eremite Games / Mindclash Games. Dobozkép még nincs, a Gamefound-oldal képei is szóba jöhetnek.'
+imageAlt: ""
+imageCredit: "Kép: Eremite Games / Mindclash Games."
+imageSuggestion: "Hivatalos bejelentő kép a videojáték fejlesztőjének közleménye mellől: https://eremitegames.com/wp-content/uploads/2026/09/1920x1080-1.jpg (a bejelentés: https://eremitegames.com/rebel-hideout-update-1-11/, ugyanitt sajtócsomag-link is van) – javasolt forrásmegjelölés: Kép: Eremite Games / Mindclash Games. Dobozkép még nincs, a Gamefound-oldal képei is szóba jöhetnek."
 sources:
   - name: Eremite Games – Rebel Hideout Update (1.11) available & The Board Game announced!
     url: https://eremitegames.com/rebel-hideout-update-1-11/
