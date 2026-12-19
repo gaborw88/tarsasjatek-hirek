@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 19. 07:03"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 18. 13:44
+published: true
+publishedAt: 2026-12-19T06:03:27.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 19. 01:33
 approvedBy: Horányi Zsolt · 2026. 12. 18. 13:44
-chiefApprovedBy: ''
-title: 'Számítógép gőzkorszaki módra: előrendelhető magyarul az Ada álma'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 19. 01:33
+title: "Számítógép gőzkorszaki módra: előrendelhető magyarul az Ada álma"
 description: Az A-Z Kiadó magyarul is megjelenteti az Ada's Dream című stratégiai játékot, amelyben Ada Lovelace nyomán az első programozható számítógépet építjük. A megjelenés 2027 elején várható.
 date: 2026-12-17T15:05:00+01:00
 type: gyujtott
@@ -25,11 +25,11 @@ jatekok:
 magyarCimek: |-
   Ada's Dream → Ada álma (A-Z kiadó, 2026; BGG #413469)
   Luthier → Luthier: Hangszerek művésze (A-Z kiadó, 2026; BGG #371330)
-youtube: ''
+youtube: ""
 image: /images/uploads/Ada álma.jpg
-imageAlt: ''
-imageCredit: 'Kép: A-Z Kiadó / Alley Cat Games'
-imageSuggestion: 'Hivatalos magyar dobozkép a kiadó játékait árusító webáruház termékoldalán: https://www.kickstarterek.hu/wp-content/uploads/2026/06/Adas-Dream-Hun-box.jpg – javasolt forrásmegjelölés: Kép: A-Z Kiadó / Alley Cat Games'
+imageAlt: ""
+imageCredit: "Kép: A-Z Kiadó / Alley Cat Games"
+imageSuggestion: "Hivatalos magyar dobozkép a kiadó játékait árusító webáruház termékoldalán: https://www.kickstarterek.hu/wp-content/uploads/2026/06/Adas-Dream-Hun-box.jpg – javasolt forrásmegjelölés: Kép: A-Z Kiadó / Alley Cat Games"
 sources:
   - name: Kickstarterek.hu – Ada álma (termékoldal)
     url: https://www.kickstarterek.hu/termek/ada-alma/
