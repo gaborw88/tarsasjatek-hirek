@@ -4325,6 +4325,30 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-12"
   },
+  "Rebuilding Chicago #410832": {
+    "id": "410832",
+    "nev": "Rebuilding Chicago",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-19"
+  },
+  "Rebuilding Seattle #368463": {
+    "id": "368463",
+    "nev": "Rebuilding Seattle",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-19"
+  },
   "Red Rising": {
     "id": "329465",
     "nev": "Red Rising",

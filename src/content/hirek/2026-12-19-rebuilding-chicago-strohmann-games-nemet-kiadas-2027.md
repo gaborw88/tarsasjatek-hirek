@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 19. 23:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Rebuilding Chicago: a BGG szerint nincs magyar kiadása (BGG #410832)
+  Rebuilding Seattle: a BGG szerint nincs magyar kiadása (BGG #368463)
 ---
 
 A német Strohmann Games 2027-es kiadási tervében szerepel a **Rebuilding Chicago**, a WizKids városépítő játékának német nyelvű változata – számolt be december 19-én a Brettspiel-News.de. A játék angolul idén tavasszal jelent meg; tervezője Quinn Brander. A német kiadás pontos megjelenési idejét és árát a kiadó egyelőre nem közölte.
