@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 18. 13:44
 approvedBy: Horányi Zsolt · 2026. 12. 18. 13:44
-chiefApprovedBy: ""
-title: "Számítógép gőzkorszaki módra: előrendelhető magyarul az Ada álma"
+chiefApprovedBy: ''
+title: 'Számítógép gőzkorszaki módra: előrendelhető magyarul az Ada álma'
 description: Az A-Z Kiadó magyarul is megjelenteti az Ada's Dream című stratégiai játékot, amelyben Ada Lovelace nyomán az első programozható számítógépet építjük. A megjelenés 2027 elején várható.
 date: 2026-12-17T15:05:00+01:00
 type: gyujtott
@@ -24,11 +25,11 @@ jatekok:
 magyarCimek: |-
   Ada's Dream → Ada álma (A-Z kiadó, 2026; BGG #413469)
   Luthier → Luthier: Hangszerek művésze (A-Z kiadó, 2026; BGG #371330)
-youtube: ""
+youtube: ''
 image: /images/uploads/Ada álma.jpg
-imageAlt: ""
-imageCredit: "Kép: A-Z Kiadó / Alley Cat Games"
-imageSuggestion: "Hivatalos magyar dobozkép a kiadó játékait árusító webáruház termékoldalán: https://www.kickstarterek.hu/wp-content/uploads/2026/06/Adas-Dream-Hun-box.jpg – javasolt forrásmegjelölés: Kép: A-Z Kiadó / Alley Cat Games"
+imageAlt: ''
+imageCredit: 'Kép: A-Z Kiadó / Alley Cat Games'
+imageSuggestion: 'Hivatalos magyar dobozkép a kiadó játékait árusító webáruház termékoldalán: https://www.kickstarterek.hu/wp-content/uploads/2026/06/Adas-Dream-Hun-box.jpg – javasolt forrásmegjelölés: Kép: A-Z Kiadó / Alley Cat Games'
 sources:
   - name: Kickstarterek.hu – Ada álma (termékoldal)
     url: https://www.kickstarterek.hu/termek/ada-alma/
@@ -52,11 +53,6 @@ A játékot Toni López tervezte, illusztrátora Javier González Cava. 1–4 f�
 
 ## Mikor jön, és mennyibe kerül?
 
-A megjelenés idejéről eltérő adatok szerepelnek a boltokban:
-
-- **Kickstarterek.hu:** 2027 tavasza, 28 990 forint. Ez a webáruház külön menüpontban árulja az A-Z Kiadó játékait.
-- **Gamewiz:** 2027 januárja, 29 990 forint. Az előrendelést itt előre ki kell fizetni.
-
-A Kickstarterek.hu szerint a magyar játékszabály hamarosan elérhető lesz az oldalukon.
+A Kickstarterek.hu szerint a magyar játékszabály hamarosan elérhető lesz az oldalukon. A megjelenés idejét pedig 2027 tavaszára mondják. Ára 28 990 forint.
 
 A kiadó hamarosan érkező játékai között a hangszerkészítésről szóló **Luthier** (magyarul: **Luthier – Hangszerek művésze**) is szerepel, 34 990 forintos áron. A listaoldal ennél nem közöl megjelenési időpontot.
