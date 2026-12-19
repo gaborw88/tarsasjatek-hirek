@@ -129,6 +129,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-13"
   },
+  "Against the Storm: The Board Game": {
+    "id": "479307",
+    "nev": "Against the Storm: The Board Game",
+    "tipus": "boardgame",
+    "ev": 2028,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-19"
+  },
   "Age of Empires III: The Age of Discovery": {
     "id": "22545",
     "nev": "Age of Empires III: The Age of Discovery",
@@ -290,6 +302,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-15"
+  },
+  "Anachrony #185343": {
+    "id": "185343",
+    "nev": "Anachrony",
+    "tipus": "boardgame",
+    "ev": 2017,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Anachrony: A jövő útjai"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-19"
   },
   "Ancient Hands": {
     "hiba": "nincs találat",

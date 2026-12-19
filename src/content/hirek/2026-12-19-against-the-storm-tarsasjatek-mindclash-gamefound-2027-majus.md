@@ -34,6 +34,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 19. 06:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Against the Storm: The Board Game: a BGG szerint nincs magyar kiadása (BGG #479307)
+  Anachrony → Anachrony: A jövő útjai (Reflexshop, 2021; BGG #185343)
+  Ironwood → Acélfenyves (Reflexshop, 2025; BGG #407343)
 ---
 
 A magyar Mindclash Games készíti el az Against the Storm című videojáték társasjátékos változatát. A lengyel Eremite Games fejlesztette és a Hooded Horse által kiadott roguelike városépítő a műfaj egyik nagy sikere lett az elmúlt években; a fejlesztő és a kiadó szeptember végén jelentette be, hogy az *Against the Storm: The Board Game* a magyar stúdió kezébe kerül. A projekt most azért került ismét a figyelem középpontjába, mert a német Brettspielbox decemberi összeállítása a Gamefound 2027-es kampányainak legvártabb tíz projektje közé sorolta.
