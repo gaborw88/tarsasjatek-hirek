@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 19. 04:03"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 18. 14:29
+published: true
+publishedAt: 2026-12-19T03:03:27.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 19. 01:24
 approvedBy: Horányi Zsolt · 2026. 12. 18. 14:29
-chiefApprovedBy: ''
-title: 'Havonta egy szólójáték: 170 ezer dollár fölött jár Joe Klipfel Gamefound-kampánya'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 19. 01:24
+title: "Havonta egy szólójáték: 170 ezer dollár fölött jár Joe Klipfel Gamefound-kampánya"
 description: Szombat reggel zárul a Best With 1 Games négy egyszemélyes játékot kínáló kampánya. A csomag fő darabja a Nightbreaker, a tavalyi Pocket Paladin továbbfejlesztett változata.
 date: 2026-12-18T09:00:00+01:00
 type: gyujtott
@@ -20,13 +20,13 @@ tags:
   - Best With 1 Games
   - Szólójátékok
 jatekok:
-  - 'Nightbreaker #483351'
-  - 'Pocket Paladin #444915'
+  - "Nightbreaker #483351"
+  - "Pocket Paladin #444915"
   - Farhome
-  - 'Behold: Rome'
+  - "Behold: Rome"
   - Boomtown Builders
-  - 'Rome: Fate of an Empire'
-  - 'Gloomhaven: Buttons & Bugs'
+  - "Rome: Fate of an Empire"
+  - "Gloomhaven: Buttons & Bugs"
 magyarCimek: |-
   Nightbreaker: a BGG szerint nincs magyar kiadása (BGG #483351)
   Pocket Paladin: a BGG szerint nincs magyar kiadása (BGG #444915)
@@ -35,13 +35,13 @@ magyarCimek: |-
   Boomtown Builders: nem található a BGG-n – nézd meg kézzel
   Rome: Fate of an Empire: a BGG szerint nincs magyar kiadása (BGG #418542)
   Gloomhaven: Buttons & Bugs → Homályrév: Apró kalandok (Gémklub, 2025; BGG #393672)
-youtube: ''
+youtube: ""
 image: /images/uploads/NightBreaker dodozok.jpg
-imageAlt: ''
-imageCredit: 'Kép: Best With 1 Games'
-imageSuggestion: 'A kiadó saját Gamefound-kampányoldalának képei: https://gamefound.com/en/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month – javasolt forrásmegjelölés: Kép: Best With 1 Games. (Az oldalt most nem sikerült megnyitni, ezért feltöltés előtt nézd meg, melyik kép való a cikkhez – legjobb a Nightbreaker dobozképe.)'
+imageAlt: ""
+imageCredit: "Kép: Best With 1 Games"
+imageSuggestion: "A kiadó saját Gamefound-kampányoldalának képei: https://gamefound.com/en/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month – javasolt forrásmegjelölés: Kép: Best With 1 Games. (Az oldalt most nem sikerült megnyitni, ezért feltöltés előtt nézd meg, melyik kép való a cikkhez – legjobb a Nightbreaker dobozképe.)"
 sources:
-  - name: 'Brettspiel-News.de – Daniel Krause: Nightbreaker: Aus Pocket Paladin wird ein Solo-Abenteuer für den Feierabend'
+  - name: "Brettspiel-News.de – Daniel Krause: Nightbreaker: Aus Pocket Paladin wird ein Solo-Abenteuer für den Feierabend"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16716-nightbreaker-aus-pocket-paladin-wird-ein-solo-abenteuer-f-r-den-feierabend
   - name: Board Game Quest – Crowdfunding Campaigns of the Week – 12/14/26
     url: https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-14-26/
