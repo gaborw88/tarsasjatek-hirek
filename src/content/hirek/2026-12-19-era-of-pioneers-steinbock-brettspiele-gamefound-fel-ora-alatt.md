@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 19. 19:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Era of Pioneers: a BGG szerint nincs magyar kiadása (BGG #439183)"
 ---
 
 Csütörtök (december 17.) este 17 órakor indult a Gamefoundon az **Era of Pioneers**, a hesseni Steinbock Brettspiele első játéka, és a Würfelreich beszámolója szerint nagyjából fél óra alatt elérte az 5000 eurós finanszírozási célt. Az első háromnegyed órában 75 támogató több mint 6700 eurót adott össze, ez a cél 134 százaléka. A kampány 2027. január 20-ig tart.
