@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 18. 14:14
 approvedBy: Horányi Zsolt · 2026. 12. 18. 14:14
-chiefApprovedBy: ""
-title: "Apja utolsó ügyét zárja le a játékos: ma éjjel ér véget a Storyfold: Buried Truths kampánya"
+chiefApprovedBy: ''
+title: 'Apja utolsó ügyét zárja le a játékos: ma éjjel ér véget a Storyfold: Buried Truths kampánya'
 description: Az Open Owl Studios egyszemélyes nyomozós játéka a 25 ezer kanadai dolláros cél tizenötszörösét gyűjtötte össze a Kickstarteren. Az utolsó napon német kiadás és keményfedeles változat is bekerült a kínálatba.
 date: 2026-12-18T12:00:00+01:00
 type: gyujtott
@@ -19,22 +20,22 @@ tags:
   - Open Owl Studios
   - Szólójátékok
 jatekok:
-  - "Storyfold: Buried Truths #478370"
-  - "Storyfold: Wildwoods #425505"
+  - 'Storyfold: Buried Truths #478370'
+  - 'Storyfold: Wildwoods #425505'
 magyarCimek: |-
   Storyfold: Buried Truths: a BGG szerint nincs magyar kiadása (BGG #478370)
   Storyfold: Wildwoods → Storyfold: Árnyrengeteg (Reflexshop, 2026; BGG #425505)
-youtube: ""
+youtube: ''
 image: /images/uploads/Storyfold Buried Truth.jpg
-imageAlt: ""
-imageCredit: "Kép: Open Owl Studios"
-imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldaláról: https://www.kickstarter.com/projects/openowlstudios/storyfold-buried-truths (a kampány fő képe) – javasolt forrásmegjelölés: Kép: Open Owl Studios"
+imageAlt: ''
+imageCredit: 'Kép: Open Owl Studios'
+imageSuggestion: 'Hivatalos kép a kiadó saját Kickstarter-kampányoldaláról: https://www.kickstarter.com/projects/openowlstudios/storyfold-buried-truths (a kampány fő képe) – javasolt forrásmegjelölés: Kép: Open Owl Studios'
 sources:
-  - name: "Kickstarter – Storyfold: Buried Truths (Open Owl Studios)"
+  - name: 'Kickstarter – Storyfold: Buried Truths (Open Owl Studios)'
     url: https://www.kickstarter.com/projects/openowlstudios/storyfold-buried-truths
-  - name: "Brettspiel-News.de – Storyfold: Buried Truths kommt auf Deutsch – auch als Hardcover"
+  - name: 'Brettspiel-News.de – Storyfold: Buried Truths kommt auf Deutsch – auch als Hardcover'
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16721-storyfold-buried-truths-kommt-auf-deutsch-auch-als-hardcover
-  - name: "Cards Realm – Storyfold: Buried Truths Surpasses Kickstarter Goal"
+  - name: 'Cards Realm – Storyfold: Buried Truths Surpasses Kickstarter Goal'
     url: https://board.cardsrealm.com/en-us/articles/storyfold-buried-truths-surpasses-kickstarter-goal
 ---
 
@@ -48,8 +49,8 @@ Az Open Owl Studios neve nem ismeretlen portálunk olvasói előtt: [nemrég ír
 
 ## Keményfedeles és német kiadás
 
-A legolcsóbb támogatói csomag 53 kanadai dollár, a keményfedeles változat 84 dollártól kapható, a drágább szintek kockákat, fajelzőket, játszószőnyeget és jegyzetfüzetet adnak hozzá. A legnagyobb, 297 dolláros csomagban a sorozat első része, a **Storyfold: Wildwoods** angol nyelvű keményfedeles kiadása is benne van. A szállítási költséget és az adót a kampány után számolják fel. A kiadó 2027 szeptemberére ígéri a szállítást.
+A legolcsóbb támogatói csomag 53 kanadai dollár, a keményfedeles változat 84 dollártól kapható, a drágább szintek kockákat, fajelzőket, játszószőnyeget és jegyzetfüzetet adnak hozzá. A legnagyobb, 297 dolláros csomagban a sorozat első része, a **Storyfold: Wildwoods** (magyarul Storyfold: Árnyrengeteg címmel jelent meg) angol nyelvű keményfedeles kiadása is benne van. A szállítási költséget és az adót a kampány után számolják fel. A kiadó 2027 szeptemberére ígéri a szállítást.
 
 A brettspiel-news.de beszámolója szerint a kampány utolsó napjaiban kiderült, hogy a játék a **Board Game Circus** gondozásában németül is megjelenik. A német változat gyártása az angol után három–hat hónappal kezdődhet. A nyelvet a támogatók a kampány utáni rendelési felületen (pledge manager) választhatják ki. A keményfedeles kiadás csak a kampányban és a pledge managerben rendelhető.
 
-Magyar kiadásról egyelőre nincs hír, és a sorozat első része sem jelent meg magyarul.
+Magyar kiadásról egyelőre nincs hír.
