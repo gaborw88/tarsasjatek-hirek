@@ -29,6 +29,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 19. 11:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Star Wars: Unlimited: a BGG szerint nincs magyar kiadása (BGG #387866)
+  Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
 ---
 
 Megszólalt a Fantasy Flight Games azután, hogy a Wizards of the Coast december 8-án bejelentette: többéves megállapodást kötött a Lucasfilmmel, és 2027-től Star Wars-készletek jelennek meg a **Magic: The Gathering** papíralapú és digitális (MTG Arena) változatához. [Portálunkon már írtunk](/hirek/2026-12-09-magic-the-gathering-star-wars-universes-beyond-2027/) arról, hogy a bejelentés kérdéseket vetett fel a Fantasy Flight saját Star Wars-kártyajátéka, a 2024 márciusa óta forgalmazott **Star Wars: Unlimited** jövőjével kapcsolatban.
