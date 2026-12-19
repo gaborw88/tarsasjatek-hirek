@@ -1140,7 +1140,7 @@
   },
   "Cat Approved": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-28"
+    "ellenorizve": "2026-12-19"
   },
   "Catan": {
     "id": "13",
@@ -1192,7 +1192,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-28"
+    "ellenorizve": "2026-12-19"
   },
   "Chess Joker": {
     "id": "447728",
@@ -1611,7 +1611,7 @@
   },
   "Devil's Darling": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-28"
+    "ellenorizve": "2026-12-19"
   },
   "Die Baumeister von Köln": {
     "id": "350779",
@@ -2613,16 +2613,16 @@
     "ellenorizve": "2026-11-19"
   },
   "Golden Five": {
-    "id": "113803",
-    "nev": "Five Golden Rings",
+    "id": "485830",
+    "nev": "Golden Five",
     "tipus": "boardgame",
-    "ev": 2011,
+    "ev": 2027,
     "magyarKiadas": false,
     "magyarKiadasok": [],
     "magyarCimJeloltek": [],
     "egyebNevek": [],
-    "biztos": false,
-    "ellenorizve": "2026-11-28"
+    "biztos": true,
+    "ellenorizve": "2026-12-19"
   },
   "Great Lakes #485161": {
     "id": "485161",
@@ -3346,7 +3346,7 @@
   },
   "Lumare": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-11-28"
+    "ellenorizve": "2026-12-19"
   },
   "Luthier": {
     "id": "371330",
@@ -4106,7 +4106,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-28"
+    "ellenorizve": "2026-12-19"
   },
   "Pongoi": {
     "hiba": "nincs találat",
@@ -4383,7 +4383,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-11-28"
+    "ellenorizve": "2026-12-19"
   },
   "Rough Roads": {
     "id": "482645",

@@ -33,7 +33,7 @@ magyarCimek: |-
   Devil's Darling: nem található a BGG-n – nézd meg kézzel
   Cat Approved: nem található a BGG-n – nézd meg kézzel
   Lumare: nem található a BGG-n – nézd meg kézzel
-  Golden Five: a BGG szerint nincs magyar kiadása (BGG #113803, bizonytalan találat – ellenőrizd, jó játék-e)
+  Golden Five: a BGG szerint nincs magyar kiadása (BGG #485830)
   Not Your Grandma's Bingo → A forgandó Fortuna (Reflexshop, 2027; BGG #457158, bizonytalan találat – ellenőrizd, jó játék-e)
 youtube: ""
 image: ""
