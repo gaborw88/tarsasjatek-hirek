@@ -1,15 +1,16 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 19. 11:44
 approvedBy: Horányi Zsolt · 2026. 12. 19. 11:44
-chiefApprovedBy: ""
-title: "Negyven év szuperhős-szerepjáték egyszerre: februárban boltokba kerül a DC Heroes RPG teljes archívuma"
-description: "A Cryptozoic Entertainment 2027 februárjában a kereskedelmi forgalomba is kiadja a DC Heroes Role-Playing Game felújított kiadását: két alapdobozt, nyolc tokos könyvgyűjteményt és öt kockakészletet. A termékeket korábban csak a 2024-es Kickstarter-kampány támogatói kaphatták meg."
+chiefApprovedBy: ''
+title: 'Negyven év szuperhős-szerepjáték egyszerre: februárban boltokba kerül a DC Heroes RPG teljes archívuma'
+description: 'A Cryptozoic Entertainment 2027 februárjában a kereskedelmi forgalomba is kiadja a DC Heroes Role-Playing Game felújított kiadását: két alapdobozt, nyolc tokos könyvgyűjteményt és öt kockakészletet. A termékeket korábban csak a 2024-es Kickstarter-kampány támogatói kaphatták meg.'
 date: 2026-12-18T23:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -20,12 +21,12 @@ tags:
   - Kiadói hírek
 jatekok:
   - DC Heroes Role-Playing Game
-magyarCimek: "DC Heroes Role-Playing Game: nem található a BGG-n – nézd meg kézzel"
-youtube: ""
+magyarCimek: 'DC Heroes Role-Playing Game: nem található a BGG-n – nézd meg kézzel'
+youtube: ''
 image: /images/uploads/40 years DC edition.jpg
-imageAlt: ""
-imageCredit: "Kép: Cryptozoic Entertainment"
-imageSuggestion: "Hivatalos kép a Cryptozoic saját sajtóközleményéből (2024-es Kickstarter-bejelentés): https://cryptozoic.com/cdn/shop/articles/unnamed_f26200c8-431c-4841-829a-80b996954b58_1204x630.jpg?v=1731951066 – javasolt forrásmegjelölés: Kép: Cryptozoic Entertainment. (A boltokba kerülő termékekről friss hivatalos képet a kiadótól lehet kérni.)"
+imageAlt: ''
+imageCredit: 'Kép: Cryptozoic Entertainment'
+imageSuggestion: 'Hivatalos kép a Cryptozoic saját sajtóközleményéből (2024-es Kickstarter-bejelentés): https://cryptozoic.com/cdn/shop/articles/unnamed_f26200c8-431c-4841-829a-80b996954b58_1204x630.jpg?v=1731951066 – javasolt forrásmegjelölés: Kép: Cryptozoic Entertainment. (A boltokba kerülő termékekről friss hivatalos képet a kiadótól lehet kérni.)'
 sources:
   - name: ICv2 – Cryptozoic Entertainment Sends Massive Wave of 'DC Heroes RPG' Books to Retail
     url: https://icv2.com/articles/news/view/64135/cryptozoic-entertainment-sends-massive-wave-dc-heroes-rpg-books-retail
