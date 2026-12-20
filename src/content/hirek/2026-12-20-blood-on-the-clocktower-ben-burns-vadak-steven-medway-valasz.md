@@ -1,14 +1,13 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 07:03
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 20. 23:59
+approvedBy: Horányi Zsolt · 2026. 12. 20. 23:59
+chiefApprovedBy: ""
 title: Volt munkatársa súlyos vádjait cáfolja a Véres óratorony szerzője – klubok és rendezvények fordulnak el a kiadótól
 description: Ben Burns, a The Pandemonium Institute volt közösségi menedzsere egy videóban bírálta Steven Medway vezetését és állítólagos magánkijelentéseit; Medway a vádakat tagadja. A kiadó cégként nem nyilatkozott.
 date: 2026-12-20T09:00:00+01:00
@@ -20,15 +19,15 @@ tags:
   - Blood on the Clocktower
   - Közösség
 jatekok:
-  - 'Blood on the Clocktower #240980'
-magyarCimek: 'Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)'
-youtube: ''
+  - "Blood on the Clocktower #240980"
+magyarCimek: "Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)"
+youtube: ""
 image: /images/uploads/Véres Óratorony.jpg
-imageAlt: ''
-imageCredit: 'Kép: A-Z Kiadó.'
-imageSuggestion: 'Hivatalos sajtókép: https://www.kickstarterek.hu/wp-content/uploads/2025/06/BOTCh.jpg – a magyar kiadás dobozképe a kiadó saját webáruházából; javasolt forrásmegjelölés: Kép: A-Z Kiadó. (A The Pandemonium Institute oldalán letölthető sajtóképet nem találtam; személyekről készült fotót ne használjunk.)'
+imageAlt: ""
+imageCredit: "Kép: A-Z Kiadó."
+imageSuggestion: "Hivatalos sajtókép: https://www.kickstarterek.hu/wp-content/uploads/2025/06/BOTCh.jpg – a magyar kiadás dobozképe a kiadó saját webáruházából; javasolt forrásmegjelölés: Kép: A-Z Kiadó. (A The Pandemonium Institute oldalán letölthető sajtóképet nem találtam; személyekről készült fotót ne használjunk.)"
 sources:
-  - name: 'Brettspiel-News.de – Blood on the Clocktower: Vorwürfe, Kündigungen und schwere Zeiten'
+  - name: "Brettspiel-News.de – Blood on the Clocktower: Vorwürfe, Kündigungen und schwere Zeiten"
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16735-blood-on-the-clocktower-vorw-rfe-k-ndigungen-und-schwere-zeiten
   - name: Geek Native – Blood on the Clocktower community splits from publisher after former community manager's allegations
     url: https://www.geeknative.com/249232/blood-on-the-clocktower-community-splits-from-publisher-after-former-community-managers-allegations/
