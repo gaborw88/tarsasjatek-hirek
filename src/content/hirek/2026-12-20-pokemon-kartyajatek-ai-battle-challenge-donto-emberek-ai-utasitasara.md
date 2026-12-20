@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 10:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
 ---
 
 Szokatlan döntőt közvetített december 18-án a japán Pokémon hivatalos YouTube-csatornája: a Pokémon kártyajáték asztalánál ülő játékosok nem a saját fejük után játszottak, hanem mesterséges intelligenciák utasításait hajtották végre. A Pokémon Trading Card Game AI Battle Challenge versenyén a gépi „játékosokat” fejlesztő csapatok mérték össze tudásukat.
