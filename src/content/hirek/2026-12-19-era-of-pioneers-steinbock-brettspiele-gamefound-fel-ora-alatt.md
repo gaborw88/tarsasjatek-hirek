@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 20. 02:22
 approvedBy: Horányi Zsolt · 2026. 12. 20. 02:22
-chiefApprovedBy: ""
-title: "Fél óra alatt összejött: Gamefoundon az Era of Pioneers, egy új német kiadó első játéka"
+chiefApprovedBy: ''
+title: 'Fél óra alatt összejött: Gamefoundon az Era of Pioneers, egy új német kiadó első játéka'
 description: Csütörtök este indult a hesseni Steinbock Brettspiele első kampánya, az Era of Pioneers nevű szigetépítő munkáslehelyezős játék alig fél óra alatt elérte az 5000 eurós célt. A támogatás január 20-ig tart, boltokba a 2027-es essen-i vásáron érkezhet.
 date: 2026-12-19T19:00:00+01:00
 type: gyujtott
@@ -19,19 +20,19 @@ tags:
   - Steinbock Brettspiele
   - Német kiadók
 jatekok:
-  - "Era of Pioneers #439183"
-magyarCimek: "Era of Pioneers: a BGG szerint nincs magyar kiadása (BGG #439183)"
-youtube: ""
+  - 'Era of Pioneers #439183'
+magyarCimek: 'Era of Pioneers: a BGG szerint nincs magyar kiadása (BGG #439183)'
+youtube: ''
 image: /images/uploads/Pioneers.jpg
-imageAlt: ""
-imageCredit: "Kép: Steinbock Brettspiele"
-imageSuggestion: "Hivatalos sajtóképet nem találtam: a kiadó termékoldala (steinbock-brettspiele.de/era-of-pioneers/) és a Gamefound-kampányoldal (gamefound.com/de/projects/steinbock-brettspiele/era-of-pioneers) ebben a futásban nem nyílt meg, a hírportálokon látott képek pedig az ő saját tárhelyükön vannak. Javaslat: a Gamefound-kampányoldalon a kiadó által feltöltött dobozkép vagy fejléckép használható – javasolt forrásmegjelölés: Kép: Steinbock Brettspiele. Kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: Steinbock Brettspiele'
+imageSuggestion: 'Hivatalos sajtóképet nem találtam: a kiadó termékoldala (steinbock-brettspiele.de/era-of-pioneers/) és a Gamefound-kampányoldal (gamefound.com/de/projects/steinbock-brettspiele/era-of-pioneers) ebben a futásban nem nyílt meg, a hírportálokon látott képek pedig az ő saját tárhelyükön vannak. Javaslat: a Gamefound-kampányoldalon a kiadó által feltöltött dobozkép vagy fejléckép használható – javasolt forrásmegjelölés: Kép: Steinbock Brettspiele. Kép nélkül is rendben van.'
 sources:
-  - name: "Würfelreich – Era of Pioneers auf Gamefound: Start am 17. Dezember"
+  - name: 'Würfelreich – Era of Pioneers auf Gamefound: Start am 17. Dezember'
     url: https://wuerfelreich.de/era-of-pioneers-gamefound-steinbock/
-  - name: "Würfelreich – Era of Pioneers: Pledges ab 57 Euro und Stretch Goals"
+  - name: 'Würfelreich – Era of Pioneers: Pledges ab 57 Euro und Stretch Goals'
     url: https://wuerfelreich.de/era-of-pioneers-pledges-stretch-goals/
-  - name: "Sprungbrettle – News Steinbock Brettspiele: Era of Pioneers für 1–4 Personen"
+  - name: 'Sprungbrettle – News Steinbock Brettspiele: Era of Pioneers für 1–4 Personen'
     url: https://www.sprungbrettle.de/news-era-of-pioneers/
 ---
 
