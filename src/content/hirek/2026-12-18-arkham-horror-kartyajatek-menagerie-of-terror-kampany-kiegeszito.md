@@ -1,15 +1,16 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 19. 11:35
 approvedBy: Horányi Zsolt · 2026. 12. 19. 11:35
-chiefApprovedBy: ""
-title: "Egyetlen éjszaka a Cornwall-kúriában: júniusban érkezik a Rettegés Arkhamban: A kártyajáték új kampánya"
-description: "A Fantasy Flight Games 2027. június 25-re ígéri a The Menagerie of Terror kampánykiegészítőt az Arkham Horror: The Card Game-hez. Az öt forgatókönyvben a nyomozóknak csapdákkal teli kúriából kell kijutniuk."
+chiefApprovedBy: ''
+title: 'Egyetlen éjszaka a Cornwall-kúriában: júniusban érkezik a Rettegés Arkhamban: A kártyajáték új kampánya'
+description: 'A Fantasy Flight Games 2027. június 25-re ígéri a The Menagerie of Terror kampánykiegészítőt az Arkham Horror: The Card Game-hez. Az öt forgatókönyvben a nyomozóknak csapdákkal teli kúriából kell kijutniuk.'
 date: 2026-12-18T16:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -19,13 +20,13 @@ tags:
   - Arkham Horror
   - Kiegészítők
 jatekok:
-  - "Arkham Horror: The Card Game"
-magyarCimek: "Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)"
-youtube: ""
+  - 'Arkham Horror: The Card Game'
+magyarCimek: 'Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)'
+youtube: ''
 image: /images/uploads/Arham The Menagerie of terror.jpg
-imageAlt: ""
-imageCredit: "Kép: Fantasy Flight Games"
-imageSuggestion: "Hivatalos kép a kiadó termékoldaláról: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC109_Product-Image.webp (fekvő változat: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC109_Hero-Slider.webp) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"
+imageAlt: ''
+imageCredit: 'Kép: Fantasy Flight Games'
+imageSuggestion: 'Hivatalos kép a kiadó termékoldaláról: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC109_Product-Image.webp (fekvő változat: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC109_Hero-Slider.webp) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)'
 sources:
   - name: Fantasy Flight Games – The Menagerie of Terror Campaign Expansion (termékoldal)
     url: https://www.fantasyflightgames.com/product/the-menagerie-of-terror-campaign-expansion/
