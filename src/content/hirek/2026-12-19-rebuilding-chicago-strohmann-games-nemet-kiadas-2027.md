@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 19. 23:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Az 1871-es nagy tűzvész után kell újjáépíteni a várost: németül is megjelenik a Rebuilding Chicago'
+lastEditedBy: Horányi Zsolt · 2026. 12. 20. 03:11
+approvedBy: Horányi Zsolt · 2026. 12. 20. 03:11
+chiefApprovedBy: ""
+title: "Az 1871-es nagy tűzvész után kell újjáépíteni a várost: németül is megjelenik a Rebuilding Chicago"
 description: A Strohmann Games 2027-es kínálatába került a WizKids városépítő játéka, a Rebuilding Seattle önálló folytatása. A pontos megjelenési dátumot még nem közölték.
 date: 2026-12-19T23:00:00+01:00
 type: gyujtott
@@ -20,20 +19,20 @@ tags:
   - WizKids
   - Német kiadók
 jatekok:
-  - 'Rebuilding Chicago #410832'
-  - 'Rebuilding Seattle #368463'
+  - "Rebuilding Chicago #410832"
+  - "Rebuilding Seattle #368463"
 magyarCimek: |-
   Rebuilding Chicago: a BGG szerint nincs magyar kiadása (BGG #410832)
   Rebuilding Seattle: a BGG szerint nincs magyar kiadása (BGG #368463)
-youtube: ''
+youtube: ""
 image: /images/uploads/Rebuilding Chicago.jpg
-imageAlt: ''
-imageCredit: 'Kép: WizKids'
-imageSuggestion: 'Hivatalos dobozkép a WizKids-játékokat forgalmazó Asmodee kanadai kereskedői termékoldalán: https://shop.asmodee.ca//img/product/WK87606-B.jpg – javasolt forrásmegjelölés: Kép: WizKids. (A Strohmann Games hírek oldala ebben a futásban nem nyílt meg; a német kiadás dobozképét érdemes ott megnézni, ha már elérhető.)'
+imageAlt: ""
+imageCredit: "Kép: WizKids"
+imageSuggestion: "Hivatalos dobozkép a WizKids-játékokat forgalmazó Asmodee kanadai kereskedői termékoldalán: https://shop.asmodee.ca//img/product/WK87606-B.jpg – javasolt forrásmegjelölés: Kép: WizKids. (A Strohmann Games hírek oldala ebben a futásban nem nyílt meg; a német kiadás dobozképét érdemes ott megnézni, ha már elérhető.)"
 sources:
   - name: Brettspiel-News.de – Nachfolger zu Städte-Aufbau Spiel bei Strohmann Games angekündigt
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16734-nachfolger-zu-staedte-aufbau-spiel-bei-strohmann-games-angekuendigt
-  - name: 'The Opinionated Gamers – Dale Yu: Review of Rebuilding Chicago'
+  - name: "The Opinionated Gamers – Dale Yu: Review of Rebuilding Chicago"
     url: https://opinionatedgamers.com/2026/05/14/dale-yu-review-of-rebuilding-chicago/
 ---
 
