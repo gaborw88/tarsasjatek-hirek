@@ -1,43 +1,43 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 21. 00:58"
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 19. 12:21
+published: true
+publishedAt: 2026-12-20T23:58:12.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 20. 22:14
 approvedBy: Horányi Zsolt · 2026. 12. 19. 12:21
-chiefApprovedBy: ''
-title: '„Örök játék”: a Fantasy Flight szerint a Magic Star Wars-készlete sem rengeti meg a Star Wars: Unlimitedet'
-description: 'A Wizards of the Coast Star Wars-témájú Magic-bejelentése után a Fantasy Flight Games közölte: a Star Wars: Unlimitedre vonatkozó tervei nem változnak, 2027-ben is négy kiadás és bővülő versenyrendszer várható.'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 20. 22:14
+title: "„Örök játék”: a Fantasy Flight szerint a Magic Star Wars-készlete sem rengeti meg a Star Wars: Unlimitedet"
+description: "A Wizards of the Coast Star Wars-témájú Magic-bejelentése után a Fantasy Flight Games közölte: a Star Wars: Unlimitedre vonatkozó tervei nem változnak, 2027-ben is négy kiadás és bővülő versenyrendszer várható."
 date: 2026-12-19T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
 tags:
   - Kiadói hírek
   - Fantasy Flight Games
-  - 'Star Wars: Unlimited'
-  - 'Magic: The Gathering'
+  - "Star Wars: Unlimited"
+  - "Magic: The Gathering"
   - Gyűjtögetős kártyajáték
   - Star Wars
 jatekok:
-  - 'Star Wars: Unlimited #387866'
-  - 'Magic: The Gathering #463'
+  - "Star Wars: Unlimited #387866"
+  - "Magic: The Gathering #463"
 magyarCimek: |-
   Star Wars: Unlimited: a BGG szerint nincs magyar kiadása (BGG #387866)
   Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
-youtube: ''
+youtube: ""
 image: /images/uploads/Star Wars Unlimited.jpg
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Külön sajtókép a nyilatkozathoz nincs (a Fantasy Flight Games a Polygonnak és az MTG Insidernek küldte el, saját oldalán nem tette közzé). A korábbi Star Wars: Unlimited-cikkeinknél már feltöltött kép (/images/uploads/Star Wars Unlimited.jpg) újra felhasználható – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Külön sajtókép a nyilatkozathoz nincs (a Fantasy Flight Games a Polygonnak és az MTG Insidernek küldte el, saját oldalán nem tette közzé). A korábbi Star Wars: Unlimited-cikkeinknél már feltöltött kép (/images/uploads/Star Wars Unlimited.jpg) újra felhasználható – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. Kép nélkül is rendben van."
 sources:
   - name: "ICv2 – Fantasy Flight Games Weighs in on 'Magic: The Gathering – Star Wars' Crossover"
     url: https://icv2.com/articles/news/view/64142/fantasy-flight-games-weighs-magic-the-gathering-star-wars-crossover
   - name: "MTG Insider – Star Wars: Unlimited Publisher Welcomes Magic's Star Wars Crossover"
     url: https://mtginsider.com/star-wars-unlimited-mtg-crossover/
-  - name: 'Co-op Board Games – Fantasy Flight Says Star Wars: Unlimited Stays Unchanged After Magic Crossover'
+  - name: "Co-op Board Games – Fantasy Flight Says Star Wars: Unlimited Stays Unchanged After Magic Crossover"
     url: https://coopboardgames.com/blog/fantasy-flight-says-star-wars-unlimited-stays-unchanged-after-magic-crossover/
 ---
 
