@@ -2,18 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Aranyló repedések: új Azul és a Bonsai alkotóinak játéka is a kintsugit hozza el 2027-ben"
-description: "A Next Move Games a kerámiajavítás japán művészetére, a kintsugira épülő új Azul-játékot jelentett be, és ugyanezzel a témával érkezik az olasz DV Games Kintsugi című játéka is."
+description: A Next Move Games a kerámiajavítás japán művészetére, a kintsugira épülő új Azul-játékot jelentett be, és ugyanezzel a témával érkezik az olasz DV Games Kintsugi című játéka is.
 date: 2026-12-20T20:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Bejelentések", "Next Move Games", "DV Games", "Azul"]
-jatekok: ["Azul #230802", "Kintsugi", "Bonsai", "Koi"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Bejelentések
+  - Next Move Games
+  - DV Games
+  - Azul
+jatekok:
+  - "Azul #230802"
+  - Kintsugi
+  - Bonsai
+  - Koi
 sources:
   - name: "Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More"
-    url: "https://www.wericmartin.com/teasers-gambit-castle-azul-kintsugi-foxie/"
-imageSuggestion: "Friss bejelentés, a két játékhoz még nincs hivatalos dobozkép vagy sajtókép (az Azul-újdonságot a Next Move Games egyelőre csak egy Facebook-videóban mutatta be). Kérj képet a Next Move Games-től (https://www.nextmove-games.com/en/) vagy a DV Games-től (https://www.dvgiochi.com), vagy várd meg a termékoldalakat – kép nélkül is rendben van."
+    url: https://www.wericmartin.com/teasers-gambit-castle-azul-kintsugi-foxie/
+imageSuggestion: Friss bejelentés, a két játékhoz még nincs hivatalos dobozkép vagy sajtókép (az Azul-újdonságot a Next Move Games egyelőre csak egy Facebook-videóban mutatta be). Kérj képet a Next Move Games-től (https://www.nextmove-games.com/en/) vagy a DV Games-től (https://www.dvgiochi.com), vagy várd meg a termékoldalakat – kép nélkül is rendben van.
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 19:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Két kiadó is ugyanabba a japán hagyományba nyúlt a 2027-es újdonságaihoz: a kintsugi a törött kerámiatárgyak aranyporral kevert lakkal való javításának művészete, amely a repedéseket nem elrejti, hanem kiemeli. W. Eric Martin, a Board Game Beat szerzője december 20-i, 2027-es újdonságokat összegyűjtő cikkében számolt be mindkét játékról.
