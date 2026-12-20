@@ -2,24 +2,41 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "A Flip 7 volt 2026 legtöbbet játszott játéka a BoardGameGeek szerint"
-description: "Közel 13,6 millió rögzített játszmát és 355 ezer új regisztrációt hozott 2026 a BoardGameGeeken; a dobogóra a Bombairtók és az Ark Nova is felfért. Közben a GeekMail-értesítések is megváltoztak a csalások miatt."
+status: ⏳ tervezet
+title: A Flip 7 volt 2026 legtöbbet játszott játéka a BoardGameGeek szerint
+description: Közel 13,6 millió rögzített játszmát és 355 ezer új regisztrációt hozott 2026 a BoardGameGeeken; a dobogóra a Bombairtók és az Ark Nova is felfért. Közben a GeekMail-értesítések is megváltoztak a csalások miatt.
 date: 2026-12-20T11:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "BoardGameGeek", "Statisztika"]
-jatekok: ["Flip 7 #420087", "Flip 7: With A Vengeance #463441", "Bomb Busters #413246", "Ark Nova #342942", "Harmonies", "Castle Combo #416851", "Take Time #440540", "Wingspan #266192", "Azul", "Cozy Stickerville", "Nippon: Zaibatsu"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - BoardGameGeek
+  - Statisztika
+jatekok:
+  - "Flip 7 #420087"
+  - "Flip 7: With A Vengeance #463441"
+  - "Bomb Busters #413246"
+  - "Ark Nova #342942"
+  - Harmonies
+  - "Castle Combo #416851"
+  - "Take Time #440540"
+  - "Wingspan #266192"
+  - Azul
+  - Cozy Stickerville
+  - "Nippon: Zaibatsu"
 sources:
   - name: "Brettspiel-News.de – BGG-Jahresbilanz 2026: Flip 7 ist das meistgespielte Spiel"
-    url: "https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16736-bgg-jahresbilanz-2026-flip-7-ist-das-meistgespielte-spiel"
+    url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16736-bgg-jahresbilanz-2026-flip-7-ist-das-meistgespielte-spiel
   - name: "BoardGameGeek – Week 3 Support Drive: BGG in 2026 by the Numbers"
-    url: "https://boardgamegeek.com/thread/3813050"
-  - name: "BoardGameGeek – GeekMail is no longer forwarded in full to email"
-    url: "https://boardgamegeek.com/thread/3813485"
+    url: https://boardgamegeek.com/thread/3813050
+  - name: BoardGameGeek – GeekMail is no longer forwarded in full to email
+    url: https://boardgamegeek.com/thread/3813485
 youtube: ""
 image: ""
 imageSuggestion: "Iparági statisztikai hír, hivatalos sajtókép nincs hozzá. Szóba jöhet a Flip 7 dobozképe a kiadó (The Op) termékoldaláról, ha a szerkesztő megtalálja – Kép: The Op –, de kép nélkül is rendben van."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 07:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A BoardGameGeek (BGG) december közepén, éves támogatói kampányának harmadik hetében tette közzé a 2026-os évre vonatkozó összesítését. Az adatok január 1-jétől december 15-ig terjednek, a játszmákról szóló toplistát egy nappal később tették hozzá.
