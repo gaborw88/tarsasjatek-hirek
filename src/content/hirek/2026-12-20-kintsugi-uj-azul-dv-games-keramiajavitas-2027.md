@@ -26,6 +26,11 @@ imageSuggestion: Friss bejelentés, a két játékhoz még nincs hivatalos doboz
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 19:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Azul → VAN MAGYAR KIADÁS (Gémklub, 2018, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Azul Mini (BGG #230802)
+  Kintsugi: a BGG szerint nincs magyar kiadása (BGG #486066)
+  Bonsai → Bonszai (Gémklub, 2023; BGG #366994)
+  Koi → VAN MAGYAR KIADÁS (DV Games, Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #436161)
 ---
 
 Két kiadó is ugyanabba a japán hagyományba nyúlt a 2027-es újdonságaihoz: a kintsugi a törött kerámiatárgyak aranyporral kevert lakkal való javításának művészete, amely a repedéseket nem elrejti, hanem kiemeli. W. Eric Martin, a Board Game Beat szerzője december 20-i, 2027-es újdonságokat összegyűjtő cikkében számolt be mindkét játékról.

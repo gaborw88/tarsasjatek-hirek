@@ -583,6 +583,37 @@
     "biztos": true,
     "ellenorizve": "2026-12-20"
   },
+  "Azul #230802": {
+    "id": "230802",
+    "nev": "Azul",
+    "tipus": "boardgame",
+    "ev": 2017,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2018,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Azul Mini"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-20"
+  },
   "BattleTech": {
     "id": "1540",
     "nev": "BattleTech",
@@ -856,6 +887,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-25"
+  },
+  "Bonsai": {
+    "id": "366994",
+    "nev": "Bonsai",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian editon",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Bonszai"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-20"
   },
   "Boomtown Builders": {
     "hiba": "nincs találat",
@@ -3334,6 +3388,40 @@
   "King of the Savannah": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-17"
+  },
+  "Kintsugi": {
+    "id": "486066",
+    "nev": "Kintsugi",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-20"
+  },
+  "Koi": {
+    "id": "436161",
+    "nev": "Koi",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "DV Games",
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-20"
   },
   "La Cuenta": {
     "id": "437581",
