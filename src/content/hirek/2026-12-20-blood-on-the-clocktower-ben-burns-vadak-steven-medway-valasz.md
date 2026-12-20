@@ -28,6 +28,7 @@ imageSuggestion: "Hivatalos sajtókép: https://www.kickstarterek.hu/wp-content/
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)"
 ---
 
 Viharos hetek után áll a nagy létszámú közösségi dedukciós játék, a Blood on the Clocktower (magyarul: *Véres óratorony*) körül kialakult vita. December közepén Ben Burns, a játékot kiadó ausztrál The Pandemonium Institute (TPI) korábbi közösségi menedzsere és házi mesélője egy nagyjából félórás videót tett közzé a YouTube-on, amelyben a cég vezetését és a játék tervezőjét, Steven Medwayt bírálta. Burns a videó elején maga is jelezte, hogy a véleményét mondja el.

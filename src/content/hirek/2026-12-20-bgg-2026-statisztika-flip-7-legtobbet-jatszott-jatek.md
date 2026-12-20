@@ -37,6 +37,18 @@ imageSuggestion: "Iparági statisztikai hír, hivatalos sajtókép nincs hozzá.
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 07:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Flip 7 → VAN MAGYAR KIADÁS (Reflexshop, 2025), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Flip 7: Grinch / Flip 7: The Nightmare Before Christmas / שלוף 7 / اقلب 7 (BGG #420087)
+  Flip 7: With A Vengeance → Flip 7: Édes a bosszú (Reflexshop, 2026; BGG #463441)
+  Bomb Busters → Bombairtók (Reflexshop, 2025; BGG #413246)
+  Ark Nova → VAN MAGYAR KIADÁS (Feuerland Spiele, Gémklub, 2022, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Archa Nova / Arche Nova (BGG #342942)
+  Harmonies → Harmónia (Gémklub, Libellud, 2024; BGG #414317)
+  Castle Combo → Királyi kombó (Reflexshop, 2025; BGG #416851)
+  Take Time → Időhurok (Gémklub, 2025; BGG #440540)
+  Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
+  Azul → VAN MAGYAR KIADÁS (Gémklub, 2018, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Azul Mini (BGG #230802)
+  Cozy Stickerville → VAN MAGYAR KIADÁS (Gémklub, 2027), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Aventuras en Villa Pegatina / Matricafalva / Naklejkowo (BGG #456440)
+  Nippon: Zaibatsu: a BGG szerint nincs magyar kiadása (BGG #434367)
 ---
 
 A BoardGameGeek (BGG) december közepén, éves támogatói kampányának harmadik hetében tette közzé a 2026-os évre vonatkozó összesítését. Az adatok január 1-jétől december 15-ig terjednek, a játszmákról szóló toplistát egy nappal később tették hozzá.
