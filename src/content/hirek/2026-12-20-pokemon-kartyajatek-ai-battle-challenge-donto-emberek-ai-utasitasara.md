@@ -2,22 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Mesterséges intelligenciák döntőjét rendezte a Pokémon Company – a lapokat emberek tették le helyettük"
-description: "December 18-án a Pokémon kártyajáték AI Battle Challenge versenyének nyolc legjobb csapata mérkőzött meg egymással; a gépi ügynökök döntéseit élő adásban emberi játékosok hajtották végre az asztalon."
+status: ⏳ tervezet
+title: Mesterséges intelligenciák döntőjét rendezte a Pokémon Company – a lapokat emberek tették le helyettük
+description: December 18-án a Pokémon kártyajáték AI Battle Challenge versenyének nyolc legjobb csapata mérkőzött meg egymással; a gépi ügynökök döntéseit élő adásban emberi játékosok hajtották végre az asztalon.
 date: 2026-12-20T11:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Pokémon", "Gyűjtögetős kártyajáték", "Mesterséges intelligencia", "Versenyek"]
-jatekok: ["Pokémon Trading Card Game #2165"]
+author: Szerkesztőség
+tags:
+  - Pokémon
+  - Gyűjtögetős kártyajáték
+  - Mesterséges intelligencia
+  - Versenyek
+jatekok:
+  - "Pokémon Trading Card Game #2165"
 imageSuggestion: "Hivatalos kép: a verseny logója a hivatalos versenyoldalról: https://ptcg-abc.pokemon.co.jp/img/top/aiLogo.png (megosztási kép: https://ptcg-abc.pokemon.co.jp/img/common/ogp.png?v=2) – javasolt forrásmegjelölés: Kép: The Pokémon Company. A Pokémon-márka miatt a felhasználás előtt érdemes ellenőrizni a sajtóra vonatkozó feltételeket; kép nélkül is rendben van."
 sources:
-  - name: "Pokémon Trading Card Game AI Battle Challenge – hivatalos oldal"
-    url: "https://ptcg-abc.pokemon.co.jp/"
-  - name: "Wargamer – In this bizarre official Pokémon tournament, human players follow A.I orders"
-    url: "https://www.wargamer.com/pokemon-trading-card-game/ai-tournament-japan"
-  - name: "Pokemon Blog – Pokémon Card Game AI Battle Challenge crowns champion in eight-team finals"
-    url: "https://pokemonblog.com/2026/12/18/pokemon-card-game-ai-battle-challenge-crowns-champion-in-eight-team-finals/"
+  - name: Pokémon Trading Card Game AI Battle Challenge – hivatalos oldal
+    url: https://ptcg-abc.pokemon.co.jp/
+  - name: Wargamer – In this bizarre official Pokémon tournament, human players follow A.I orders
+    url: https://www.wargamer.com/pokemon-trading-card-game/ai-tournament-japan
+  - name: Pokemon Blog – Pokémon Card Game AI Battle Challenge crowns champion in eight-team finals
+    url: https://pokemonblog.com/2026/12/18/pokemon-card-game-ai-battle-challenge-crowns-champion-in-eight-team-finals/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 20. 10:56
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Szokatlan döntőt közvetített december 18-án a japán Pokémon hivatalos YouTube-csatornája: a Pokémon kártyajáték asztalánál ülő játékosok nem a saját fejük után játszottak, hanem mesterséges intelligenciák utasításait hajtották végre. A Pokémon Trading Card Game AI Battle Challenge versenyén a gépi „játékosokat” fejlesztő csapatok mérték össze tudásukat.
