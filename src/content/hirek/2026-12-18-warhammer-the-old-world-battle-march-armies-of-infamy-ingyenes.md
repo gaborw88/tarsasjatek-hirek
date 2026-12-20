@@ -1,12 +1,12 @@
 ---
-status: ⏳ tervezet
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes:
   - uzenet: Egyetertek, hasznalhato. Koszonom!
-    szerzo: ''
-    ido: ''
+    szerzo: Weszprémy Gábor
+    ido: 2026. 12. 20. 21:58
   - uzenet: |-
       https://www.warhammer-community.com/en-gb/terms-of-use/
 
@@ -15,14 +15,14 @@ egyeztetes:
       Köszönöm szépen, hogy ránézel.
     szerzo: Horányi Zsolt
     ido: 2026. 12. 20. 03:03
-jelzes: 💬 1
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 20. 03:03
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Hat ingyenes tematikus sereggel bővült a Warhammer: The Old World Battle March játékmódja'
-description: 'A Games Workshop karácsonyi visszaszámlálásában december 12-én és 17-én összesen hat új, ingyen letölthető Army of Infamy-listát tett közzé a Warhammer: The Old World a gyorsabb, kisebb léptékű Battle March játékmódjához.'
+jelzes: 💬 2
+published: true
+publishedAt: 2026-12-20T20:58:12.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 20. 21:58
+approvedBy: Weszprémy Gábor · 2026. 12. 20. 21:58
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 20. 21:58
+title: "Hat ingyenes tematikus sereggel bővült a Warhammer: The Old World Battle March játékmódja"
+description: "A Games Workshop karácsonyi visszaszámlálásában december 12-én és 17-én összesen hat új, ingyen letölthető Army of Infamy-listát tett közzé a Warhammer: The Old World a gyorsabb, kisebb léptékű Battle March játékmódjához."
 date: 2026-12-18T19:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -31,17 +31,17 @@ tags:
   - Games Workshop
   - Warhammer
 jatekok:
-  - 'Warhammer: The Old World'
-magyarCimek: 'Warhammer: The Old World: a BGG szerint nincs magyar kiadása (BGG #411400)'
-youtube: ''
+  - "Warhammer: The Old World"
+magyarCimek: "Warhammer: The Old World: a BGG szerint nincs magyar kiadása (BGG #411400)"
+youtube: ""
 image: /images/uploads/Warhammer Christmas calender 2026.jpg
-imageAlt: ''
-imageCredit: 'Kép: Games Workshop'
-imageSuggestion: 'Hivatalos kép a Warhammer Community cikkéből: https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-2-share-39at3btl8w.jpg (cikk: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/) – javasolt forrásmegjelölés: Kép: Games Workshop. (Felhasználás előtt érdemes ellenőrizni a Games Workshop sajtóképekre vonatkozó feltételeit.)'
+imageAlt: ""
+imageCredit: "Kép: Games Workshop"
+imageSuggestion: "Hivatalos kép a Warhammer Community cikkéből: https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-2-share-39at3btl8w.jpg (cikk: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/) – javasolt forrásmegjelölés: Kép: Games Workshop. (Felhasználás előtt érdemes ellenőrizni a Games Workshop sajtóképekre vonatkozó feltételeit.)"
 sources:
-  - name: 'Warhammer Community – Christmas Countdown 12: New Armies of Infamy march on the Old World'
+  - name: "Warhammer Community – Christmas Countdown 12: New Armies of Infamy march on the Old World"
     url: https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world/
-  - name: 'Warhammer Community – Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes'
+  - name: "Warhammer Community – Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes"
     url: https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/
   - name: "Wargamer – Timothy Linward: Warhammer: The Old World's free Battle March updates are perfect fun-first design"
     url: https://www.wargamer.com/warhammer-the-old-world/winter-2026-battle-march
