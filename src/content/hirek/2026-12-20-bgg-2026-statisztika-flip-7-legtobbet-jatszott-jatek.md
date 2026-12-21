@@ -1,13 +1,14 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 20. 22:49
 approvedBy: Horányi Zsolt · 2026. 12. 20. 22:49
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: A Flip 7 volt 2026 legtöbbet játszott játéka a BoardGameGeek szerint
 description: Közel 13,6 millió rögzített játszmát és 355 ezer új regisztrációt hozott 2026 a BoardGameGeeken a dobogóra jutó a Bombairtók és az Ark Nova. Közben a GeekMail-értesítések is megváltoztak a csalások miatt.
 date: 2026-12-20T11:00:00+01:00
@@ -18,17 +19,17 @@ tags:
   - BoardGameGeek
   - Statisztika
 jatekok:
-  - "Flip 7 #420087"
-  - "Flip 7: With A Vengeance #463441"
-  - "Bomb Busters #413246"
-  - "Ark Nova #342942"
+  - 'Flip 7 #420087'
+  - 'Flip 7: With A Vengeance #463441'
+  - 'Bomb Busters #413246'
+  - 'Ark Nova #342942'
   - Harmonies
-  - "Castle Combo #416851"
-  - "Take Time #440540"
-  - "Wingspan #266192"
+  - 'Castle Combo #416851'
+  - 'Take Time #440540'
+  - 'Wingspan #266192'
   - Azul
   - Cozy Stickerville
-  - "Nippon: Zaibatsu"
+  - 'Nippon: Zaibatsu'
 magyarCimek: |-
   Flip 7 → VAN MAGYAR KIADÁS (Reflexshop, 2025), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Flip 7: Grinch / Flip 7: The Nightmare Before Christmas / שלוף 7 / اقلب 7 (BGG #420087)
   Flip 7: With A Vengeance → Flip 7: Édes a bosszú (Reflexshop, 2026; BGG #463441)
@@ -41,15 +42,15 @@ magyarCimek: |-
   Azul → VAN MAGYAR KIADÁS (Gémklub, 2018, 2023), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Azul Mini (BGG #230802)
   Cozy Stickerville → VAN MAGYAR KIADÁS (Gémklub, 2027), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Aventuras en Villa Pegatina / Matricafalva / Naklejkowo (BGG #456440)
   Nippon: Zaibatsu: a BGG szerint nincs magyar kiadása (BGG #434367)
-youtube: ""
+youtube: ''
 image: /images/uploads/Flip 7.jpg
-imageAlt: ""
-imageCredit: "Kép: The Op"
-imageSuggestion: "Iparági statisztikai hír, hivatalos sajtókép nincs hozzá. Szóba jöhet a Flip 7 dobozképe a kiadó (The Op) termékoldaláról, ha a szerkesztő megtalálja – Kép: The Op –, de kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: The Op'
+imageSuggestion: 'Iparági statisztikai hír, hivatalos sajtókép nincs hozzá. Szóba jöhet a Flip 7 dobozképe a kiadó (The Op) termékoldaláról, ha a szerkesztő megtalálja – Kép: The Op –, de kép nélkül is rendben van.'
 sources:
-  - name: "Brettspiel-News.de – BGG-Jahresbilanz 2026: Flip 7 ist das meistgespielte Spiel"
+  - name: 'Brettspiel-News.de – BGG-Jahresbilanz 2026: Flip 7 ist das meistgespielte Spiel'
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16736-bgg-jahresbilanz-2026-flip-7-ist-das-meistgespielte-spiel
-  - name: "BoardGameGeek – Week 3 Support Drive: BGG in 2026 by the Numbers"
+  - name: 'BoardGameGeek – Week 3 Support Drive: BGG in 2026 by the Numbers'
     url: https://boardgamegeek.com/thread/3813050
   - name: BoardGameGeek – GeekMail is no longer forwarded in full to email
     url: https://boardgamegeek.com/thread/3813485
