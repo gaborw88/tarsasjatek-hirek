@@ -24,6 +24,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 23:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Incan Gold → Gyémántvadászok (Compaya.hu: Gamer Café Kft., IELLO, 2020; BGG #15512)"
 ---
 
 Számít-e, hogy egy társasjátékban kincskereső kalandorok vagyunk, vagy égő házba merészkedő tűzoltók, ha a szabályok pontosan ugyanazok? Egy friss pszichológiai tanulmány szerint igen: a téma érezhetően befolyásolja, mennyi kockázatot vállalnak a játékosok.

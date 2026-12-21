@@ -3368,6 +3368,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-15"
   },
+  "Incan Gold #15512": {
+    "id": "15512",
+    "nev": "Diamant",
+    "tipus": "boardgame",
+    "ev": 2005,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Compaya.hu: Gamer Café Kft.",
+          "IELLO"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Gyémántvadászok"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-21"
+  },
   "Ironwood #407343": {
     "id": "407343",
     "nev": "Ironwood",
