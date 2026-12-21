@@ -48,6 +48,7 @@ function loadEditors(text) {
   return map;
 }
 
+const FOCIM_MS = 6 * 60 * 60 * 1000; // a ⭐ Főcím legfeljebb ennyi ideig áll a címlap tetején (6 óra)
 const GAP_MS = 60 * 60 * 1000; // két cikk megjelenése között legalább ennyi idő telik el (1 óra)
 const NOW = Date.now();
 const STATUS = { draft: '⏳ tervezet', waiting: '👀 főszerkesztőre vár', live: '✅ megjelent', queued: '🕒 időzítve' };
@@ -211,6 +212,12 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   if (d.published && d.publishedAt && d.azonnal && lastAuthor.has(file) && new Date(d.publishedAt).getTime() > when) {
     d.publishedAt = new Date(when).toISOString();
   }
+  // ⭐ Főcím: legfeljebb 6 óráig áll a címlap tetején (a bekapcsolástól, de legkorábban a megjelenéstől számítva)
+  if (d.focim) {
+    if (!d.focimKezdete) d.focimKezdete = new Date(lastAuthor.has(file) ? (lastTime.get(file) || NOW) : NOW).toISOString();
+    const start = Math.max(new Date(d.focimKezdete).getTime(), d.publishedAt ? new Date(d.publishedAt).getTime() : 0);
+    if (start + FOCIM_MS <= NOW) { d.focim = false; delete d.focimKezdete; console.log(`${f}: a főcím-kiemelés lejárt`); }
+  } else if ('focimKezdete' in d) delete d.focimKezdete;
   items.push({ f, file, d, body: cur.body, before, when });
 }
 

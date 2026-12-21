@@ -22,7 +22,8 @@ const hirek = defineCollection({
     egyeztetes: z.array(z.object({ uzenet: z.string().nullish(), szerzo: z.string().nullish(), ido: z.string().nullish() })).nullish(),
     jelzes: z.string().nullish(), // 💬 + a megjegyzések száma (a szerkesztőfelület cikklistájához)
     azonnal: z.boolean().default(false),
-    focim: z.boolean().default(false), // ⭐ kiemelt főcím a címlapon // fontos hír: nem áll sorba, rögtön megjelenik
+    focim: z.boolean().default(false), // ⭐ kiemelt főcím a címlapon
+    focimKezdete: z.coerce.date().optional(), // mikor kapcsolták be (a rendszer írja; 6 óra után lejár) // fontos hír: nem áll sorba, rögtön megjelenik
     publishedAt: z.preprocess((v) => (v === '' || v === null ? undefined : v), z.coerce.date().optional()),
     author: z.string().optional(),
     tags: z.array(z.string()).default([]),

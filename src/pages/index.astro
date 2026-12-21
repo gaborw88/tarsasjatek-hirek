@@ -6,7 +6,11 @@ import { SITE } from '../site.config';
 
 const articles = await getPublished();
 // Főcím: a szerkesztő által „⭐ Főcím”-nek jelölt cikk (több esetén a legfrissebb), különben a legfrissebb cikk
-const lead = articles.find((a) => a.data.focim) ?? articles[0];
+// (legfeljebb 6 óráig: a lejáratot a jóváhagyó szkript kapcsolja ki, itt csak biztonsági ellenőrzés)
+const SIX_H = 6 * 60 * 60 * 1000;
+const pinnedUntil = (d: { focimKezdete?: Date; publishedAt?: Date }) =>
+  Math.max(d.focimKezdete?.getTime() ?? Date.now(), d.publishedAt?.getTime() ?? 0) + SIX_H;
+const lead = articles.find((a) => a.data.focim && pinnedUntil(a.data) > Date.now()) ?? articles[0];
 const rest = articles.filter((a) => a !== lead);
 const side = rest.slice(0, 2);
 const grid = rest.slice(2);

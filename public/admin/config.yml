@@ -71,7 +71,10 @@ collections:
         widget: boolean
         default: false
         required: false
-        hint: "Bekapcsolva ez a cikk áll a címlap tetején, a nagy kiemelt helyen – akkor is, ha azóta frissebb cikkek jelentek meg. Ha több cikknél is be van kapcsolva, a legfrissebb áll elöl. Ha már nem kell kiemelni, kapcsold ki."
+        hint: "Bekapcsolva ez a cikk áll a címlap tetején, a nagy kiemelt helyen – akkor is, ha azóta frissebb cikkek jelentek meg. Legfeljebb 6 óráig (a bekapcsolástól, de legkorábban a megjelenéstől számítva), utána a rendszer magától kikapcsolja, és újra a legfrissebb cikk lesz a főcím. Ha több cikknél is be van kapcsolva, a legfrissebb áll elöl."
+      - name: focimKezdete
+        widget: hidden
+        required: false
       - name: egyeztetes
         label: "💬 Egyeztetés a cikkről (csak a szerkesztőségnek)"
         label_singular: "üzenet"
