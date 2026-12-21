@@ -3,6 +3,7 @@ status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
+focim: true
 egyeztetes: []
 published: true
 publishedAt: 2026-12-21T12:04:05.000Z

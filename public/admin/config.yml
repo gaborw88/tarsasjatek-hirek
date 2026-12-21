@@ -66,6 +66,12 @@ collections:
         widget: boolean
         default: false
         hint: "Alapból kikapcsolva: a jóváhagyott cikkek sorban, egymás után óránként jelennek meg. Ha bekapcsolod, ez a cikk a sort megelőzve rögtön kikerül (időzített cikknél is)."
+      - name: focim
+        label: "⭐ Főcím a címlapon"
+        widget: boolean
+        default: false
+        required: false
+        hint: "Bekapcsolva ez a cikk áll a címlap tetején, a nagy kiemelt helyen – akkor is, ha azóta frissebb cikkek jelentek meg. Ha több cikknél is be van kapcsolva, a legfrissebb áll elöl. Ha már nem kell kiemelni, kapcsold ki."
       - name: egyeztetes
         label: "💬 Egyeztetés a cikkről (csak a szerkesztőségnek)"
         label_singular: "üzenet"

@@ -5,7 +5,9 @@ import { getPublished, url, slugifyTag } from '../lib/utils';
 import { SITE } from '../site.config';
 
 const articles = await getPublished();
-const [lead, ...rest] = articles;
+// Főcím: a szerkesztő által „⭐ Főcím”-nek jelölt cikk (több esetén a legfrissebb), különben a legfrissebb cikk
+const lead = articles.find((a) => a.data.focim) ?? articles[0];
+const rest = articles.filter((a) => a !== lead);
 const side = rest.slice(0, 2);
 const grid = rest.slice(2);
 
