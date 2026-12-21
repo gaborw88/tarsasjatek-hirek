@@ -7,7 +7,7 @@ focim: true
 egyeztetes: []
 published: true
 publishedAt: 2026-12-21T12:04:05.000Z
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 15:12
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 15:22
 approvedBy: Horányi Zsolt · 2026. 12. 20. 23:59
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 21. 10:37
 title: Volt munkatársa súlyos vádjait cáfolja a Véres óratorony szerzője – klubok és rendezvények fordulnak el a kiadótól
@@ -33,7 +33,7 @@ sources:
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16735-blood-on-the-clocktower-vorw-rfe-k-ndigungen-und-schwere-zeiten
   - name: Geek Native – Blood on the Clocktower community splits from publisher after former community manager's allegations
     url: https://www.geeknative.com/249232/blood-on-the-clocktower-community-splits-from-publisher-after-former-community-managers-allegations/
-  - name: "Gus&Co – Après la vidéo de Ben Burns, on joue encore à Blood on the Clocktower ?"
+  - name: Gus&Co – Après la vidéo de Ben Burns, on joue encore à Blood on the Clocktower ?
     url: https://gusandco.net/2026/12/17/blood-on-the-clocktower-ben-burns-tpi/
   - name: Cardsrealm – Blood on the Clocktower Community Cuts Ties with Publisher
     url: https://board.cardsrealm.com/en-us/articles/blood-on-the-clocktower-community-cuts-ties-with-publisher
