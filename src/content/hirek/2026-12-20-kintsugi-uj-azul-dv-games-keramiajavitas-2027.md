@@ -1,15 +1,15 @@
 ---
-status: 👀 főszerkesztőre vár
+status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
 egyeztetes: []
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 20. 23:01
+published: true
+publishedAt: 2026-12-21T09:04:05.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 21. 10:04
 approvedBy: Horányi Zsolt · 2026. 12. 20. 23:01
-chiefApprovedBy: ''
-title: 'Aranyló repedések: új Azul és a Bonsai alkotóinak játéka is a kintsugit hozza el 2027-ben'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 21. 10:04
+title: "Aranyló repedések: új Azul és a Bonsai alkotóinak játéka is a kintsugit hozza el 2027-ben"
 description: A Next Move Games a kerámiajavítás japán művészetére, a kintsugira épülő új Azul-játékot jelentett be, és ugyanezzel a témával érkezik az olasz DV Games Kintsugi című játéka is.
 date: 2026-12-20T20:00:00+01:00
 type: gyujtott
@@ -21,7 +21,7 @@ tags:
   - DV Games
   - Azul
 jatekok:
-  - 'Azul #230802'
+  - "Azul #230802"
   - Kintsugi
   - Bonsai
   - Koi
@@ -30,13 +30,13 @@ magyarCimek: |-
   Kintsugi: a BGG szerint nincs magyar kiadása (BGG #486066)
   Bonsai → Bonszai (Gémklub, 2023; BGG #366994)
   Koi → VAN MAGYAR KIADÁS (DV Games, Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #436161)
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
 imageSuggestion: Friss bejelentés, a két játékhoz még nincs hivatalos dobozkép vagy sajtókép (az Azul-újdonságot a Next Move Games egyelőre csak egy Facebook-videóban mutatta be). Kérj képet a Next Move Games-től (https://www.nextmove-games.com/en/) vagy a DV Games-től (https://www.dvgiochi.com), vagy várd meg a termékoldalakat – kép nélkül is rendben van.
 sources:
-  - name: 'Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More'
+  - name: "Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More"
     url: https://www.wericmartin.com/teasers-gambit-castle-azul-kintsugi-foxie/
 ---
 
