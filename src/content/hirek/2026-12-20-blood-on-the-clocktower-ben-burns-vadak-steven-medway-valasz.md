@@ -35,6 +35,7 @@ sources:
     url: https://www.geeknative.com/249232/blood-on-the-clocktower-community-splits-from-publisher-after-former-community-managers-allegations/
   - name: A-Z Kiadó (kickstarterek.hu) – Véres óratorony
     url: https://www.kickstarterek.hu/termek/veres-oratorony/
+focimKezdete: 2026-12-21T14:16:44.922Z
 ---
 
 Viharos hetek után áll a nagy létszámú közösségi dedukciós játék, a Blood on the Clocktower (magyarul: _Véres óratorony_) körül kialakult vita. December közepén Ben Burns, a játékot kiadó ausztrál The Pandemonium Institute (TPI) korábbi közösségi menedzsere és házi mesélője egy nagyjából félórás videót tett közzé a YouTube-on, amelyben a cég vezetését és a játék tervezőjét, Steven Medwayt bírálta. Burns a videó elején maga is jelezte, hogy a véleményét mondja el.
