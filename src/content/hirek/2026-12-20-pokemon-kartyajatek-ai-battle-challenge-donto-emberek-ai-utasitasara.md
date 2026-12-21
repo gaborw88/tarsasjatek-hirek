@@ -1,7 +1,7 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 egyeztetes:
   - uzenet: |-
@@ -9,10 +9,12 @@ egyeztetes:
       Kérem szépen ezt a jogi részt ellenőrizni. Szerintem a 3. pontban van a tisztázandó rész.
     szerzo: Horányi Zsolt
     ido: 2026. 12. 20. 23:46
+jelzes: 💬 1
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 20. 23:46
 approvedBy: Horányi Zsolt · 2026. 12. 20. 23:46
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Mesterséges intelligenciák döntőjét rendezte a Pokémon Company – a lapokat emberek tették le helyettük
 description: December 18-án a Pokémon kártyajáték AI Battle Challenge versenyének nyolc legjobb csapata mérkőzött meg egymással; a gépi ügynökök döntéseit élő adásban emberi játékosok hajtották végre az asztalon.
 date: 2026-12-20T11:30:00+01:00
@@ -24,13 +26,13 @@ tags:
   - Mesterséges intelligencia
   - Versenyek
 jatekok:
-  - "Pokémon Trading Card Game #2165"
-magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
-youtube: ""
+  - 'Pokémon Trading Card Game #2165'
+magyarCimek: 'Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)'
+youtube: ''
 image: /images/uploads/Pokemon AI battle.jpg
-imageAlt: ""
-imageCredit: "Kép: The Pokémon Company"
-imageSuggestion: "Hivatalos kép: a verseny logója a hivatalos versenyoldalról: https://ptcg-abc.pokemon.co.jp/img/top/aiLogo.png (megosztási kép: https://ptcg-abc.pokemon.co.jp/img/common/ogp.png?v=2) – javasolt forrásmegjelölés: Kép: The Pokémon Company. A Pokémon-márka miatt a felhasználás előtt érdemes ellenőrizni a sajtóra vonatkozó feltételeket; kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: The Pokémon Company'
+imageSuggestion: 'Hivatalos kép: a verseny logója a hivatalos versenyoldalról: https://ptcg-abc.pokemon.co.jp/img/top/aiLogo.png (megosztási kép: https://ptcg-abc.pokemon.co.jp/img/common/ogp.png?v=2) – javasolt forrásmegjelölés: Kép: The Pokémon Company. A Pokémon-márka miatt a felhasználás előtt érdemes ellenőrizni a sajtóra vonatkozó feltételeket; kép nélkül is rendben van.'
 sources:
   - name: Pokémon Trading Card Game AI Battle Challenge – hivatalos oldal
     url: https://ptcg-abc.pokemon.co.jp/
@@ -38,7 +40,6 @@ sources:
     url: https://www.wargamer.com/pokemon-trading-card-game/ai-tournament-japan
   - name: Pokemon Blog – Pokémon Card Game AI Battle Challenge crowns champion in eight-team finals
     url: https://pokemonblog.com/2026/12/18/pokemon-card-game-ai-battle-challenge-crowns-champion-in-eight-team-finals/
-jelzes: 💬 1
 ---
 
 Szokatlan döntőt közvetített december 18-án a japán Pokémon hivatalos YouTube-csatornája. A Pokémon kártyajáték asztalánál ülő játékosok nem a saját fejük után játszottak, hanem mesterséges intelligenciák utasításait hajtották végre. A Pokémon Trading Card Game AI Battle Challenge versenyén a gépi „játékosokat” fejlesztő csapatok mérték össze tudásukat.
