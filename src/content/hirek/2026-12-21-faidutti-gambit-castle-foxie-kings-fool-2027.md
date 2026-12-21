@@ -2,14 +2,23 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Visszatér a Castle: három új Bruno Faidutti-játék érkezik 2027-ben"
-description: "A Fentasy Games átdolgozva újra kiadja Bruno Faidutti és Serge Laget 2000-es Castle című kártyajátékát Gambit Castle néven, a Devirnél és a Playte-nél pedig két új Faidutti-cím, a Foxie és a King's Fool jelenik meg."
+description: A Fentasy Games átdolgozva újra kiadja Bruno Faidutti és Serge Laget 2000-es Castle című kártyajátékát Gambit Castle néven, a Devirnél és a Playte-nél pedig két új Faidutti-cím, a Foxie és a King's Fool jelenik meg.
 date: 2026-12-21T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Bejelentések", "Bruno Faidutti", "Fentasy Games", "Devir"]
-jatekok: ["Gambit Castle #483346", "Castle #655", "Foxie #485995", "King's Fool"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Bejelentések
+  - Bruno Faidutti
+  - Fentasy Games
+  - Devir
+jatekok:
+  - "Gambit Castle #483346"
+  - "Castle #655"
+  - "Foxie #485995"
+  - King's Fool
 youtube: ""
 image: ""
 imageAlt: ""
@@ -17,11 +26,14 @@ imageCredit: ""
 imageSuggestion: "Hivatalos kiadói sajtókép egyik játékhoz sem volt elérhető: a Gambit Castle-ről eddig csak prototípusfotó jelent meg, a Devir termékoldala a futás közben nem volt megnyitható. A Foxie dobozképe egy spanyol webáruház (EGD Games) oldalán látható, de az nem kiadói forrás. Javaslat: kérj képet a Devirtől (https://devir.es/) vagy a Fentasy Games-től (https://fentasy-games.com/) – kép nélkül is rendben van."
 sources:
   - name: "Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More"
-    url: "https://www.wericmartin.com/teasers-gambit-castle-azul-kintsugi-foxie/"
+    url: https://www.wericmartin.com/teasers-gambit-castle-azul-kintsugi-foxie/
   - name: "Boardgame.fr – Les nouveautés Fentasy Games : une fin 2026 en fanfare !"
-    url: "https://www.boardgame.fr/2026/10/03/les-nouveautes-fentasy-games-une-fin-2026-en-fanfare/"
-  - name: "EGD Games – Foxie (termékoldal)"
-    url: "https://egdgames.com/producto/foxie"
+    url: https://www.boardgame.fr/2026/10/03/les-nouveautes-fentasy-games-une-fin-2026-en-fanfare/
+  - name: EGD Games – Foxie (termékoldal)
+    url: https://egdgames.com/producto/foxie
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 06:56
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Bruno Faidutti, a francia társasjáték-tervezés egyik legismertebb alakja, 2027-ben három játékkal is jelentkezik: egy régi kedvenc átdolgozott kiadásával és két új kártyajátékkal. Az újdonságokat W. Eric Martin, a Board Game Beat szerzője gyűjtötte össze december 20-i cikkében – ugyanabban az összeállításban, amelyből a [kintsugi-témájú új Azulról](/hirek/2026-12-20-kintsugi-uj-azul-dv-games-keramiajavitas-2027/) is beszámoltunk.
