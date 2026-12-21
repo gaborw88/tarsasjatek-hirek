@@ -1,15 +1,14 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 06:56
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 21. 18:18
+approvedBy: Horányi Zsolt · 2026. 12. 21. 18:18
+chiefApprovedBy: ""
 title: Visszatér a Castle! Három új Bruno Faidutti-játék érkezik 2027-ben
 description: A Fentasy Games átdolgozva újra kiadja Bruno Faidutti és Serge Laget 2000-es Castle című kártyajátékát Gambit Castle néven. A Devirnél és a Playte-nél pedig két új Faidutti-cím, a Foxie és a King's Fool jelenik meg.
 date: 2026-12-21T09:00:00+01:00
@@ -22,24 +21,24 @@ tags:
   - Fentasy Games
   - Devir
 jatekok:
-  - 'Gambit Castle #483346'
-  - 'Castle #655'
-  - 'Foxie #485995'
+  - "Gambit Castle #483346"
+  - "Castle #655"
+  - "Foxie #485995"
   - King's Fool
 magyarCimek: |-
   Gambit Castle: a BGG szerint nincs magyar kiadása (BGG #483346)
   Castle: a BGG szerint nincs magyar kiadása (BGG #655)
   Foxie: a BGG szerint nincs magyar kiadása (BGG #485995)
   King's Fool: nem található a BGG-n – nézd meg kézzel
-youtube: ''
+youtube: ""
 image: /images/uploads/Gambit Castle Foxie.jpg
 imageAlt: Gambit Castle (Preview of the physical edition) és a Foxie dobozképe
-imageCredit: 'Kép: Fentasy Games (Preview) / Devir'
-imageSuggestion: 'Hivatalos kiadói sajtókép egyik játékhoz sem volt elérhető: a Gambit Castle-ről eddig csak prototípusfotó jelent meg, a Devir termékoldala a futás közben nem volt megnyitható. A Foxie dobozképe egy spanyol webáruház (EGD Games) oldalán látható, de az nem kiadói forrás. Javaslat: kérj képet a Devirtől (https://devir.es/) vagy a Fentasy Games-től (https://fentasy-games.com/) – kép nélkül is rendben van.'
+imageCredit: "Kép: Fentasy Games (Preview) / Devir"
+imageSuggestion: "Hivatalos kiadói sajtókép egyik játékhoz sem volt elérhető: a Gambit Castle-ről eddig csak prototípusfotó jelent meg, a Devir termékoldala a futás közben nem volt megnyitható. A Foxie dobozképe egy spanyol webáruház (EGD Games) oldalán látható, de az nem kiadói forrás. Javaslat: kérj képet a Devirtől (https://devir.es/) vagy a Fentasy Games-től (https://fentasy-games.com/) – kép nélkül is rendben van."
 sources:
-  - name: 'Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More'
+  - name: "Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More"
     url: https://www.wericmartin.com/teasers-gambit-castle-azul-kintsugi-foxie/
-  - name: 'Boardgame.fr – Les nouveautés Fentasy Games : une fin 2026 en fanfare !'
+  - name: "Boardgame.fr – Les nouveautés Fentasy Games : une fin 2026 en fanfare !"
     url: https://www.boardgame.fr/2026/10/03/les-nouveautes-fentasy-games-une-fin-2026-en-fanfare/
   - name: EGD Games – Foxie (termékoldal)
     url: https://egdgames.com/producto/foxie
