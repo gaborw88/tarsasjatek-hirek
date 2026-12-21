@@ -11,7 +11,7 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 15:12
 approvedBy: Horányi Zsolt · 2026. 12. 20. 23:59
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 21. 10:37
 title: Volt munkatársa súlyos vádjait cáfolja a Véres óratorony szerzője – klubok és rendezvények fordulnak el a kiadótól
-description: Ben Burns, a The Pandemonium Institute volt közösségi menedzsere egy videóban bírálta Steven Medway vezetését és állítólagos magánkijelentéseit; Medway a vádakat tagadja. A kiadó cégként nem nyilatkozott.
+description: Ben Burns, a The Pandemonium Institute volt közösségi menedzsere egy videóban bírálta Steven Medway vezetését és állítólagos magánkijelentéseit; Medway a vádakat tagadja. A kiadó cégként nem nyilatkozott. Frissítve – távozik a cég közösségi menedzsere, a francia kiadó januárig dönt a játék sorsáról.
 date: 2026-12-20T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -33,6 +33,10 @@ sources:
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16735-blood-on-the-clocktower-vorw-rfe-k-ndigungen-und-schwere-zeiten
   - name: Geek Native – Blood on the Clocktower community splits from publisher after former community manager's allegations
     url: https://www.geeknative.com/249232/blood-on-the-clocktower-community-splits-from-publisher-after-former-community-managers-allegations/
+  - name: "Gus&Co – Après la vidéo de Ben Burns, on joue encore à Blood on the Clocktower ?"
+    url: https://gusandco.net/2026/12/17/blood-on-the-clocktower-ben-burns-tpi/
+  - name: Cardsrealm – Blood on the Clocktower Community Cuts Ties with Publisher
+    url: https://board.cardsrealm.com/en-us/articles/blood-on-the-clocktower-community-cuts-ties-with-publisher
   - name: A-Z Kiadó (kickstarterek.hu) – Véres óratorony
     url: https://www.kickstarterek.hu/termek/veres-oratorony/
 focimKezdete: 2026-12-21T14:16:44.922Z
@@ -48,8 +52,19 @@ Burns 2026 februárjáig felelt a közösségért, utána a cég videós tartalm
 
 Medway december 16-án írásos közleményt, majd egy rövid videóüzenetet tett közzé. Ezekben a róla és a cég változásairól festett képet alapjaiban tévesnek nevezte, tagadta, hogy transzellenes lenne, és azt írta, támogatja, hogy a játék digitális változatában a nevek mellett megjelenjenek a játékosok névmásai. Az összes felvetésre ugyanakkor pontról pontra nem válaszolt.
 
-A TPI cégként nem adott ki közleményt. A Geek Native december 17-én kérte a kiadó reakcióját, de a megadott határidőig, december 18-án délig nem kapott választ, és lapzártánkig sem találtunk újabb nyilatkozatot.
+A TPI cégként nem adott ki közleményt. A Geek Native december 17-én kérte a kiadó reakcióját, de a megadott határidőig, december 18-án délig nem kapott választ (a fejleményekről lásd a frissítést lent).
 
 A Geek Native összesítése szerint több brit és amerikai klub, játékbolt és rendezvény jelezte, hogy nem vásárol többé a kiadótól, és lemondja a támogatói előfizetéseit, a meglévő példányokkal azonban a legtöbben tovább játszanak. Az amerikai Final Three Con közölte, hogy komolyan veszi az elhangzottakat.
 
 A játéknak idén magyar kiadása is megjelent az A-Z Kiadó gondozásában. A kiadó, amely nemrég az [Ada álma](/hirek/2026-12-17-ada-alma-a-z-kiado-magyar-kiadas-elorendeles/) magyar változatát is bejelentette, webáruháza szerint utánnyomást 2027 elejére vár.
+
+## Frissítés (december 21.): távozik a közösségi menedzser, kivár a francia kiadó
+
+A TPI cégként december 21-ig sem adott ki közleményt. Közben újabb fejlemények történtek:
+
+- **Felmondott a jelenlegi közösségi menedzser is.** A Gus&Co szerint Arif, aki februárban Burns utódjaként vette át a közösség irányítását, december 15-én jelentette be, hogy 11-én felmondott; az utolsó munkanapja január elején lesz. A tartalomkészítésre szeretne koncentrálni, a döntését nem hozta összefüggésbe Burns vádjaival.
+- **Januárig dönt a francia kiadó.** A játék francia változatát kiadó Open Sesame Games december 17-i közleményében elhatárolódott a rasszizmustól, a szexizmustól és a transzfóbiától, és január végéig dönt a francia kiadás elérhetőségéről, utánnyomásáról és kiegészítőiről.
+- **Egyelőre nemet mondott a Yogscast.** A népszerű brit YouTube-csatorna tagjai december 16-án jelezték, hogy egyelőre elutasították a TPI licencajánlatát; ünnepi videóikat megtartják, és az ünnepek után térnek vissza a kérdésre.
+- **Név szerint is ismertek az elforduló közösségek.** A Cardsrealm összesítése szerint a kiadóval anyagi kapcsolatot megszakítók között van a Demons Wake, a BIPOCtower, a Blood on the Clocktower Toronto közösség, a Caverns & Forests társasjáték-kávézó és a Foes & Fables podcast; a legtöbben a meglévő példányokkal tovább játszanak.
+
+A magyar kiadás gondozójának, az A-Z Kiadónak a reakciójáról lapzártánkig nem találtunk információt.
