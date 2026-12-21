@@ -2,20 +2,28 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Tűzoltóként merészebbek vagyunk? Kutatás vizsgálta, hogyan hat a téma a társasjátékos döntésekre"
-description: "Amerikai kutatók az Incan Gold egy-egy kalandozós, tűzoltós és elvont változatával vizsgálták, mennyire befolyásolja a játék témája a kockázatvállalást. A tanulmány egyik szerzője Geoffrey Engelstein játéktervező."
+status: ⏳ tervezet
+title: Tűzoltóként merészebbek vagyunk? Kutatás vizsgálta, hogyan hat a téma a társasjátékos döntésekre
+description: Amerikai kutatók az Incan Gold egy-egy kalandozós, tűzoltós és elvont változatával vizsgálták, mennyire befolyásolja a játék témája a kockázatvállalást. A tanulmány egyik szerzője Geoffrey Engelstein játéktervező.
 date: 2026-12-22T08:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Kutatás", "Játéktervezés", "Geoffrey Engelstein"]
-jatekok: ["Incan Gold #15512"]
-imageSuggestion: "Tudományos kutatásról szóló hír, hivatalos sajtókép nincs (a tanulmányhoz nem tartozik kiadói fotó). Ha kell kép, az Incan Gold/Diamant kiadójától lehetne dobozképet kérni – Kép nélkül is rendben van."
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Kutatás
+  - Játéktervezés
+  - Geoffrey Engelstein
+jatekok:
+  - "Incan Gold #15512"
+imageSuggestion: Tudományos kutatásról szóló hír, hivatalos sajtókép nincs (a tanulmányhoz nem tartozik kiadói fotó). Ha kell kép, az Incan Gold/Diamant kiadójától lehetne dobozképet kérni – Kép nélkül is rendben van.
 sources:
   - name: "Board Game Beat (W. Eric Martin) – Adventurer, Firefighter, or...Game Player: What's Your Preference?"
-    url: "https://www.wericmartin.com/adventurer-firefighter-or-game-player-whats-your-preference/"
+    url: https://www.wericmartin.com/adventurer-firefighter-or-game-player-whats-your-preference/
   - name: "Acta Psychologica Reports – Blessing, Sakosky, Engelstein: Adventuring v. firefighting: How content affects decision making during game play"
-    url: "https://www.sciencedirect.com/science/article/pii/S3117989426000132"
+    url: https://www.sciencedirect.com/science/article/pii/S3117989426000132
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 23:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Számít-e, hogy egy társasjátékban kincskereső kalandorok vagyunk, vagy égő házba merészkedő tűzoltók, ha a szabályok pontosan ugyanazok? Egy friss pszichológiai tanulmány szerint igen: a téma érezhetően befolyásolja, mennyi kockázatot vállalnak a játékosok.
