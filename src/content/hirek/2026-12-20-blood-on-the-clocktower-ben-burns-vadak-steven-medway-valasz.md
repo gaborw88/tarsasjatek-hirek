@@ -7,7 +7,7 @@ focim: true
 egyeztetes: []
 published: true
 publishedAt: 2026-12-21T12:04:05.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 21. 10:37
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 15:12
 approvedBy: Horányi Zsolt · 2026. 12. 20. 23:59
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 21. 10:37
 title: Volt munkatársa súlyos vádjait cáfolja a Véres óratorony szerzője – klubok és rendezvények fordulnak el a kiadótól
