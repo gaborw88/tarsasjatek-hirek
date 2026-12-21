@@ -2,20 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Varázsiskolába visz a Deckscape új zsebszabadulószobája – januárban érkezik az amerikai boltokba"
+status: ⏳ tervezet
+title: Varázsiskolába visz a Deckscape új zsebszabadulószobája – januárban érkezik az amerikai boltokba
 description: "A DV Games január 30-án hozza az amerikai üzletekbe a Deckscape: The Academy of Magic című kártyás szabadulós játékot, amelyben a játékosoknak egy varázslóakadémia záróvizsgáján kell átjutniuk."
 date: 2026-12-21T12:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Bejelentések", "DV Games", "Szabadulós játékok"]
-jatekok: ["Deckscape: The Academy of Magic", "Deckscape: Dungeon"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Bejelentések
+  - DV Games
+  - Szabadulós játékok
+jatekok:
+  - "Deckscape: The Academy of Magic"
+  - "Deckscape: Dungeon"
 imageSuggestion: "A dV Giochi termékoldalán (https://www.dvgiochi.com/catalogo/deckscape-accademia-della-magia/) valószínűleg van dobozkép, de az oldal az ütemezett futásban nem volt megnyitható, ezért a képet nem tudtam ellenőrizni. Ha a szerkesztő ott hivatalos dobozképet talál: javasolt forrásmegjelölés: Kép: DV Games. Kép nélkül is rendben van."
 sources:
-  - name: "ICv2 – Enter 'The Academy of Magic' with New Impulse Buy 'Deckscape' Title"
-    url: "https://icv2.com/articles/news/view/64111/enter-the-academy-magic-new-impulse-buy-deckscape-title"
+  - name: ICv2 – Enter 'The Academy of Magic' with New Impulse Buy 'Deckscape' Title
+    url: https://icv2.com/articles/news/view/64111/enter-the-academy-magic-new-impulse-buy-deckscape-title
   - name: "Co-op Board Games – DV Games Reveals Deckscape: The Academy Of Magic Pocket Escape Game"
-    url: "https://coopboardgames.com/news/dv-games-reveals-deckscape-the-academy-of-magic-pocket-escape-game/"
+    url: https://coopboardgames.com/news/dv-games-reveals-deckscape-the-academy-of-magic-pocket-escape-game/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 10:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új résszel bővül a zsebméretű szabadulószobákat kínáló Deckscape-sorozat. Az olasz [DV Games](/hirek/2026-12-20-kintsugi-uj-azul-dv-games-keramiajavitas-2027/) bejelentése szerint a **Deckscape: The Academy of Magic** 2027. január 30-án jelenik meg az amerikai kiskereskedelemben, 14,99 dolláros ajánlott áron. A kiadó olasz katalógusában a játék már *Deckscape – L'accademia della magia* címen szerepel.
