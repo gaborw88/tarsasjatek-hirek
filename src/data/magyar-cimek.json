@@ -1835,6 +1835,41 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-18"
   },
+  "Deckscape: Dungeon": {
+    "id": "436134",
+    "nev": "Deckscape: Dungeon",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Szabadulópakli: A sárkány szeme"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-21"
+  },
+  "Deckscape: The Academy of Magic": {
+    "id": "470266",
+    "nev": "Deckscape: The Academy of Magic",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-21"
+  },
   "Defenders of the Realm": {
     "id": "65532",
     "nev": "Defenders of the Realm",

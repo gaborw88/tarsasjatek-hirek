@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 10:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Deckscape: The Academy of Magic: a BGG szerint nincs magyar kiadása (BGG #470266)
+  Deckscape: Dungeon → Szabadulópakli: A sárkány szeme (Gémklub, 2026; BGG #436134)
 ---
 
 Új résszel bővül a zsebméretű szabadulószobákat kínáló Deckscape-sorozat. Az olasz [DV Games](/hirek/2026-12-20-kintsugi-uj-azul-dv-games-keramiajavitas-2027/) bejelentése szerint a **Deckscape: The Academy of Magic** 2027. január 30-án jelenik meg az amerikai kiskereskedelemben, 14,99 dolláros ajánlott áron. A kiadó olasz katalógusában a játék már *Deckscape – L'accademia della magia* címen szerepel.
