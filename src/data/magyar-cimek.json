@@ -11,6 +11,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-17"
   },
+  "365 Adventures: The Dungeon": {
+    "id": "437252",
+    "nev": "365 Adventures: The Dungeon – 2026",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-21"
+  },
   "6 nimmt!": {
     "id": "432",
     "nev": "Take 5",
@@ -2982,6 +2994,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-19"
   },
+  "Gosu X #368119": {
+    "id": "368119",
+    "nev": "Gosu X",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-21"
+  },
   "Great Lakes #485161": {
     "id": "485161",
     "nev": "Great Lakes",
@@ -3498,6 +3522,10 @@
     "biztos": true,
     "ellenorizve": "2026-12-20"
   },
+  "L'Héritage de Léonard de Vinci": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-21"
+  },
   "La Cuenta": {
     "id": "437581",
     "nev": "La Cuenta",
@@ -3582,6 +3610,27 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-05"
+  },
+  "LEDA #453163": {
+    "id": "453163",
+    "nev": "LEDA",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-21"
   },
   "Legends of Andor #127398": {
     "id": "127398",
@@ -5497,6 +5546,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-12"
+  },
+  "The Legacy of Don Quixote #484464": {
+    "id": "484464",
+    "nev": "The Legacy of Don Quixote",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-21"
   },
   "The Lord of the Rings: Circle of Conflict": {
     "id": "462620",

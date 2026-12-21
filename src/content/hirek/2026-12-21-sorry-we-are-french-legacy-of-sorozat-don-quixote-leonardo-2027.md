@@ -31,6 +31,13 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 15:05
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  The Legacy of Don Quixote: a BGG szerint nincs magyar kiadása (BGG #484464)
+  L'Héritage de Léonard de Vinci: nem található a BGG-n – nézd meg kézzel
+  LEDA → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #453163)
+  Gosu X: a BGG szerint nincs magyar kiadása (BGG #368119)
+  365 Adventures: The Dungeon: a BGG szerint nincs magyar kiadása (BGG #437252, bizonytalan találat – ellenőrizd, jó játék-e)
+  Shackleton Base: A Journey to the Moon → Shackleton Holdbázis: A kráter árnyékában (Vagabund, 2026; BGG #408180)
 ---
 
 Új játéksorozattal jelentkezik 2027-ben a francia **Sorry We Are French** kiadó, amelynek két játéka idén magyarul is megjelent: a Gémklub kiadásában [a LEDA](/hirek/2026-12-05-gemklub-leda-megjelent-cascadia-tengerszemek-pagan-nyero-szamok-december/), a Vagabund Kiadónál pedig a [Shackleton Base (magyarul: Shackleton Holdbázis)](/hirek/2026-11-30-shackleton-holdbazis-vagabund-magyar-kiadas/). A W. Eric Martin által vezetett Board Game Beat december 20-i összefoglalója szerint a sorozat címe franciául „L'Héritage de…”, angolul „The Legacy of…” (vagyis „… öröksége”) lesz, és minden része egy-egy híres történelmi személyiségre vagy alkotásra épül.
