@@ -34,6 +34,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 06:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Gambit Castle: a BGG szerint nincs magyar kiadása (BGG #483346)
+  Castle: a BGG szerint nincs magyar kiadása (BGG #655)
+  Foxie: a BGG szerint nincs magyar kiadása (BGG #485995)
+  King's Fool: nem található a BGG-n – nézd meg kézzel
 ---
 
 Bruno Faidutti, a francia társasjáték-tervezés egyik legismertebb alakja, 2027-ben három játékkal is jelentkezik: egy régi kedvenc átdolgozott kiadásával és két új kártyajátékkal. Az újdonságokat W. Eric Martin, a Board Game Beat szerzője gyűjtötte össze december 20-i cikkében – ugyanabban az összeállításban, amelyből a [kintsugi-témájú új Azulról](/hirek/2026-12-20-kintsugi-uj-azul-dv-games-keramiajavitas-2027/) is beszámoltunk.

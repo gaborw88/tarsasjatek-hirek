@@ -25,7 +25,7 @@ jatekok:
 magyarCimek: |-
   Hues and Cues: a BGG szerint nincs magyar kiadása (BGG #302520)
   Faraway → Vándortáj (Reflexshop, 2024; BGG #385761)
-  Never Have I Ever: a BGG szerint nincs magyar kiadása (BGG #193841, bizonytalan találat – ellenőrizd, jó játék-e)
+  Never Have I Ever: a BGG szerint nincs magyar kiadása (BGG #486033, bizonytalan találat – ellenőrizd, jó játék-e)
 youtube: ""
 image: /images/uploads/pasted-image-1796138759165.jpg
 imageAlt: ""
