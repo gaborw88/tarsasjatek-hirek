@@ -1,62 +1,80 @@
-# Időzített (sorban álló) cikkek kitétele: 15 percenként megnézi, sorra került-e egy cikk,
-# és ha igen, újraépíti az oldalt. Külön fut, hogy ne szorítsa ki a mentések utáni közzétételt.
+# Időzített (sorban álló) cikkek kitétele.
+# A GitHub a sűrű ütemezést nem tartja be (a 15 perces időzítő gyakran csak óránként-háromóránként fut),
+# ezért ez a folyamat VÁR: kiszámolja, mikor esedékes a következő cikk, addig vár, kiteszi, majd ha van még
+# sorban álló cikk, újraindítja magát. A közzétételi folyamat (deploy.yml) minden mentés után elindítja.
+# Az óránkénti ütemezés csak tartalék.
 name: Időzített cikkek
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '23 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
   pages: write
   id-token: write
-
-concurrency:
-  group: idozitett
-  cancel-in-progress: false
+  actions: write
 
 jobs:
-  build:
+  varakozas:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
+    # egy újabb indítás a várakozót lecseréli (újraszámolja a sort), a kitételt nem szakítja meg
+    concurrency:
+      group: idozitett-varakozas
+      cancel-in-progress: true
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: Van esedékes cikk?
+      - name: Várakozás a következő megjelenésig
         id: check
         run: |
           out=$(node scripts/idozitett-esedekes.mjs); echo "$out"
+          if ! echo "$out" | grep -q ESEDEKES; then
+            wait=$(echo "$out" | sed -n 's/^KOVETKEZO=//p')
+            if [ -z "$wait" ]; then echo "Nincs sorban álló cikk."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+            # legfeljebb 5 és fél órát vár (a GitHub 6 órás korlátja miatt), utána újraindul
+            [ "$wait" -gt 19800 ] && wait=19800
+            echo "Várakozás $wait másodpercig…"; sleep $((wait + 20))
+            git pull -q origin main || true
+            out=$(node scripts/idozitett-esedekes.mjs); echo "$out"
+          fi
           echo "$out" | grep -q ESEDEKES && echo "run=true" >> "$GITHUB_OUTPUT" || echo "run=false" >> "$GITHUB_OUTPUT"
-      - if: steps.check.outputs.run == 'true'
-        uses: actions/setup-node@v4
+
+  build:
+    needs: varakozas
+    if: needs.varakozas.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: idozitett
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
         with:
           node-version: 24
           check-latest: true
           cache: npm
-      - if: steps.check.outputs.run == 'true'
-        run: npm ci
+      - run: npm ci
       # Csak az állapotot frissíti (időzítve -> megjelent); a mentést a sikeres kitétel után végezzük
-      - if: steps.check.outputs.run == 'true'
-        env:
+      - env:
           BEFORE: ${{ github.sha }}
           AFTER: ${{ github.sha }}
         run: node scripts/jovahagyas.mjs
-      - if: steps.check.outputs.run == 'true'
-        run: npm run build
+      - run: npm run build
         env:
           SITE_URL: https://dobjektiv.hu
           BASE_PATH: /
-      - if: steps.check.outputs.run == 'true'
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
     needs: build
-    if: needs.build.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -65,7 +83,7 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # Csak sikeres kitétel után írjuk át az állapotot – különben 15 perc múlva újra próbálkozik
+  # Csak sikeres kitétel után írjuk át az állapotot
   allapot:
     needs: deploy
     runs-on: ubuntu-latest
@@ -90,3 +108,18 @@ jobs:
             git push -q origin HEAD:main && exit 0
             sleep 3
           done
+
+  # Ha van még sorban álló cikk, a folyamat újraindítja magát a következőre
+  kovetkezo:
+    needs: [varakozas, allapot]
+    if: always() && needs.varakozas.result != 'cancelled'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          out=$(node scripts/idozitett-esedekes.mjs); echo "$out"
+          if echo "$out" | grep -qE 'ESEDEKES|KOVETKEZO='; then gh workflow run idozitett.yml --ref main; fi

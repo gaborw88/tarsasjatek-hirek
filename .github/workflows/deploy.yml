@@ -13,6 +13,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: pages
@@ -97,3 +98,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Ha van sorban álló (időzített) cikk, elindítja a várakozó kitételi folyamatot
+  idozito:
+    needs: deploy
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          out=$(node scripts/idozitett-esedekes.mjs); echo "$out"
+          if echo "$out" | grep -qE 'ESEDEKES|KOVETKEZO='; then gh workflow run idozitett.yml --ref main; fi

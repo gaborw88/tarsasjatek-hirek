@@ -1,12 +1,20 @@
-// Van-e olyan időzített cikk, amelynek a megjelenési ideje már elérkezett, de még nincs kint?
+// Időzített (sorban álló) cikkek állapota:
+//  - ESEDEKES: van olyan cikk, amelynek a megjelenési ideje elérkezett, de még nincs kint
+//  - KOVETKEZO=<mp>: ennyi másodperc múlva esedékes a következő sorban álló cikk
 // (Az „🕒 időzítve” állapotot a jóváhagyó szkript a megjelenéskor „✅ megjelent”-re cseréli.)
 import { readdirSync, readFileSync } from 'node:fs';
 const DIR = 'src/content/hirek';
-const due = readdirSync(DIR).filter((f) => f.endsWith('.md')).filter((f) => {
+const now = Date.now();
+const queued = [];
+for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   const t = readFileSync(`${DIR}/${f}`, 'utf8');
   const st = t.match(/^status:\s*["']?(.*?)["']?\s*$/m)?.[1] || '';
   const at = t.match(/^publishedAt:\s*["']?(.*?)["']?\s*$/m)?.[1];
-  return st.includes('időzítve') && at && new Date(at).getTime() <= Date.now();
-});
-for (const f of due) console.log(`Esedékes: ${f}`);
+  if (st.includes('időzítve') && at) queued.push({ f, t: new Date(at).getTime() });
+}
+const due = queued.filter((q) => q.t <= now);
+for (const q of due) console.log(`Esedékes: ${q.f}`);
+const next = queued.filter((q) => q.t > now).sort((a, b) => a.t - b.t)[0];
+if (next) console.log(`Következő: ${next.f} – ${new Date(next.t).toISOString()}`);
 console.log(due.length ? 'ESEDEKES' : 'nincs esedékes cikk');
+if (next) console.log(`KOVETKEZO=${Math.ceil((next.t - now) / 1000)}`);
