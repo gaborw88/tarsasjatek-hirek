@@ -67,4 +67,4 @@ A TPI cégként december 21-ig sem adott ki közleményt. Közben újabb fejlem�
 - **Egyelőre nemet mondott a Yogscast.** A népszerű brit YouTube-csatorna tagjai december 16-án jelezték, hogy egyelőre elutasították a TPI licencajánlatát; ünnepi videóikat megtartják, és az ünnepek után térnek vissza a kérdésre.
 - **Név szerint is ismertek az elforduló közösségek.** A Cardsrealm összesítése szerint a kiadóval anyagi kapcsolatot megszakítók között van a Demons Wake, a BIPOCtower, a Blood on the Clocktower Toronto közösség, a Caverns & Forests társasjáték-kávézó és a Foes & Fables podcast; a legtöbben a meglévő példányokkal tovább játszanak.
 
-A magyar kiadás gondozójának, az A-Z Kiadónak a reakciójáról lapzártánkig nem találtunk információt.
+Portálunk megkereste a magyar kiadást gondozó A-Z Kiadót is, hogy megtudjuk, érinti-e a helyzet a Véres óratorony hazai forgalmazását és a 2027 elejére tervezett utánnyomást. Válaszukat, amint megérkezik, közöljük.
