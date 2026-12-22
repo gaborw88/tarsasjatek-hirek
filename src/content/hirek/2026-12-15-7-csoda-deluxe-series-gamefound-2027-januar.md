@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-16T14:34:45.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 15:25
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:00
 approvedBy: Weszprémy Gábor · 2026. 12. 16. 15:25
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 15:25
 title: "Fémérmék, aranyozott csodatáblák: januárban indul a 7 Csoda díszkiadásának kampánya"

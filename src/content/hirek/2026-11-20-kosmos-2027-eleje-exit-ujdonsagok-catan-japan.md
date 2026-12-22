@@ -4,7 +4,7 @@ approved: true
 chiefApproved: true
 published: true
 publishedAt: 2026-11-20T22:31:22.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 11. 20. 23:31
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:00
 approvedBy: Weszprémy Gábor · 2026. 11. 20. 23:31
 chiefApprovedBy: Weszprémy Gábor · 2026. 11. 20. 23:31
 title: "Alice nyomában, zsebméretben és Fourth Winggel: ezekkel az EXIT-részekkel indítja 2027-et a KOSMOS"

@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-16T13:34:45.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 11:07
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:00
 approvedBy: Weszprémy Gábor · 2026. 12. 16. 11:07
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 11:07
 title: Leállította a Watergate és a Public Enemy kampányát a Historius Games, februárban újrakezdi

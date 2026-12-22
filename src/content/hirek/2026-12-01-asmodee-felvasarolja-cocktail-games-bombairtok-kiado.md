@@ -5,7 +5,7 @@ chiefApproved: true
 azonnal: false
 published: true
 publishedAt: 2026-12-02T21:22:40.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:00
 approvedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
 title: Az Asmodee-hoz kerül a Bombairtók francia kiadója, a Cocktail Games

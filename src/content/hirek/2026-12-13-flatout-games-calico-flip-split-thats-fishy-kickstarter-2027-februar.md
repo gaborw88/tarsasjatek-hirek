@@ -13,7 +13,7 @@ egyeztetes:
 jelzes: 💬 1 📞
 published: true
 publishedAt: 2026-12-16T02:34:45.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 15. 23:42
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:00
 approvedBy: Horányi Zsolt · 2026. 12. 14. 15:54
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 15. 23:42
 title: "Cicás lapkafordítás, kétszemélyes városépítés és halas blöffölés: három új játékot jelentett be a Cascadia kiadója"

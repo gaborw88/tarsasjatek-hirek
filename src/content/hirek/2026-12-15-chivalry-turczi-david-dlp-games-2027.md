@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-16T11:34:45.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 16. 00:05
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:00
 approvedBy: Horányi Zsolt · 2026. 12. 15. 13:09
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 16. 00:05
 title: "Merlin és Morgana között: 2027 elején jelenik meg Turczi Dávid lovagi stratégiai játéka, a Chivalry"
