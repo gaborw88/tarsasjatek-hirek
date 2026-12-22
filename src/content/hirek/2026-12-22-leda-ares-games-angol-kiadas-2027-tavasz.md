@@ -2,20 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Angolul is jön a LEDA: az Ares Games viszi boltokba a magyarul már kapható kártyajátékot"
-description: "Az olasz Ares Games a Sorry We Are French partnereként adja ki a kétszemélyes LEDA angol nyelvű változatát, amely 2027 második negyedévében kerül a boltokba. Magyarul a Gémklub jelentette meg decemberben."
+description: Az olasz Ares Games a Sorry We Are French partnereként adja ki a kétszemélyes LEDA angol nyelvű változatát, amely 2027 második negyedévében kerül a boltokba. Magyarul a Gémklub jelentette meg decemberben.
 date: 2026-12-22T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Ares Games", "Sorry We Are French", "LEDA"]
-jatekok: ["LEDA #453163", "Yonder"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Ares Games
+  - Sorry We Are French
+  - LEDA
+jatekok:
+  - "LEDA #453163"
+  - Yonder
 imageSuggestion: "Hivatalos dobozkép a forgalmazó Gigamic termékoldaláról: https://en.gigamic.com/4481-large_default/leda.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French. (Az Ares Games angol kiadásáról még nincs külön sajtókép; ha később megjelenik, az angol doboz képe jobb választás lehet: Kép: Ares Games.)"
 sources:
-  - name: "ICv2 – Ares Games Partners with Sorry We Are French"
-    url: "https://icv2.com/articles/news/view/64151/ares-games-partners-sorry-we-are-french"
-  - name: "Gigamic – LEDA (termékoldal)"
-    url: "https://en.gigamic.com/gateway-games/1464-leda.html"
+  - name: ICv2 – Ares Games Partners with Sorry We Are French
+    url: https://icv2.com/articles/news/view/64151/ares-games-partners-sorry-we-are-french
+  - name: Gigamic – LEDA (termékoldal)
+    url: https://en.gigamic.com/gateway-games/1464-leda.html
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 07:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Angol nyelven is megjelenik a **LEDA**, a francia **Sorry We Are French** kétszemélyes stratégiai kártyajátéka. Az ICv2 december 21-i beszámolója szerint az olasz **Ares Games** partneri megállapodást kötött a francia kiadóval, és ennek keretében ő hozza ki a játék angol változatát, amely 2027 második negyedévében kerül a boltokba. Árat egyelőre nem közöltek.
