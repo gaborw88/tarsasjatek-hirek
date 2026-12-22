@@ -10,7 +10,7 @@ egyeztetes:
       Csináltam, egy saját montage-t a kiadó lépeiből. Igyekeztem nem kitakarni a címeket. Ha ez a kép szebb, és vállalható, mint amit én készítettem, beillesztéssel cserélhetőként a mérete tőkéletes. Szívesen használtam volna, de nem szerepelt Claude ajánlásában.
     szerzo: Horányi Zsolt
     ido: 2026. 12. 14. 15:54
-jelzes: 💬 1
+jelzes: 💬 1 📞
 published: true
 publishedAt: 2026-12-16T02:34:45.000Z
 lastEditedBy: Weszprémy Gábor · 2026. 12. 15. 23:42
@@ -54,6 +54,8 @@ sources:
     url: https://www.speloptafel.nl/flatout-games-flippende-katten-split-in-de-split-en-bluffen-met-vissen/
   - name: Brettspielbox – Brettspiel News 50/2026
     url: https://brettspielbox.de/brettspielbox-brettspiel-news-50-2026/
+megkeresendo: "Gémklub (a Calico és a Cascadia magyar kiadója): érdekli-e őket a Calico Flip vagy a Flatout másik két új játéka?"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 ---
 
 A _Calico_ (magyarul: _Calico – Foltok, cicák, takarók_) és a _Cascadia_ (magyarul: _Cascadia vadvilága_) mögött álló amerikai **Flatout Games** egyszerre három új játékot jelentett be. A kiadó honlapja szerint mindhárom cím **2027 februárjában** egy közös **Kickstarter**-kampányban indul; az előoldal már elérhető, ahol fel lehet iratkozni az indulásról szóló értesítésre. Árakat a kiadó egyelőre nem közölt.

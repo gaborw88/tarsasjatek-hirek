@@ -42,6 +42,9 @@ sources:
     url: https://tarsasjatekok.com/tarsasjatek/chivalry-2026
   - name: Telex – A társasjáték soha nem fog kihalni (interjú Turczi Dáviddal, 2021)
     url: https://telex.hu/interju/2021/02/11/a-tarsasjatek-soha-nem-fog-meghalni
+megkeresendo: "Turczi Dávid / Mindclash Games: lesz-e a Chivalrynek magyar kiadása, és ki adja ki? Rövid nyilatkozat a tervezőtől a játékról."
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+jelzes: 📞
 ---
 
 Magyar tervező játékával indítja 2027-et a német dlp games. A kiadó az év elejére ígéri a **Chivalry** című stratégiai játékot, amelyet **Turczi Dávid** tervezett. A német Brettspielbox és a francia Philibert webáruház egyaránt az első negyedévet jelöli meg a megjelenés idejeként.

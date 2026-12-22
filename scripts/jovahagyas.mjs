@@ -237,7 +237,14 @@ for (const x of fresh) {
 const notes = [];
 for (const { f, d } of items) {
   const list = Array.isArray(d.egyeztetes) ? d.egyeztetes.filter((m) => m && String(m.uzenet || '').trim()) : [];
-  if (list.length) d.jelzes = `💬 ${list.length}`; else delete d.jelzes;
+  // 📞 = megkeresésre javasolt (még nem kerestük meg), ✉️ = megkerestük, válaszra várunk
+  const jel = [];
+  if (list.length) jel.push(`💬 ${list.length}`);
+  const mk = String(d.megkeresendo || '').trim();
+  const ma = String(d.megkeresesAllapot || '');
+  if (mk && (!ma || ma.startsWith('📞'))) jel.push('📞');
+  else if (ma.startsWith('✉️')) jel.push('✉️');
+  if (jel.length) d.jelzes = jel.join(' '); else delete d.jelzes;
   for (const m of list) notes.push({ slug: f.replace(/\.md$/, ''), title: d.title || f, ...m });
 }
 if (existsSync(BOARD)) {

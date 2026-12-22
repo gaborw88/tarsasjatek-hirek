@@ -33,6 +33,12 @@ collections:
       - label: "💬 Van megjegyzés"
         field: jelzes
         pattern: "💬"
+      - label: "📞 Megkeresésre javasolt"
+        field: jelzes
+        pattern: "📞"
+      - label: "✉️ Megkerestük, válaszra várunk"
+        field: jelzes
+        pattern: "✉️"
       - label: "Hírösszefoglalók"
         field: type
         pattern: gyujtott
@@ -89,6 +95,21 @@ collections:
           - { name: uzenet, label: "Üzenet", widget: text }
           - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
           - { name: ido, label: "Időpont", widget: string, required: false, readonly: true }
+      - name: megkeresendo
+        label: "📞 Kit érdemes megkérdezni? (magyar kiadó, tervező, partner)"
+        widget: text
+        required: false
+        hint: "Belső jegyzet, az oldalon nem jelenik meg (de a nyilvános GitHub-tárolóban olvasható). Kit kérdeznénk meg, és mit – pl. »Reflexshop: lesz-e utánnyomás a Bombairtókból?«. Ha kitöltöd, a cikklistában 📞 jelenik meg."
+      - name: megkeresesAllapot
+        label: "Megkeresés állapota"
+        widget: select
+        required: false
+        options:
+          - "📞 Javasolt, még nem kerestük meg"
+          - "✉️ Megkerestük, válaszra várunk"
+          - "✅ Válaszolt (beépítve a cikkbe)"
+          - "➖ Nem kerestük meg / nem kell"
+        hint: "Ha elküldted a levelet, állítsd »Megkerestük«-re (✉️ jel a listában); ha megjött a válasz, »Válaszolt«-ra – ekkor eltűnik a jelzés."
       - name: jelzes
         widget: hidden
         required: false

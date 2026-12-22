@@ -36,6 +36,9 @@ sources:
     url: https://forum.cwowd.com/t/watergate-et-public-enemy-vf-par-historius-games-annule-reboot-en-fevrier-2027/83452?page=4
   - name: Brettspielbox – Brettspiel Crowdfunding News 50/26
     url: https://brettspielbox.de/brettspiel-crowdfunding-news-50-26/
+megkeresendo: "Gémklub (A Watergate-ügy magyar kiadója): terveznek-e új magyar kiadást, érdekli-e őket a Public Enemy? (Levéltervezet kész, dec. 21. – a 7 Csodával közös levél.)"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+jelzes: 📞
 ---
 
 Idő előtt véget ért a **Watergate** (magyarul: A Watergate-ügy) új kiadásának és Matthias Cramer új játékának, a **Public Enemynek** a közös Gamefound-kampánya. A projekt gazdája december 7-én a francia Cwowd fórumon jelentette be, hogy leállították a gyűjtést, mert nem közeledett a kitűzött célhoz. A [november végén elindult kampány](/hirek/2026-11-30-watergate-public-enemy-historius-games-gamefound/) eredetileg december 15-ig tartott volna.

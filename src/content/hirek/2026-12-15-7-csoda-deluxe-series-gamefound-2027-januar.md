@@ -37,6 +37,9 @@ sources:
     url: https://www.wargamer.com/7-wonders/deluxe-edition-board-game-huge
   - name: "Gamefound – 7 Wonders: Deluxe Series (a kiadó bejegyzése)"
     url: https://gamefound.com/en/projects/reposproduction/7-wonders-deluxe-series/updates/1
+megkeresendo: "Gémklub (a 7 Csoda magyar kiadója): lesz-e magyar nyelvű díszkiadás, akár a kampányban, akár boltban? (Levéltervezet kész, dec. 21. – a Watergate-tel közös levél.)"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+jelzes: 📞
 ---
 
 Díszkiadást kap a modern társasjátékok egyik alapműve, a **7 Wonders** (magyarul: 7 Csoda). A kiadó **Repos Production** 2027 januárjában indítja a Gamefoundon a *7 Wonders – Deluxe Series* kampányát, december 7-i bejegyzésében pedig részletesen bemutatta a tervezett alkatrészeket. A kampány pontos kezdőnapját egyelőre nem ismerjük.

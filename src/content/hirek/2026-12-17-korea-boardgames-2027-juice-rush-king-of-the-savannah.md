@@ -47,6 +47,9 @@ imageSuggestion: "Szabadon használható hivatalos képet még nem találtunk az
 sources:
   - name: "Board Game Beat – W. Eric Martin: Bowl with Friends, Avoid Fenrir, and Make a Giraffe Head of the Government"
     url: https://www.wericmartin.com/korea-boardgames-juice-rush-fantastra-21-valhalla/
+megkeresendo: "Gémklub (a Coffee Rush magyar kiadója): jön-e magyarul a Juice Rush?"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+jelzes: 📞
 ---
 
 Hét játékot visz a Korea Boardgames a 2027-es nürnbergi Spielwarenmessére, amelyet február első hetében tartanak. A kínálatot W. Eric Martin, a Board Game Beat szerzője mutatta be. A kiadó a Gen Conra és az esseni SPIEL-re további újdonságokat is tervez.

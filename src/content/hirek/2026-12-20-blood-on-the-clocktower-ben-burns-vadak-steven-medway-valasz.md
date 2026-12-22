@@ -44,6 +44,8 @@ sources:
     url: https://www.facebook.com/mobvanguardagency/posts/pfbid02t585LwEuwvc4LNV8j8ZBKDnjnZZRNWUphJyUWJ5P12JdUKyvzSZGgwchWKaCv39Gl
   - name: A-Z Kiadó (kickstarterek.hu) – Véres óratorony
     url: https://www.kickstarterek.hu/termek/veres-oratorony/
+megkeresendo: "A-Z Kiadó (Zoli): érinti-e az ügy a Véres óratorony magyar forgalmazását és a tavaszi utánnyomást?"
+megkeresesAllapot: "✅ Válaszolt (beépítve a cikkbe)"
 ---
 
 Viharos hetek után áll a nagy létszámú közösségi dedukciós játék, a Blood on the Clocktower (magyarul: _Véres óratorony_) körül kialakult vita. December közepén Ben Burns, a játékot kiadó ausztrál The Pandemonium Institute (TPI) korábbi közösségi menedzsere és házi mesélője egy nagyjából félórás videót tett közzé a YouTube-on, amelyben a cég vezetését és a játék tervezőjét, Steven Medwayt bírálta. Burns a videó elején maga is jelezte, hogy a véleményét mondja el.

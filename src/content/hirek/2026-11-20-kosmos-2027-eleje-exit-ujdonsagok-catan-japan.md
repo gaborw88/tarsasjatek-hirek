@@ -41,6 +41,9 @@ magyarCimek: |-
   The White Castle → A fehér várkastély (Reflexshop, 2024; BGG #371942)
   The White Castle: Bōeki: a BGG szerint nincs magyar kiadása (BGG #474947)
   Vroom: a BGG szerint nincs magyar kiadása (BGG #461381)
+megkeresendo: "Piatnik Budapest (az EXIT-sorozat magyar kiadója): mely 2027-es EXIT-részek jönnek magyarul, és mikor?"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+jelzes: 📞
 ---
 
 A német KOSMOS kiadó megmutatta, milyen játékokkal indul 2027-ben. A kínálat gerincét ismét az Inka és Markus Brand nevéhez fűződő EXIT szabadulószoba-sorozat adja: hét új rész érkezik, köztük egy új, kisebb formátum is. A listáról W. Eric Martin, a Board Game Beat szerzője számolt be; a címek egyelőre a német kiadás szerint ismertek.

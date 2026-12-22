@@ -101,6 +101,14 @@ A tulajdonos nem programozó: vele mindig magyarul, egyszerűen, szakzsargon né
   hogy miért nincs, és mi lehetne a megoldás (pl. „Iparági hír, hivatalos sajtókép nincs; a cég logója: … – Kép nélkül is
   rendben van.” vagy „Kérj képet a kiadótól”). A szerkesztő így mindig tudja, hogy kerestél-e képet.
   Előbb mindig nézd meg a hírben szereplő játék kiadójának termékoldalát – dobozkép szinte mindig van.
+- **Magyar megkeresés javaslata (`megkeresendo` mező):** ha egy hír érinti a magyar piacot vagy szcénát – pl. a játéknak
+  van magyar kiadója (felvásárlás, botrány, kampány, utánnyomás, új kiegészítő vagy új rész), magyar tervező vagy cég
+  szerepel benne, vagy a cikkben az áll, hogy a magyar kiadásról „nincs hír” –, írd a frontmatterbe, kit és mit érdemes
+  megkérdezni: `megkeresendo: "Gémklub (a Calico magyar kiadója): érdekli-e őket a Calico Flip?"` és
+  `megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"`. Csak valódi, konkrét kérdést javasolj, konkrét címzettel
+  (kiadó, tervező, rendezvényszervező). A `megkeresesAllapot` többi értékét („✉️ Megkerestük…”, „✅ Válaszolt…”,
+  „➖ Nem kerestük meg…”) a szerkesztők állítják. A beérkezett választ (a válaszoló hozzájárulásával) saját szavainkkal
+  építsd be a cikkbe, legfeljebb egy rövid idézettel; levélbeli válasznak nincs linkje, ezért a `sources` listába ne vedd fel.
 - Csak ellenőrizhető tényt írj. Ha valami bizonytalan (pletyka, nem megerősített), írd ki, hogy nem megerősített, vagy hagyd ki.
 - Ha végeztél: commitolj érthető magyar üzenettel, és pushold a `main` ágra, majd röviden sorold fel a tulajdonosnak, milyen tervezetek várnak jóváhagyásra.
 

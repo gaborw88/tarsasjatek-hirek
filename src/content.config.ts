@@ -20,6 +20,9 @@ const hirek = defineCollection({
     lastEditedBy: z.string().optional(),
     // belső egyeztetés a szerkesztőségen belül – az oldalon nem jelenik meg
     egyeztetes: z.array(z.object({ uzenet: z.string().nullish(), szerzo: z.string().nullish(), ido: z.string().nullish() })).nullish(),
+    // kit érdemes megkeresni a magyar szcénából (belső jegyzet, az oldalon nem jelenik meg)
+    megkeresendo: z.string().nullish(),
+    megkeresesAllapot: z.string().nullish(),
     jelzes: z.string().nullish(), // 💬 + a megjegyzések száma (a szerkesztőfelület cikklistájához)
     azonnal: z.boolean().default(false),
     focim: z.boolean().default(false), // ⭐ kiemelt főcím a címlapon
