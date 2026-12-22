@@ -1,0 +1,35 @@
+---
+published: false
+approved: false
+chiefApproved: false
+status: "⏳ tervezet"
+title: "Négy napra rövidül a nürnbergi Spielwarenmesse 2028-tól"
+description: "A világ egyik legnagyobb játékszakmai vására 2028-ban már csak kedden kezdődik és pénteken zár. A szervezők a kiállítók kérésére és a költségek, köztük a szállásköltségek csökkentésére hivatkoznak; a 2027-es vásár még ötnapos marad."
+date: 2026-12-22T19:00:00+01:00
+type: gyujtott
+author: "Szerkesztőség"
+tags: ["Iparági hírek", "Spielwarenmesse", "Rendezvények"]
+jatekok: ["Bohnanza"]
+imageSuggestion: "Iparági hír, termék- vagy dobozkép nincs. A Spielwarenmesse hivatalos sajtóoldalán (https://www.spielwarenmesse.de/en/press-kit) letölthető logó vagy sajtófotó használható, javasolt forrásmegjelölés: Kép: Spielwarenmesse eG. Kép nélkül is rendben van."
+sources:
+  - name: "Toy World Magazine – Spielwarenmesse reveals show changes from 2028"
+    url: "https://toyworldmag.co.uk/spielwarenmesse-reveals-show-changes-from-2028/"
+  - name: "blachReport – Spielwarenmesse ab 2028 mit verkürzter Messelaufzeit"
+    url: "https://www.blachreport.de/business/88520-spielwarenmesse-ab-2028-mit-verkuerzter-messelaufzeit/"
+  - name: "wll.news – Spielwarenmesse verkürzt Laufzeit ab 2028"
+    url: "https://wll.news/markt/spielwarenmesse-verkuerzt-laufzeit-ab-2028/"
+  - name: "Nürnberger Nachrichten – Hotels in Nürnberg zu teuer: Spielwarenmesse wird 2028 auf vier Tage verkürzt"
+    url: "https://www.nn.de/wirtschaft/hotels-in-nurnberg-zu-teuer-spielwarenmesse-wird-2028-auf-vier-tage-verkurzt-1.15395348"
+---
+
+Egy nappal rövidebb lesz 2028-tól a nürnbergi Spielwarenmesse, a játékipar egyik legfontosabb nemzetközi szakmai vására. A szervező Spielwarenmesse eG december közepén jelentette be, hogy a rendezvény a mostani öt nap helyett négy napig tart majd: 2028-ban **február 1-jén, kedden** nyit és **február 4-én, pénteken** zár, vagyis kizárólag munkanapokon lesz nyitva.
+
+A változás a következő vásárt még nem érinti: a **2027-es Spielwarenmesse február 2. és 6. között**, a megszokott ötnapos formában lesz. A februári vásár a társasjáték-kiadók számára is fontos: sok német és nemzetközi kiadó itt mutatja be először tavaszi újdonságait – így tett a [Bohnanza 30 éves jubileumára készülő AMIGO és a KOSMOS](/hirek/2026-11-28-amigo-kosmos-2027-bohnanza-30-eves-andor-kiegeszitok/) is, amelyek 2027-es kínálatuk részleteit a nürnbergi vásár idejére ígérték.
+
+## Miért rövidítenek?
+
+A szervezők a kiállítók és a szakmai látogatók visszajelzéseire hivatkoznak. Christian Ulrich, a Spielwarenmesse csoport igazgatóságának szóvivője szerint a tömörebb formátum lehetővé teszi, hogy a résztvevők a lényegre, az üzletkötésre összpontosítsanak, és tevékenységüket a munkahétre korlátozzák. A közlemény szerint a döntés a résztvevők költségeit is csökkenti, elsősorban a személyzeti és a szállásköltségeket.
+
+A helyi napilap, a Nürnberger Nachrichten ennél egyenesebben fogalmazott: beszámolója szerint a kiállítók körében elégedetlenséget okoznak a vásár idején kiugró nürnbergi szállodaárak, amelyek sok cég számára nagy terhet jelentenek. A szervező hivatalos közleménye a szállodaárakat nem nevezi meg, csak általánosságban a szállásköltségeket említi.
+
+A bejelentés csak a nürnbergi, kizárólag szakmabelieknek szóló vásárról szól, a nagyközönségnek rendezett októberi esseni SPIEL-t – amely idén [újabb látogatói rekorddal](/hirek/2026-11-02-spiel-essen-2026-latogatoi-rekord/) zárt – nem említi.
