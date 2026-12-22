@@ -1,18 +1,17 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 07:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Angolul is jön a LEDA: az Ares Games viszi boltokba a magyarul már kapható kártyajátékot'
+lastEditedBy: Horányi Zsolt · 2026. 12. 22. 14:11
+approvedBy: Horányi Zsolt · 2026. 12. 22. 14:11
+chiefApprovedBy: ""
+title: "Angolul is jön a LEDA: az Ares Games viszi boltokba a magyarul már kapható kártyajátékot"
 description: Az olasz Ares Games a Sorry We Are French partnereként adja ki a kétszemélyes LEDA angol nyelvű változatát, amely 2027 második negyedévében kerül a boltokba. Magyarul a Gémklub jelentette meg decemberben.
 date: 2026-12-22T09:00:00+01:00
 type: gyujtott
@@ -23,16 +22,16 @@ tags:
   - Sorry We Are French
   - LEDA
 jatekok:
-  - 'LEDA #453163'
+  - "LEDA #453163"
   - Yonder
 magyarCimek: |-
   LEDA → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #453163)
   Yonder: a BGG szerint nincs magyar kiadása (BGG #397005)
-youtube: ''
+youtube: ""
 image: /images/uploads/Leda Ares Games.jpg
-imageAlt: ''
-imageCredit: 'Kép: Ares Games'
-imageSuggestion: 'Hivatalos dobozkép a forgalmazó Gigamic termékoldaláról: https://en.gigamic.com/4481-large_default/leda.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French. (Az Ares Games angol kiadásáról még nincs külön sajtókép; ha később megjelenik, az angol doboz képe jobb választás lehet: Kép: Ares Games.)'
+imageAlt: ""
+imageCredit: "Kép: Ares Games"
+imageSuggestion: "Hivatalos dobozkép a forgalmazó Gigamic termékoldaláról: https://en.gigamic.com/4481-large_default/leda.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French. (Az Ares Games angol kiadásáról még nincs külön sajtókép; ha később megjelenik, az angol doboz képe jobb választás lehet: Kép: Ares Games.)"
 sources:
   - name: ICv2 – Ares Games Partners with Sorry We Are French
     url: https://icv2.com/articles/news/view/64151/ares-games-partners-sorry-we-are-french
