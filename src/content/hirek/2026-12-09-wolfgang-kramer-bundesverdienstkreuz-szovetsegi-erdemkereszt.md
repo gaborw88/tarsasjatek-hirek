@@ -36,7 +36,7 @@ magyarCimek: |-
 youtube: ""
 image: /images/uploads/Gr_Verdienstkreuz_BVK.jpg
 imageAlt: Der Verdienstorden der Bundesrepublik Deutschland
-imageCredit: "Kép: Wikipedia"
+imageCredit: "Kép: Flophila88 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gr_Verdienstkreuz_BVK.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)"
 imageSuggestion: "Hivatalos sajtókép (a kitüntetés tárgyáról, személy nélkül) Baden-Württemberg tartomány sajtóoldalán: https://www.baden-wuerttemberg.de/de/service/media/mid/oezdemir-wuerdigt-herausragendes-ehrenamtliches-engagement – javasolt forrásmegjelölés: Kép: Staatsministerium Baden-Württemberg / Franziska Kraufmann. (A csoportképet valódi személyek miatt ne használjuk.) Kép nélkül is rendben van."
 sources:
   - name: Staatsministerium Baden-Württemberg – Herausragendes ehrenamtliches Engagement gewürdigt

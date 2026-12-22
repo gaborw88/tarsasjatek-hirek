@@ -82,7 +82,7 @@ const jsonld = {
       <figure>
         <Cover image={d.image} alt={d.imageAlt} type={d.type} />
         {(d.imageAlt || d.imageCredit) && (
-          <figcaption class="meta">{d.imageAlt}{d.imageAlt && d.imageCredit && ' · '}{d.imageCredit && <span class="credit">{d.imageCredit}</span>}</figcaption>
+          <figcaption class="meta">{d.imageAlt}{d.imageAlt && d.imageCredit && ' · '}{d.imageCredit && <span class="credit">{String(d.imageCredit).split(/(\[[^\]]+\]\(https?:[^)\s]+\))/).map((part) => { const m = part.match(/^\[([^\]]+)\]\((https?:[^)\s]+)\)$/); return m ? <a href={m[2]} rel="noopener" target="_blank">{m[1]}</a> : part; })}</span>}</figcaption>
         )}
       </figure>
     )}

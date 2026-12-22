@@ -32,7 +32,7 @@ magyarCimek: |-
 youtube: ""
 image: /images/uploads/meeples.jpg
 imageAlt: ""
-imageCredit: "Kép: Júlio Reis/Wikipedia"
+imageCredit: "Kép: Júlio Reis / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carcassonne_Miples.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) (kivágva)"
 imageSuggestion: "Jogi-iparági hír, hivatalos sajtókép nincs hozzá. Lehetőség: a Hans im Glück sajtóoldaláról egy Carcassonne-sajtókép a bábukkal (Kép: Hans im Glück), de mivel a cikk részben a kiadó védjegyügyeiről szól, érdemes inkább kép nélkül vagy saját fotóval (általános fa bábukról) közölni."
 sources:
   - name: 'Board Game Beat – W. Eric Martin: "Meeple" Cannot Be Trademarked in the U.S.'

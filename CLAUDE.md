@@ -101,6 +101,7 @@ A tulajdonos nem programozó: vele mindig magyarul, egyszerűen, szakzsargon né
   hogy miért nincs, és mi lehetne a megoldás (pl. „Iparági hír, hivatalos sajtókép nincs; a cég logója: … – Kép nélkül is
   rendben van.” vagy „Kérj képet a kiadótól”). A szerkesztő így mindig tudja, hogy kerestél-e képet.
   Előbb mindig nézd meg a hírben szereplő játék kiadójának termékoldalát – dobozkép szinte mindig van.
+  Ha egy szerkesztő Wikimedia Commons-képet használ, az `imageCredit` formája: `Kép: Szerző / [Wikimedia Commons](<adatlap>), [CC BY-SA X.0](<licenc>)` (a `[szöveg](link)` az oldalon linkké válik). A Wikipédián „nem szabad” (non-free, fair use) jelölésű kép nálunk nem használható.
 - **Magyar megkeresés javaslata (`megkeresendo` mező):** ha egy hír érinti a magyar piacot vagy szcénát – pl. a játéknak
   van magyar kiadója (felvásárlás, botrány, kampány, utánnyomás, új kiegészítő vagy új rész), magyar tervező vagy cég
   szerepel benne, vagy a cikkben az áll, hogy a magyar kiadásról „nincs hír” –, írd a frontmatterbe, kit és mit érdemes
