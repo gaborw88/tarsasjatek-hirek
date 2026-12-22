@@ -2,24 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Négy napra rövidül a nürnbergi Spielwarenmesse 2028-tól"
-description: "A világ egyik legnagyobb játékszakmai vására 2028-ban már csak kedden kezdődik és pénteken zár. A szervezők a kiállítók kérésére és a költségek, köztük a szállásköltségek csökkentésére hivatkoznak; a 2027-es vásár még ötnapos marad."
+status: ⏳ tervezet
+title: Négy napra rövidül a nürnbergi Spielwarenmesse 2028-tól
+description: A világ egyik legnagyobb játékszakmai vására 2028-ban már csak kedden kezdődik és pénteken zár. A szervezők a kiállítók kérésére és a költségek, köztük a szállásköltségek csökkentésére hivatkoznak; a 2027-es vásár még ötnapos marad.
 date: 2026-12-22T19:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Iparági hírek", "Spielwarenmesse", "Rendezvények"]
-jatekok: ["Bohnanza"]
+author: Szerkesztőség
+tags:
+  - Iparági hírek
+  - Spielwarenmesse
+  - Rendezvények
+jatekok:
+  - Bohnanza
 imageSuggestion: "Iparági hír, termék- vagy dobozkép nincs. A Spielwarenmesse hivatalos sajtóoldalán (https://www.spielwarenmesse.de/en/press-kit) letölthető logó vagy sajtófotó használható, javasolt forrásmegjelölés: Kép: Spielwarenmesse eG. Kép nélkül is rendben van."
 sources:
-  - name: "Toy World Magazine – Spielwarenmesse reveals show changes from 2028"
-    url: "https://toyworldmag.co.uk/spielwarenmesse-reveals-show-changes-from-2028/"
-  - name: "blachReport – Spielwarenmesse ab 2028 mit verkürzter Messelaufzeit"
-    url: "https://www.blachreport.de/business/88520-spielwarenmesse-ab-2028-mit-verkuerzter-messelaufzeit/"
-  - name: "wll.news – Spielwarenmesse verkürzt Laufzeit ab 2028"
-    url: "https://wll.news/markt/spielwarenmesse-verkuerzt-laufzeit-ab-2028/"
+  - name: Toy World Magazine – Spielwarenmesse reveals show changes from 2028
+    url: https://toyworldmag.co.uk/spielwarenmesse-reveals-show-changes-from-2028/
+  - name: blachReport – Spielwarenmesse ab 2028 mit verkürzter Messelaufzeit
+    url: https://www.blachreport.de/business/88520-spielwarenmesse-ab-2028-mit-verkuerzter-messelaufzeit/
+  - name: wll.news – Spielwarenmesse verkürzt Laufzeit ab 2028
+    url: https://wll.news/markt/spielwarenmesse-verkuerzt-laufzeit-ab-2028/
   - name: "Nürnberger Nachrichten – Hotels in Nürnberg zu teuer: Spielwarenmesse wird 2028 auf vier Tage verkürzt"
-    url: "https://www.nn.de/wirtschaft/hotels-in-nurnberg-zu-teuer-spielwarenmesse-wird-2028-auf-vier-tage-verkurzt-1.15395348"
+    url: https://www.nn.de/wirtschaft/hotels-in-nurnberg-zu-teuer-spielwarenmesse-wird-2028-auf-vier-tage-verkurzt-1.15395348
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 19:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Egy nappal rövidebb lesz 2028-tól a nürnbergi Spielwarenmesse, a játékipar egyik legfontosabb nemzetközi szakmai vására. A szervező Spielwarenmesse eG december közepén jelentette be, hogy a rendezvény a mostani öt nap helyett négy napig tart majd: 2028-ban **február 1-jén, kedden** nyit és **február 4-én, pénteken** zár, vagyis kizárólag munkanapokon lesz nyitva.
