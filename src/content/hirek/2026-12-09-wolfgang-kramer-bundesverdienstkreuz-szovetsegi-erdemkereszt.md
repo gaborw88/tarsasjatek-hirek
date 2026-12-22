@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-12T02:24:31.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 11. 22:56
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:08
 approvedBy: Horányi Zsolt · 2026. 12. 10. 13:42
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 11. 22:56
 title: Szövetségi Érdemkeresztet kapott Wolfgang Kramer, a 6 nimmt! és a Heimlich & Co. szerzője

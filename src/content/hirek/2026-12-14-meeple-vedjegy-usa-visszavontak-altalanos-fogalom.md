@@ -10,7 +10,7 @@ egyeztetes:
 jelzes: 💬 1
 published: true
 publishedAt: 2026-12-16T08:34:45.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 15. 23:54
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:08
 approvedBy: Horányi Zsolt · 2026. 12. 15. 12:12
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 15. 23:54
 title: "Senkié marad a „meeple”: visszavonták az amerikai védjegykérelmet, amely a szót mindenki számára szabaddá akarta tenni"

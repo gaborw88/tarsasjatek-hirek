@@ -34,7 +34,7 @@ approved: true
 chiefApproved: true
 status: ✅ megjelent
 publishedAt: 2026-11-03T11:00:00.000Z
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 19. 13:49
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:08
 magyarCimek: |-
   Calico → Calico: Foltok, cicák, takarók (Alderac Entertainment Group, Flatout Games, Gémklub, 2021; BGG #283155)
   Cascadia → Cascadia vadvilága (Gémklub, 2021; BGG #295947)
