@@ -7,7 +7,7 @@ focim: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-21T12:04:05.000Z
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 15:22
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 09:57
 approvedBy: Horányi Zsolt · 2026. 12. 20. 23:59
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 21. 10:37
 title: Volt munkatársa súlyos vádjait cáfolja a Véres óratorony szerzője – klubok és rendezvények fordulnak el a kiadótól
@@ -22,7 +22,7 @@ tags:
   - Közösség
 jatekok:
   - "Blood on the Clocktower #240980"
-  - "Gods' Will"
+  - Gods' Will
 magyarCimek: "Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)"
 youtube: ""
 image: /images/uploads/Véres Óratorony.jpg
@@ -38,7 +38,7 @@ sources:
     url: https://gusandco.net/2026/12/17/blood-on-the-clocktower-ben-burns-tpi/
   - name: Cardsrealm – Blood on the Clocktower Community Cuts Ties with Publisher
     url: https://board.cardsrealm.com/en-us/articles/blood-on-the-clocktower-community-cuts-ties-with-publisher
-  - name: "MOB Vanguard (Facebook) – Gods' Will is heading to Hungary!"
+  - name: MOB Vanguard (Facebook) – Gods' Will is heading to Hungary!
     url: https://www.facebook.com/mobvanguardagency/posts/pfbid02t585LwEuwvc4LNV8j8ZBKDnjnZZRNWUphJyUWJ5P12JdUKyvzSZGgwchWKaCv39Gl
   - name: A-Z Kiadó (kickstarterek.hu) – Véres óratorony
     url: https://www.kickstarterek.hu/termek/veres-oratorony/
