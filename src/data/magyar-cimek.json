@@ -564,6 +564,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-13"
   },
+  "Avalon: The Riven Veil": {
+    "id": "402276",
+    "nev": "Avalon: The Riven Veil",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-22"
+  },
   "Azul": {
     "id": "230802",
     "nev": "Azul",
@@ -1437,6 +1449,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-20"
+  },
+  "Catan: On the Road #464675": {
+    "id": "464675",
+    "nev": "Catan: On the Road",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-22"
   },
   "Chang'an #351849": {
     "id": "351849",
@@ -2464,6 +2488,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-20"
   },
+  "Falling": {
+    "id": "425024",
+    "nev": "Falling",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-22"
+  },
   "Fantastra": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-17"
@@ -3174,6 +3210,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Gunsen: Battle for Toshi Ranbo": {
+    "id": "449018",
+    "nev": "Gunsen: The Battle for Toshi Ranbo",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-22"
+  },
   "Hamburg": {
     "id": "314580",
     "nev": "Hamburg",
@@ -3554,6 +3602,29 @@
   "King's Fool": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-21"
+  },
+  "Kingdom Come: Deliverance – The Board Game": {
+    "id": "473897",
+    "nev": "Kingdom Come: Deliverance – The Board Game",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2027,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Kingdom Come: Deliverance – A társasjáték"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-22"
   },
   "Kintsugi": {
     "id": "486066",
@@ -6410,6 +6481,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-02"
+  },
+  "World Order": {
+    "id": "403150",
+    "nev": "World Order",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Világrend"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-22"
   },
   "Wyrmspan": {
     "id": "410201",

@@ -32,6 +32,17 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 23:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Dungeon Crawler Carl: Unstoppable: a BGG szerint nincs magyar kiadása (BGG #459928)
+  Falling: a BGG szerint nincs magyar kiadása (BGG #425024)
+  Gunsen: Battle for Toshi Ranbo: a BGG szerint nincs magyar kiadása (BGG #449018, bizonytalan találat – ellenőrizd, jó játék-e)
+  Wingspan Pocket: a BGG szerint nincs magyar kiadása (BGG #473508)
+  Catan: On the Road: a BGG szerint nincs magyar kiadása (BGG #464675)
+  Lands of Evershade: a BGG szerint nincs magyar kiadása (BGG #415848)
+  Avalon: The Riven Veil: a BGG szerint nincs magyar kiadása (BGG #402276)
+  Kingdom Come: Deliverance – The Board Game → Kingdom Come: Deliverance – A társasjáték (Gémklub, 2027; BGG #473897)
+  World Order → Világrend (Gémklub, 2026; BGG #403150)
+  Lairs: a BGG szerint nincs magyar kiadása (BGG #404883)
 ---
 
 Az amerikai GameSpot december 19-én tette közzé év végi társasjátékos összeállítását, amelyben Scott White tíz 2026-os újdonságot gyűjtött össze. A lista nem rangsor: a játékok sorrendje a cikk szerint nem jelent helyezést, és a szerepjátékok, illetve a gyűjtögetős kártyajátékok – a tavalyi listához hasonlóan – most sem kerültek be. A válogatás a negyedórás kártyajátékoktól a több hétig tartó kampányokig terjed.
