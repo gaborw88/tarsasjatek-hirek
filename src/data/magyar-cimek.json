@@ -3693,7 +3693,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-01"
+    "ellenorizve": "2026-12-22"
   },
   "Lost Ruins of Arnak": {
     "id": "312484",
@@ -4327,7 +4327,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-01"
+    "ellenorizve": "2026-12-22"
   },
   "OkEros": {
     "hiba": "nincs találat",
@@ -5801,7 +5801,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-12-01"
+    "ellenorizve": "2026-12-22"
   },
   "Tokaido": {
     "id": "123540",
@@ -6390,5 +6390,17 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Yonder": {
+    "id": "397005",
+    "nev": "Yonder",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-22"
   }
 }

@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 07:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  LEDA → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #453163)
+  Yonder: a BGG szerint nincs magyar kiadása (BGG #397005)
 ---
 
 Angol nyelven is megjelenik a **LEDA**, a francia **Sorry We Are French** kétszemélyes stratégiai kártyajátéka. Az ICv2 december 21-i beszámolója szerint az olasz **Ares Games** partneri megállapodást kötött a francia kiadóval, és ennek keretében ő hozza ki a játék angol változatát, amely 2027 második negyedévében kerül a boltokba. Árat egyelőre nem közöltek.
