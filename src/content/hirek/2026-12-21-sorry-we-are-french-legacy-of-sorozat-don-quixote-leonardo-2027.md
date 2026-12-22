@@ -1,14 +1,15 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 egyeztetes: []
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 21. 17:14
 approvedBy: Horányi Zsolt · 2026. 12. 21. 17:14
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Don Quijote és Leonardo da Vinci. Új sorozatot indít 2027-ben a Sorry We Are French
 description: A LEDA és a Shackleton Base francia kiadója „The Legacy of…” néven híres történelmi és irodalmi alakokra épülő játéksorozatot indít. Az első rész májusban, a második az Essen Spielre érkezik, valamint jönnek a LEDA és a Gosu X kiegészítői is.
 date: 2026-12-21T15:30:00+01:00
@@ -20,12 +21,12 @@ tags:
   - Újdonságok 2027
   - LEDA
 jatekok:
-  - "The Legacy of Don Quixote #484464"
+  - 'The Legacy of Don Quixote #484464'
   - L'Héritage de Léonard de Vinci
-  - "LEDA #453163"
-  - "Gosu X #368119"
-  - "365 Adventures: The Dungeon"
-  - "Shackleton Base: A Journey to the Moon #408180"
+  - 'LEDA #453163'
+  - 'Gosu X #368119'
+  - '365 Adventures: The Dungeon'
+  - 'Shackleton Base: A Journey to the Moon #408180'
 magyarCimek: |-
   The Legacy of Don Quixote: a BGG szerint nincs magyar kiadása (BGG #484464)
   L'Héritage de Léonard de Vinci: nem található a BGG-n – nézd meg kézzel
@@ -33,13 +34,13 @@ magyarCimek: |-
   Gosu X: a BGG szerint nincs magyar kiadása (BGG #368119)
   365 Adventures: The Dungeon: a BGG szerint nincs magyar kiadása (BGG #437252, bizonytalan találat – ellenőrizd, jó játék-e)
   Shackleton Base: A Journey to the Moon → Shackleton Holdbázis: A kráter árnyékában (Vagabund, 2026; BGG #408180)
-youtube: ""
+youtube: ''
 image: /images/uploads/SorryWeAreFrench logo.jpg
-imageAlt: ""
-imageCredit: "Kép: Sorry We Are French"
-imageSuggestion: "Az új sorozat játékairól hivatalos dobozkép vagy sajtókép egyelőre nincs a kiadó oldalán (sorryweare.fr) – kérj képet a Sorry We Are Frenchtől, vagy várd meg a sorozat hivatalos bemutatását. Kép nélkül is rendben van; végső esetben a kiadó 2026-os programcikkében szereplő LEDA-kép használható: https://medias.sorryweare.fr/wp-content/uploads/2025/12/SWAF-jeux-2026-LEDA-819x1024.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French"
+imageAlt: ''
+imageCredit: 'Kép: Sorry We Are French'
+imageSuggestion: 'Az új sorozat játékairól hivatalos dobozkép vagy sajtókép egyelőre nincs a kiadó oldalán (sorryweare.fr) – kérj képet a Sorry We Are Frenchtől, vagy várd meg a sorozat hivatalos bemutatását. Kép nélkül is rendben van; végső esetben a kiadó 2026-os programcikkében szereplő LEDA-kép használható: https://medias.sorryweare.fr/wp-content/uploads/2025/12/SWAF-jeux-2026-LEDA-819x1024.jpg – javasolt forrásmegjelölés: Kép: Sorry We Are French'
 sources:
-  - name: "Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More"
+  - name: 'Board Game Beat – W. Eric Martin: A New Azul, A Returning Castle, Another Don Quixote, and More'
     url: https://www.wericmartin.com/teasers-gambit-castle-azul-kintsugi-foxie/
   - name: Sorry We Are French – 2026 Sorry We Are French releases planning
     url: https://sorryweare.fr/en/2026-sorry-we-are-french-releases-planning/
@@ -53,7 +54,7 @@ sources:
 
 Az első rész, a **The Legacy of Don Quixote** 2027 májusában jelenik meg. A 2–4 fős játékot Rémi Loyer tervezte, a grafikát Vaiana Hinault készítette. Cervantes regényét idézve a játékosok egy forgó szélmalomból gyűjtenek kártyákat, hogy képzelt ellenségekkel harcoljanak, és a könyv más jeleneteit is felidézzék.
 
-A második rész, a **L'Héritage de Léonard de Vinci** a 2027-es Essen Spielre készül el. Tervezői Gary Kim, valamint Hope S. Hwang és Sun Y. Hwang, a rajzokat a kiadó több játékán is dolgozó David Sitbon készíti. A játékosok Leonardo da Vinci műhelyének segédeiként a mester találmányait, festményeit és írásait viszik végig, akár mecénások támogatásával. A játékosszámot és a játékidőt még nem közölték.
+A második rész **Léonard de Vinci**ről fog szólni, és a 2027-es Essen Spielre készül el. Tervezői Gary Kim, valamint Hope S. Hwang és Sun Y. Hwang, a rajzokat a kiadó több játékán is dolgozó David Sitbon készíti. A játékosok Leonardo da Vinci műhelyének segédeiként a mester találmányait, festményeit és írásait viszik végig, akár mecénások támogatásával. A játékosszámot és a játékidőt még nem közölték.
 
 ## Kiegészítők és naptárak
 
