@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 19:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Bohnanza → Babszüret (Piatnik Distribution, 2000, 2021; BGG #11)"
 ---
 
 Egy nappal rövidebb lesz 2028-tól a nürnbergi Spielwarenmesse, a játékipar egyik legfontosabb nemzetközi szakmai vására. A szervező Spielwarenmesse eG december közepén jelentette be, hogy a rendezvény a mostani öt nap helyett négy napig tart majd: 2028-ban **február 1-jén, kedden** nyit és **február 4-én, pénteken** zár, vagyis kizárólag munkanapokon lesz nyitva.

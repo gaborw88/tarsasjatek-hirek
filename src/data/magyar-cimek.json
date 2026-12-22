@@ -788,6 +788,37 @@
     "biztos": true,
     "ellenorizve": "2026-12-15"
   },
+  "Bohnanza": {
+    "id": "11",
+    "nev": "Bohnanza",
+    "tipus": "boardgame",
+    "ev": 1997,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian first edition",
+        "kiadok": [
+          "Piatnik Distribution"
+        ],
+        "ev": 2000,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian second edition",
+        "kiadok": [
+          "Piatnik Distribution"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Babszüret"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-22"
+  },
   "Bohnanza #11": {
     "id": "11",
     "nev": "Bohnanza",
