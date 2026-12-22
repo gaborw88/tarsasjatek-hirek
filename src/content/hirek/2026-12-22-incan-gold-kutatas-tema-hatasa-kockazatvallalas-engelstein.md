@@ -1,20 +1,19 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes:
   - uzenet: Kinyomoztam a kiadót, Iello Games. A képet az oldalukról vettem le.
-    szerzo: ''
-    ido: ''
-megkeresendo: ''
-megkeresesAllapot: ''
+    szerzo: Horányi Zsolt
+    ido: 2026. 12. 22. 15:10
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 23:00
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 22. 15:10
+approvedBy: Horányi Zsolt · 2026. 12. 22. 15:10
+chiefApprovedBy: ""
 title: Tűzoltóként merészebbek vagyunk? Kutatás vizsgálta, hogyan hat a téma a társasjátékos döntésekre
 description: Amerikai kutatók az Incan Gold egy-egy kalandozós, tűzoltós és elvont változatával vizsgálták, mennyire befolyásolja a játék témája a kockázatvállalást. A tanulmány egyik szerzője Geoffrey Engelstein játéktervező.
 date: 2026-12-22T08:00:00+01:00
@@ -26,18 +25,19 @@ tags:
   - Játéktervezés
   - Geoffrey Engelstein
 jatekok:
-  - 'Incan Gold #15512'
-magyarCimek: 'Incan Gold → Gyémántvadászok (Compaya.hu: Gamer Café Kft., IELLO, 2020; BGG #15512)'
-youtube: ''
+  - "Incan Gold #15512"
+magyarCimek: "Incan Gold → Gyémántvadászok (Compaya.hu: Gamer Café Kft., IELLO, 2020; BGG #15512)"
+youtube: ""
 image: /images/uploads/Diamant.jpg
-imageAlt: ''
-imageCredit: 'Kép: Iello Games'
+imageAlt: ""
+imageCredit: "Kép: Iello Games"
 imageSuggestion: Tudományos kutatásról szóló hír, hivatalos sajtókép nincs (a tanulmányhoz nem tartozik kiadói fotó). Ha kell kép, az Incan Gold/Diamant kiadójától lehetne dobozképet kérni – Kép nélkül is rendben van.
 sources:
   - name: "Board Game Beat (W. Eric Martin) – Adventurer, Firefighter, or...Game Player: What's Your Preference?"
     url: https://www.wericmartin.com/adventurer-firefighter-or-game-player-whats-your-preference/
-  - name: 'Acta Psychologica Reports – Blessing, Sakosky, Engelstein: Adventuring v. firefighting: How content affects decision making during game play'
+  - name: "Acta Psychologica Reports – Blessing, Sakosky, Engelstein: Adventuring v. firefighting: How content affects decision making during game play"
     url: https://www.sciencedirect.com/science/article/pii/S3117989426000132
+jelzes: 💬 1
 ---
 
 Számít-e, hogy egy társasjátékban kincskereső kalandorok vagyunk, vagy égő házba merészkedő tűzoltók, ha a szabályok pontosan ugyanazok? Egy friss pszichológiai tanulmány szerint igen: a téma érezhetően befolyásolja, mennyi kockázatot vállalnak a játékosok.
