@@ -11,7 +11,7 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 21. 15:22
 approvedBy: Horányi Zsolt · 2026. 12. 20. 23:59
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 21. 10:37
 title: Volt munkatársa súlyos vádjait cáfolja a Véres óratorony szerzője – klubok és rendezvények fordulnak el a kiadótól
-description: Ben Burns, a The Pandemonium Institute volt közösségi menedzsere egy videóban bírálta Steven Medway vezetését és állítólagos magánkijelentéseit; Medway a vádakat tagadja. A kiadó cégként nem nyilatkozott. Frissítve – távozik a cég közösségi menedzsere, a francia kiadó januárig dönt a játék sorsáról.
+description: Ben Burns, a The Pandemonium Institute volt közösségi menedzsere egy videóban bírálta Steven Medway vezetését és állítólagos magánkijelentéseit; Medway a vádakat tagadja. A kiadó cégként nem nyilatkozott. Frissítve – távozik a cég közösségi menedzsere, a francia kiadó januárig dönt, a magyar A-Z Kiadó kivár.
 date: 2026-12-20T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -22,6 +22,7 @@ tags:
   - Közösség
 jatekok:
   - "Blood on the Clocktower #240980"
+  - "Gods' Will"
 magyarCimek: "Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)"
 youtube: ""
 image: /images/uploads/Véres Óratorony.jpg
@@ -37,6 +38,8 @@ sources:
     url: https://gusandco.net/2026/12/17/blood-on-the-clocktower-ben-burns-tpi/
   - name: Cardsrealm – Blood on the Clocktower Community Cuts Ties with Publisher
     url: https://board.cardsrealm.com/en-us/articles/blood-on-the-clocktower-community-cuts-ties-with-publisher
+  - name: "MOB Vanguard (Facebook) – Gods' Will is heading to Hungary!"
+    url: https://www.facebook.com/mobvanguardagency/posts/pfbid02t585LwEuwvc4LNV8j8ZBKDnjnZZRNWUphJyUWJ5P12JdUKyvzSZGgwchWKaCv39Gl
   - name: A-Z Kiadó (kickstarterek.hu) – Véres óratorony
     url: https://www.kickstarterek.hu/termek/veres-oratorony/
 ---
@@ -57,7 +60,7 @@ A Geek Native összesítése szerint több brit és amerikai klub, játékbolt �
 
 A játéknak idén magyar kiadása is megjelent az A-Z Kiadó gondozásában. A kiadó, amely nemrég az [Ada álma](/hirek/2026-12-17-ada-alma-a-z-kiado-magyar-kiadas-elorendeles/) magyar változatát is bejelentette, webáruháza szerint utánnyomást 2027 elejére vár.
 
-## Frissítés (december 21.): távozik a közösségi menedzser, kivár a francia kiadó
+## Frissítés (december 21–22.): távozik a közösségi menedzser, kivár a francia és a magyar kiadó
 
 A TPI cégként december 21-ig sem adott ki közleményt. Közben újabb fejlemények történtek:
 
@@ -66,4 +69,10 @@ A TPI cégként december 21-ig sem adott ki közleményt. Közben újabb fejlem�
 - **Egyelőre nemet mondott a Yogscast.** A népszerű brit YouTube-csatorna tagjai december 16-án jelezték, hogy egyelőre elutasították a TPI licencajánlatát; ünnepi videóikat megtartják, és az ünnepek után térnek vissza a kérdésre.
 - **Név szerint is ismertek az elforduló közösségek.** A Cardsrealm összesítése szerint a kiadóval anyagi kapcsolatot megszakítók között van a Demons Wake, a BIPOCtower, a Blood on the Clocktower Toronto közösség, a Caverns & Forests társasjáték-kávézó és a Foes & Fables podcast; a legtöbben a meglévő példányokkal tovább játszanak.
 
-Portálunk megkereste a magyar kiadást gondozó A-Z Kiadót is, hogy megtudjuk, érinti-e a helyzet a Véres óratorony hazai forgalmazását és a 2027 elejére tervezett utánnyomást. Válaszukat, amint megérkezik, közöljük.
+### A magyar kiadó: kivárnak, de készen állnak a folytatásra
+
+Portálunk megkereste a játék magyar kiadóját, az A-Z Kiadót is. Válaszukban azt írták, hogy őket is mélyen megdöbbentette az eset. A TPI-nál korábbi kapcsolattartójuktól azt a tájékoztatást kapták, hogy a folyamatban lévő és a jövő évre tervezett utánnyomások elvileg a terv szerint haladnak, így ha a kiadó továbbra is be akar kapcsolódni a tavaszi utángyártásba, erre lesz lehetősége.
+
+Az A-Z Kiadó egyelőre kivár: mint írták, az események túl gyorsan változnak, az ügyre érdemi ráhatásuk nincs, a tavasz pedig ilyen tempó mellett még messze van. Ha a kiadó körüli helyzet rendeződik, készen állnak a folytatásra. Hozzátették: ők is elhatárolódnak a rasszizmustól, a szexizmustól és a transzfóbiától, de jelenleg nem tehetnek többet, mint hogy „reméljük a legjobbakat”.
+
+Az A-Z Kiadó közben – a fentiektől függetlenül – egy másik, a kiadó szerint hasonló játék magyar kiadására is szerződést kötött, amely a Véres óratorony körüli űr betöltésében is segíthet: a görög Breezy Games kiadó George Manios tervezte Gods' Will című játékát hozzák el Magyarországra, ahogy azt a görög kiadót külföldön képviselő MOB Vanguard ügynökség is bejelentette.
