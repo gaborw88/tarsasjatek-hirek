@@ -23,7 +23,9 @@ tags:
 jatekok:
   - "Blood on the Clocktower #240980"
   - Gods' Will
-magyarCimek: "Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)"
+magyarCimek: |-
+  Blood on the Clocktower → VAN MAGYAR KIADÁS (A-Z kiadó, The Pandemonium Institute, 2026); lehetséges magyar cím: Krvavá Hodina Odbila / Véres óratorony (BGG #240980)
+  Gods' Will: a BGG szerint nincs magyar kiadása (BGG #460023, bizonytalan találat – ellenőrizd, jó játék-e)
 youtube: ""
 image: /images/uploads/Véres Óratorony.jpg
 imageAlt: ""
