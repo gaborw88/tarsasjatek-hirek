@@ -2,20 +2,36 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Zsebfesztáv, Rejtek, Kingdom Come: ezt a tíz társasjátékot tartja 2026 legjobbjának a GameSpot"
-description: "A GameSpot év végi összeállításában tíz idei társasjátékot emelt ki, köztük több olyat, amely magyarul már megjelent vagy 2027-ben érkezik."
+description: A GameSpot év végi összeállításában tíz idei társasjátékot emelt ki, köztük több olyat, amely magyarul már megjelent vagy 2027-ben érkezik.
 date: 2026-12-22T23:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Év végi listák", "GameSpot", "Magyar megjelenések"]
-jatekok: ["Dungeon Crawler Carl: Unstoppable", "Falling", "Gunsen: Battle for Toshi Ranbo", "Wingspan Pocket #473508", "Catan: On the Road #464675", "Lands of Evershade #415848", "Avalon: The Riven Veil", "Kingdom Come: Deliverance – The Board Game", "World Order", "Lairs #404883"]
+author: Szerkesztőség
+tags:
+  - Év végi listák
+  - GameSpot
+  - Magyar megjelenések
+jatekok:
+  - "Dungeon Crawler Carl: Unstoppable"
+  - Falling
+  - "Gunsen: Battle for Toshi Ranbo"
+  - "Wingspan Pocket #473508"
+  - "Catan: On the Road #464675"
+  - "Lands of Evershade #415848"
+  - "Avalon: The Riven Veil"
+  - "Kingdom Come: Deliverance – The Board Game"
+  - World Order
+  - "Lairs #404883"
 imageSuggestion: "Gyűjtőcikk, egységes hivatalos sajtókép nincs. Javaslat: a már feltöltött Zsebfesztáv-dobozkép (/images/uploads/Zseb Fesztáv dobozkép.jpg – Kép: Delta Vision) vagy a Rejtek-dobozkép (/images/uploads/Lairs.jpg – Kép: Vagabund Kiadó) újrahasznosítása; a GameSpot saját képeit ne használjuk. Kép nélkül is rendben van."
 sources:
   - name: "GameSpot – Scott White: Top 10 New Board Games Of 2026"
-    url: "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/"
-  - name: "Co-op Board Games – GameSpot Names Its Top 10 New Board Games Of 2026"
-    url: "https://coopboardgames.com/news/gamespot-names-its-top-10-new-board-games-of-2026"
+    url: https://www.gamespot.com/articles/top-10-new-board-games-of-2026/
+  - name: Co-op Board Games – GameSpot Names Its Top 10 New Board Games Of 2026
+    url: https://coopboardgames.com/news/gamespot-names-its-top-10-new-board-games-of-2026
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 23:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az amerikai GameSpot december 19-én tette közzé év végi társasjátékos összeállítását, amelyben Scott White tíz 2026-os újdonságot gyűjtött össze. A lista nem rangsor: a játékok sorrendje a cikk szerint nem jelent helyezést, és a szerepjátékok, illetve a gyűjtögetős kártyajátékok – a tavalyi listához hasonlóan – most sem kerültek be. A válogatás a negyedórás kártyajátékoktól a több hétig tartó kampányokig terjed.
