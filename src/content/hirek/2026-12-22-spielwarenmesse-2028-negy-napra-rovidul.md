@@ -12,7 +12,7 @@ lastEditedBy: Weszprémy Gábor · 2026. 12. 23. 22:19
 approvedBy: ""
 chiefApprovedBy: ""
 title: Négy napra rövidül a nürnbergi Spielwarenmesse 2028-tól
-description: A világ egyik legnagyobb játékszakmai vására 2028-ban már csak kedden kezdődik és pénteken zár. A szervezők a kiállítók kérésére és a költségek, köztük a szállásköltségek csökkentésére hivatkoznak. A 2027-es vásár még ötnapos marad.
+description: A világ egyik legnagyobb játékszakmai vására 2028-ban már csak kedden kezdődik és pénteken zár. A szervezők a kiállítók kérésére és a költségek, köztük a szállásköltségek csökkentésére hivatkoznak. A 2027-es vásár még ötnapos marad – ezen a Magyar Társasjáték-fejlesztők Egyesülete (MATAFE) 18 fejlesztő 25 játékával lesz jelen.
 date: 2026-12-22T19:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -41,7 +41,7 @@ sources:
 
 Egy nappal rövidebb lesz 2028-tól a nürnbergi Spielwarenmesse, a játékipar egyik legfontosabb nemzetközi szakmai vására. A szervező Spielwarenmesse eG december közepén jelentette be, hogy a rendezvény a mostani öt nap helyett négy napig tart majd. 2028-ban **február 1-jén, kedden** nyit és **február 4-én, pénteken** zár, vagyis kizárólag munkanapokon lesz nyitva.
 
-A változás a következő vásárt még nem érinti. A **2027-es Spielwarenmesse február 2. és 6. között**, a megszokott ötnapos formában lesz. A februári vásár a társasjáték-kiadók számára is fontos. Sok német és nemzetközi kiadó itt mutatja be először tavaszi újdonságait – így tett a [Bohnanza 30 éves jubileumára készülő AMIGO és a KOSMOS](/hirek/2026-11-28-amigo-kosmos-2027-bohnanza-30-eves-andor-kiegeszitok/) is, amelyek 2027-es kínálatuk részleteit a nürnbergi vásár idejére ígérték.
+A változás a következő vásárt még nem érinti. A **2027-es Spielwarenmesse február 2. és 6. között**, a megszokott ötnapos formában lesz. Ezen a vásáron magyar részvétel is lesz: a Magyar Társasjáték-fejlesztők Egyesülete (MATAFE), portálunk kiadója **18 hazai fejlesztő 25 játékát** mutatja be a nemzetközi szakmának. A februári vásár a társasjáték-kiadók számára is fontos. Sok német és nemzetközi kiadó itt mutatja be először tavaszi újdonságait – így tett a [Bohnanza 30 éves jubileumára készülő AMIGO és a KOSMOS](/hirek/2026-11-28-amigo-kosmos-2027-bohnanza-30-eves-andor-kiegeszitok/) is, amelyek 2027-es kínálatuk részleteit a nürnbergi vásár idejére ígérték.
 
 ## Miért rövidítenek?
 
