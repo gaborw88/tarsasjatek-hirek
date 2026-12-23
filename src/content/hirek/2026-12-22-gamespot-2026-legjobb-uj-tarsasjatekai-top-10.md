@@ -1,20 +1,19 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes:
   - uzenet: A Kingdom Come képe a kiadó oldaláról lett levéve. Remélem hogy erre a játékra gondolt a cikk.
-    szerzo: ''
-    ido: ''
-megkeresendo: ''
-megkeresesAllapot: ''
+    szerzo: Horányi Zsolt
+    ido: 2026. 12. 23. 20:39
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 23:01
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 23. 20:39
+approvedBy: Horányi Zsolt · 2026. 12. 23. 20:39
+chiefApprovedBy: ""
 title: Zsebfesztáv, Rejtek, Kingdom Come. Ezek a listavezetők a tíz társasjáték közül, amit 2026 legjobbjának tart a GameSpot
 description: A GameSpot év végi összeállításában tíz idei társasjátékot emelt ki, köztük több olyat, amely magyarul már megjelent vagy 2027-ben érkezik.
 date: 2026-12-22T23:30:00+01:00
@@ -25,16 +24,16 @@ tags:
   - GameSpot
   - Magyar megjelenések
 jatekok:
-  - 'Dungeon Crawler Carl: Unstoppable'
+  - "Dungeon Crawler Carl: Unstoppable"
   - Falling
-  - 'Gunsen: Battle for Toshi Ranbo'
-  - 'Wingspan Pocket #473508'
-  - 'Catan: On the Road #464675'
-  - 'Lands of Evershade #415848'
-  - 'Avalon: The Riven Veil'
-  - 'Kingdom Come: Deliverance – The Board Game'
+  - "Gunsen: Battle for Toshi Ranbo"
+  - "Wingspan Pocket #473508"
+  - "Catan: On the Road #464675"
+  - "Lands of Evershade #415848"
+  - "Avalon: The Riven Veil"
+  - "Kingdom Come: Deliverance – The Board Game"
   - World Order
-  - 'Lairs #404883'
+  - "Lairs #404883"
 magyarCimek: |-
   Dungeon Crawler Carl: Unstoppable: a BGG szerint nincs magyar kiadása (BGG #459928)
   Falling: a BGG szerint nincs magyar kiadása (BGG #425024)
@@ -46,16 +45,17 @@ magyarCimek: |-
   Kingdom Come: Deliverance – The Board Game → Kingdom Come: Deliverance – A társasjáték (Gémklub, 2027; BGG #473897)
   World Order → Világrend (Gémklub, 2026; BGG #403150)
   Lairs: a BGG szerint nincs magyar kiadása (BGG #404883)
-youtube: ''
+youtube: ""
 image: /images/uploads/Gamespot rating 2026.jpg
-imageAlt: ''
-imageCredit: 'Képek: Delta Vision / Vagabund Kiadó / Czech Games Edition'
-imageSuggestion: 'Gyűjtőcikk, egységes hivatalos sajtókép nincs. Javaslat: a már feltöltött Zsebfesztáv-dobozkép (/images/uploads/Zseb Fesztáv dobozkép.jpg – Kép: Delta Vision) vagy a Rejtek-dobozkép (/images/uploads/Lairs.jpg – Kép: Vagabund Kiadó) újrahasznosítása; a GameSpot saját képeit ne használjuk. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Képek: Delta Vision / Vagabund Kiadó / Czech Games Edition"
+imageSuggestion: "Gyűjtőcikk, egységes hivatalos sajtókép nincs. Javaslat: a már feltöltött Zsebfesztáv-dobozkép (/images/uploads/Zseb Fesztáv dobozkép.jpg – Kép: Delta Vision) vagy a Rejtek-dobozkép (/images/uploads/Lairs.jpg – Kép: Vagabund Kiadó) újrahasznosítása; a GameSpot saját képeit ne használjuk. Kép nélkül is rendben van."
 sources:
-  - name: 'GameSpot – Scott White: Top 10 New Board Games Of 2026'
+  - name: "GameSpot – Scott White: Top 10 New Board Games Of 2026"
     url: https://www.gamespot.com/articles/top-10-new-board-games-of-2026/
   - name: Co-op Board Games – GameSpot Names Its Top 10 New Board Games Of 2026
     url: https://coopboardgames.com/news/gamespot-names-its-top-10-new-board-games-of-2026
+jelzes: 💬 1
 ---
 
 Az amerikai GameSpot december 19-én tette közzé év végi társasjátékos összeállítását, amelyben Scott White tíz 2026-os újdonságot gyűjtött össze. A lista nem rangsor, a játékok sorrendje a cikk szerint nem jelent helyezést, és a szerepjátékok, illetve a gyűjtögetős kártyajátékok – a tavalyi listához hasonlóan – most sem kerültek be. A válogatás a negyedórás kártyajátékoktól a több hétig tartó kampányokig terjed.
