@@ -1,20 +1,19 @@
 ---
-status: ⏳ tervezet
+status: "🕒 időzítve – megjelenik: 12. 24. 03:17"
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: 'Delta Vision (a Rettegés Arkhamban: A kártyajáték magyar kiadója): tervezik-e a Wayfarers of Kingsport nyomozói kiegészítő magyar kiadását?'
+megkeresendo: "Delta Vision (a Rettegés Arkhamban: A kártyajáték magyar kiadója): tervezik-e a Wayfarers of Kingsport nyomozói kiegészítő magyar kiadását?"
 megkeresesAllapot: ➖ Nem kerestük meg / nem kell
-jelzes: 📞
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 10:55
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Öt új nyomozó Kingsportból: jövő októberben jön a Rettegés Arkhamban: A kártyajáték következő nyomozói kiegészítője'
-description: 'A Fantasy Flight Games 2027. október 22-re ígéri a Wayfarers of Kingsport nyomozói kiegészítőt az Arkham Horror: The Card Game-hez. A dobozban öt új nyomozó és hozzájuk tartozó játékoslapok lesznek.'
+published: true
+publishedAt: 2026-12-24T02:17:58.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 23. 22:23
+approvedBy: Weszprémy Gábor · 2026. 12. 23. 22:23
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 23. 22:23
+title: "Öt új nyomozó Kingsportból: jövő októberben jön a Rettegés Arkhamban: A kártyajáték következő nyomozói kiegészítője"
+description: "A Fantasy Flight Games 2027. október 22-re ígéri a Wayfarers of Kingsport nyomozói kiegészítőt az Arkham Horror: The Card Game-hez. A dobozban öt új nyomozó és hozzájuk tartozó játékoslapok lesznek."
 date: 2026-12-23T12:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,13 +23,13 @@ tags:
   - Arkham Horror
   - Kiegészítők
 jatekok:
-  - 'Arkham Horror: The Card Game'
-magyarCimek: 'Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)'
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos kép a kiadó termékoldaláról: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC111_Product-Image.webp (fekvő változat: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC111_Hero-Slider.webp) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)'
+  - "Arkham Horror: The Card Game"
+magyarCimek: "Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)"
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos kép a kiadó termékoldaláról: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC111_Product-Image.webp (fekvő változat: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC111_Hero-Slider.webp) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"
 sources:
   - name: "ICv2 – 'Arkham Horror: The Card Game' Adds Five New Investigators"
     url: https://icv2.com/articles/news/view/64159/arkham-horror-the-card-game-adds-five-new-investigators
