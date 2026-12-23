@@ -27,6 +27,7 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 10:55
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: "Arkham Horror: The Card Game → Rettegés Arkhamban: A kártyajáték (Delta Vision Publishing, Fantasy Flight Games, 2026; BGG #463126)"
 ---
 
 Újabb nyomozói kiegészítőt jelentett be a Fantasy Flight Games az **Arkham Horror: The Card Game** (magyarul: *Rettegés Arkhamban: A kártyajáték*) kooperatív kártyajátékhoz. A **Wayfarers of Kingsport** az ICv2 keddi beszámolója szerint 2027. október 22-én kerül az üzletekbe, az ajánlott ára 57,99 dollár.
