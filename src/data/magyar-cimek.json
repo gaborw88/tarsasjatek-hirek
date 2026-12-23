@@ -6132,6 +6132,22 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-10"
   },
+  "Turnip28": {
+    "id": "382138",
+    "nev": "Turnip28",
+    "tipus": "boardgame",
+    "ev": 2020,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-23"
+  },
+  "Turnip28: Swill": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-23"
+  },
   "Ubongo 3D": {
     "id": "46396",
     "nev": "Ubongo 3D",

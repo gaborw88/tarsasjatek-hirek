@@ -27,6 +27,9 @@ imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának fő képe: http
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 19:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Turnip28: a BGG szerint nincs magyar kiadása (BGG #382138)
+  Turnip28: Swill: nem található a BGG-n – nézd meg kézzel
 ---
 
 A **Turnip28** a független miniatűrös wargame-ek egyik legkülönösebb sikertörténete: Max FitzGerald brit alkotó apokaliptikus, napóleoni korszakot idéző világában a katonák répaföldeken dagonyáznak, a seregeket pedig ki-ki saját maga barkácsolja össze. A játék alapszabályai 2020 óta ingyen elérhetők az alkotó Patreon-oldalán, és bármilyen figurával játszható. A legújabb kiegészítő, a **Turnip28: Swill** gyűjtése a Kickstarteren december 28-án, hétfőn zárul.
