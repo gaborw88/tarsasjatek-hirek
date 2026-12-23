@@ -1,17 +1,18 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: "Ravensburger magyarországi képviselete: tervezik-e a Scotland Yard Duel magyar nyelvű forgalmazását, és ha igen, mikor?"
-megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+megkeresendo: 'Ravensburger magyarországi képviselete: tervezik-e a Scotland Yard Duel magyar nyelvű forgalmazását, és ha igen, mikor?'
+megkeresesAllapot: ➖ Nem kerestük meg / nem kell
 jelzes: 📞
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 23. 21:33
 approvedBy: Horányi Zsolt · 2026. 12. 23. 21:33
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Kétszemélyes kártyajáték lett a Scotland Yardból! 2027-ben az amerikai boltokba is érkezik a Scotland Yard Duel
 description: A Ravensburger negyedórás párbajjá sűrítette a klasszikus Mister X-hajszát. Európában már kapható, az Egyesült Államokban 2027-ben jelenik meg 19,99 dolláros áron.
 date: 2026-12-23T09:00:00+01:00
@@ -27,11 +28,11 @@ jatekok:
 magyarCimek: |-
   Scotland Yard Duel: a BGG szerint nincs magyar kiadása (BGG #478880)
   Scotland Yard: a BGG szerint nincs magyar kiadása (BGG #129417)
-youtube: ""
+youtube: ''
 image: /images/uploads/Scotland Yard duell.jpg
-imageAlt: ""
-imageCredit: "Kép: Ravensburger"
-imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://ravensburger.com.au/cdn/shop/files/rb25032-5_1200x1787.jpg (oldal: https://ravensburger.com.au/products/ravensburger-scotland-yard-duel-2-player) – javasolt forrásmegjelölés: Kép: Ravensburger"
+imageAlt: ''
+imageCredit: 'Kép: Ravensburger'
+imageSuggestion: 'Hivatalos dobozkép a kiadó termékoldaláról: https://ravensburger.com.au/cdn/shop/files/rb25032-5_1200x1787.jpg (oldal: https://ravensburger.com.au/products/ravensburger-scotland-yard-duel-2-player) – javasolt forrásmegjelölés: Kép: Ravensburger'
 sources:
   - name: ICv2 – Ravensburger Reimagines Classic 'Scotland Yard' Board Game
     url: https://icv2.com/articles/news/view/64160/ravensburger-reimagines-classic-scotland-yard-board-game
@@ -50,7 +51,5 @@ Az eredeti Scotland Yardban egy csapat nyomoz a London utcáin bujkáló Mister 
 A játéktér egy 5 x 5 kártyás rács. A nyomozó lépésről lépésre fordítja fel és vizsgálja a lapokat, hogy megtalálja, melyiken rejtőzik Mister X, aki viszont a saját körében kártyákat cserél fel, hogy összezavarja üldözőjét. Ha a nyomozó felfedi Mister X kártyáját, ő nyer, ha nem, a szökevény meglép.
 
 A doboz 25 játékkártyát, két figurát és három akciókártyát tartalmaz. A játék 8 éves kortól ajánlott, egy parti 10–20 percig tart. A tervező nevét sem a kiadó termékoldala, sem az ICv2 cikke nem közli.
-
-## Magyar kiadás
 
 A Scotland Yard Duel magyar nyelvű megjelenéséről egyelőre nincs hír.
