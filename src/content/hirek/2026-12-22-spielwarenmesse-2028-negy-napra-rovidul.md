@@ -1,7 +1,7 @@
 ---
 status: 👀 főszerkesztőre vár
-approved: true
-chiefApproved: true
+approved: false
+chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
