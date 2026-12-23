@@ -236,6 +236,51 @@
     "biztos": true,
     "ellenorizve": "2026-12-12"
   },
+  "Agricola": {
+    "id": "31260",
+    "nev": "Agricola",
+    "tipus": "boardgame",
+    "ev": 2007,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Compaya.hu Hungarian edition 2009",
+        "kiadok": [
+          "Compaya.hu: Gamer Café Kft."
+        ],
+        "ev": 2009,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-23"
+  },
+  "Agricola: Dead Harvest #440149": {
+    "id": "440149",
+    "nev": "Agricola: Dead Harvest",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-23"
+  },
+  "Agricola: Special Edition": {
+    "id": "440147",
+    "nev": "Agricola: Special Edition",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-23"
+  },
   "Alhambra": {
     "id": "6249",
     "nev": "Alhambra",
@@ -4347,6 +4392,27 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-16"
+  },
+  "Nemesis": {
+    "id": "167355",
+    "nev": "Nemesis",
+    "tipus": "boardgame",
+    "ev": 2018,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-23"
   },
   "Never Have I Ever": {
     "id": "486033",

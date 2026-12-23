@@ -36,6 +36,11 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 22:58
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Agricola: Dead Harvest: a BGG szerint nincs magyar kiadása (BGG #440149)
+  Agricola → VAN MAGYAR KIADÁS (Compaya.hu: Gamer Café Kft., 2009), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #31260)
+  Agricola: Special Edition: a BGG szerint nincs magyar kiadása (BGG #440147)
+  Nemesis → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2022), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #167355)
 ---
 
 Uwe Rosenberg 2007-es klasszikusa, az **Agricola** a világvégére költözik: az **Agricola: Dead Harvest** közösségi finanszírozású kampánya 2027-ben indul a Gamefoundon. A Brettspiel-News.de december 23-i összefoglalója szerint pontos kezdőnapot a lengyel Awaken Realms és a német Lookout Games még nem közölt, a szállítás időpontja is nyitott.
