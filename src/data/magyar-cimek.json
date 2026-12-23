@@ -1581,7 +1581,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-02"
+    "ellenorizve": "2026-12-23"
   },
   "Clank!: Catacombs": {
     "id": "365717",
@@ -1814,7 +1814,7 @@
   },
   "Courage: An Everdell Journeys Expansion": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-02"
+    "ellenorizve": "2026-12-23"
   },
   "Cozy Stickerville": {
     "id": "456440",
@@ -1892,7 +1892,7 @@
   },
   "Daggerheart": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-02"
+    "ellenorizve": "2026-12-23"
   },
   "Dark Sun: Edge of Oblivion": {
     "hiba": "nincs találat",
@@ -2402,7 +2402,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-02"
+    "ellenorizve": "2026-12-23"
   },
   "EXIT: Das Spiel – Die Akademie der Zauberkünste": {
     "id": "376477",
@@ -4879,7 +4879,7 @@
   },
   "Ranma 1/2: The Board Game": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-02"
+    "ellenorizve": "2026-12-23"
   },
   "Rebirth": {
     "id": "417197",
@@ -5119,6 +5119,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Scotland Yard": {
+    "id": "129417",
+    "nev": "Scotland Yard",
+    "tipus": "boardgame",
+    "ev": 1990,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-23"
+  },
+  "Scotland Yard Duel": {
+    "id": "478880",
+    "nev": "Scotland Yard Duel",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-23"
   },
   "Scoundrels": {
     "id": "465820",
@@ -6480,7 +6504,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-02"
+    "ellenorizve": "2026-12-23"
   },
   "World Order": {
     "id": "403150",

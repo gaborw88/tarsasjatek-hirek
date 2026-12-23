@@ -29,6 +29,9 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Scotland Yard Duel: a BGG szerint nincs magyar kiadása (BGG #478880)
+  Scotland Yard: a BGG szerint nincs magyar kiadása (BGG #129417)
 ---
 
 A Ravensburger kétszemélyes, gyors kártyajátékká alakította át egyik legismertebb klasszikusát, a Scotland Yardot. A **Scotland Yard Duel** az ICv2 december 22-i beszámolója szerint 2027-ben kerül az amerikai boltokba, 19,99 dolláros javasolt áron. Európában a játék már kapható: az osztrák Geizhals árösszehasonlító oldalon júniusa óta szerepel, a kiadó ausztrál webáruháza pedig szintén árulja.
