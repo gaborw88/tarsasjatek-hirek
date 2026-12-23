@@ -2,26 +2,40 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Zombik a tanyán: 2027-ben indul az Agricola: Dead Harvest kampánya"
 description: "Az Awaken Realms és a Lookout Games Uwe Rosenberg klasszikusának posztapokaliptikus, önálló változatát 2027-ben viszi Gamefoundra; a csúszás oka az Agricola: Special Edition, amelynek angol kiadása most jut el a támogatókhoz."
 date: 2026-12-23T23:45:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Közösségi finanszírozás", "Awaken Realms", "Lookout Games", "Agricola", "Gamefound"]
-jatekok: ["Agricola: Dead Harvest #440149", "Agricola", "Agricola: Special Edition", "Nemesis"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Közösségi finanszírozás
+  - Awaken Realms
+  - Lookout Games
+  - Agricola
+  - Gamefound
+jatekok:
+  - "Agricola: Dead Harvest #440149"
+  - Agricola
+  - "Agricola: Special Edition"
+  - Nemesis
 megkeresendo: "Compaya (az Agricola magyar kiadója): tervezik-e az Agricola: Dead Harvest vagy az Agricola: Special Edition magyar kiadását?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 imageSuggestion: "A kiadó Gamefound-oldalának hivatalos képe: https://imgcdn.gamefound.com/og-image-fb/projects/5382/774a022d-80f5-4881-9876-182a489377db.jpg (kampányoldal: https://gamefound.com/en/projects/awaken-realms/agricola-dead-harvest) – javasolt forrásmegjelölés: Kép: Awaken Realms"
 sources:
   - name: "Brettspiel-News.de – Agricola: Dead Harvest holt Zombies auf den Bauernhof, die Kampagne soll 2027 starten (Daniel Krause)"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16759-agricola-dead-harvest-holt-zombies-auf-den-bauernhof-die-kampagne-soll-2027-starten"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16759-agricola-dead-harvest-holt-zombies-auf-den-bauernhof-die-kampagne-soll-2027-starten
   - name: "Gamefound – Agricola: Dead Harvest by Awaken Realms: Dead Harvest happening in 2027!"
-    url: "https://gamefound.com/zh/projects/awaken-realms/agricola-dead-harvest/updates/1"
-  - name: "GamesRadar+ – Legendary farming board game Agricola just announced a zombie-fueled horror standalone (Katie Wickens)"
-    url: "https://gamesradar.com/tabletop-gaming/legendary-farming-board-game-agricola-just-announced-a-zombie-fueled-horror-standalone-but-fans-seem-to-think-its-an-early-april-fools-joke"
+    url: https://gamefound.com/zh/projects/awaken-realms/agricola-dead-harvest/updates/1
+  - name: GamesRadar+ – Legendary farming board game Agricola just announced a zombie-fueled horror standalone (Katie Wickens)
+    url: https://gamesradar.com/tabletop-gaming/legendary-farming-board-game-agricola-just-announced-a-zombie-fueled-horror-standalone-but-fans-seem-to-think-its-an-early-april-fools-joke
   - name: "Gamefound – Agricola Special Edition: English Edition Shipping Update"
-    url: "https://gamefound.com/en/projects/awaken-realms/agricola-special-edition/updates/36"
+    url: https://gamefound.com/en/projects/awaken-realms/agricola-special-edition/updates/36
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 22:58
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 Uwe Rosenberg 2007-es klasszikusa, az **Agricola** a világvégére költözik: az **Agricola: Dead Harvest** közösségi finanszírozású kampánya 2027-ben indul a Gamefoundon. A Brettspiel-News.de december 23-i összefoglalója szerint pontos kezdőnapot a lengyel Awaken Realms és a német Lookout Games még nem közölt, a szállítás időpontja is nyitott.
