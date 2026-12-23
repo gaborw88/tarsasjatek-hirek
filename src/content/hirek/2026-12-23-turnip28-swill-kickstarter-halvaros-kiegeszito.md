@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Viktoriánus halváros tör a felszínre: hétfőn zárul a Turnip28: Swill Kickstarter-kampánya"
 description: "A sárban játszódó, ingyenes szabályú Turnip28 wargame új civilizációt kap: a Swill 12 új kultuszt és nyomtatható modelleket hoz. A kampány december 28-án zárul, a cél többszörösét már összegyűjtötte."
 date: 2026-12-23T19:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Kickstarter", "Wargame", "Turnip28"]
-jatekok: ["Turnip28", "Turnip28: Swill"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Kickstarter
+  - Wargame
+  - Turnip28
+jatekok:
+  - Turnip28
+  - "Turnip28: Swill"
 sources:
-  - name: "Wargamer – Turnip28's new Swill expansion is a massive setting shakeup for the squelchy wargame (Matt Bassil)"
-    url: "https://www.wargamer.com/turnip28/swill-expansion"
+  - name: Wargamer – Turnip28's new Swill expansion is a massive setting shakeup for the squelchy wargame (Matt Bassil)
+    url: https://www.wargamer.com/turnip28/swill-expansion
   - name: "Backseat Gamer – Turnip28: Swill Sends a Victorian Fish City to War on Kickstarter"
-    url: "https://www.backseatgamer.com/news/turnip28-swill-sends-a-victorian-fish-city-to-war-on-kickstarter"
+    url: https://www.backseatgamer.com/news/turnip28-swill-sends-a-victorian-fish-city-to-war-on-kickstarter
   - name: "Kickstarter – Turnip28: Swill (kampányoldal)"
-    url: "https://www.kickstarter.com/projects/turnip28/turnip28-swill"
+    url: https://www.kickstarter.com/projects/turnip28/turnip28-swill
 imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának fő képe: https://i.kickstarter.com/assets/055/694/662/6e25888f92ab541375fda91760c4d3ab_original.jpg (kampányoldal: https://www.kickstarter.com/projects/turnip28/turnip28-swill) – javasolt forrásmegjelölés: Kép: Turnip28"
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 19:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A **Turnip28** a független miniatűrös wargame-ek egyik legkülönösebb sikertörténete: Max FitzGerald brit alkotó apokaliptikus, napóleoni korszakot idéző világában a katonák répaföldeken dagonyáznak, a seregeket pedig ki-ki saját maga barkácsolja össze. A játék alapszabályai 2020 óta ingyen elérhetők az alkotó Patreon-oldalán, és bármilyen figurával játszható. A legújabb kiegészítő, a **Turnip28: Swill** gyűjtése a Kickstarteren december 28-án, hétfőn zárul.
