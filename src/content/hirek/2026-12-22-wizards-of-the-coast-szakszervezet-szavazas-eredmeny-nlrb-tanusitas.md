@@ -1,16 +1,17 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ""
-megkeresesAllapot: ""
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 22. 15:15
 approvedBy: Horányi Zsolt · 2026. 12. 22. 15:15
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Kiderült, mekkora fölénnyel szavaztak a szakszervezetre a Magic és a D&D alkotói
 description: Nyilvánosak a Wizards of the Coast két csapatánál tartott szakszervezeti szavazás részletes eredményei. A leadott szavazatok 83, illetve 93 százaléka szólt a szakszervezet mellett. A munkaügyi hatóság a Magic-csapat szakszervezetét december 14-én hivatalosan is elismerte.
 date: 2026-12-22T17:00:00+01:00
@@ -21,14 +22,14 @@ tags:
   - Wizards of the Coast
   - Hasbro
   - Dungeons & Dragons
-  - "Magic: The Gathering"
+  - 'Magic: The Gathering'
 jatekok: []
-magyarCimek: ""
-youtube: ""
+magyarCimek: ''
+youtube: ''
 image: /images/uploads/Wizards of the coasts.jpg
-imageAlt: ""
-imageCredit: "Kép: Wizards of the Coast"
-imageSuggestion: "Iparági hír, hivatalos sajtókép nincs. Ha szeretnél képet: a korábbi szakszervezeti cikkeinknél már feltöltött Wizards of the Coast-kép (/images/uploads/Wizards of the coasts test.jpg) újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: Wizards of the Coast'
+imageSuggestion: 'Iparági hír, hivatalos sajtókép nincs. Ha szeretnél képet: a korábbi szakszervezeti cikkeinknél már feltöltött Wizards of the Coast-kép (/images/uploads/Wizards of the coasts test.jpg) újra felhasználható – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van.'
 sources:
   - name: Wargamer – MTG and D&D union confirms landslide victory, with 85% of the vote
     url: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory
