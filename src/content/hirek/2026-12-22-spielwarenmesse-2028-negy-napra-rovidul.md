@@ -8,7 +8,7 @@ egyeztetes: []
 megkeresendo: ""
 megkeresesAllapot: ""
 published: false
-lastEditedBy: Weszprémy Gábor · 2026. 12. 23. 22:19
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 22:20
 approvedBy: ""
 chiefApprovedBy: ""
 title: Négy napra rövidül a nürnbergi Spielwarenmesse 2028-tól
