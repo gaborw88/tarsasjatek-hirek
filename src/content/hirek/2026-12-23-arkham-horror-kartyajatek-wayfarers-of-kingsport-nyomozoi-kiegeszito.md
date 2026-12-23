@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Öt új nyomozó Kingsportból: jövő októberben jön a Rettegés Arkhamban: A kártyajáték következő nyomozói kiegészítője"
 description: "A Fantasy Flight Games 2027. október 22-re ígéri a Wayfarers of Kingsport nyomozói kiegészítőt az Arkham Horror: The Card Game-hez. A dobozban öt új nyomozó és hozzájuk tartozó játékoslapok lesznek."
 date: 2026-12-23T12:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Fantasy Flight Games", "Arkham Horror", "Kiegészítők"]
-jatekok: ["Arkham Horror: The Card Game"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Fantasy Flight Games
+  - Arkham Horror
+  - Kiegészítők
+jatekok:
+  - "Arkham Horror: The Card Game"
 imageSuggestion: "Hivatalos kép a kiadó termékoldaláról: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC111_Product-Image.webp (fekvő változat: https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/image-converter/2026/12/FFG_AHC111_Hero-Slider.webp) – javasolt forrásmegjelölés: Kép: Fantasy Flight Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"
 megkeresendo: "Delta Vision (a Rettegés Arkhamban: A kártyajáték magyar kiadója): tervezik-e a Wayfarers of Kingsport nyomozói kiegészítő magyar kiadását?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 sources:
   - name: "ICv2 – 'Arkham Horror: The Card Game' Adds Five New Investigators"
-    url: "https://icv2.com/articles/news/view/64159/arkham-horror-the-card-game-adds-five-new-investigators"
-  - name: "Fantasy Flight Games – Wayfarers of Kingsport Investigator Expansion (termékoldal)"
-    url: "https://www.fantasyflightgames.com/product/wayfarers-of-kingsport-investigator-expansion/"
+    url: https://icv2.com/articles/news/view/64159/arkham-horror-the-card-game-adds-five-new-investigators
+  - name: Fantasy Flight Games – Wayfarers of Kingsport Investigator Expansion (termékoldal)
+    url: https://www.fantasyflightgames.com/product/wayfarers-of-kingsport-investigator-expansion/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 10:55
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 Újabb nyomozói kiegészítőt jelentett be a Fantasy Flight Games az **Arkham Horror: The Card Game** (magyarul: *Rettegés Arkhamban: A kártyajáték*) kooperatív kártyajátékhoz. A **Wayfarers of Kingsport** az ICv2 keddi beszámolója szerint 2027. október 22-én kerül az üzletekbe, az ajánlott ára 57,99 dollár.
