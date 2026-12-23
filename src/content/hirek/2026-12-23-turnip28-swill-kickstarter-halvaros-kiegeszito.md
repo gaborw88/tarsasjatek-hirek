@@ -1,18 +1,17 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 23. 19:03
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Viktoriánus halváros tör a felszínre. Hétfőn zárul a Turnip28: Swill Kickstarter-kampánya'
+lastEditedBy: Horányi Zsolt · 2026. 12. 23. 21:02
+approvedBy: Horányi Zsolt · 2026. 12. 23. 21:02
+chiefApprovedBy: ""
+title: "Viktoriánus halváros tör a felszínre. Hétfőn zárul a Turnip28: Swill Kickstarter-kampánya"
 description: A sárban játszódó, ingyenes szabályú Turnip28 wargame új civilizációt kap. A Swill 12 új kultuszt és nyomtatható modelleket hoz. A kampány december 28-án zárul, a cél többszörösét már összegyűjtötte.
 date: 2026-12-23T19:30:00+01:00
 type: gyujtott
@@ -24,21 +23,21 @@ tags:
   - Turnip28
 jatekok:
   - Turnip28
-  - 'Turnip28: Swill'
+  - "Turnip28: Swill"
 magyarCimek: |-
   Turnip28: a BGG szerint nincs magyar kiadása (BGG #382138)
   Turnip28: Swill: nem található a BGG-n – nézd meg kézzel
-youtube: ''
+youtube: ""
 image: /images/uploads/Turnip28 Swill.jpg
-imageAlt: ''
-imageCredit: 'Kép: Turnip28'
-imageSuggestion: 'A kiadó saját Kickstarter-kampányoldalának fő képe: https://i.kickstarter.com/assets/055/694/662/6e25888f92ab541375fda91760c4d3ab_original.jpg (kampányoldal: https://www.kickstarter.com/projects/turnip28/turnip28-swill) – javasolt forrásmegjelölés: Kép: Turnip28'
+imageAlt: ""
+imageCredit: "Kép: Turnip28"
+imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának fő képe: https://i.kickstarter.com/assets/055/694/662/6e25888f92ab541375fda91760c4d3ab_original.jpg (kampányoldal: https://www.kickstarter.com/projects/turnip28/turnip28-swill) – javasolt forrásmegjelölés: Kép: Turnip28"
 sources:
   - name: Wargamer – Turnip28's new Swill expansion is a massive setting shakeup for the squelchy wargame (Matt Bassil)
     url: https://www.wargamer.com/turnip28/swill-expansion
-  - name: 'Backseat Gamer – Turnip28: Swill Sends a Victorian Fish City to War on Kickstarter'
+  - name: "Backseat Gamer – Turnip28: Swill Sends a Victorian Fish City to War on Kickstarter"
     url: https://www.backseatgamer.com/news/turnip28-swill-sends-a-victorian-fish-city-to-war-on-kickstarter
-  - name: 'Kickstarter – Turnip28: Swill (kampányoldal)'
+  - name: "Kickstarter – Turnip28: Swill (kampányoldal)"
     url: https://www.kickstarter.com/projects/turnip28/turnip28-swill
 ---
 
