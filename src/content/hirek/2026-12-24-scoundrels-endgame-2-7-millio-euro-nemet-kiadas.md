@@ -1,17 +1,18 @@
 ---
 status: 👀 főszerkesztőre vár
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: "Delta Vision (az Awaken Realms S.T.A.L.K.E.R.: A társasjáték című játékának magyar kiadója): tervezik-e a Scoundrels magyar kiadását?"
-megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+megkeresendo: 'Delta Vision (az Awaken Realms S.T.A.L.K.E.R.: A társasjáték című játékának magyar kiadója): tervezik-e a Scoundrels magyar kiadását?'
+megkeresesAllapot: ➖ Nem kerestük meg / nem kell
 jelzes: 📞
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 24. 15:29
 approvedBy: Horányi Zsolt · 2026. 12. 24. 15:29
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 title: Hosszabbításban is gyűlt a pénz. 2,7 millió euró fölé jutott a Scoundrels
 description: Az Awaken Realms tolvajos kooperatív játéka a kampány utolsó napjaiban csaknem megduplázta a gyűjtését, a Gamefound „Endgame” hosszabbítása pedig még több mint 160 ezer eurót hozott. Német kiadás is lesz.
 date: 2026-12-24T09:00:00+01:00
@@ -22,16 +23,16 @@ tags:
   - Gamefound
   - Awaken Realms
 jatekok:
-  - "Scoundrels #465820"
-  - "S.T.A.L.K.E.R. The Board Game #381246"
+  - 'Scoundrels #465820'
+  - 'S.T.A.L.K.E.R. The Board Game #381246'
 magyarCimek: |-
   Scoundrels: a BGG szerint nincs magyar kiadása (BGG #465820)
   S.T.A.L.K.E.R. The Board Game → S.T.A.L.K.E.R.: A társasjáték (Delta Vision Publishing, 2026; BGG #381246)
-youtube: ""
+youtube: ''
 image: /images/uploads/Scoundrels méretezve.jpg
-imageAlt: ""
-imageCredit: "Kép: Awaken Realms"
-imageSuggestion: "A korábbi Scoundrels-cikkekhez már feltöltött kép újrahasználható (/images/uploads/Scoundrels méretezve.jpg); forrása a kiadó saját kampányoldala: https://gamefound.com/en/projects/awaken-realms/scoundrels – javasolt forrásmegjelölés: Kép: Awaken Realms"
+imageAlt: ''
+imageCredit: 'Kép: Awaken Realms'
+imageSuggestion: 'A korábbi Scoundrels-cikkekhez már feltöltött kép újrahasználható (/images/uploads/Scoundrels méretezve.jpg); forrása a kiadó saját kampányoldala: https://gamefound.com/en/projects/awaken-realms/scoundrels – javasolt forrásmegjelölés: Kép: Awaken Realms'
 sources:
   - name: Nerd in Incognito – Scoundrels supera 2,7 milioni su Gamefound con l'Endgame
     url: https://www.nerdinincognito.it/2026/12/23/scoundrels-supera-2-7-milioni-gamefound-endgame/
@@ -39,7 +40,7 @@ sources:
     url: https://www.backseatgamer.com/news/scoundrels-nears-2-million-in-its-final-days-on-gamefound
   - name: Crowdscout – Scoundrels (kampányadatok)
     url: https://crowdscout.io/project/688127/scoundrels
-  - name: "Gamefound – Scoundrels, Endgame #2: 12 Hours in and still counting!"
+  - name: 'Gamefound – Scoundrels, Endgame #2: 12 Hours in and still counting!'
     url: https://gamefound.com/en/projects/awaken-realms/scoundrels/updates/24
   - name: Brettspielbox – Brettspiel Crowdfunding News 51/26
     url: https://brettspielbox.de/brettspiel-crowdfunding-news-51-26/
