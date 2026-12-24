@@ -1,20 +1,19 @@
 ---
-status: 👀 főszerkesztőre vár
+status: "🕒 időzítve – megjelenik: 12. 25. 00:43"
 approved: true
 chiefApproved: true
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: 'Compaya (az Agricola magyar kiadója): tervezik-e az Agricola: Dead Harvest vagy az Agricola: Special Edition magyar kiadását?'
+megkeresendo: "Compaya (az Agricola magyar kiadója): tervezik-e az Agricola: Dead Harvest vagy az Agricola: Special Edition magyar kiadását?"
 megkeresesAllapot: ➖ Nem kerestük meg / nem kell
-jelzes: 📞
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 24. 16:10
+published: true
+publishedAt: 2026-12-24T23:43:46.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 24. 23:45
 approvedBy: Horányi Zsolt · 2026. 12. 24. 16:10
-chiefApprovedBy: ''
-title: 'Zombik a tanyán! 2027-ben indul az Agricola: Dead Harvest kampánya'
-description: 'Az Awaken Realms és a Lookout Games Uwe Rosenberg klasszikusának posztapokaliptikus, önálló változatát 2027-ben viszi Gamefoundra. A csúszás oka az Agricola: Special Edition, amelynek angol kiadása most jut el a támogatókhoz.'
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 24. 23:45
+title: "Zombik a tanyán! 2027-ben indul az Agricola: Dead Harvest kampánya"
+description: "Az Awaken Realms és a Lookout Games Uwe Rosenberg klasszikusának posztapokaliptikus, önálló változatát 2027-ben viszi Gamefoundra. A csúszás oka az Agricola: Special Edition, amelynek angol kiadása most jut el a támogatókhoz."
 date: 2026-12-23T23:45:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -26,28 +25,28 @@ tags:
   - Agricola
   - Gamefound
 jatekok:
-  - 'Agricola: Dead Harvest #440149'
+  - "Agricola: Dead Harvest #440149"
   - Agricola
-  - 'Agricola: Special Edition'
+  - "Agricola: Special Edition"
   - Nemesis
 magyarCimek: |-
   Agricola: Dead Harvest: a BGG szerint nincs magyar kiadása (BGG #440149)
   Agricola → VAN MAGYAR KIADÁS (Compaya.hu: Gamer Café Kft., 2009), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #31260)
   Agricola: Special Edition: a BGG szerint nincs magyar kiadása (BGG #440147)
   Nemesis → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2022), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #167355)
-youtube: ''
+youtube: ""
 image: /images/uploads/Agricola Dead Harvest.jpg
-imageAlt: ''
-imageCredit: 'Kép: Awaken Realms'
-imageSuggestion: 'A kiadó Gamefound-oldalának hivatalos képe: https://imgcdn.gamefound.com/og-image-fb/projects/5382/774a022d-80f5-4881-9876-182a489377db.jpg (kampányoldal: https://gamefound.com/en/projects/awaken-realms/agricola-dead-harvest) – javasolt forrásmegjelölés: Kép: Awaken Realms'
+imageAlt: ""
+imageCredit: "Kép: Awaken Realms"
+imageSuggestion: "A kiadó Gamefound-oldalának hivatalos képe: https://imgcdn.gamefound.com/og-image-fb/projects/5382/774a022d-80f5-4881-9876-182a489377db.jpg (kampányoldal: https://gamefound.com/en/projects/awaken-realms/agricola-dead-harvest) – javasolt forrásmegjelölés: Kép: Awaken Realms"
 sources:
-  - name: 'Brettspiel-News.de – Agricola: Dead Harvest holt Zombies auf den Bauernhof, die Kampagne soll 2027 starten (Daniel Krause)'
+  - name: "Brettspiel-News.de – Agricola: Dead Harvest holt Zombies auf den Bauernhof, die Kampagne soll 2027 starten (Daniel Krause)"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16759-agricola-dead-harvest-holt-zombies-auf-den-bauernhof-die-kampagne-soll-2027-starten
-  - name: 'Gamefound – Agricola: Dead Harvest by Awaken Realms: Dead Harvest happening in 2027!'
+  - name: "Gamefound – Agricola: Dead Harvest by Awaken Realms: Dead Harvest happening in 2027!"
     url: https://gamefound.com/zh/projects/awaken-realms/agricola-dead-harvest/updates/1
   - name: GamesRadar+ – Legendary farming board game Agricola just announced a zombie-fueled horror standalone (Katie Wickens)
     url: https://gamesradar.com/tabletop-gaming/legendary-farming-board-game-agricola-just-announced-a-zombie-fueled-horror-standalone-but-fans-seem-to-think-its-an-early-april-fools-joke
-  - name: 'Gamefound – Agricola Special Edition: English Edition Shipping Update'
+  - name: "Gamefound – Agricola Special Edition: English Edition Shipping Update"
     url: https://gamefound.com/en/projects/awaken-realms/agricola-special-edition/updates/36
 ---
 
