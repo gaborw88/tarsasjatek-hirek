@@ -1886,6 +1886,31 @@
     "biztos": true,
     "ellenorizve": "2026-12-20"
   },
+  "Cozy Stickerville #456440": {
+    "id": "456440",
+    "nev": "Cozy Stickerville",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2027,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Aventuras en Villa Pegatina",
+      "Matricafalva",
+      "Naklejkowo"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
+  },
   "Crazy Toaster": {
     "id": "171774",
     "nev": "Crazy Toaster",
@@ -2076,6 +2101,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-11"
+  },
+  "dnup": {
+    "id": "432456",
+    "nev": "dnup",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Revolve!"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
   },
   "Double Check": {
     "id": "482699",
@@ -2927,6 +2975,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-08"
   },
+  "Forest Shuffle: Smoky Mountains #463296": {
+    "id": "463296",
+    "nev": "Forest Shuffle: Smoky Mountains",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Az erdő: Smoky Mountains"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
+  },
   "Formaggio": {
     "id": "430533",
     "nev": "Formaggio",
@@ -3141,6 +3212,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-21"
+  },
+  "Got Five": {
+    "id": "453526",
+    "nev": "Got Five!",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Nyerő ötös"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
   },
   "Great Lakes #485161": {
     "id": "485161",
@@ -3732,6 +3826,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-15"
+  },
+  "Labyrinth: Chronicles": {
+    "id": "440136",
+    "nev": "Labyrinth: Chronicles",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
   },
   "Lairs": {
     "id": "404883",
@@ -4803,6 +4909,18 @@
   "PEZ Sweep Swap": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-04"
+  },
+  "Phantom Epoch": {
+    "id": "345013",
+    "nev": "Phantom Epoch",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
   },
   "Pocket Paladin #444915": {
     "id": "444915",

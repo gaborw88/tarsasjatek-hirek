@@ -35,6 +35,17 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 18:57
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Braided Skies: a BGG szerint nincs magyar kiadása (BGG #479457)
+  Cozy Stickerville → VAN MAGYAR KIADÁS (Gémklub, 2027), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Aventuras en Villa Pegatina / Matricafalva / Naklejkowo (BGG #456440)
+  Lairs: a BGG szerint nincs magyar kiadása (BGG #404883)
+  Phantom Epoch: a BGG szerint nincs magyar kiadása (BGG #345013)
+  Everdell Emerland → Everdell: Smaragdföld (Gémklub, 2026; BGG #455843)
+  dnup → VAN MAGYAR KIADÁS (Gémklub, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Revolve! (BGG #432456)
+  Flamecraft Duals: a BGG szerint nincs magyar kiadása (BGG #439305)
+  Labyrinth: Chronicles: a BGG szerint nincs magyar kiadása (BGG #440136)
+  Got Five → Nyerő ötös (Gémklub, 2026; BGG #453526)
+  Forest Shuffle: Smoky Mountains → Az erdő: Smoky Mountains (Gémklub, 2026; BGG #463296)
 ---
 
 A [GameSpot](/hirek/2026-12-22-gamespot-2026-legjobb-uj-tarsasjatekai-top-10/) után a Game Informer is közzétette év végi társasjátékos válogatását. Matt Miller főszerkesztő december 22-i cikkében tíz idei megjelenést emelt ki, sorrend és „év játéka” cím nélkül. A lista a bevezető szerint a kooperatív legacy-élményektől a gyors kártyajátékokon és a családi játékokon át a kétszemélyes párharcokig mindent lefed.
