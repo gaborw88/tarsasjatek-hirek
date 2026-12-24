@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "REACH: kereskedelmi stratégiai játékkal tér vissza a Moonrakers világába az IV Studio"
-description: "Az IV Studio bejelentette a REACH-et, egy 2–4 fős, másfél órás versengő stratégiai játékot a Moonrakers univerzumában; a közösségi finanszírozás nyárra várható."
+description: Az IV Studio bejelentette a REACH-et, egy 2–4 fős, másfél órás versengő stratégiai játékot a Moonrakers univerzumában; a közösségi finanszírozás nyárra várható.
 date: 2026-12-24T12:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Crowdfunding", "IV Studio"]
-jatekok: ["REACH", "Moonrakers", "Moonrollers"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Crowdfunding
+  - IV Studio
+jatekok:
+  - REACH
+  - Moonrakers
+  - Moonrollers
 imageSuggestion: "Hivatalos dobozkép a kiadó játékoldaláról: https://reach.iv.studio/media/reach-box-cutout-v3.webp – javasolt forrásmegjelölés: Kép: IV Studio"
 sources:
-  - name: "IV Studio – REACH, a Moonrakers Game (hivatalos oldal)"
-    url: "https://reach.iv.studio/"
-  - name: "Co-op Board Games – IV Studio Announces REACH, A Strategy Game Set In The Moonrakers Universe"
-    url: "https://coopboardgames.com/news/iv-studio-announces-reach-a-strategy-game-set-in-the-moonrakers-universe/"
-  - name: "Brettspielbox – Brettspiel News 52/2026"
-    url: "https://brettspielbox.de/brettspielbox-brettspiel-news-52-2026/"
+  - name: IV Studio – REACH, a Moonrakers Game (hivatalos oldal)
+    url: https://reach.iv.studio/
+  - name: Co-op Board Games – IV Studio Announces REACH, A Strategy Game Set In The Moonrakers Universe
+    url: https://coopboardgames.com/news/iv-studio-announces-reach-a-strategy-game-set-in-the-moonrakers-universe/
+  - name: Brettspielbox – Brettspiel News 52/2026
+    url: https://brettspielbox.de/brettspielbox-brettspiel-news-52-2026/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 10:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új játékkal bővíti Moonrakers-univerzumát az amerikai IV Studio. A REACH nevű stratégiai játékhoz a kiadó már saját bemutatóoldalt is indított, a december 23-i beszámolók szerint pedig a közösségi finanszírozási kampány nyáron indul.
