@@ -27,6 +27,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 10:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  REACH: a BGG szerint nincs magyar kiadása (BGG #486149)
+  Moonrakers: a BGG szerint nincs magyar kiadása (BGG #270239)
+  Moonrollers: a BGG szerint nincs magyar kiadása (BGG #405923)
 ---
 
 Új játékkal bővíti Moonrakers-univerzumát az amerikai IV Studio. A REACH nevű stratégiai játékhoz a kiadó már saját bemutatóoldalt is indított, a december 23-i beszámolók szerint pedig a közösségi finanszírozási kampány nyáron indul.

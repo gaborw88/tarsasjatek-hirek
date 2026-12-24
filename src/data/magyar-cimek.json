@@ -4336,6 +4336,30 @@
     "biztos": false,
     "ellenorizve": "2026-12-10"
   },
+  "Moonrakers": {
+    "id": "270239",
+    "nev": "Moonrakers",
+    "tipus": "boardgame",
+    "ev": 2020,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
+  },
+  "Moonrollers": {
+    "id": "405923",
+    "nev": "Moonrollers",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
+  },
   "Mozquitoz #468235": {
     "id": "468235",
     "nev": "Mozquitoz",
@@ -4957,6 +4981,18 @@
   "Ranma 1/2: The Board Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-23"
+  },
+  "REACH": {
+    "id": "486149",
+    "nev": "Reach",
+    "tipus": "boardgame",
+    "ev": 2028,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
   },
   "Rebirth": {
     "id": "417197",
