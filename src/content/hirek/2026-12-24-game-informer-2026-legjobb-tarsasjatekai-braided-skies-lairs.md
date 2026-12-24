@@ -1,0 +1,50 @@
+---
+published: false
+approved: false
+chiefApproved: false
+status: "⏳ tervezet"
+title: "Braided Skies, Rejtek, Az erdő: ezt a tíz társasjátékot tartja 2026 legjobbjának a Game Informer"
+description: "A Game Informer főszerkesztője rangsor nélkül tíz idei társasjátékot emelt ki év végi listáján; a válogatásban több olyan cím is van, amely magyarul már kapható vagy hamarosan érkezik."
+date: 2026-12-24T20:30:00+01:00
+type: gyujtott
+author: "Szerkesztőség"
+tags: ["Év végi listák", "Game Informer", "Magyar megjelenések"]
+jatekok:
+  - "Braided Skies"
+  - "Cozy Stickerville #456440"
+  - "Lairs #404883"
+  - "Phantom Epoch"
+  - "Everdell Emerland #455843"
+  - "dnup"
+  - "Flamecraft Duals"
+  - "Labyrinth: Chronicles"
+  - "Got Five"
+  - "Forest Shuffle: Smoky Mountains #463296"
+imageSuggestion: "Gyűjtőcikk, egységes hivatalos sajtókép nincs, a Game Informer saját képeit ne használjuk. Javaslat: a már feltöltött Rejtek-dobozkép (/images/uploads/Lairs.jpg – Kép: Vagabund Kiadó) újrahasznosítása, vagy a Gémklub termékoldaláról Az erdő – Smoky Mountains / Everdell: Smaragdföld dobozképe (Kép: Gémklub). Kép nélkül is rendben van."
+megkeresendo: "Gémklub (a Cozy Stickerville magyar kiadója a BGG adatai szerint): milyen címmel és mikor jelenik meg magyarul a játék?"
+megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+sources:
+  - name: "Game Informer – The Best Board Games of 2026 (Matt Miller)"
+    url: "https://gameinformer.com/tabletop/2026/12/22/the-best-board-games-of-2026"
+  - name: "tarsasjatekok.com – dnup adatlap (magyar kiadás)"
+    url: "https://tarsasjatekok.com/tarsasjatek/dnup-2024"
+---
+
+A [GameSpot](/hirek/2026-12-22-gamespot-2026-legjobb-uj-tarsasjatekai-top-10/) után a Game Informer is közzétette év végi társasjátékos válogatását. Matt Miller főszerkesztő december 22-i cikkében tíz idei megjelenést emelt ki, sorrend és „év játéka” cím nélkül. A lista a bevezető szerint a kooperatív legacy-élményektől a gyors kártyajátékokon és a családi játékokon át a kétszemélyes párharcokig mindent lefed.
+
+## A tíz kiválasztott
+
+- **Braided Skies** (Stonemaier Games, tervező: Dan Germain) – munkáslehelyezős, motorépítős játék képregényes fantasyvilágban.
+- **Cozy Stickerville** (Unexpected Games, Corey Konieczka) – kooperatív családi faluépítés, amelyben matricák töltik meg a táblát tíz játékbeli év alatt. A BoardGameGeek adatai szerint a Gémklub 2027-re tervezi a magyar kiadását.
+- **Lairs** (magyarul: *Rejtek*) – kétszemélyes, rejtett információs kazamataépítő párbaj, amely [tavasszal a Vagabundnál jelenik meg magyarul](/hirek/2026-12-18-lairs-rejtek-bgg-hotness-elso-hely-vagabund-magyar-kiadas/).
+- **Phantom Epoch** (Doteira Games) – nagyszabású, kooperatív sci-fi/fantasy taktikai kalandjáték tapasztalt csapatoknak.
+- **Everdell: Emerland** (magyarul: *[Everdell: Smaragdföld](/hirek/2026-12-01-everdell-smaragdfold-magyarul-gemklub/)*, Gémklub) – a népszerű sorozat önálló, dzsungeles része.
+- **dnup** (Asmodee, Kei Kajino) – lapelrakós kártyajáték kétértékű lapokkal; a tarsasjatekok.com adatlapja szerint magyar nyelvű kiadása is van a Gémklubnál.
+- **Flamecraft Duals** (Cardboard Alchemy, Manny Vega) – a Flamecraft (magyarul: *Lángművesek*) kétszemélyes lapkalerakós változata.
+- **Labyrinth: Chronicles** (Awaken Realms, Ravensburger) – a klasszikus Ravensburger-útvesztőjáték, a Labyrinth kooperatív legacy-újragondolása háromdimenziós falakkal.
+- **Got Five** (Blue Orange, Yoann Levet) – családi dedukciós játék számokkal.
+- **Forest Shuffle: Smoky Mountains** (magyarul: *[Az erdő – Smoky Mountains](/hirek/2026-11-09-az-erdo-smoky-mountains-magyarul-gemklub/)*, Gémklub) – a kártyás erdőépítő sorozat harmadik, önálló része, amelyet Miller a széria legjobb tagjának tart.
+
+## Magyar szemmel
+
+A tízből három játék – a Rejtek, a Smaragdföld és Az erdő – a GameSpot listáján vagy hazai megjelenésként már szerepelt nálunk, a dnup pedig szintén kapható magyarul. A Cozy Stickerville magyar címét a kiadó még nem jelentette be.
