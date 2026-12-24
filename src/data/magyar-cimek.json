@@ -4798,6 +4798,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-05"
   },
+  "Palworld Official Card Game": {
+    "id": "475423",
+    "nev": "Palworld: Official Card Game",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
+  },
   "Panda Panda": {
     "id": "400113",
     "nev": "Panda Panda",
@@ -6846,5 +6858,17 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-22"
+  },
+  "Yu-Gi-Oh! Trading Card Game": {
+    "id": "4154",
+    "nev": "Yu-Gi-Oh! Trading Card Game",
+    "tipus": "boardgame",
+    "ev": 1999,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-24"
   }
 }

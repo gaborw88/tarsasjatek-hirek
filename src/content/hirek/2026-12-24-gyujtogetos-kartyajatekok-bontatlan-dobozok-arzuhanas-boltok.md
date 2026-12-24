@@ -31,6 +31,13 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 22:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Magic: The Gathering: a BGG szerint nincs magyar kiadása (BGG #463)
+  Yu-Gi-Oh! Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #4154)
+  Star Wars: Unlimited: a BGG szerint nincs magyar kiadása (BGG #387866)
+  Palworld Official Card Game: a BGG szerint nincs magyar kiadása (BGG #475423)
+  Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel
+  Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)
 ---
 
 Miközben az árveréseken [rekordösszegeket fizetnek](/hirek/2026-12-17-pokemon-elso-kiadasu-base-set-doboz-heritage-1-375-millio/) a régi, bontatlan Pokémon-dobozokért, a frissen megjelenő gyűjtögetős kártyajátékok (TCG-k) piacán épp az ellenkezője zajlik. Scott Thorne, az ICv2 iparági portál boltos rovatírója december 23-i írásában arról számolt be, hogy több új kiegészítő boosterdobozának ára heteken belül összeomlott, és ez a kisboltokat is nehéz helyzetbe hozza.
