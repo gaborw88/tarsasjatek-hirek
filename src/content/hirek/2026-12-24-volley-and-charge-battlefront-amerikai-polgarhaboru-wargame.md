@@ -30,6 +30,10 @@ imageSuggestion: "Hivatalos sajtókép most nem volt elérhető: a Battlefront s
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 15:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Volley & Charge: a BGG szerint nincs magyar kiadása (BGG #332269, bizonytalan találat – ellenőrizd, jó játék-e)
+  Flames of War: a BGG szerint nincs magyar kiadása (BGG #462770, bizonytalan találat – ellenőrizd, jó játék-e)
+  Team Yankee: a BGG szerint nincs magyar kiadása (BGG #190700)
 ---
 
 A második világháborús **Flames of War** és a hidegháborús **Team Yankee** miniatúrás csatajátékok kiadója, az új-zélandi Battlefront Miniatures december 23-án teljesen új játékot jelentett be. A **Volley & Charge** az 1861–1865 közötti amerikai polgárháborút dolgozza fel, 15 mm-es figurákkal: gyalogsággal, lovassággal és tüzérséggel.
