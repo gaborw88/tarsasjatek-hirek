@@ -3,12 +3,16 @@ status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
+focim: false
+egyeztetes: []
+megkeresendo: ''
+megkeresesAllapot: ''
 published: true
 publishedAt: 2026-12-01T14:14:56.000Z
 lastEditedBy: Weszprémy Gábor · 2026. 12. 01. 14:17
 approvedBy: Weszprémy Gábor · 2026. 12. 01. 14:17
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 01. 14:17
-title: "Tolvajbanda a hősök helyett: kedden indul az Awaken Realms új lopakodós kalandjátéka, a Scoundrels"
+title: 'Tolvajbanda a hősök helyett: kedden indul az Awaken Realms új lopakodós kalandjátéka, a Scoundrels'
 description: December 1-jén, magyar idő szerint 18 órakor nyílik a Gamefoundon a Scoundrels kampánya. A lengyel Awaken Realms kooperatív játékában egy tolvajbanda tagjaiként kell őrök mellett elosonni és nagy rablásokat végrehajtani.
 date: 2026-11-30T13:00:00+01:00
 type: gyujtott
@@ -19,17 +23,17 @@ tags:
   - Awaken Realms
 jatekok:
   - Scoundrels
-  - "Lands of Evershade #415848"
-  - "S.T.A.L.K.E.R. The Board Game #381246"
+  - 'Lands of Evershade #415848'
+  - 'S.T.A.L.K.E.R. The Board Game #381246'
 magyarCimek: |-
   Scoundrels: a BGG szerint nincs magyar kiadása (BGG #465820)
   Lands of Evershade: a BGG szerint nincs magyar kiadása (BGG #415848)
   S.T.A.L.K.E.R. The Board Game → S.T.A.L.K.E.R.: A társasjáték (Delta Vision Publishing, 2026; BGG #381246)
-youtube: ""
-image: /images/uploads/pasted-image-1796131003265.jpg
-imageAlt: ""
-imageCredit: "Kép: Awaken Realms"
-imageSuggestion: "Hivatalos sajtókép nem találtam. A kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/awaken-realms/scoundrels) az Awaken Realms által feltöltött képek használhatók – javasolt forrásmegjelölés: Kép: Awaken Realms. Szerkesztő ellenőrizze a felhasználási jogot."
+youtube: ''
+image: /images/uploads/Scoundrels méretezve.jpg
+imageAlt: ''
+imageCredit: 'Kép: Awaken Realms'
+imageSuggestion: 'Hivatalos sajtókép nem találtam. A kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/awaken-realms/scoundrels) az Awaken Realms által feltöltött képek használhatók – javasolt forrásmegjelölés: Kép: Awaken Realms. Szerkesztő ellenőrizze a felhasználási jogot.'
 sources:
   - name: Backseat Gamer – Scoundrels Brings Awaken Realms' Heist Crawler to Gamefound 1 Dec
     url: https://www.backseatgamer.com/news/scoundrels-brings-awaken-realms-heist-crawler-to-gamefound-1-dec
