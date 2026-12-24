@@ -3,7 +3,7 @@ status: ✅ megjelent
 approved: true
 chiefApproved: true
 azonnal: false
-focim: true
+focim: false
 egyeztetes: []
 megkeresendo: ""
 megkeresesAllapot: ""
@@ -38,7 +38,6 @@ sources:
     url: https://wll.news/markt/spielwarenmesse-verkuerzt-laufzeit-ab-2028/
   - name: "Nürnberger Nachrichten – Hotels in Nürnberg zu teuer: Spielwarenmesse wird 2028 auf vier Tage verkürzt"
     url: https://www.nn.de/wirtschaft/hotels-in-nurnberg-zu-teuer-spielwarenmesse-wird-2028-auf-vier-tage-verkurzt-1.15395348
-focimKezdete: 2026-12-23T21:24:22.000Z
 ---
 
 Egy nappal rövidebb lesz 2028-tól a nürnbergi Spielwarenmesse, a játékipar egyik legfontosabb nemzetközi szakmai vására. A szervező Spielwarenmesse eG december közepén jelentette be, hogy a rendezvény a mostani öt nap helyett négy napig tart majd. 2028-ban **február 1-jén, kedden** nyit és **február 4-én, pénteken** zár, vagyis kizárólag munkanapokon lesz nyitva.
