@@ -2,24 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Gettysburgből indul a Flames of War alkotóinak új játéka: jön a Volley & Charge"
-description: "A Battlefront új, 15 mm-es miniatúrás wargame-mel lép az amerikai polgárháború korába. A Volley & Charge két gettysburgi kezdőhadsereggel 2027 márciusában érkezik."
+description: A Battlefront új, 15 mm-es miniatúrás wargame-mel lép az amerikai polgárháború korába. A Volley & Charge két gettysburgi kezdőhadsereggel 2027 márciusában érkezik.
 date: 2026-12-24T16:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Wargame", "Battlefront", "Kiadói hírek", "Volley & Charge"]
-jatekok: ["Volley & Charge", "Flames of War", "Team Yankee"]
+author: Szerkesztőség
+tags:
+  - Wargame
+  - Battlefront
+  - Kiadói hírek
+  - Volley & Charge
+jatekok:
+  - Volley & Charge
+  - Flames of War
+  - Team Yankee
 sources:
-  - name: "Wargamer – Flames of War creator Battlefront announces a new American Civil War wargame"
-    url: "https://www.wargamer.com/miniature-wargames/flames-of-war-creator-battlefront-announces-a-new-american-civil-war-wargame"
-  - name: "OnTableTop – Battlefront Take On The American Civil War In Volley & Charge!"
-    url: "https://www.ontabletop.com/featured/battlefront-american-civil-war-volley-charge/"
+  - name: Wargamer – Flames of War creator Battlefront announces a new American Civil War wargame
+    url: https://www.wargamer.com/miniature-wargames/flames-of-war-creator-battlefront-announces-a-new-american-civil-war-wargame
+  - name: OnTableTop – Battlefront Take On The American Civil War In Volley & Charge!
+    url: https://www.ontabletop.com/featured/battlefront-american-civil-war-volley-charge/
   - name: "Frontline Gaming – Volley and Charge Reveal: Battlefront Brings the American Civil War to the Tabletop"
-    url: "https://frontlinegaming.org/2026/12/23/volley-and-charge-reveal-battlefront-brings-the-american-civil-war-to-the-tabletop/"
-  - name: "Frontline Gaming – Battlefront 2027 Roadmap Reveals Pacific Warfare, Korea, Battleaxe, and an Entirely New Game"
-    url: "https://frontlinegaming.org/2026/12/23/battlefront-2027-roadmap-reveals-pacific-warfare-korea-battleaxe-and-an-entirely-new-game/"
+    url: https://frontlinegaming.org/2026/12/23/volley-and-charge-reveal-battlefront-brings-the-american-civil-war-to-the-tabletop/
+  - name: Frontline Gaming – Battlefront 2027 Roadmap Reveals Pacific Warfare, Korea, Battleaxe, and an Entirely New Game
+    url: https://frontlinegaming.org/2026/12/23/battlefront-2027-roadmap-reveals-pacific-warfare-korea-battleaxe-and-an-entirely-new-game/
 imageSuggestion: "Hivatalos sajtókép most nem volt elérhető: a Battlefront saját közösségi oldalán megjelent karácsonyi előzetest (battlefront-community.com, „Peter's Christmas 2026 – Volley and Charge Preview”) nem tudtuk megnyitni, ott valószínűleg vannak hivatalos képek a kezdőkészletekről. Kérj képet a Battlefronttól, vagy a szerkesztő ellenőrizze az előzetes oldalát – javasolt forrásmegjelölés: Kép: Battlefront Miniatures. Kép nélkül is rendben van."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 15:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A második világháborús **Flames of War** és a hidegháborús **Team Yankee** miniatúrás csatajátékok kiadója, az új-zélandi Battlefront Miniatures december 23-án teljesen új játékot jelentett be. A **Volley & Charge** az 1861–1865 közötti amerikai polgárháborút dolgozza fel, 15 mm-es figurákkal: gyalogsággal, lovassággal és tüzérséggel.
