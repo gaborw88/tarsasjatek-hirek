@@ -2,32 +2,39 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Braided Skies, Rejtek, Az erdő: ezt a tíz társasjátékot tartja 2026 legjobbjának a Game Informer"
-description: "A Game Informer főszerkesztője rangsor nélkül tíz idei társasjátékot emelt ki év végi listáján; a válogatásban több olyan cím is van, amely magyarul már kapható vagy hamarosan érkezik."
+description: A Game Informer főszerkesztője rangsor nélkül tíz idei társasjátékot emelt ki év végi listáján; a válogatásban több olyan cím is van, amely magyarul már kapható vagy hamarosan érkezik.
 date: 2026-12-24T20:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Év végi listák", "Game Informer", "Magyar megjelenések"]
+author: Szerkesztőség
+tags:
+  - Év végi listák
+  - Game Informer
+  - Magyar megjelenések
 jatekok:
-  - "Braided Skies"
+  - Braided Skies
   - "Cozy Stickerville #456440"
   - "Lairs #404883"
-  - "Phantom Epoch"
+  - Phantom Epoch
   - "Everdell Emerland #455843"
-  - "dnup"
-  - "Flamecraft Duals"
+  - dnup
+  - Flamecraft Duals
   - "Labyrinth: Chronicles"
-  - "Got Five"
+  - Got Five
   - "Forest Shuffle: Smoky Mountains #463296"
 imageSuggestion: "Gyűjtőcikk, egységes hivatalos sajtókép nincs, a Game Informer saját képeit ne használjuk. Javaslat: a már feltöltött Rejtek-dobozkép (/images/uploads/Lairs.jpg – Kép: Vagabund Kiadó) újrahasznosítása, vagy a Gémklub termékoldaláról Az erdő – Smoky Mountains / Everdell: Smaragdföld dobozképe (Kép: Gémklub). Kép nélkül is rendben van."
 megkeresendo: "Gémklub (a Cozy Stickerville magyar kiadója a BGG adatai szerint): milyen címmel és mikor jelenik meg magyarul a játék?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 sources:
-  - name: "Game Informer – The Best Board Games of 2026 (Matt Miller)"
-    url: "https://gameinformer.com/tabletop/2026/12/22/the-best-board-games-of-2026"
-  - name: "tarsasjatekok.com – dnup adatlap (magyar kiadás)"
-    url: "https://tarsasjatekok.com/tarsasjatek/dnup-2024"
+  - name: Game Informer – The Best Board Games of 2026 (Matt Miller)
+    url: https://gameinformer.com/tabletop/2026/12/22/the-best-board-games-of-2026
+  - name: tarsasjatekok.com – dnup adatlap (magyar kiadás)
+    url: https://tarsasjatekok.com/tarsasjatek/dnup-2024
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 18:57
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 A [GameSpot](/hirek/2026-12-22-gamespot-2026-legjobb-uj-tarsasjatekai-top-10/) után a Game Informer is közzétette év végi társasjátékos válogatását. Matt Miller főszerkesztő december 22-i cikkében tíz idei megjelenést emelt ki, sorrend és „év játéka” cím nélkül. A lista a bevezető szerint a kooperatív legacy-élményektől a gyors kártyajátékokon és a családi játékokon át a kétszemélyes párharcokig mindent lefed.
