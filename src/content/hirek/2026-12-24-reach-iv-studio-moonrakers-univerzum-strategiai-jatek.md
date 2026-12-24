@@ -5,14 +5,13 @@ chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 10:55
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'REACH: kereskedelmi stratégiai játékkal tér vissza a Moonrakers világába az IV Studio'
+lastEditedBy: Horányi Zsolt · 2026. 12. 24. 16:33
+approvedBy: ""
+chiefApprovedBy: ""
+title: "REACH: kereskedelmi stratégiai játékkal tér vissza a Moonrakers világába az IV Studio"
 description: Az IV Studio bejelentette a REACH-et, egy 2–4 fős, másfél órás versengő stratégiai játékot a Moonrakers univerzumában. A közösségi finanszírozás nyárra várható.
 date: 2026-12-24T12:00:00+01:00
 type: gyujtott
@@ -29,11 +28,11 @@ magyarCimek: |-
   REACH: a BGG szerint nincs magyar kiadása (BGG #486149)
   Moonrakers: a BGG szerint nincs magyar kiadása (BGG #270239)
   Moonrollers: a BGG szerint nincs magyar kiadása (BGG #405923)
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos dobozkép a kiadó játékoldaláról: https://reach.iv.studio/media/reach-box-cutout-v3.webp – javasolt forrásmegjelölés: Kép: IV Studio'
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos dobozkép a kiadó játékoldaláról: https://reach.iv.studio/media/reach-box-cutout-v3.webp – javasolt forrásmegjelölés: Kép: IV Studio"
 sources:
   - name: IV Studio – REACH, a Moonrakers Game (hivatalos oldal)
     url: https://reach.iv.studio/
