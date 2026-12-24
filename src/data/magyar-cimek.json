@@ -3610,7 +3610,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-03"
+    "ellenorizve": "2026-12-24"
   },
   "John Company: Second Edition #332686": {
     "id": "332686",
@@ -4711,12 +4711,23 @@
     "nev": "Peacock",
     "tipus": "boardgame",
     "ev": 2026,
-    "magyarKiadas": false,
-    "magyarKiadasok": [],
-    "magyarCimJeloltek": [],
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Pávatánc"
+    ],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-03"
+    "ellenorizve": "2026-12-24"
   },
   "Perennial": {
     "id": "471962",
@@ -5378,7 +5389,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-03"
+    "ellenorizve": "2026-12-24"
   },
   "Stillfleet": {
     "hiba": "nincs találat",
@@ -6148,7 +6159,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-03"
+    "ellenorizve": "2026-12-24"
   },
   "Tricky Teams: Fiese Brise": {
     "hiba": "nincs találat",

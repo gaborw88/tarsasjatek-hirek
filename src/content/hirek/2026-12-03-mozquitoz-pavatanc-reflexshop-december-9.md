@@ -23,7 +23,7 @@ jatekok:
   - Peacock
 magyarCimek: |-
   Mozquitoz → VAN MAGYAR KIADÁS (Reflexshop, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #468235)
-  Peacock: a BGG szerint nincs magyar kiadása (BGG #445590)
+  Peacock → Pávatánc (Reflexshop, 2026; BGG #445590)
 youtube: ""
 image: /images/uploads/pasted-image-1796387338004.jpg
 imageAlt: ""

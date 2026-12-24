@@ -33,6 +33,9 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 06:56
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Scoundrels: a BGG szerint nincs magyar kiadása (BGG #465820)
+  S.T.A.L.K.E.R. The Board Game → S.T.A.L.K.E.R.: A társasjáték (Delta Vision Publishing, 2026; BGG #381246)
 ---
 
 Látványos hajrával zárult a decemberi közösségi finanszírozás legnagyobb társasjátékos kampánya. Az **Awaken Realms** kooperatív tolvajjátéka, a **Scoundrels** a Crowdscout december 23-i reggeli adatai szerint **2 726 356 eurónál** járt, 9409 támogatóval. A kitűzött cél 50 ezer euró volt.
