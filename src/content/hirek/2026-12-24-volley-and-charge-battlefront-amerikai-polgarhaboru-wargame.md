@@ -4,13 +4,17 @@ approved: false
 chiefApproved: false
 azonnal: false
 focim: false
-egyeztetes: []
-megkeresendo: ""
-megkeresesAllapot: ""
+egyeztetes:
+  - uzenet: A kép szerepel a videóban, ezért mertem kitenni az oldalra is.
+    szerzo: ''
+    ido: ''
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 25. 14:05
-approvedBy: ""
-chiefApprovedBy: ""
+approvedBy: ''
+chiefApprovedBy: ''
 title: Gettysburgből indul a Flames of War alkotóinak új játéka. Jön a Volley & Charge
 description: A Battlefront új, 15 mm-es miniatúrás wargame-mel lép az amerikai polgárháború korába. A Volley & Charge két gettysburgi kezdőhadsereggel érkezik 2027 márciusában.
 date: 2026-12-24T16:00:00+01:00
@@ -29,17 +33,17 @@ magyarCimek: |-
   Volley & Charge: a BGG szerint nincs magyar kiadása (BGG #332269, bizonytalan találat – ellenőrizd, jó játék-e)
   Flames of War: a BGG szerint nincs magyar kiadása (BGG #462770, bizonytalan találat – ellenőrizd, jó játék-e)
   Team Yankee: a BGG szerint nincs magyar kiadása (BGG #190700)
-youtube: ""
-image: ""
-imageAlt: ""
-imageCredit: ""
+youtube: https://www.youtube.com/watch?v=tRt3WaawtO0&t=39s
+image: /images/uploads/Volley and Charge.jpg
+imageAlt: ''
+imageCredit: 'Kép: Battlefront Miniatures.'
 imageSuggestion: "Hivatalos sajtókép most nem volt elérhető: a Battlefront saját közösségi oldalán megjelent karácsonyi előzetest (battlefront-community.com, „Peter's Christmas 2026 – Volley and Charge Preview”) nem tudtuk megnyitni, ott valószínűleg vannak hivatalos képek a kezdőkészletekről. Kérj képet a Battlefronttól, vagy a szerkesztő ellenőrizze az előzetes oldalát – javasolt forrásmegjelölés: Kép: Battlefront Miniatures. Kép nélkül is rendben van."
 sources:
   - name: Wargamer – Flames of War creator Battlefront announces a new American Civil War wargame
     url: https://www.wargamer.com/miniature-wargames/flames-of-war-creator-battlefront-announces-a-new-american-civil-war-wargame
   - name: OnTableTop – Battlefront Take On The American Civil War In Volley & Charge!
     url: https://www.ontabletop.com/featured/battlefront-american-civil-war-volley-charge/
-  - name: "Frontline Gaming – Volley and Charge Reveal: Battlefront Brings the American Civil War to the Tabletop"
+  - name: 'Frontline Gaming – Volley and Charge Reveal: Battlefront Brings the American Civil War to the Tabletop'
     url: https://frontlinegaming.org/2026/12/23/volley-and-charge-reveal-battlefront-brings-the-american-civil-war-to-the-tabletop/
   - name: Frontline Gaming – Battlefront 2027 Roadmap Reveals Pacific Warfare, Korea, Battleaxe, and an Entirely New Game
     url: https://frontlinegaming.org/2026/12/23/battlefront-2027-roadmap-reveals-pacific-warfare-korea-battleaxe-and-an-entirely-new-game/
