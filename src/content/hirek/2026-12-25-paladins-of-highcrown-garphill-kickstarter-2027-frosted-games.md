@@ -2,24 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Paladins of Highcrown: 2027 elején jön a Kickstarterre a Garphill eddigi legnagyobb játéka"
-description: "Shem Phillips és S J Macdonald a Paladins of the West Kingdom „szellemi utódján” dolgozik. A kampány 2027 első negyedévében indul, a német kiadás a Frosted Gamesnél jelenik meg."
+description: Shem Phillips és S J Macdonald a Paladins of the West Kingdom „szellemi utódján” dolgozik. A kampány 2027 első negyedévében indul, a német kiadás a Frosted Gamesnél jelenik meg.
 date: 2026-12-25T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Közösségi finanszírozás", "Kickstarter", "Garphill Games"]
-jatekok: ["Paladins of Highcrown #479374", "Paladins of the West Kingdom"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Közösségi finanszírozás
+  - Kickstarter
+  - Garphill Games
+jatekok:
+  - "Paladins of Highcrown #479374"
+  - Paladins of the West Kingdom
 imageSuggestion: "Hivatalos sajtókép (a kiadó bejelentő bejegyzésének fejléce): https://www.garphill.com/cdn/shop/articles/Highcrown_News_47a9efbe-fa89-41c7-8d08-d11bfab54401.jpg?v=1789510266 – javasolt forrásmegjelölés: Kép: Garphill Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"
 megkeresendo: "A Nyugati Királyság Lovagjai magyar kiadója (az analog.games a West Kingdom-sorozat kiadói között a Reflexshopot is felsorolja – ezt előbb érdemes ellenőrizni): tervezik-e a Paladins of Highcrown magyar kiadását?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 sources:
-  - name: "Garphill Games – Announcing Paladins of Highcrown!"
-    url: "https://www.garphill.com/blogs/news/announcing-paladins-of-highcrown"
-  - name: "Garphill Games – Upcoming Projects"
-    url: "https://www.garphill.com/pages/upcoming-projects"
+  - name: Garphill Games – Announcing Paladins of Highcrown!
+    url: https://www.garphill.com/blogs/news/announcing-paladins-of-highcrown
+  - name: Garphill Games – Upcoming Projects
+    url: https://www.garphill.com/pages/upcoming-projects
   - name: "Brettspiel-News.de – Paladins of Highcrown: Kickstarter für Februar 2027 geplant, deutsche Ausgabe bei Frosted Games"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16772-paladins-of-highcrown-kickstarter-f-r-februar-2027-geplant-deutsche-ausgabe-bei-frosted-games"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16772-paladins-of-highcrown-kickstarter-f-r-februar-2027-geplant-deutsche-ausgabe-bei-frosted-games
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 10:57
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 Az új-zélandi Garphill Games 2027 első negyedévében viszi a Kickstarterre a **Paladins of Highcrown** című stratégiai játékot. A kiadó a 2019-es Paladins of the West Kingdom (magyarul: *A Nyugati Királyság Lovagjai*) szellemi utódjának nevezi, és azt írja róla, hogy ez lesz az eddigi legnagyobb dobozos játékuk. A német Brettspiel-News.de karácsonyi összefoglalója szerint a kampányt februárra tervezik, pontos kezdőnapot azonban még nem jelentettek be; a kiadó saját oldalán csak az „első negyedév” szerepel.
