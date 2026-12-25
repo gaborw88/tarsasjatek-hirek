@@ -4810,6 +4810,41 @@
     "biztos": true,
     "ellenorizve": "2026-12-05"
   },
+  "Paladins of Highcrown #479374": {
+    "id": "479374",
+    "nev": "Paladins of Highcrown",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
+  },
+  "Paladins of the West Kingdom": {
+    "id": "266810",
+    "nev": "Paladins of the West Kingdom",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2019,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A Nyugati Királyság Lovagjai"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
+  },
   "Palworld Official Card Game": {
     "id": "475423",
     "nev": "Palworld: Official Card Game",
@@ -6023,6 +6058,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-12"
+  },
+  "The Resort #474024": {
+    "id": "474024",
+    "nev": "The Resort",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
   },
   "The Werewolves of Miller's Hollow #25821": {
     "id": "25821",

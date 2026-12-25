@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 10:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "The Resort: a BGG szerint nincs magyar kiadása (BGG #474024)"
 ---
 
 Elérhető a Kickstarteren a **The Resort** előoldala: a portugál Vital Lacerda új nagy stratégiai játéka az amerikai Eagle-Gryphon Games kiadásában jelenik meg, a grafikát és a grafikai tervezést pedig – ahogy Lacerda több korábbi játékánál is – Ian O'Toole készíti. A német Brettspiel-News.de december 25-i összefoglalója szerint a kampány 2027-ben indul, pontos dátumot azonban még nem jelentettek be. Az értesítést addig több mint 3800 érdeklődő kérte. A kampány utáni késői támogatást és a kiszállítást a tervek szerint már a Gamefoundon intézik.

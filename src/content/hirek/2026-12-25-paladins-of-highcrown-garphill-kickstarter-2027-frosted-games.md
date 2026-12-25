@@ -30,6 +30,9 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 10:57
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Paladins of Highcrown: a BGG szerint nincs magyar kiadása (BGG #479374)
+  Paladins of the West Kingdom → A Nyugati Királyság Lovagjai (Reflexshop, 2019; BGG #266810)
 ---
 
 Az új-zélandi Garphill Games 2027 első negyedévében viszi a Kickstarterre a **Paladins of Highcrown** című stratégiai játékot. A kiadó a 2019-es Paladins of the West Kingdom (magyarul: *A Nyugati Királyság Lovagjai*) szellemi utódjának nevezi, és azt írja róla, hogy ez lesz az eddigi legnagyobb dobozos játékuk. A német Brettspiel-News.de karácsonyi összefoglalója szerint a kampányt februárra tervezik, pontos kezdőnapot azonban még nem jelentettek be; a kiadó saját oldalán csak az „első negyedév” szerepel.
