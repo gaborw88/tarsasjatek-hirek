@@ -1,9 +1,19 @@
 ---
-published: false
-approved: false
-chiefApproved: false
 status: ⏳ tervezet
-title: "Paladins of Highcrown: 2027 elején jön a Kickstarterre a Garphill eddigi legnagyobb játéka"
+approved: true
+chiefApproved: false
+azonnal: false
+focim: false
+egyeztetes: []
+megkeresendo: 'A Nyugati Királyság Lovagjai magyar kiadója (az analog.games a West Kingdom-sorozat kiadói között a Reflexshopot is felsorolja – ezt előbb érdemes ellenőrizni): tervezik-e a Paladins of Highcrown magyar kiadását?'
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+jelzes: 📞
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 10:57
+approvedBy: ''
+chiefApprovedBy: ''
+title: Paladins of Highcrown, 2027 elején jön a Kickstarterre a Garphill eddigi legnagyobb játéka
 description: Shem Phillips és S J Macdonald a Paladins of the West Kingdom „szellemi utódján” dolgozik. A kampány 2027 első negyedévében indul, a német kiadás a Frosted Gamesnél jelenik meg.
 date: 2026-12-25T13:00:00+01:00
 type: gyujtott
@@ -14,34 +24,32 @@ tags:
   - Kickstarter
   - Garphill Games
 jatekok:
-  - "Paladins of Highcrown #479374"
+  - 'Paladins of Highcrown #479374'
   - Paladins of the West Kingdom
-imageSuggestion: "Hivatalos sajtókép (a kiadó bejelentő bejegyzésének fejléce): https://www.garphill.com/cdn/shop/articles/Highcrown_News_47a9efbe-fa89-41c7-8d08-d11bfab54401.jpg?v=1789510266 – javasolt forrásmegjelölés: Kép: Garphill Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"
-megkeresendo: "A Nyugati Királyság Lovagjai magyar kiadója (az analog.games a West Kingdom-sorozat kiadói között a Reflexshopot is felsorolja – ezt előbb érdemes ellenőrizni): tervezik-e a Paladins of Highcrown magyar kiadását?"
-megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+magyarCimek: |-
+  Paladins of Highcrown: a BGG szerint nincs magyar kiadása (BGG #479374)
+  Paladins of the West Kingdom → A Nyugati Királyság Lovagjai (Reflexshop, 2019; BGG #266810)
+youtube: ''
+image: /images/uploads/Paladins of HighCrown.jpg
+imageAlt: ''
+imageCredit: 'Kép: Garphill Games.'
+imageSuggestion: 'Hivatalos sajtókép (a kiadó bejelentő bejegyzésének fejléce): https://www.garphill.com/cdn/shop/articles/Highcrown_News_47a9efbe-fa89-41c7-8d08-d11bfab54401.jpg?v=1789510266 – javasolt forrásmegjelölés: Kép: Garphill Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)'
 sources:
   - name: Garphill Games – Announcing Paladins of Highcrown!
     url: https://www.garphill.com/blogs/news/announcing-paladins-of-highcrown
   - name: Garphill Games – Upcoming Projects
     url: https://www.garphill.com/pages/upcoming-projects
-  - name: "Brettspiel-News.de – Paladins of Highcrown: Kickstarter für Februar 2027 geplant, deutsche Ausgabe bei Frosted Games"
+  - name: 'Brettspiel-News.de – Paladins of Highcrown: Kickstarter für Februar 2027 geplant, deutsche Ausgabe bei Frosted Games'
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16772-paladins-of-highcrown-kickstarter-f-r-februar-2027-geplant-deutsche-ausgabe-bei-frosted-games
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 10:57
-approvedBy: ""
-chiefApprovedBy: ""
-jelzes: 📞
-magyarCimek: |-
-  Paladins of Highcrown: a BGG szerint nincs magyar kiadása (BGG #479374)
-  Paladins of the West Kingdom → A Nyugati Királyság Lovagjai (Reflexshop, 2019; BGG #266810)
 ---
 
-Az új-zélandi Garphill Games 2027 első negyedévében viszi a Kickstarterre a **Paladins of Highcrown** című stratégiai játékot. A kiadó a 2019-es Paladins of the West Kingdom (magyarul: *A Nyugati Királyság Lovagjai*) szellemi utódjának nevezi, és azt írja róla, hogy ez lesz az eddigi legnagyobb dobozos játékuk. A német Brettspiel-News.de karácsonyi összefoglalója szerint a kampányt februárra tervezik, pontos kezdőnapot azonban még nem jelentettek be; a kiadó saját oldalán csak az „első negyedév” szerepel.
+Az új-zélandi Garphill Games 2027 első negyedévében viszi a Kickstarterre a **Paladins of Highcrown** című stratégiai játékot. A kiadó a 2019-es Paladins of the West Kingdom (magyarul: _A Nyugati Királyság Lovagjai_) szellemi utódjának nevezi, és azt írja róla, hogy ez lesz az eddigi legnagyobb dobozos játékuk. A német Brettspiel-News.de karácsonyi összefoglalója szerint a kampányt februárra tervezik, pontos kezdőnapot azonban még nem jelentettek be. A kiadó saját oldalán csak az „első negyedév” szerepel.
 
 ## Öt forduló a Világfa városában
 
-A játékot Shem Phillips és S J Macdonald tervezi, a kiadó szerint 2023-ban kezdtek hozzá, mert úgy érezték, a korábbi játékuk még jobbá tehető. A rajzokat Andrew Bosley, a grafikai tervezést Sam Phillips készíti. A történet Highcrown városában játszódik, ahol a Világfa nő, és ahol a paladinok ezer éve őrködnek; most azonban elvadulnak a lények, falvakat ér támadás, és valami nyugtalanító mozgolódik a föld alatt.
+A játékot Shem Phillips és S J Macdonald tervezi, a kiadó szerint 2023-ban kezdtek hozzá, mert úgy érezték, a korábbi játékuk még jobbá tehető. A rajzokat Andrew Bosley, a grafikai tervezést Sam Phillips készíti. A történet Highcrown városában játszódik, ahol a Világfa nő, és ahol a paladinok ezer éve őrködnek. Most azonban elvadulnak a lények, falvakat ér támadás, és valami nyugtalanító mozgolódik a föld alatt.
 
-A játékosok öt fordulón át gyűjtenek győzelmi pontokat, elsősorban a tulajdonságaik fejlesztésével, a csatamezők ellátásával, állatok megszelídítésével, valamint a városlakók meggyőzésével vagy fellelkesítésével. Minden fordulóban új paladint toboroznak, majd munkásaikkal és nyersanyagaikkal akciókat hajtanak végre; ha már nem tudnak tovább lépni, pihenniük kell, ami további előnyökkel és új munkásokkal jár. A Brettspiel-News felidézi, hogy az elődjátékban még hét forduló volt. A Paladins of Highcrown 1–4 játékosnak készül, egy parti 100–200 perc, 14 éves kortól ajánlott.
+A játékosok öt fordulón át gyűjtenek győzelmi pontokat, elsősorban a tulajdonságaik fejlesztésével, a csatamezők ellátásával, állatok megszelídítésével, valamint a városlakók meggyőzésével vagy fellelkesítésével. Minden fordulóban új paladint toboroznak, majd munkásaikkal és nyersanyagaikkal akciókat hajtanak végre. Ha már nem tudnak tovább lépni, pihenniük kell, ami további előnyökkel és új munkásokkal jár. A Brettspiel-News felidézi, hogy az elődjátékban még hét forduló volt. A Paladins of Highcrown 1–4 játékosnak készül, egy parti 100–200 perc, 14 éves kortól ajánlott.
 
 ## Német kiadás már van, magyar még nincs
 
