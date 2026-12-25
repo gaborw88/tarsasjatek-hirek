@@ -5,14 +5,13 @@ chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 06:55
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'A Vadnyugatra költözik a Warfighter: a DVG kártyajátéka vasárnapig gyűjt a Kickstarteren'
+lastEditedBy: Horányi Zsolt · 2026. 12. 25. 14:53
+approvedBy: ""
+chiefApprovedBy: ""
+title: "A Vadnyugatra költözik a Warfighter: a DVG kártyajátéka vasárnapig gyűjt a Kickstarteren"
 description: A Dan Verssen Games népszerű, egyedül vagy kooperatívan játszható Warfighter-sorozata új, önálló dobozzal a Vadnyugatra érkezik. A Kickstarter-kampány már bőven túl van a célján, és december 27-én zárul.
 date: 2026-12-25T09:00:00+01:00
 type: gyujtott
@@ -28,11 +27,11 @@ jatekok:
 magyarCimek: |-
   Warfighter Wild West: nem található a BGG-n – nézd meg kézzel
   Modern Naval Battles: a BGG szerint nincs magyar kiadása (BGG #1668)
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'A kiadó saját Kickstarter-kampányoldalának borítóképe: https://i.kickstarter.com/assets/055/678/708/6fc7cc7c3530d62b33f032c82a92d06e_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1793112781&width=1552&sig=eFZdWweE3yWJ0opo8KUK7yniWaNUy%2BqFo6JjqjCiVfA%3D (a kampányoldal: https://www.kickstarter.com/projects/danverssengames/dvg-warfighter-wild-west) – javasolt forrásmegjelölés: Kép: Dan Verssen Games. A szerkesztő ellenőrizze, hogy a kép a játék dobozát vagy a kampány fejlécét mutatja-e.'
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának borítóképe: https://i.kickstarter.com/assets/055/678/708/6fc7cc7c3530d62b33f032c82a92d06e_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1793112781&width=1552&sig=eFZdWweE3yWJ0opo8KUK7yniWaNUy%2BqFo6JjqjCiVfA%3D (a kampányoldal: https://www.kickstarter.com/projects/danverssengames/dvg-warfighter-wild-west) – javasolt forrásmegjelölés: Kép: Dan Verssen Games. A szerkesztő ellenőrizze, hogy a kép a játék dobozát vagy a kampány fejlécét mutatja-e."
 sources:
   - name: Kickstarter – DVG - Warfighter Wild West by Dan Verssen Games
     url: https://www.kickstarter.com/projects/danverssengames/dvg-warfighter-wild-west
