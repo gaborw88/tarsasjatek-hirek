@@ -28,6 +28,13 @@ imageSuggestion: "Hivatalos sajtókép egyelőre nincs: az AEG (alderac.com) old
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Tiny Tonics: a BGG szerint nincs magyar kiadása (BGG #484043)
+  Tiny Towns → VAN MAGYAR KIADÁS (Alderac Entertainment Group, Reflexshop, 2020), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Miasteczka / Les Petites Bourgades (BGG #265736)
+  Flamecraft → Lángművesek (Cardboard Alchemy, Lucky Duck Games, Gémklub, 2022; BGG #336986)
+  FlameBound: a BGG szerint nincs magyar kiadása (BGG #484103)
+  Flamecraft Party: a BGG szerint nincs magyar kiadása (BGG #484105)
+  Calico Flip: a BGG szerint nincs magyar kiadása (BGG #484812)
 ---
 
 Új játékkal tér vissza a 2019-es Tiny Towns világához a játék tervezője, Peter McPherson és kiadója, az amerikai Alderac Entertainment Group (AEG). A Tiny Tonics munkacímet a belga BeyondGaming november végi beszámolója szerint a közösség választotta, a játékot W. Eric Martin is bemutatta a Board Game Beaten december 21-én megjelent összefoglalójában, amelyben több ismert játék „testvérét” vette sorra, köztük a [Flamecraft két új változatát](/hirek/2026-12-10-flamebound-flamecraft-party-cardboard-alchemy-uj-jatekok/) (magyarul: Lángművesek) és a [Calico Flipet](/hirek/2026-12-13-flatout-games-calico-flip-split-thats-fishy-kickstarter-2027-februar/).

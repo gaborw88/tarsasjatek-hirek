@@ -1162,6 +1162,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-13"
   },
+  "Calico Flip #484812": {
+    "id": "484812",
+    "nev": "Calico Flip",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
+  },
   "Call of Cthulhu": {
     "id": "342867",
     "nev": "Call of Cthulhu: Terror Paths",
@@ -2713,6 +2725,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-10"
+  },
+  "FlameBound #484103": {
+    "id": "484103",
+    "nev": "FlameBound",
+    "tipus": "boardgame",
+    "ev": 2028,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
   },
   "Flamecraft": {
     "id": "336986",
@@ -6290,6 +6314,43 @@
     "egyebNevek": [],
     "biztos": false,
     "ellenorizve": "2026-12-22"
+  },
+  "Tiny Tonics #484043": {
+    "id": "484043",
+    "nev": "Tiny Tonics",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
+  },
+  "Tiny Towns #265736": {
+    "id": "265736",
+    "nev": "Tiny Towns",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Alderac Entertainment Group",
+          "Reflexshop"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Miasteczka",
+      "Les Petites Bourgades"
+    ],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
   },
   "Tokaido": {
     "id": "123540",
