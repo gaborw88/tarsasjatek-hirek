@@ -27,6 +27,14 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 15:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Wingspan Pocket: a BGG szerint nincs magyar kiadása (BGG #473508)
+  Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
+  Wingspan: Americas Expansion → Fesztáv: Amerika kiegészítő (Delta Vision Publishing, 2026; BGG #461932)
+  Viticulture: a BGG szerint nincs magyar kiadása (BGG #128621)
+  Euphoria: Build a Better Dystopia: a BGG szerint nincs magyar kiadása (BGG #133848)
+  Red Rising → Vörös lázadás (Delta Vision Publishing, 2021; BGG #329465)
+  Duel of Meloch: a BGG szerint nincs magyar kiadása (BGG #473061)
 ---
 
 A Wingspan (magyarul: Fesztáv) kiadója, az amerikai Stonemaier Games december 24-én szokásos évzáró bejegyzésében tekintette át, milyen újításokat próbált ki 2026-ban, és melyik vált be. A lista legbeszédesebb száma a zsebméretű Wingspan Pocketé (magyarul: Zsebfesztáv): a kiadó szerint a játékból már közel 400 ezer példány van forgalomban.
