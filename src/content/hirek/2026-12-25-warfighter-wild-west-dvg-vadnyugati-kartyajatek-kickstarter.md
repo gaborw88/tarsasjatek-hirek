@@ -1,23 +1,32 @@
 ---
-status: "⏳ tervezet"
+status: ⏳ tervezet
 approved: false
 chiefApproved: false
 published: false
 title: "A Vadnyugatra költözik a Warfighter: a DVG kártyajátéka vasárnapig gyűjt a Kickstarteren"
-description: "A Dan Verssen Games népszerű, egyedül vagy kooperatívan játszható Warfighter-sorozata új, önálló dobozzal a Vadnyugatra érkezik. A Kickstarter-kampány már bőven túl van a célján, és december 27-én zárul."
+description: A Dan Verssen Games népszerű, egyedül vagy kooperatívan játszható Warfighter-sorozata új, önálló dobozzal a Vadnyugatra érkezik. A Kickstarter-kampány már bőven túl van a célján, és december 27-én zárul.
 date: 2026-12-25T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Kickstarter", "Dan Verssen Games", "Szólójáték"]
-jatekok: ["Warfighter Wild West", "Modern Naval Battles"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Kickstarter
+  - Dan Verssen Games
+  - Szólójáték
+jatekok:
+  - Warfighter Wild West
+  - Modern Naval Battles
 imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának borítóképe: https://i.kickstarter.com/assets/055/678/708/6fc7cc7c3530d62b33f032c82a92d06e_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1793112781&width=1552&sig=eFZdWweE3yWJ0opo8KUK7yniWaNUy%2BqFo6JjqjCiVfA%3D (a kampányoldal: https://www.kickstarter.com/projects/danverssengames/dvg-warfighter-wild-west) – javasolt forrásmegjelölés: Kép: Dan Verssen Games. A szerkesztő ellenőrizze, hogy a kép a játék dobozát vagy a kampány fejlécét mutatja-e."
 sources:
-  - name: "Kickstarter – DVG - Warfighter Wild West by Dan Verssen Games"
-    url: "https://www.kickstarter.com/projects/danverssengames/dvg-warfighter-wild-west"
-  - name: "Backseat Gamer – Warfighter Wild West Takes DVG's Solo Card Game to the Frontier"
-    url: "https://www.backseatgamer.com/news/warfighter-wild-west-takes-dvgs-solo-card-game-to-the-frontier"
-  - name: "Board Game Quest – Crowdfunding Campaigns of the Week – 12/21/26"
-    url: "https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-21-26/"
+  - name: Kickstarter – DVG - Warfighter Wild West by Dan Verssen Games
+    url: https://www.kickstarter.com/projects/danverssengames/dvg-warfighter-wild-west
+  - name: Backseat Gamer – Warfighter Wild West Takes DVG's Solo Card Game to the Frontier
+    url: https://www.backseatgamer.com/news/warfighter-wild-west-takes-dvgs-solo-card-game-to-the-frontier
+  - name: Board Game Quest – Crowdfunding Campaigns of the Week – 12/21/26
+    url: https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-21-26/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 06:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb korszakkal bővül a Dan Verssen Games (DVG) Warfighter-sorozata: a taktikai kártyajáték következő része, a Warfighter Wild West a Vadnyugatra viszi a játékosokat. A kiadó Kickstarter-kampánya december 27-én, vasárnap zárul, és már jóval túllépte a 15 000 dolláros célt: a kampányoldal december 24-i állapota szerint a gyűjtés a cél 193 százalékánál tartott.
