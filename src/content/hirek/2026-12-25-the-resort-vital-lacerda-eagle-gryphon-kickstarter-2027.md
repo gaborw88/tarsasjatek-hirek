@@ -5,13 +5,12 @@ chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 10:57
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 25. 15:02
+approvedBy: ""
+chiefApprovedBy: ""
 title: The Resort. Luxusüdülőt építtet Vital Lacerda új játéka. 2027-ben jön a kampány
 description: Az Eagle-Gryphon Games elindította a The Resort Kickstarter-előoldalát. Vital Lacerda gazdasági játékában egy csendes-óceáni szigetvilág luxusüdülőit kell felépíteni, a grafikát Ian O'Toole készíti.
 date: 2026-12-25T12:00:00+01:00
@@ -24,19 +23,19 @@ tags:
   - Eagle-Gryphon Games
   - Vital Lacerda
 jatekok:
-  - 'The Resort #474024'
-magyarCimek: 'The Resort: a BGG szerint nincs magyar kiadása (BGG #474024)'
-youtube: ''
-image: ''
-imageAlt: ''
-imageCredit: ''
-imageSuggestion: 'Hivatalos kép a kiadó Kickstarter-előoldaláról (Eagle-Gryphon Games): https://i.kickstarter.com/assets/054/388/881/e4c039bfd206da41262a7b5cf98e71de_original.png?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1783622753&width=1552&sig=X7lwP2zJTggLnS7Rmu%2FBZ8%2BQtX4GQs2Jmq8SqPIXuaI%3D – javasolt forrásmegjelölés: Kép: Eagle-Gryphon Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)'
+  - "The Resort #474024"
+magyarCimek: "The Resort: a BGG szerint nincs magyar kiadása (BGG #474024)"
+youtube: ""
+image: ""
+imageAlt: ""
+imageCredit: ""
+imageSuggestion: "Hivatalos kép a kiadó Kickstarter-előoldaláról (Eagle-Gryphon Games): https://i.kickstarter.com/assets/054/388/881/e4c039bfd206da41262a7b5cf98e71de_original.png?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1783622753&width=1552&sig=X7lwP2zJTggLnS7Rmu%2FBZ8%2BQtX4GQs2Jmq8SqPIXuaI%3D – javasolt forrásmegjelölés: Kép: Eagle-Gryphon Games. (A kép tartalmát nem láttam, feltöltés előtt érdemes megnézni.)"
 sources:
-  - name: 'Brettspiel-News.de – The Resort: Vital Lacerda baut ein Ferienparadies, die Kampagne soll 2027 starten'
+  - name: "Brettspiel-News.de – The Resort: Vital Lacerda baut ein Ferienparadies, die Kampagne soll 2027 starten"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16771-the-resort-vital-lacerda-baut-ein-ferienparadies-die-kampagne-soll-2027-starten
-  - name: 'Kickstarter – Coming soon: The Resort (Eagle-Gryphon Games)'
+  - name: "Kickstarter – Coming soon: The Resort (Eagle-Gryphon Games)"
     url: https://www.kickstarter.com/projects/eaglegryphon/the-resort
-  - name: 'Mr. Boardgames – The Resort: Manage your tropical paradise in this upcoming management game by Vital Lacerda'
+  - name: "Mr. Boardgames – The Resort: Manage your tropical paradise in this upcoming management game by Vital Lacerda"
     url: https://mr-boardgames.com/en/news/the-resort-manage-your-tropical-paradise-in-this-upcoming-management-game-by-vital-lacerda/
 ---
 
