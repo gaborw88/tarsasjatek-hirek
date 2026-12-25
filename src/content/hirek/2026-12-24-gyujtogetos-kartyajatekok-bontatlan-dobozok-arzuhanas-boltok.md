@@ -1,17 +1,16 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 22:56
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 25. 16:00
+approvedBy: Horányi Zsolt · 2026. 12. 25. 16:00
+chiefApprovedBy: ""
 title: Zuhan a bontatlan kártyadobozok ára! Amerikai boltosok szerint a befektetési láz üt vissza
 description: Az ICv2 boltos rovatírója szerint a Star Trek-es Magic-kiegészítő után más gyűjtögetős kártyajátékok boosterdobozai is hetek alatt 40–60 százalékot veszítettek az értékükből. A kisboltok egy része már beszerzési ár alatt adja tovább a készletét.
 date: 2026-12-24T23:30:00+01:00
@@ -20,12 +19,12 @@ author: Szerkesztőség
 tags:
   - Gyűjtögetős kártyajáték
   - Gyűjtői piac
-  - 'Magic: The Gathering'
+  - "Magic: The Gathering"
   - Kiskereskedelem
 jatekok:
-  - 'Magic: The Gathering'
+  - "Magic: The Gathering"
   - Yu-Gi-Oh! Trading Card Game
-  - 'Star Wars: Unlimited'
+  - "Star Wars: Unlimited"
   - Palworld Official Card Game
   - Cyberpunk TCG
   - Pokémon Trading Card Game
@@ -36,17 +35,17 @@ magyarCimek: |-
   Palworld Official Card Game: a BGG szerint nincs magyar kiadása (BGG #475423)
   Cyberpunk TCG: nem található a BGG-n – nézd meg kézzel
   Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)
-youtube: ''
+youtube: ""
 image: /images/uploads/MTG StarTrek.jpg
-imageAlt: ''
-imageCredit: 'Kép: Magic: The Gathering'
-imageSuggestion: 'Piaci elemzés, hivatalos sajtókép nincs hozzá (a forráscikkek árgrafikonokat és saját fotókat közölnek). Ha kell kép, a Wizards of the Coast sajtóoldaláról a Magic: The Gathering – Star Trek kiegészítő hivatalos termékképét érdemes kérni; kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Magic: The Gathering"
+imageSuggestion: "Piaci elemzés, hivatalos sajtókép nincs hozzá (a forráscikkek árgrafikonokat és saját fotókat közölnek). Ha kell kép, a Wizards of the Coast sajtóoldaláról a Magic: The Gathering – Star Trek kiegészítő hivatalos termékképét érdemes kérni; kép nélkül is rendben van."
 sources:
   - name: "ICv2 – Scott Thorne: 'Star Trek' 2: The Collapse, Continued"
     url: https://icv2.com/articles/columns/view/64165/rolling-initiatve-star-trek-2-the-collapse-continued
-  - name: 'MTG Insider – Brian McCormick: Local Game Stores Are Dumping MTG Star Trek Boxes Below Cost'
+  - name: "MTG Insider – Brian McCormick: Local Game Stores Are Dumping MTG Star Trek Boxes Below Cost"
     url: https://mtginsider.com/mtg-star-trek-boxes-below-wholesale-launch/
-  - name: 'Wargamer – Matt Bassil: MTG Star Trek card spikes 640% in price, as product delays inflate value'
+  - name: "Wargamer – Matt Bassil: MTG Star Trek card spikes 640% in price, as product delays inflate value"
     url: https://www.wargamer.com/magic-the-gathering/badgey-price-spike
 ---
 
