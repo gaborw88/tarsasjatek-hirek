@@ -1,6 +1,6 @@
 ---
 status: ⏳ tervezet
-approved: false
+approved: true
 chiefApproved: false
 azonnal: false
 focim: false
