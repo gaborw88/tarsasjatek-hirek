@@ -2,20 +2,32 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Gyógyfőzetek egy vándorkaravánon: Tiny Tonics néven érkezik a Tiny Towns testvérjátéka"
 description: "Peter McPherson, a Tiny Towns tervezője az AEG-vel új játékon dolgozik: a Tiny Tonicsban gyógyfüvesek gyártanak főzeteket öt város lakóinak, a régi kirakós alapot pedig motorépítés egészíti ki. Megjelenési dátum és ár még nincs."
 date: 2026-12-25T23:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "AEG", "Bejelentés"]
-jatekok: ["Tiny Tonics #484043", "Tiny Towns #265736", "Flamecraft #336986", "FlameBound #484103", "Flamecraft Party #484105", "Calico Flip #484812"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - AEG
+  - Bejelentés
+jatekok:
+  - "Tiny Tonics #484043"
+  - "Tiny Towns #265736"
+  - "Flamecraft #336986"
+  - "FlameBound #484103"
+  - "Flamecraft Party #484105"
+  - "Calico Flip #484812"
 sources:
-  - name: "Board Game Beat (W. Eric Martin) – Explore with Dragons, Brew Tonics, and Flip a Calico Cat"
-    url: "https://www.wericmartin.com/explore-with-dragons-brew-tonics-and-flip-a-calico-cat/"
+  - name: Board Game Beat (W. Eric Martin) – Explore with Dragons, Brew Tonics, and Flip a Calico Cat
+    url: https://www.wericmartin.com/explore-with-dragons-brew-tonics-and-flip-a-calico-cat/
   - name: "BeyondGaming – Opvolger Tiny Towns aangekondigd: Tiny Tonics"
-    url: "https://www.beyondgaming.be/threads/opvolger-tiny-towns-aangekondigd-tiny-tonics.46317/"
+    url: https://www.beyondgaming.be/threads/opvolger-tiny-towns-aangekondigd-tiny-tonics.46317/
 imageSuggestion: "Hivatalos sajtókép egyelőre nincs: az AEG (alderac.com) oldalán még nem találtunk Tiny Tonics-termékoldalt vagy sajtóanyagot. Érdemes később ránézni az AEG oldalára, vagy képet kérni a kiadótól; addig kép nélkül is rendben van."
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 22:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új játékkal tér vissza a 2019-es Tiny Towns világához a játék tervezője, Peter McPherson és kiadója, az amerikai Alderac Entertainment Group (AEG). A Tiny Tonics munkacímet a belga BeyondGaming november végi beszámolója szerint a közösség választotta, a játékot W. Eric Martin is bemutatta a Board Game Beaten december 21-én megjelent összefoglalójában, amelyben több ismert játék „testvérét” vette sorra, köztük a [Flamecraft két új változatát](/hirek/2026-12-10-flamebound-flamecraft-party-cardboard-alchemy-uj-jatekok/) (magyarul: Lángművesek) és a [Calico Flipet](/hirek/2026-12-13-flatout-games-calico-flip-split-thats-fishy-kickstarter-2027-februar/).
