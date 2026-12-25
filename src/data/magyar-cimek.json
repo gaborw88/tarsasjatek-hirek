@@ -4430,6 +4430,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-14"
   },
+  "Modern Naval Battles": {
+    "id": "1668",
+    "nev": "Modern Naval Battles",
+    "tipus": "boardgame",
+    "ev": 1989,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-25"
+  },
   "Monster Hunter World: Iceborne - The Board Game": {
     "id": "385319",
     "nev": "Monster Hunter World: Iceborne – The Board Game",
@@ -6566,6 +6578,10 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
+    "ellenorizve": "2026-12-25"
+  },
+  "Warfighter Wild West": {
+    "hiba": "nincs találat",
     "ellenorizve": "2026-12-25"
   },
   "Warhammer 40,000": {

@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 06:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Warfighter Wild West: nem található a BGG-n – nézd meg kézzel
+  Modern Naval Battles: a BGG szerint nincs magyar kiadása (BGG #1668)
 ---
 
 Újabb korszakkal bővül a Dan Verssen Games (DVG) Warfighter-sorozata: a taktikai kártyajáték következő része, a Warfighter Wild West a Vadnyugatra viszi a játékosokat. A kiadó Kickstarter-kampánya december 27-én, vasárnap zárul, és már jóval túllépte a 15 000 dolláros célt: a kampányoldal december 24-i állapota szerint a gyűjtés a cél 193 százalékánál tartott.
