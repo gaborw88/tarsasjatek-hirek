@@ -5,12 +5,13 @@ chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ""
-megkeresesAllapot: ""
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 25. 15:09
-approvedBy: ""
-chiefApprovedBy: ""
+approvedBy: ''
+chiefApprovedBy: ''
 title: Közel 400 ezer Zsebfesztáv van forgalomban – a Stonemaier Games értékelte 2026-os kísérleteit
 description: A Fesztáv kiadója évzáró bejegyzésben vette sorra, mit próbált ki idén. A zsebméretű Wingspan Pocket a legsikeresebb újdonság, a 2027-es terveiket pedig a jövő héten mutatják be.
 date: 2026-12-25T16:00:00+01:00
@@ -21,11 +22,11 @@ tags:
   - Stonemaier Games
   - Fesztáv
 jatekok:
-  - "Wingspan Pocket #473508"
-  - "Wingspan #266192"
-  - "Wingspan: Americas Expansion #461932"
+  - 'Wingspan Pocket #473508'
+  - 'Wingspan #266192'
+  - 'Wingspan: Americas Expansion #461932'
   - Viticulture
-  - "Euphoria: Build a Better Dystopia"
+  - 'Euphoria: Build a Better Dystopia'
   - Red Rising
   - Duel of Meloch
 magyarCimek: |-
@@ -36,11 +37,11 @@ magyarCimek: |-
   Euphoria: Build a Better Dystopia: a BGG szerint nincs magyar kiadása (BGG #133848)
   Red Rising → Vörös lázadás (Delta Vision Publishing, 2021; BGG #329465)
   Duel of Meloch: a BGG szerint nincs magyar kiadása (BGG #473061)
-youtube: ""
-image: ""
-imageAlt: ""
-imageCredit: ""
-imageSuggestion: "Hivatalos sajtókép: https://stonemaiergames.com/wp-content/uploads/2026/12/SM-2026-Releases.jpeg (a kiadó 2026-os megjelenéseit mutató kép az évzáró blogbejegyzésből) – javasolt forrásmegjelölés: Kép: Stonemaier Games"
+youtube: ''
+image: ''
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Hivatalos sajtókép: https://stonemaiergames.com/wp-content/uploads/2026/12/SM-2026-Releases.jpeg (a kiadó 2026-os megjelenéseit mutató kép az évzáró blogbejegyzésből) – javasolt forrásmegjelölés: Kép: Stonemaier Games'
 sources:
   - name: Stonemaier Games – Top 10 Results of Our 2026 Experiments
     url: https://stonemaiergames.com/results-of-our-2026-experiments/
@@ -54,6 +55,6 @@ A kiadó idei megjelenéseinek közös témája a korábbi játékok újragondol
 
 ## Magazin, havi szavazás, céges találkozó
 
-A további kísérletek között szerepelt egy 52 oldalas, színes stratégiai magazin, amelyből a kiadó közlése szerint nagyjából 2000 darab kelt el. Márciustól havi nyilvános szavazást tartottak arról, melyik játékot várják leginkább újra asztalra a játékosok; ebben általában néhány száz ember vett részt, de az érdeklődés év végére csökkent, ezért 2027-ben ritkábban, negyed- vagy félévente térhetnek vissza rá. Az öt amerikai államban, otthonról dolgozó csapat idén háromnapos közös találkozót tartott Phoenixben, és 2027 közepére újabbat terveznek. A kiadó emellett megújította a játékai közti szűrést lehetővé tevő weboldalát, és mobilra szabott ismertetőábrákat készített.
+A további kísérletek között szerepelt egy 52 oldalas, színes stratégiai magazin, amelyből a kiadó közlése szerint nagyjából 2000 darab kelt el. Márciustól havi nyilvános szavazást tartottak arról, melyik játékot várják leginkább újra asztalra a játékosok. Ebben általában néhány száz ember vett részt, de az érdeklődés év végére csökkent, ezért 2027-ben ritkábban, negyed- vagy félévente térhetnek vissza rá. Az öt amerikai államban, otthonról dolgozó csapat idén háromnapos közös találkozót tartott Phoenixben, és 2027 közepére újabbat terveznek. A kiadó emellett megújította a játékai közti szűrést lehetővé tevő weboldalát, és mobilra szabott ismertetőábrákat készített.
 
 A bejegyzés szerint a jövő héten, név szerint és dobozképekkel mutatják be a Stonemaier 2027-es kiadási tervét. A kiadóról legutóbb akkor írtunk, amikor [„ember készítette” jelölést vezetett be](/hirek/2026-12-16-stonemaier-human-made-ikon-emberi-munka-jatekdobozok/) a dobozain, jelezve, hogy játékaihoz nem használ generatív mesterséges intelligenciát.
