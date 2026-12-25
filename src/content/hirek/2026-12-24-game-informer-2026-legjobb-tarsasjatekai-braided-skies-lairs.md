@@ -1,18 +1,17 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: 'Gémklub (a Cozy Stickerville magyar kiadója a BGG adatai szerint): milyen címmel és mikor jelenik meg magyarul a játék?'
+megkeresendo: "Gémklub (a Cozy Stickerville magyar kiadója a BGG adatai szerint): milyen címmel és mikor jelenik meg magyarul a játék?"
 megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 jelzes: 📞
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 24. 18:57
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 25. 16:55
+approvedBy: Horányi Zsolt · 2026. 12. 25. 16:55
+chiefApprovedBy: ""
 title: Braided Skies, Rejtek, Az erdő. Ezt a tíz társasjátékot tartja 2026 legjobbjának a Game Informer
 description: A Game Informer főszerkesztője rangsor nélkül tíz idei társasjátékot emelt ki év végi listáján. A válogatásban több olyan cím is van, amely magyarul már kapható vagy hamarosan érkezik.
 date: 2026-12-24T20:30:00+01:00
@@ -24,15 +23,15 @@ tags:
   - Magyar megjelenések
 jatekok:
   - Braided Skies
-  - 'Cozy Stickerville #456440'
-  - 'Lairs #404883'
+  - "Cozy Stickerville #456440"
+  - "Lairs #404883"
   - Phantom Epoch
-  - 'Everdell Emerland #455843'
+  - "Everdell Emerland #455843"
   - dnup
   - Flamecraft Duals
-  - 'Labyrinth: Chronicles'
+  - "Labyrinth: Chronicles"
   - Got Five
-  - 'Forest Shuffle: Smoky Mountains #463296'
+  - "Forest Shuffle: Smoky Mountains #463296"
 magyarCimek: |-
   Braided Skies: a BGG szerint nincs magyar kiadása (BGG #479457)
   Cozy Stickerville → VAN MAGYAR KIADÁS (Gémklub, 2027), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Aventuras en Villa Pegatina / Matricafalva / Naklejkowo (BGG #456440)
@@ -44,11 +43,11 @@ magyarCimek: |-
   Labyrinth: Chronicles: a BGG szerint nincs magyar kiadása (BGG #440136)
   Got Five → Nyerő ötös (Gémklub, 2026; BGG #453526)
   Forest Shuffle: Smoky Mountains → Az erdő: Smoky Mountains (Gémklub, 2026; BGG #463296)
-youtube: ''
+youtube: ""
 image: /images/uploads/Game Informer 2026 toplista.jpg
-imageAlt: ''
-imageCredit: 'Kép: Gémklub / Vagabund Kiadó'
-imageSuggestion: 'Gyűjtőcikk, egységes hivatalos sajtókép nincs, a Game Informer saját képeit ne használjuk. Javaslat: a már feltöltött Rejtek-dobozkép (/images/uploads/Lairs.jpg – Kép: Vagabund Kiadó) újrahasznosítása, vagy a Gémklub termékoldaláról Az erdő – Smoky Mountains / Everdell: Smaragdföld dobozképe (Kép: Gémklub). Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Gémklub / Vagabund Kiadó"
+imageSuggestion: "Gyűjtőcikk, egységes hivatalos sajtókép nincs, a Game Informer saját képeit ne használjuk. Javaslat: a már feltöltött Rejtek-dobozkép (/images/uploads/Lairs.jpg – Kép: Vagabund Kiadó) újrahasznosítása, vagy a Gémklub termékoldaláról Az erdő – Smoky Mountains / Everdell: Smaragdföld dobozképe (Kép: Gémklub). Kép nélkül is rendben van."
 sources:
   - name: Game Informer – The Best Board Games of 2026 (Matt Miller)
     url: https://gameinformer.com/tabletop/2026/12/22/the-best-board-games-of-2026
