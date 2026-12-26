@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Elkészültek a Call of Duty társasjáték mintapéldányai – de szállítási dátum még mindig nincs"
+status: ⏳ tervezet
+title: Elkészültek a Call of Duty társasjáték mintapéldányai – de szállítási dátum még mindig nincs
 description: "Több mint három évvel a Kickstarter-kampány után az Arcane Wonders már kézben tartja a Call of Duty: The Board Game dobozainak mintáit, a gyártás elindításához azonban még a licencadó jóváhagyása kell."
 date: 2026-12-26T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Kickstarter", "Arcane Wonders", "Licencjáték", "Késés"]
-jatekok: ["Call of Duty: The Board Game #386403"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Kickstarter
+  - Arcane Wonders
+  - Licencjáték
+  - Késés
+jatekok:
+  - "Call of Duty: The Board Game #386403"
 imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának borítóképe: https://i.kickstarter.com/assets/041/756/574/331fffdb0b0f9403732c0ef752ca406f_original.png (a kampányoldal: https://www.kickstarter.com/projects/arcanewonders/call-of-duty-the-board-game) – javasolt forrásmegjelölés: Kép: Arcane Wonders"
 sources:
   - name: "Brettspiel-News.de – Call of Duty: The Board Game zeigt physische Muster, der Liefertermin bleibt offen"
-    url: "https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16765-call-of-duty-the-board-game-zeigt-physische-muster-der-liefertermin-bleibt-offen"
+    url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16765-call-of-duty-the-board-game-zeigt-physische-muster-der-liefertermin-bleibt-offen
   - name: "Kickstarter – Call of Duty: The Board Game by Arcane Wonders"
-    url: "https://www.kickstarter.com/projects/arcanewonders/call-of-duty-the-board-game"
-  - name: "Screen Rant – Upcoming Call Of Duty Game Gets A New Release Window"
-    url: "https://screenrant.com/call-duty-board-game-release-window/"
+    url: https://www.kickstarter.com/projects/arcanewonders/call-of-duty-the-board-game
+  - name: Screen Rant – Upcoming Call Of Duty Game Gets A New Release Window
+    url: https://screenrant.com/call-duty-board-game-release-window/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 06:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb lépést tett előre, de célba még mindig nem ért a **Call of Duty: The Board Game**. Az amerikai Arcane Wonders kiadó a legutóbbi beszámolói szerint már megkapta a játék fizikai mintapéldányait, a szállítás időpontját azonban továbbra sem tudja megmondani – derül ki a Brettspiel-News.de összefoglalójából.
