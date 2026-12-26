@@ -1,19 +1,18 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 06:57
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 26. 12:18
+approvedBy: Horányi Zsolt · 2026. 12. 26. 12:18
+chiefApprovedBy: ""
 title: Elkészültek a Call of Duty társasjáték mintapéldányai – de szállítási dátum még mindig nincs
-description: 'Több mint három évvel a Kickstarter-kampány után az Arcane Wonders már kézben tartja a Call of Duty: The Board Game dobozainak mintáit, a gyártás elindításához azonban még a licencadó jóváhagyása kell.'
+description: "Több mint három évvel a Kickstarter-kampány után az Arcane Wonders már kézben tartja a Call of Duty: The Board Game dobozainak mintáit, a gyártás elindításához azonban még a licencadó jóváhagyása kell."
 date: 2026-12-26T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,17 +23,17 @@ tags:
   - Licencjáték
   - Késés
 jatekok:
-  - 'Call of Duty: The Board Game #386403'
-magyarCimek: 'Call of Duty: The Board Game: a BGG szerint nincs magyar kiadása (BGG #386403)'
-youtube: ''
+  - "Call of Duty: The Board Game #386403"
+magyarCimek: "Call of Duty: The Board Game: a BGG szerint nincs magyar kiadása (BGG #386403)"
+youtube: ""
 image: /images/uploads/Call of Duty The Board Game.jpg
-imageAlt: ''
-imageCredit: 'Kép: Arcane Wonders'
-imageSuggestion: 'A kiadó saját Kickstarter-kampányoldalának borítóképe: https://i.kickstarter.com/assets/041/756/574/331fffdb0b0f9403732c0ef752ca406f_original.png (a kampányoldal: https://www.kickstarter.com/projects/arcanewonders/call-of-duty-the-board-game) – javasolt forrásmegjelölés: Kép: Arcane Wonders'
+imageAlt: ""
+imageCredit: "Kép: Arcane Wonders"
+imageSuggestion: "A kiadó saját Kickstarter-kampányoldalának borítóképe: https://i.kickstarter.com/assets/041/756/574/331fffdb0b0f9403732c0ef752ca406f_original.png (a kampányoldal: https://www.kickstarter.com/projects/arcanewonders/call-of-duty-the-board-game) – javasolt forrásmegjelölés: Kép: Arcane Wonders"
 sources:
-  - name: 'Brettspiel-News.de – Call of Duty: The Board Game zeigt physische Muster, der Liefertermin bleibt offen'
+  - name: "Brettspiel-News.de – Call of Duty: The Board Game zeigt physische Muster, der Liefertermin bleibt offen"
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16765-call-of-duty-the-board-game-zeigt-physische-muster-der-liefertermin-bleibt-offen
-  - name: 'Kickstarter – Call of Duty: The Board Game by Arcane Wonders'
+  - name: "Kickstarter – Call of Duty: The Board Game by Arcane Wonders"
     url: https://www.kickstarter.com/projects/arcanewonders/call-of-duty-the-board-game
   - name: Screen Rant – Upcoming Call Of Duty Game Gets A New Release Window
     url: https://screenrant.com/call-duty-board-game-release-window/
