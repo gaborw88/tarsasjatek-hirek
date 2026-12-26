@@ -27,6 +27,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 19:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Knights of the Round Table: a BGG szerint nincs magyar kiadása (BGG #414192)
+  Coloma: a BGG szerint nincs magyar kiadása (BGG #264982)
+  Sierra West: a BGG szerint nincs magyar kiadása (BGG #257066)
+  Merchants Cove: a BGG szerint nincs magyar kiadása (BGG #277700)
 ---
 
 Az amerikai Crafty Games új stratégiai játékkal fordul az Arthur-mondakör felé. A Knights of the Round Table tervezője Jonny Pac, aki korábban a Coloma, a Sierra West és a Merchants Cove című játékokat jegyezte. A játék grafikáját Dann May készíti. A kiadó a decemberi [PAX Unplugged](/hirek/2026-12-04-pax-unplugged-2026-philadelphia-ujdonsagok-elozetesek/) rendezvényen mutatta be a játékot, a nagyobb nyilvánosság elé december 22-én került a hír. A megjelenést 2027-re tervezik.

@@ -1785,6 +1785,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-17"
   },
+  "Coloma": {
+    "id": "264982",
+    "nev": "Coloma",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-26"
+  },
   "Compile: Main 1": {
     "id": "406652",
     "nev": "Compile: Main 1",
@@ -3849,6 +3861,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-20"
   },
+  "Knights of the Round Table #414192": {
+    "id": "414192",
+    "nev": "Knights of the Round Table",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-26"
+  },
   "Koi": {
     "id": "436161",
     "nev": "Koi",
@@ -4384,6 +4408,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-23"
+  },
+  "Merchants Cove": {
+    "id": "277700",
+    "nev": "Merchants Cove",
+    "tipus": "boardgame",
+    "ev": 2021,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-26"
   },
   "Mindbug: Dinopunk Fire #470136": {
     "id": "470136",
@@ -5564,6 +5600,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-30"
+  },
+  "Sierra West": {
+    "id": "257066",
+    "nev": "Sierra West",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-26"
   },
   "Smart10 Kids": {
     "id": "477822",
