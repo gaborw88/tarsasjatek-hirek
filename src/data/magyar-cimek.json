@@ -1190,6 +1190,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-11"
   },
+  "Call of Duty: The Board Game #386403": {
+    "id": "386403",
+    "nev": "Call of Duty: The Board Game",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-26"
+  },
   "Carcassonne": {
     "id": "822",
     "nev": "Carcassonne",
@@ -1867,7 +1879,7 @@
   },
   "Cosmere Roleplaying Game": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-05"
+    "ellenorizve": "2026-12-26"
   },
   "Courage: An Everdell Journeys Expansion": {
     "hiba": "nincs találat",
@@ -5702,7 +5714,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-05"
+    "ellenorizve": "2026-12-26"
   },
   "Stormlight: War for Roshar #478965": {
     "id": "478965",

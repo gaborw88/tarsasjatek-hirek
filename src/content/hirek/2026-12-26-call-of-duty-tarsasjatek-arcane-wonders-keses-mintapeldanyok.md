@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 06:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Call of Duty: The Board Game: a BGG szerint nincs magyar kiadása (BGG #386403)"
 ---
 
 Újabb lépést tett előre, de célba még mindig nem ért a **Call of Duty: The Board Game**. Az amerikai Arcane Wonders kiadó a legutóbbi beszámolói szerint már megkapta a játék fizikai mintapéldányait, a szállítás időpontját azonban továbbra sem tudja megmondani – derül ki a Brettspiel-News.de összefoglalójából.
