@@ -25,6 +25,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 23:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)"
 ---
 
 Alig két héttel a megjelenése után a Wizards of the Coast jelentősen meggyengítette a Dungeons & Dragons egyik legújabb varázslatát. A Chilling Fog a [D&D Beyond](/hirek/2026-11-20-dnd-beyond-optimizely-kartekony-kod/) előfizetőinek havonta érkező, D&D Beyond Drops nevű tartalomcsomagjának decemberi részében jelent meg, a módosítást pedig a platform hibajegyzéke rögzíti, amelyet december 21-én frissítettek utoljára.
