@@ -1,5 +1,5 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
@@ -8,16 +8,15 @@ egyeztetes:
   - uzenet: |-
       https://www.beyondgaming.be/threads/opvolger-tiny-towns-aangekondigd-tiny-tonics.46317/
       Ezen az oldalon találtam a képet. Mivel rajta van a kiadó logója, azért remélem, hogy a cikk mellett megjeleníthető a "Kép: Alderac Entertainment Group" forrás megjelöléssel.
-    szerzo: ''
-    ido: ''
-megkeresendo: ''
-megkeresesAllapot: ''
+    szerzo: Horányi Zsolt
+    ido: 2026. 12. 26. 12:58
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 25. 22:57
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Gyógyfőzetek egy vándorkaravánon: Tiny Tonics néven érkezik a Tiny Towns testvérjátéka'
+lastEditedBy: Horányi Zsolt · 2026. 12. 26. 12:58
+approvedBy: Horányi Zsolt · 2026. 12. 26. 12:58
+chiefApprovedBy: ""
+title: "Gyógyfőzetek egy vándorkaravánon: Tiny Tonics néven érkezik a Tiny Towns testvérjátéka"
 description: Peter McPherson, a Tiny Towns tervezője az AEG-vel új játékon dolgozik. A Tiny Tonicsban gyógyfüvesek gyártanak főzeteket öt város lakóinak, a régi kirakós alapot pedig motorépítés egészíti ki. Megjelenési dátum és ár még nincs.
 date: 2026-12-25T23:30:00+01:00
 type: gyujtott
@@ -27,12 +26,12 @@ tags:
   - AEG
   - Bejelentés
 jatekok:
-  - 'Tiny Tonics #484043'
-  - 'Tiny Towns #265736'
-  - 'Flamecraft #336986'
-  - 'FlameBound #484103'
-  - 'Flamecraft Party #484105'
-  - 'Calico Flip #484812'
+  - "Tiny Tonics #484043"
+  - "Tiny Towns #265736"
+  - "Flamecraft #336986"
+  - "FlameBound #484103"
+  - "Flamecraft Party #484105"
+  - "Calico Flip #484812"
 magyarCimek: |-
   Tiny Tonics: a BGG szerint nincs magyar kiadása (BGG #484043)
   Tiny Towns → VAN MAGYAR KIADÁS (Alderac Entertainment Group, Reflexshop, 2020), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Miasteczka / Les Petites Bourgades (BGG #265736)
@@ -40,16 +39,17 @@ magyarCimek: |-
   FlameBound: a BGG szerint nincs magyar kiadása (BGG #484103)
   Flamecraft Party: a BGG szerint nincs magyar kiadása (BGG #484105)
   Calico Flip: a BGG szerint nincs magyar kiadása (BGG #484812)
-youtube: ''
+youtube: ""
 image: /images/uploads/Tiny Tonics.jpg
-imageAlt: ''
-imageCredit: 'Kép: Alderac Entertainment Group'
-imageSuggestion: 'Hivatalos sajtókép egyelőre nincs: az AEG (alderac.com) oldalán még nem találtunk Tiny Tonics-termékoldalt vagy sajtóanyagot. Érdemes később ránézni az AEG oldalára, vagy képet kérni a kiadótól; addig kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Alderac Entertainment Group"
+imageSuggestion: "Hivatalos sajtókép egyelőre nincs: az AEG (alderac.com) oldalán még nem találtunk Tiny Tonics-termékoldalt vagy sajtóanyagot. Érdemes később ránézni az AEG oldalára, vagy képet kérni a kiadótól; addig kép nélkül is rendben van."
 sources:
   - name: Board Game Beat (W. Eric Martin) – Explore with Dragons, Brew Tonics, and Flip a Calico Cat
     url: https://www.wericmartin.com/explore-with-dragons-brew-tonics-and-flip-a-calico-cat/
-  - name: 'BeyondGaming – Opvolger Tiny Towns aangekondigd: Tiny Tonics'
+  - name: "BeyondGaming – Opvolger Tiny Towns aangekondigd: Tiny Tonics"
     url: https://www.beyondgaming.be/threads/opvolger-tiny-towns-aangekondigd-tiny-tonics.46317/
+jelzes: 💬 1
 ---
 
 Új játékkal tér vissza a 2019-es Tiny Towns világához a játék tervezője, Peter McPherson és kiadója, az amerikai Alderac Entertainment Group (AEG). A Tiny Tonics munkacímet a belga BeyondGaming november végi beszámolója szerint a közösség választotta, a játékot W. Eric Martin is bemutatta a Board Game Beaten december 21-én megjelent összefoglalójában, amelyben több ismert játék „testvérét” vette sorra, köztük a [Flamecraft két új változatát](/hirek/2026-12-10-flamebound-flamecraft-party-cardboard-alchemy-uj-jatekok/) (magyarul: Lángművesek) és a [Calico Flipet](/hirek/2026-12-13-flatout-games-calico-flip-split-thats-fishy-kickstarter-2027-februar/).
