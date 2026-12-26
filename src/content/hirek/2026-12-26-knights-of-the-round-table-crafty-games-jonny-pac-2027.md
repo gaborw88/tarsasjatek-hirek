@@ -1,21 +1,32 @@
 ---
-status: "⏳ tervezet"
+status: ⏳ tervezet
 approved: false
 chiefApproved: false
 published: false
 title: "A Szent Grált keresik és Camelotot védik: Arthur-mondakör ihlette eurojátékot készít a Crafty Games"
-description: "Jonny Pac, a Coloma és a Sierra West tervezője Knights of the Round Table címmel készít 2–4 fős stratégiai játékot a Crafty Gamesnek. A megjelenést 2027-re tervezik, ár és kiadási forma még nincs."
+description: Jonny Pac, a Coloma és a Sierra West tervezője Knights of the Round Table címmel készít 2–4 fős stratégiai játékot a Crafty Gamesnek. A megjelenést 2027-re tervezik, ár és kiadási forma még nincs.
 date: 2026-12-26T20:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Crafty Games", "Bejelentés", "PAX Unplugged"]
-jatekok: ["Knights of the Round Table #414192", "Coloma", "Sierra West", "Merchants Cove"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Crafty Games
+  - Bejelentés
+  - PAX Unplugged
+jatekok:
+  - "Knights of the Round Table #414192"
+  - Coloma
+  - Sierra West
+  - Merchants Cove
 imageSuggestion: "Hivatalos sajtócsomagot nem találtam. A kiadó játékoldala (https://pages.crafty-games.com/knights) mutat képeket a játékról, de a gépi megnyitása nem sikerült, ezért nem tudtam ellenőrizni. A Bleeding Cool képei a Crafty Gamesre hivatkoznak, de hírportálon jelentek meg, ezért nem javaslom őket. Ha kell kép, kérj dobozképet a Crafty Gamestől (javasolt forrásmegjelölés: Kép: Crafty Games). Kép nélkül is rendben van."
 sources:
-  - name: "Bleeding Cool – Crafty Games Reveals New Tabletop Title Knights of the Round Table"
-    url: "https://bleedingcool.com/games/crafty-games-reveals-new-tabletop-title-knights-of-the-round-table/"
+  - name: Bleeding Cool – Crafty Games Reveals New Tabletop Title Knights of the Round Table
+    url: https://bleedingcool.com/games/crafty-games-reveals-new-tabletop-title-knights-of-the-round-table/
   - name: "Backseat Gamer – Knights of the Round Table: Jonny Pac's Arthurian Sandbox Euro"
-    url: "https://www.backseatgamer.com/news/knights-of-the-round-table-jonny-pacs-arthurian-sandbox-euro"
+    url: https://www.backseatgamer.com/news/knights-of-the-round-table-jonny-pacs-arthurian-sandbox-euro
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 19:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az amerikai Crafty Games új stratégiai játékkal fordul az Arthur-mondakör felé. A Knights of the Round Table tervezője Jonny Pac, aki korábban a Coloma, a Sierra West és a Merchants Cove című játékokat jegyezte. A játék grafikáját Dann May készíti. A kiadó a decemberi [PAX Unplugged](/hirek/2026-12-04-pax-unplugged-2026-philadelphia-ujdonsagok-elozetesek/) rendezvényen mutatta be a játékot, a nagyobb nyilvánosság elé december 22-én került a hír. A megjelenést 2027-re tervezik.
