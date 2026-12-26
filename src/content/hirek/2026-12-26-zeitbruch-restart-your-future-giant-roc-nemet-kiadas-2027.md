@@ -1,18 +1,17 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 11:02
-approvedBy: ''
-chiefApprovedBy: ''
-title: 'Megbukott Kickstarter és sikeres újrakezdés: 2027 tavaszán németül is megjelenik a Restart your Future'
+lastEditedBy: Horányi Zsolt · 2026. 12. 26. 13:28
+approvedBy: Horányi Zsolt · 2026. 12. 26. 13:28
+chiefApprovedBy: ""
+title: "Megbukott Kickstarter és sikeres újrakezdés: 2027 tavaszán németül is megjelenik a Restart your Future"
 description: A görög Teetotum Game Studios 2024-ben félbehagyott, majd 2026-ban a Gamefoundon sikerre vitt időutazós stratégiai játéka Zeitbruch címmel a Giant Rocnál jelenik meg német nyelven, várhatóan március végén.
 date: 2026-12-26T12:00:00+01:00
 type: gyujtott
@@ -25,17 +24,17 @@ tags:
   - Teetotum Game Studios
   - Giant Roc
 jatekok:
-  - 'Restart #377045'
-magyarCimek: 'Restart: a BGG szerint nincs magyar kiadása (BGG #377045)'
-youtube: ''
+  - "Restart #377045"
+magyarCimek: "Restart: a BGG szerint nincs magyar kiadása (BGG #377045)"
+youtube: ""
 image: /images/uploads/Restart.jpg
-imageAlt: ''
-imageCredit: 'Kép: Teetotum Game Studios'
-imageSuggestion: 'Hivatalos sajtókép a Teetotum Game Studios saját Gamefound-kampányoldaláról választható (a kiadó által feltöltött dobozkép vagy kulcsgrafika): https://gamefound.com/en/projects/teetotum-game-studios/restart – a konkrét képlinket a szerkesztőnek kell kiválasztania, mert az oldal képeit nem tudtuk megnyitni. Javasolt forrásmegjelölés: Kép: Teetotum Game Studios'
+imageAlt: ""
+imageCredit: "Kép: Teetotum Game Studios"
+imageSuggestion: "Hivatalos sajtókép a Teetotum Game Studios saját Gamefound-kampányoldaláról választható (a kiadó által feltöltött dobozkép vagy kulcsgrafika): https://gamefound.com/en/projects/teetotum-game-studios/restart – a konkrét képlinket a szerkesztőnek kell kiválasztania, mert az oldal képeit nem tudtuk megnyitni. Javasolt forrásmegjelölés: Kép: Teetotum Game Studios"
 sources:
-  - name: 'Brettspiel-News.de – Zeitbruch: Das Zeitreisespiel mit den vielen Neustarts ist für Frühjahr 2027 geplant'
+  - name: "Brettspiel-News.de – Zeitbruch: Das Zeitreisespiel mit den vielen Neustarts ist für Frühjahr 2027 geplant"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16776-zeitbruch-das-zeitreisespiel-mit-den-vielen-neustarts-ist-f-r-fr-hjahr-2027-geplant
-  - name: 'Zatu Games – New on Gamefound: Restart'
+  - name: "Zatu Games – New on Gamefound: Restart"
     url: https://zatu.com/blogs/news/new-on-gamefound-restart
 ---
 
