@@ -2,22 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Két hét után gyengítették a D&D túl erősnek bizonyult új varázslatát, a Chilling Fogot"
-description: "A Wizards of the Coast decemberi hibajegyzéke 23 ponton módosítja a D&D Beyond előfizetőinek szóló Drops-tartalmakat. A legnagyobb vitát a harmadik szintű Chilling Fog varázslat megnyirbálása váltotta ki."
+status: ⏳ tervezet
+title: Két hét után gyengítették a D&D túl erősnek bizonyult új varázslatát, a Chilling Fogot
+description: A Wizards of the Coast decemberi hibajegyzéke 23 ponton módosítja a D&D Beyond előfizetőinek szóló Drops-tartalmakat. A legnagyobb vitát a harmadik szintű Chilling Fog varázslat megnyirbálása váltotta ki.
 date: 2026-12-26T23:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Szerepjáték", "Dungeons & Dragons", "Wizards of the Coast"]
-jatekok: ["Dungeons & Dragons"]
+author: Szerkesztőség
+tags:
+  - Szerepjáték
+  - Dungeons & Dragons
+  - Wizards of the Coast
+jatekok:
+  - Dungeons & Dragons
 imageSuggestion: "Szabálymódosításról szóló hír, hivatalos sajtókép nincs hozzá (a D&D Beyond hibajegyzék-oldalán nincs letölthető kép). Ha kell kép, a Dungeons & Dragons hivatalos logója jöhet szóba a Wizards of the Coast sajtó- vagy arculati oldaláról – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
 sources:
   - name: "D&D Beyond – D&D Beyond Drops: Sage Advice & Errata"
-    url: "https://www.dndbeyond.com/sources/dnd/sae/ddb-drops"
-  - name: "Wargamer – D&D announces dramatic nerf for busted new spell, two weeks after releasing it"
-    url: "https://www.wargamer.com/dnd/chilling-fog-nerf"
-  - name: "Co-op Board Games – Wizards Of The Coast Weakens D&D Spell Chilling Fog In D&D Beyond Errata"
-    url: "https://coopboardgames.com/updates/wizards-of-the-coast-weakens-dd-spell-chilling-fog-in-dd-beyond-errata/"
+    url: https://www.dndbeyond.com/sources/dnd/sae/ddb-drops
+  - name: Wargamer – D&D announces dramatic nerf for busted new spell, two weeks after releasing it
+    url: https://www.wargamer.com/dnd/chilling-fog-nerf
+  - name: Co-op Board Games – Wizards Of The Coast Weakens D&D Spell Chilling Fog In D&D Beyond Errata
+    url: https://coopboardgames.com/updates/wizards-of-the-coast-weakens-dd-spell-chilling-fog-in-dd-beyond-errata/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 23:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Alig két héttel a megjelenése után a Wizards of the Coast jelentősen meggyengítette a Dungeons & Dragons egyik legújabb varázslatát. A Chilling Fog a [D&D Beyond](/hirek/2026-11-20-dnd-beyond-optimizely-kartekony-kod/) előfizetőinek havonta érkező, D&D Beyond Drops nevű tartalomcsomagjának decemberi részében jelent meg, a módosítást pedig a platform hibajegyzéke rögzíti, amelyet december 21-én frissítettek utoljára.
