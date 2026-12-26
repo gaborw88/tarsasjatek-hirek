@@ -5306,6 +5306,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-16"
   },
+  "Restart #377045": {
+    "id": "377045",
+    "nev": "Restart your Future",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-26"
+  },
   "Rising Sun": {
     "id": "205896",
     "nev": "Rising Sun",

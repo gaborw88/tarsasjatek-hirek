@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 11:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Restart: a BGG szerint nincs magyar kiadása (BGG #377045)"
 ---
 
 Kevés játék mondhatja el magáról, hogy a neve is a saját történetét meséli el. A görög Teetotum Game Studios időutazós stratégiai játéka, az eredetileg egyszerűen Restart címen bejelentett, ma már **Restart your Future** néven futó társas valóban többször is nekifutott a megjelenésnek – most pedig a német kiadás időpontja is kiderült. A Brettspiel-News.de december 26-i beszámolója szerint a játék **Zeitbruch** címmel a **Giant Roc** kiadásában jelenik meg németül, várhatóan 2027 március végén.
