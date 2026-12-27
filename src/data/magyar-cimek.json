@@ -683,6 +683,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-20"
   },
+  "Baba Is You: The Board Game #475492": {
+    "id": "475492",
+    "nev": "Baba Is You: The Board Game",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-27"
+  },
   "BattleTech": {
     "id": "1540",
     "nev": "BattleTech",
@@ -4253,6 +4265,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-14"
   },
+  "Mage Knight Board Game": {
+    "id": "96848",
+    "nev": "Mage Knight Board Game",
+    "tipus": "boardgame",
+    "ev": 2011,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-27"
+  },
+  "Mage Knight: Emergence – The Portal to Power #466042": {
+    "id": "466042",
+    "nev": "Mage Knight: Emergence – The Portal to Power",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-27"
+  },
   "Magic: The Gathering": {
     "id": "463",
     "nev": "Magic: The Gathering",
@@ -5014,6 +5050,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-13"
+  },
+  "Party House: The Deckbuilding Game": {
+    "id": "475493",
+    "nev": "Party House: The Deckbuilding Game",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-27"
   },
   "Pathfinder Roleplaying Game (Second Edition)": {
     "hiba": "nincs találat",

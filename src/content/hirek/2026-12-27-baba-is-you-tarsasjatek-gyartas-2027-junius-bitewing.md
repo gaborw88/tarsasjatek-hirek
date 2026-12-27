@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 19:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Baba Is You: The Board Game: a BGG szerint nincs magyar kiadása (BGG #475492)
+  Party House: The Deckbuilding Game: a BGG szerint nincs magyar kiadása (BGG #475493)
 ---
 
 Újabb lépést tett a megvalósulás felé a **Baba Is You: The Board Game**, a finn fejlesztésű logikai videojáték táblás változata. A Bitewing Games december 18-i Kickstarter-frissítése szerint a nyomdai fájlokat elküldték a gyárnak; következnek a gyártás előtti mintapéldányok, majd a tömeggyártás. A kiadó becslése szerint a játék **2027 júniusában** érkezhet meg a támogatókhoz – ezt azonban a cég nem garantálja, a bolti megjelenés időpontja pedig még nincs kitűzve.

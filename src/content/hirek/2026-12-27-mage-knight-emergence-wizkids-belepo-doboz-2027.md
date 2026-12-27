@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 19:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Mage Knight: Emergence – The Portal to Power: a BGG szerint nincs magyar kiadása (BGG #466042)
+  Mage Knight Board Game: a BGG szerint nincs magyar kiadása (BGG #96848)
 ---
 
 A **Mage Knight** a modern társasjátékok egyik legelismertebb, de egyben legnehezebben megközelíthető darabja: Vlaada Chvátil 2011-es kalandjátéka hosszú szabálykönyvéről és meredek tanulási görbéjéről ismert. A WizKids most egy új, önálló alapdobozzal, a **Mage Knight: Emergence – The Portal to Power** című kiadással szeretné megkönnyíteni az első lépéseket. A kiadó webáruházában már előrendelhető játék a becslés szerint **2027 második negyedévében** jelenik meg, ára 59,99 dollár.
