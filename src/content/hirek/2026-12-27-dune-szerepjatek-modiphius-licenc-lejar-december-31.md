@@ -27,6 +27,9 @@ megkeresesAllapot: ""
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 15:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Dune: Adventures in the Imperium: nem található a BGG-n – nézd meg kézzel
+  Dune: Imperium → Dűne: Impérium (Dire Wolf, Reflexshop, 2022; BGG #316554)
 ---
 
 Az év utolsó napjával lezárul egy fejezet a szerepjátékosok számára: a brit Modiphius Entertainment rajongóinak küldött üzenetében megerősítette, hogy a Dűne-franchise-ra szóló licence 2026. december 31-én lejár. Ezzel a cég 2021 óta futó **Dune: Adventures in the Imperium** szerepjátéka is kifut: január 1-jétől a sorozat termékei már nem lesznek kaphatók sem a Modiphius webáruházaiban, sem a DriveThruRPG digitális boltjában.
