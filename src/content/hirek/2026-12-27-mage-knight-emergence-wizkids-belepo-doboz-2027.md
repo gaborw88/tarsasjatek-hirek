@@ -2,20 +2,29 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Könnyebb belépő a Mage Knight világába: 2027 második negyedévében érkezik az Emergence"
-description: "A WizKids önálló, kétszemélyes alapdobozzal próbálja megnyitni Vlaada Chvátil hírhedten összetett kalandjátékát az új játékosok előtt – a szabályok nem változnak, csak a tanulási út lesz fokozatosabb."
+description: A WizKids önálló, kétszemélyes alapdobozzal próbálja megnyitni Vlaada Chvátil hírhedten összetett kalandjátékát az új játékosok előtt – a szabályok nem változnak, csak a tanulási út lesz fokozatosabb.
 date: 2026-12-27T19:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "WizKids", "Mage Knight", "Vlaada Chvátil"]
-jatekok: ["Mage Knight: Emergence – The Portal to Power #466042", "Mage Knight Board Game"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - WizKids
+  - Mage Knight
+  - Vlaada Chvátil
+jatekok:
+  - "Mage Knight: Emergence – The Portal to Power #466042"
+  - Mage Knight Board Game
 imageSuggestion: "Hivatalos termékkép a WizKids webáruházából: https://shop.wizkids.com/cdn/shop/files/mage-knight-emergence-solicit-images-01_1024x1024.jpg?v=1782248222 (a kiadó szerint a képek még nem véglegesek) – javasolt forrásmegjelölés: Kép: WizKids"
 sources:
   - name: "WizKids – Mage Knight: Emergence – The Portal to Power (termékoldal)"
-    url: "https://shop.wizkids.com/products/mage-knight-emergence-the-portal-to-power"
+    url: https://shop.wizkids.com/products/mage-knight-emergence-the-portal-to-power
   - name: "Brettspiel-News.de – Mage Knight: Emergence soll 2027 den Einstieg erleichtern, die Regeln bleiben gleich"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16785-mage-knight-emergence-soll-2027-den-einstieg-erleichtern-die-regeln-bleiben-gleich"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16785-mage-knight-emergence-soll-2027-den-einstieg-erleichtern-die-regeln-bleiben-gleich
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 19:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A **Mage Knight** a modern társasjátékok egyik legelismertebb, de egyben legnehezebben megközelíthető darabja: Vlaada Chvátil 2011-es kalandjátéka hosszú szabálykönyvéről és meredek tanulási görbéjéről ismert. A WizKids most egy új, önálló alapdobozzal, a **Mage Knight: Emergence – The Portal to Power** című kiadással szeretné megkönnyíteni az első lépéseket. A kiadó webáruházában már előrendelhető játék a becslés szerint **2027 második negyedévében** jelenik meg, ára 59,99 dollár.
