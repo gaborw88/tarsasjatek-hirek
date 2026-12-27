@@ -2,26 +2,37 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Mörk Borg-szabályokkal tér vissza a Sötét Sereg: januárban indul a Necro Borg-szerepjáték kampánya"
-description: "A Dynamite Entertainment a MÖRK BORG külső kiadói licence alapján készít önálló szerepjátékot az Army of Darkness című filmből. A BackerKit-kampány 2027 januárjában indul, ár és alkotói névsor még nincs."
+description: A Dynamite Entertainment a MÖRK BORG külső kiadói licence alapján készít önálló szerepjátékot az Army of Darkness című filmből. A BackerKit-kampány 2027 januárjában indul, ár és alkotói névsor még nincs.
 date: 2026-12-27T23:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Szerepjáték", "Közösségi finanszírozás", "BackerKit", "Dynamite Entertainment", "Licencelt játékok"]
-jatekok: ["Army of Darkness vs. Necro Borg", "MÖRK BORG", "Army of Darkness Roleplaying Game"]
+author: Szerkesztőség
+tags:
+  - Szerepjáték
+  - Közösségi finanszírozás
+  - BackerKit
+  - Dynamite Entertainment
+  - Licencelt játékok
+jatekok:
+  - Army of Darkness vs. Necro Borg
+  - MÖRK BORG
+  - Army of Darkness Roleplaying Game
 sources:
-  - name: "GeekNative – Dynamite Entertainment brings Army of Darkness to Mork Borg on BackerKit next month"
-    url: "https://www.geeknative.com/249519/dynamite-entertainment-brings-army-of-darkness-to-mork-borg-on-backerkit-next-month/"
-  - name: "Tabletop Sentinel – Army of Darkness Meets MÖRK BORG in New Necro Borg RPG"
-    url: "https://www.tabletopsentinel.com/news/horror/army-of-darkness-meets-mork-borg-in-new-necro-borg-rpg"
-  - name: "TTRPG Fans – Army of Darkness is Getting a New RPG Powered by MÖRK BORG"
-    url: "https://ttrpgfans.com/army-of-darkness-necro-borg-rpg/"
+  - name: GeekNative – Dynamite Entertainment brings Army of Darkness to Mork Borg on BackerKit next month
+    url: https://www.geeknative.com/249519/dynamite-entertainment-brings-army-of-darkness-to-mork-borg-on-backerkit-next-month/
+  - name: Tabletop Sentinel – Army of Darkness Meets MÖRK BORG in New Necro Borg RPG
+    url: https://www.tabletopsentinel.com/news/horror/army-of-darkness-meets-mork-borg-in-new-necro-borg-rpg
+  - name: TTRPG Fans – Army of Darkness is Getting a New RPG Powered by MÖRK BORG
+    url: https://ttrpgfans.com/army-of-darkness-necro-borg-rpg/
   - name: "BackerKit – Necro Borg: Army of Darkness Roleplaying Game (előkampány-oldal)"
-    url: "https://www.backerkit.com/c/projects/dynamite-entertainment/necro-borg-army-of-darkness-roleplaying-game"
+    url: https://www.backerkit.com/c/projects/dynamite-entertainment/necro-borg-army-of-darkness-roleplaying-game
 imageSuggestion: "A kiadó saját BackerKit-előkampányoldalának képe: https://images.backerkit.com/active_storage/backerkit_production/blob/lu175twqxot4t7ky2c4ve5smk5vn?ixlib=rails-4.3.1&auto=format&cs=srgb (oldal: https://www.backerkit.com/c/projects/dynamite-entertainment/necro-borg-army-of-darkness-roleplaying-game) – javasolt forrásmegjelölés: Kép: Dynamite Entertainment"
 megkeresendo: ""
 megkeresesAllapot: ""
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 23:02
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új asztali szerepjáték készül Sam Raimi 1992-es kultuszfilmje, az **Army of Darkness** alapján. A képregénykiadóként ismert Dynamite Entertainment – amely 2004 óta ad ki Army of Darkness-képregényeket – az **Army of Darkness vs. Necro Borg** című önálló játékot a svéd **MÖRK BORG** szabályrendszerére építi. A közösségi finanszírozási kampány 2027 januárjában indul a BackerKiten; az előkampány-oldal már él, eddig közel 1500 érdeklődő iratkozott fel rá.
