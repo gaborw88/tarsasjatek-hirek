@@ -550,6 +550,14 @@
     "biztos": false,
     "ellenorizve": "2026-12-06"
   },
+  "Army of Darkness Roleplaying Game": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-27"
+  },
+  "Army of Darkness vs. Necro Borg": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-27"
+  },
   "Art Society": {
     "id": "395375",
     "nev": "Art Society",
@@ -4658,6 +4666,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-03"
+  },
+  "MÖRK BORG": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-27"
   },
   "My Gold Mine #331571": {
     "id": "331571",

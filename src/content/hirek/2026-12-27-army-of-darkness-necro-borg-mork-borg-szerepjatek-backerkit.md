@@ -33,6 +33,10 @@ megkeresesAllapot: ""
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 23:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Army of Darkness vs. Necro Borg: nem található a BGG-n – nézd meg kézzel
+  MÖRK BORG: nem található a BGG-n – nézd meg kézzel
+  Army of Darkness Roleplaying Game: nem található a BGG-n – nézd meg kézzel
 ---
 
 Új asztali szerepjáték készül Sam Raimi 1992-es kultuszfilmje, az **Army of Darkness** alapján. A képregénykiadóként ismert Dynamite Entertainment – amely 2004 óta ad ki Army of Darkness-képregényeket – az **Army of Darkness vs. Necro Borg** című önálló játékot a svéd **MÖRK BORG** szabályrendszerére építi. A közösségi finanszírozási kampány 2027 januárjában indul a BackerKiten; az előkampány-oldal már él, eddig közel 1500 érdeklődő iratkozott fel rá.
