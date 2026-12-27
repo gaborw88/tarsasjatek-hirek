@@ -26,6 +26,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 10:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Fallout: Wasteland Warfare: a BGG szerint nincs magyar kiadása (BGG #226176)"
 ---
 
 A brit Modiphius Entertainment újabb kiegészítőt jelentett be a Fallout-videójátékok világában játszódó miniatűrös csatajáték, a Fallout: Wasteland Warfare második kiadásához. Az ICv2 beszámolója szerint a 80 oldalas Unit Reference (egységleíró) kötet 2027 márciusában jelenik meg, ajánlott amerikai ára 26,10 dollár.
