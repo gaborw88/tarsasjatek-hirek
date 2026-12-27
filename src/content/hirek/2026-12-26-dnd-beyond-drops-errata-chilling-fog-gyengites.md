@@ -1,17 +1,16 @@
 ---
-status: ⏳ tervezet
+status: 👀 főszerkesztőre vár
 approved: true
 chiefApproved: false
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 26. 23:00
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 27. 11:55
+approvedBy: Horányi Zsolt · 2026. 12. 27. 11:55
+chiefApprovedBy: ""
 title: Két hét után gyengítették a D&D túl erősnek bizonyult új varázslatát, a Chilling Fogot
 description: A Wizards of the Coast decemberi hibajegyzéke 23 ponton módosítja a D&D Beyond előfizetőinek szóló Drops-tartalmakat. A legnagyobb vitát a harmadik szintű Chilling Fog varázslat megnyirbálása váltotta ki.
 date: 2026-12-26T23:30:00+01:00
@@ -23,14 +22,14 @@ tags:
   - Wizards of the Coast
 jatekok:
   - Dungeons & Dragons
-magyarCimek: 'Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)'
-youtube: ''
+magyarCimek: "Dungeons & Dragons: a BGG szerint nincs magyar kiadása (BGG #140509)"
+youtube: ""
 image: /images/uploads/DandD logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: Dungeons & Dragons'
-imageSuggestion: 'Szabálymódosításról szóló hír, hivatalos sajtókép nincs hozzá (a D&D Beyond hibajegyzék-oldalán nincs letölthető kép). Ha kell kép, a Dungeons & Dragons hivatalos logója jöhet szóba a Wizards of the Coast sajtó- vagy arculati oldaláról – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van.'
+imageAlt: ""
+imageCredit: "Kép: Dungeons & Dragons"
+imageSuggestion: "Szabálymódosításról szóló hír, hivatalos sajtókép nincs hozzá (a D&D Beyond hibajegyzék-oldalán nincs letölthető kép). Ha kell kép, a Dungeons & Dragons hivatalos logója jöhet szóba a Wizards of the Coast sajtó- vagy arculati oldaláról – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
 sources:
-  - name: 'D&D Beyond – D&D Beyond Drops: Sage Advice & Errata'
+  - name: "D&D Beyond – D&D Beyond Drops: Sage Advice & Errata"
     url: https://www.dndbeyond.com/sources/dnd/sae/ddb-drops
   - name: Wargamer – D&D announces dramatic nerf for busted new spell, two weeks after releasing it
     url: https://www.wargamer.com/dnd/chilling-fog-nerf
