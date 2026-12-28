@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "EVE: Squadrons – kooperatív kockajáték jön az EVE Online univerzumából, 2027 elején a Gamefoundon"
 description: "A Titan Forge új, 1–5 fős együttműködős kockajátéka önállóan és az EVE: War for New Eden kiegészítőjeként is játszható; a közösségi finanszírozás 2027 első negyedévében indulhat."
 date: 2026-12-28T15:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gamefound", "Titan Forge", "Videójáték-adaptációk"]
-jatekok: ["EVE: Squadrons – The Dice Game #485996", "EVE: War for New Eden"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gamefound
+  - Titan Forge
+  - Videójáték-adaptációk
+jatekok:
+  - "EVE: Squadrons – The Dice Game #485996"
+  - "EVE: War for New Eden"
 imageSuggestion: "Hivatalos bejelentőkép a kiadó saját oldalán: https://titan-forge.com/wp-content/uploads/2026/09/Frame-48095768-3.png – javasolt forrásmegjelölés: Kép: Titan Forge. (A Gamefound-előnézeti oldal képe is használható, ha a kampány elindul.)"
 sources:
   - name: "Titan Forge – EVE: Squadrons dice game coming to Gamefound!"
-    url: "https://titan-forge.com/eve-squadrons-dice-game-coming-to-gamefound/"
+    url: https://titan-forge.com/eve-squadrons-dice-game-coming-to-gamefound/
   - name: "Backseat Gamer – EVE: Squadrons Brings EVE Online to a Co-op Dice Game"
-    url: "https://www.backseatgamer.com/news/eve-squadrons-brings-eve-online-to-a-co-op-dice-game"
+    url: https://www.backseatgamer.com/news/eve-squadrons-brings-eve-online-to-a-co-op-dice-game
   - name: "Gamefound – EVE: Squadrons – The Dice Game by Titan Forge"
-    url: "https://gamefound.com/en/projects/titan-forge/eve-squadrons"
+    url: https://gamefound.com/en/projects/titan-forge/eve-squadrons
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 10:55
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb asztali játék készül a CCP Games űrbéli online szerepjátékából, az **EVE Online**-ból. A Titan Forge **EVE: Squadrons – The Dice Game** címmel kooperatív kockajátékot fejleszt, amelynek Gamefound-előnézeti oldala már elérhető. A kiadó szeptemberben jelentette be, hogy a játék a Gamefoundra érkezik; a német BrettspielBox legutóbbi összefoglalója szerint a kampány **2027 első negyedévében** indulhat. Pontos dátumot és árat a kiadó még nem közölt.
