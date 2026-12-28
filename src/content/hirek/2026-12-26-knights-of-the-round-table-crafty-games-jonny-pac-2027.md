@@ -1,5 +1,5 @@
 ---
-status: "🕒 időzítve – megjelenik: 12. 28. 18:11"
+status: ✅ megjelent
 title: "A Szent Grált keresik és Camelotot védik: Arthur-mondakör ihlette eurojátékot készít a Crafty Games"
 description: Jonny Pac, a Coloma és a Sierra West tervezője Knights of the Round Table címmel készít 2–4 fős stratégiai játékot a Crafty Gamesnek. A megjelenést 2027-re tervezik, ár és kiadási forma még nincs.
 approved: true
