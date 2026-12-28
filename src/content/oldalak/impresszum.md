@@ -1,7 +1,8 @@
 ---
 title: Impresszum
-lede: ""
+lede: ''
 ---
+
 ## A weboldal
 
 **Neve:** DOBJektív  
@@ -18,7 +19,8 @@ lede: ""
 
 ## Szerkesztőség
 
-**Főszerkesztő (felelős szerkesztő):** Weszprémy Gábor  
+**Főszerkesztő (felelős szerkesztő):** Weszprémy Gábor
+**Szerkesztő:** Zsolti  
 **E-mail:** [dobjektiv@gmail.com](mailto:dobjektiv@gmail.com)
 
 ## Tárhelyszolgáltató
