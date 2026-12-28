@@ -25,6 +25,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 19:02
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Laruna: Age of Kingdoms: a BGG szerint nincs magyar kiadása (BGG #235094)"
 ---
 
 Újabb tanulságos kudarcot dolgozott fel a Brettspiel-News.de „Crowdfunding-Horror” sorozata, amelynek korábbi részeiből az [Adventures in Neverland](/hirek/2026-11-22-adventures-in-neverland-kickstarter-43-szazalek-visszaterites/) és a [Chang'an](/hirek/2026-11-28-changan-kickstarter-deer-games-pendragon-revised-edition/) történetéről is beszámoltunk. Ezúttal a **Laruna: Age of Kingdoms** a téma: a New York-i székhelyű ODAM Publishing 2018 februárjában–márciusában 30 ezer dolláros célra 1125 támogatótól **116 338 dollárt** gyűjtött a Kickstarteren. A tematikus, 1–6 fős fantasy-stratégiai játékot 2019 márciusára ígérték – a támogatók azóta sem kapták meg.
