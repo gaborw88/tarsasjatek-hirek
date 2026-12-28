@@ -4788,6 +4788,31 @@
     "biztos": true,
     "ellenorizve": "2026-12-23"
   },
+  "Nemesis #167355": {
+    "id": "167355",
+    "nev": "Nemesis",
+    "tipus": "boardgame",
+    "ev": 2018,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
+  },
+  "Nemesis: Whalers of the Deep Black": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-28"
+  },
   "Never Have I Ever": {
     "id": "486033",
     "nev": "Never Have I Ever: Parents Edition",
@@ -5974,6 +5999,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-14"
+  },
+  "Tainted Grail: The Fall of Avalon": {
+    "id": "264220",
+    "nev": "Tainted Grail: The Fall of Avalon",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2021,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Tainted Grail: Avalon bukása",
+      "Tainted Grail: Pád Avalonu"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
   },
   "Take Time": {
     "id": "440540",

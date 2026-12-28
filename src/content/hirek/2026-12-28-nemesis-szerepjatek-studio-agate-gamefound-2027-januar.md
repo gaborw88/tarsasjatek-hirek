@@ -32,6 +32,10 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 14:57
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Nemesis → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2022), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #167355)
+  Nemesis: Whalers of the Deep Black: nem található a BGG-n – nézd meg kézzel
+  Tainted Grail: The Fall of Avalon → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2021); lehetséges magyar cím: Tainted Grail: Avalon bukása / Tainted Grail: Pád Avalonu (BGG #264220)
 ---
 
 Asztali szerepjáték lesz a **Nemesisből**, az Awaken Realms 2018-as, az Alien-filmek hangulatát idéző sci-fi horror társasjátékából. A hivatalos adaptációt a francia **Studio Agate** készíti *Nemesis: Whalers of the Deep Black* címmel, és a Gamefoundon indítja el a közösségi finanszírozását. A kampányt eredetileg 2026 szeptemberére tervezték, de a kiadó a további fejlesztés és egy kidolgozottabb bevezető kaland (quickstart) kedvéért elhalasztotta; a jelenlegi cél **2027 januárja**, pontos dátumot azonban még nem közöltek.
