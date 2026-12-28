@@ -1551,6 +1551,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-22"
   },
+  "Catvale #437246": {
+    "id": "437246",
+    "nev": "Catvale",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
+  },
   "Chang'an #351849": {
     "id": "351849",
     "nev": "Chang&#039;an",
@@ -2499,6 +2511,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-25"
+  },
+  "EVE: Squadrons – The Dice Game #485996": {
+    "id": "485996",
+    "nev": "EVE: Squadrons – The Dice Game",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
+  },
+  "EVE: War for New Eden": {
+    "id": "397685",
+    "nev": "EVE: War for New Eden",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
   },
   "Everdell": {
     "id": "199792",

@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 10:55
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  EVE: Squadrons – The Dice Game: a BGG szerint nincs magyar kiadása (BGG #485996)
+  EVE: War for New Eden: a BGG szerint nincs magyar kiadása (BGG #397685)
 ---
 
 Újabb asztali játék készül a CCP Games űrbéli online szerepjátékából, az **EVE Online**-ból. A Titan Forge **EVE: Squadrons – The Dice Game** címmel kooperatív kockajátékot fejleszt, amelynek Gamefound-előnézeti oldala már elérhető. A kiadó szeptemberben jelentette be, hogy a játék a Gamefoundra érkezik; a német BrettspielBox legutóbbi összefoglalója szerint a kampány **2027 első negyedévében** indulhat. Pontos dátumot és árat a kiadó még nem közölt.
