@@ -2,24 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Ezek jönnek 2027 elején a Pokémon kártyajátékhoz: Flowing Fists, Pokémon-napi csomag és Mega Rayquaza-gyűjtemény"
-description: "Február 6-án érkezik a Mega Evolution—Flowing Fists kiegészítő, az első negyedévben pedig egy sor ajándékcsomag és fémdoboz is megjelenik az angol nyelvű Pokémon kártyajátékhoz."
+description: Február 6-án érkezik a Mega Evolution—Flowing Fists kiegészítő, az első negyedévben pedig egy sor ajándékcsomag és fémdoboz is megjelenik az angol nyelvű Pokémon kártyajátékhoz.
 date: 2026-12-28T23:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Pokémon", "Gyűjtögetős kártyajáték", "Megjelenések"]
-jatekok: ["Pokémon Trading Card Game"]
+author: Szerkesztőség
+tags:
+  - Pokémon
+  - Gyűjtögetős kártyajáték
+  - Megjelenések
+jatekok:
+  - Pokémon Trading Card Game
 imageSuggestion: "A The Pokémon Company hivatalos bejelentésében (https://www.pokemon.com/us/news/the-pokemon-tcg-mega-evolution-flowing-fists-expansion-arrives-february-6-2027) valószínűleg vannak termékképek a Flowing Fists kiegészítőről; a felhasználási jogot a press.pokemon.com sajtóoldalon érdemes ellenőrizni – javasolt forrásmegjelölés: Kép: The Pokémon Company International. Kép nélkül is rendben van."
 sources:
-  - name: "ICv2 – 'Pokémon TCG' 2027 Product Release Calendar"
-    url: "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar"
-  - name: "ICv2 – The Pokémon Company Announced 'Mega Evolution – Flowing Fists'"
-    url: "https://icv2.com/articles/news/view/63927/the-pokemon-company-announced-mega-evolution-flowing-fists"
-  - name: "CGMagazine – The Pokémon TCG Brings Z Megas With Mega Evolution— Flowing Fists"
-    url: "https://www.cgmagonline.com/news/the-pokemon-tcg-brings-z-megas/"
-  - name: "TCGRadar – Pokémon TCG set release calendar 2027"
-    url: "https://tcgradar.eu/guides/pokemon-tcg-set-release-calendar-2027"
+  - name: ICv2 – 'Pokémon TCG' 2027 Product Release Calendar
+    url: https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar
+  - name: ICv2 – The Pokémon Company Announced 'Mega Evolution – Flowing Fists'
+    url: https://icv2.com/articles/news/view/63927/the-pokemon-company-announced-mega-evolution-flowing-fists
+  - name: CGMagazine – The Pokémon TCG Brings Z Megas With Mega Evolution— Flowing Fists
+    url: https://www.cgmagonline.com/news/the-pokemon-tcg-brings-z-megas/
+  - name: TCGRadar – Pokémon TCG set release calendar 2027
+    url: https://tcgradar.eu/guides/pokemon-tcg-set-release-calendar-2027
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 22:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Összeállt az angol nyelvű Pokémon kártyajáték (Pokémon Trading Card Game) 2027 első negyedéves megjelenési rendje. A The Pokémon Company bejelentéseit az amerikai ICv2 szakportál folyamatosan frissülő naptárban gyűjti, az év eleji kínálat gerincét pedig a februári új kiegészítő adja.
