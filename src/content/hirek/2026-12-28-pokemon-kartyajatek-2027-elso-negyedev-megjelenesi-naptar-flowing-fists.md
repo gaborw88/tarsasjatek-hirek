@@ -27,6 +27,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
 ---
 
 Összeállt az angol nyelvű Pokémon kártyajáték (Pokémon Trading Card Game) 2027 első negyedéves megjelenési rendje. A The Pokémon Company bejelentéseit az amerikai ICv2 szakportál folyamatosan frissülő naptárban gyűjti, az év eleji kínálat gerincét pedig a februári új kiegészítő adja.
