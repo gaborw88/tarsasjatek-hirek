@@ -26,6 +26,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Galactic Cruise: a BGG szerint nincs magyar kiadása (BGG #391137)
+  Galactic Cruise: Achievements: a BGG szerint nincs magyar kiadása (BGG #443379)
 ---
 
 Hamarosan megérkezik a **Galactic Cruise** első nagy, „felbontós” kiegészítője. A **Galactic Cruise: Achievements** (németül *Meilensteine*) a 2025 őszi Kickstarter-kampányban 7524 támogatótól közel 770 ezer dollárt gyűjtött, és a kiadó december közepi beszámolója szerint a szállítmányok már úton vannak Európa felé.

@@ -2010,7 +2010,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-07"
+    "ellenorizve": "2026-12-28"
   },
   "Cyberpunk TCG": {
     "hiba": "nincs találat",
@@ -3189,6 +3189,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-10"
+  },
+  "Galactic Cruise": {
+    "id": "391137",
+    "nev": "Galactic Cruise",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
+  },
+  "Galactic Cruise: Achievements #443379": {
+    "id": "443379",
+    "nev": "Galactic Cruise: Achievements",
+    "tipus": "boardgameexpansion",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
   },
   "Gambit Castle #483346": {
     "id": "483346",
@@ -5488,7 +5512,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-07"
+    "ellenorizve": "2026-12-28"
   },
   "Rome: Fate of an Empire": {
     "id": "418542",
@@ -6393,6 +6417,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-15"
   },
+  "Threshold #438440": {
+    "id": "438440",
+    "nev": "Threshold",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-28"
+  },
   "Through the Mountains": {
     "id": "475595",
     "nev": "Through The Mountains",
@@ -6415,7 +6451,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-07"
+    "ellenorizve": "2026-12-28"
   },
   "Tidal Blades 2: Rise of the Unfolders": {
     "id": "233261",

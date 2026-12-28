@@ -24,6 +24,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Threshold: a BGG szerint nincs magyar kiadása (BGG #438440)"
 ---
 
 Később érkezik a **Threshold**, az Open Owl Studios szerepjátékos online játékokat (MMO) idéző kooperatív fantasykalandja. A Gamefoundon 2025 novemberében zárult kampány 2548 támogatótól 769 651 dollárt gyűjtött, és eredetileg 2027 áprilisára ígérte a szállítást. A kiadó ezt 2026 szeptemberében módosította, novemberben pedig megerősítette: az angol nyelvű kiadás most **2027 negyedik negyedévében** érkezhet a támogatókhoz. A német változat ezután következik, a Brettspiel-News.de szerint valószínűleg csak 2028-ban.
