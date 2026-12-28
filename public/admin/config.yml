@@ -59,6 +59,17 @@ collections:
         default: "⏳ tervezet"
         readonly: true
         hint: "Mentés után kb. 1 perc alatt frissül (ha nem látod, töltsd újra az oldalt)."
+      - name: title
+        label: Cím
+        widget: string
+      - name: description
+        label: Rövid összefoglaló (bevezető)
+        widget: text
+        hint: "1–2 mondat. Ez látszik a főoldalon és a megosztásoknál."
+      - name: body
+        label: Szöveg
+        widget: markdown
+
       - name: approved
         label: "✅ Szerkesztő: jóváhagyom, kész a megjelenésre"
         widget: boolean
@@ -139,13 +150,6 @@ collections:
         widget: string
         required: false
         readonly: true
-      - name: title
-        label: Cím
-        widget: string
-      - name: description
-        label: Rövid összefoglaló (bevezető)
-        widget: text
-        hint: "1–2 mondat. Ez látszik a főoldalon és a megosztásoknál."
       - name: date
         label: "Beérkezés dátuma"
         widget: datetime
@@ -216,10 +220,6 @@ collections:
         fields:
           - { name: name, label: "Forrás neve", widget: string }
           - { name: url, label: "Link", widget: string }
-      - name: body
-        label: Szöveg
-        widget: markdown
-
   - name: oldalak
     label: "📄 Oldalak"
     description: "Az oldal fix aloldalai. A mentés után néhány percen belül megjelennek – ezeket csak a főszerkesztő módosíthatja."
