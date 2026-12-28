@@ -2,20 +2,28 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Csúszik a Threshold – 2027 végére várják az MMO-ihletésű kooperatív kalandjátékot"
-description: "Az Open Owl Studios Gamefoundon közel 770 ezer dollárt gyűjtött kampányjátéka az eredetileg tervezett 2027 áprilisa helyett az év utolsó negyedévében érkezhet a támogatókhoz; a német kiadás valószínűleg csak 2028-ban."
+status: ⏳ tervezet
+title: Csúszik a Threshold – 2027 végére várják az MMO-ihletésű kooperatív kalandjátékot
+description: Az Open Owl Studios Gamefoundon közel 770 ezer dollárt gyűjtött kampányjátéka az eredetileg tervezett 2027 áprilisa helyett az év utolsó negyedévében érkezhet a támogatókhoz; a német kiadás valószínűleg csak 2028-ban.
 date: 2026-12-28T11:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gamefound", "Open Owl Studios", "Késések"]
-jatekok: ["Threshold #438440"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gamefound
+  - Open Owl Studios
+  - Késések
+jatekok:
+  - "Threshold #438440"
 imageSuggestion: "Hivatalos kép a kiadó saját Gamefound-kampányoldalán: https://gamefound.com/en/projects/oomm-games/threshold – javasolt forrásmegjelölés: Kép: Open Owl Studios"
 sources:
-  - name: "Brettspiel-News.de – Threshold soll Ende 2027 an Unterstützende gehen, auf Deutsch wahrscheinlich erst 2028"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16790-threshold-soll-ende-2027-an-unterst-tzende-gehen-auf-deutsch-wahrscheinlich-erst-2028"
-  - name: "Gamefound – Threshold by Open Owl Studios"
-    url: "https://gamefound.com/en/projects/oomm-games/threshold"
+  - name: Brettspiel-News.de – Threshold soll Ende 2027 an Unterstützende gehen, auf Deutsch wahrscheinlich erst 2028
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16790-threshold-soll-ende-2027-an-unterst-tzende-gehen-auf-deutsch-wahrscheinlich-erst-2028
+  - name: Gamefound – Threshold by Open Owl Studios
+    url: https://gamefound.com/en/projects/oomm-games/threshold
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 07:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Később érkezik a **Threshold**, az Open Owl Studios szerepjátékos online játékokat (MMO) idéző kooperatív fantasykalandja. A Gamefoundon 2025 novemberében zárult kampány 2548 támogatótól 769 651 dollárt gyűjtött, és eredetileg 2027 áprilisára ígérte a szállítást. A kiadó ezt 2026 szeptemberében módosította, novemberben pedig megerősítette: az angol nyelvű kiadás most **2027 negyedik negyedévében** érkezhet a támogatókhoz. A német változat ezután következik, a Brettspiel-News.de szerint valószínűleg csak 2028-ban.

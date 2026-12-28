@@ -2,20 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Lepecsételt dobozokkal érkezik a Galactic Cruise új kiegészítője – szállítás 2027 elején"
-description: "A Kinson Key Games Achievements kiegészítője tizenkét mérföldkővel és felnyitható dobozokkal bővíti az űrturizmusról szóló eurojátékot. A konténerek úton vannak, az angol kiadás márciustól érhet Európába."
+status: ⏳ tervezet
+title: Lepecsételt dobozokkal érkezik a Galactic Cruise új kiegészítője – szállítás 2027 elején
+description: A Kinson Key Games Achievements kiegészítője tizenkét mérföldkővel és felnyitható dobozokkal bővíti az űrturizmusról szóló eurojátékot. A konténerek úton vannak, az angol kiadás márciustól érhet Európába.
 date: 2026-12-28T10:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiegészítők", "Crowdfunding", "Kickstarter", "Kinson Key Games", "PD-Verlag"]
-jatekok: ["Galactic Cruise", "Galactic Cruise: Achievements #443379"]
+author: Szerkesztőség
+tags:
+  - Kiegészítők
+  - Crowdfunding
+  - Kickstarter
+  - Kinson Key Games
+  - PD-Verlag
+jatekok:
+  - Galactic Cruise
+  - "Galactic Cruise: Achievements #443379"
 imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/kinsonkeygames/galactic-cruise-achievements-expansion-and-reprint – javasolt forrásmegjelölés: Kép: Kinson Key Games. A német kiadás dobozképe a PD-Verlag termékoldalán lehet (nem tudtam megnyitni)."
 sources:
   - name: "Brettspiel-News.de – Galactic Cruise: Meilensteine soll Anfang 2027 verschlossene Schachteln bringen, ganz ohne Legacy"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16791-galactic-cruise-meilensteine-soll-anfang-2027-verschlossene-schachteln-bringen-ganz-ohne-legacy"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16791-galactic-cruise-meilensteine-soll-anfang-2027-verschlossene-schachteln-bringen-ganz-ohne-legacy
   - name: "Kickstarter – Galactic Cruise: Achievements Expansion & Reprint (Kinson Key Games)"
-    url: "https://www.kickstarter.com/projects/kinsonkeygames/galactic-cruise-achievements-expansion-and-reprint"
+    url: https://www.kickstarter.com/projects/kinsonkeygames/galactic-cruise-achievements-expansion-and-reprint
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 07:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Hamarosan megérkezik a **Galactic Cruise** első nagy, „felbontós” kiegészítője. A **Galactic Cruise: Achievements** (németül *Meilensteine*) a 2025 őszi Kickstarter-kampányban 7524 támogatótól közel 770 ezer dollárt gyűjtött, és a kiadó december közepi beszámolója szerint a szállítmányok már úton vannak Európa felé.
