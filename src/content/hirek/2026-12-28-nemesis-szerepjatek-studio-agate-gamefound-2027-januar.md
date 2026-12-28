@@ -1,24 +1,23 @@
 ---
 egyeztetes:
   - uzenet: A felhasználási jogról nem találtam semmit. A szokásos eljárás szerint Claude ajánlását követtem.
-    szerzo: ''
-    ido: ''
+    szerzo: Horányi Zsolt
+    ido: 2026. 12. 28. 20:22
 youtube: https://www.youtube.com/watch?v=4PJUp6Qw83M
 image: /images/uploads/Nemesis The Roleplaying game.jpg
-imageAlt: ''
-imageCredit: 'Kép: Studio Agate.'
-imageSuggestion: 'A kiadó saját Gamefound-előoldalának képe (a Studio Agate töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/8499/beb3ba7f-6d66-44cf-bcec-593c40dc944c.png – kampányoldal: https://gamefound.com/en/projects/studio-agate/nemesis-ttrpg – javasolt forrásmegjelölés: Kép: Studio Agate. Szerkesztő ellenőrizze a felhasználási jogot.'
+imageAlt: ""
+imageCredit: "Kép: Studio Agate."
+imageSuggestion: "A kiadó saját Gamefound-előoldalának képe (a Studio Agate töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/8499/beb3ba7f-6d66-44cf-bcec-593c40dc944c.png – kampányoldal: https://gamefound.com/en/projects/studio-agate/nemesis-ttrpg – javasolt forrásmegjelölés: Kép: Studio Agate. Szerkesztő ellenőrizze a felhasználási jogot."
 status: ⏳ tervezet
 title: Szerepjáték készül a Nemesisből – januárban indulhat a Studio Agate Gamefound-kampánya
 description: A francia Studio Agate egyedül és csapatban is játszható asztali szerepjátékot készít az Awaken Realms sci-fi horror társasjátékából. A Whalers of the Deep Black alcímű játék kampánya a szeptemberi tervhez képest csúszva, 2027 januárjában indulhat.
-megkeresendo: 'Delta Vision (a Nemesis társasjáték magyar kiadója): tervezik-e, vagy érdekli-e őket a Nemesis-szerepjáték magyar kiadása?'
+megkeresendo: "Delta Vision (a Nemesis társasjáték magyar kiadója): tervezik-e, vagy érdekli-e őket a Nemesis-szerepjáték magyar kiadása?"
 megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
-jelzes: 📞
+jelzes: 💬 1 📞
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 28. 14:57
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 28. 20:22
+approvedBy: ""
+chiefApprovedBy: ""
 date: 2026-12-28T16:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -29,17 +28,17 @@ tags:
   - Awaken Realms
   - Közösségi finanszírozás
 jatekok:
-  - 'Nemesis #167355'
-  - 'Nemesis: Whalers of the Deep Black'
-  - 'Tainted Grail: The Fall of Avalon'
+  - "Nemesis #167355"
+  - "Nemesis: Whalers of the Deep Black"
+  - "Tainted Grail: The Fall of Avalon"
 magyarCimek: |-
   Nemesis → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2022), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #167355)
   Nemesis: Whalers of the Deep Black: nem található a BGG-n – nézd meg kézzel
   Tainted Grail: The Fall of Avalon → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2021); lehetséges magyar cím: Tainted Grail: Avalon bukása / Tainted Grail: Pád Avalonu (BGG #264220)
 sources:
-  - name: 'Gamefound – Nemesis: The Solo & Multiplayer Roleplaying Game by Studio Agate'
+  - name: "Gamefound – Nemesis: The Solo & Multiplayer Roleplaying Game by Studio Agate"
     url: https://gamefound.com/en/projects/studio-agate/nemesis-ttrpg
-  - name: 'Tabletop Sentinel – Nemesis: The Roleplaying Game Prepares for Launch'
+  - name: "Tabletop Sentinel – Nemesis: The Roleplaying Game Prepares for Launch"
     url: https://www.tabletopsentinel.com/news/scifi/nemesis-the-roleplaying-game-prepares-for-launch
   - name: TTRPG Fans – The Nemesis Board Game is Getting Its Own Tabletop RPG
     url: https://ttrpgfans.com/nemesis-whalers-of-the-deep-black-rpg/
