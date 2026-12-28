@@ -52,6 +52,44 @@ collections:
         field: type
         pattern: video
     fields:
+      - name: egyeztetes
+        label: "💬 Egyeztetés a cikkről (csak a szerkesztőségnek)"
+        label_singular: "üzenet"
+        widget: list
+        required: false
+        default: []
+        add_to_top: true
+        collapsed: false
+        summary: "{{fields.szerzo}} · {{fields.ido}}: {{fields.uzenet}}"
+        hint: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és mentsd a cikket. A neved és az időpont mentés után kb. egy perccel magától kitöltődik (az oldal újratöltése után látszik). Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
+        fields:
+          - { name: uzenet, label: "Üzenet", widget: text }
+          - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
+          - { name: ido, label: "Időpont", widget: string, required: false, readonly: true }
+      - name: youtube
+        label: YouTube-videó linkje
+        widget: string
+        required: false
+        hint: "Ha megadod, a videó a cikk tetején jelenik meg (a borítókép helyett)."
+      - name: image
+        label: Borítókép
+        widget: image
+        required: false
+        hint: "Csak olyan képet tölts fel, amit szabad használni (saját fotó, kiadói sajtókép)."
+      - name: imageAlt
+        label: Képaláírás / kép leírása
+        widget: string
+        required: false
+      - name: imageCredit
+        label: Kép forrása
+        widget: string
+        required: false
+        hint: "Megjelenik a kép alatt. Pl.: „Kép: Gémklub sajtóanyag” vagy „Kép: saját”. Wikipédiás / Wikimedia Commons-képnél kötelező a szerző és a licenc, linkkel – így: Kép: Szerző / [Wikimedia Commons](a kép adatlapjának linkje), [CC BY-SA 4.0](a licenc linkje). A [szöveg](link) formából az oldalon kattintható link lesz."
+      - name: imageSuggestion
+        label: "💡 Javasolt kép (csak szerkesztőknek, nem jelenik meg)"
+        widget: text
+        required: false
+        hint: "A hírgyűjtő ide írja, hol található hivatalos sajtókép. Ha rendben van, töltsd le, töltsd fel a Borítókép mezőbe, és töltsd ki a Kép forrása mezőt."
       - name: status
         label: "Állapot"
         widget: string
@@ -92,20 +130,6 @@ collections:
       - name: focimKezdete
         widget: hidden
         required: false
-      - name: egyeztetes
-        label: "💬 Egyeztetés a cikkről (csak a szerkesztőségnek)"
-        label_singular: "üzenet"
-        widget: list
-        required: false
-        default: []
-        add_to_top: true
-        collapsed: false
-        summary: "{{fields.szerzo}} · {{fields.ido}}: {{fields.uzenet}}"
-        hint: "Kattints a „Hozzáadás” gombra, írd be az üzeneted, és mentsd a cikket. A neved és az időpont mentés után kb. egy perccel magától kitöltődik (az oldal újratöltése után látszik). Az oldalon nem jelenik meg, de a GitHubon (nyilvános tároló) bárki elolvashatja – bizalmas dolgot ne írj ide."
-        fields:
-          - { name: uzenet, label: "Üzenet", widget: text }
-          - { name: szerzo, label: "Írta", widget: string, required: false, readonly: true, hint: "Mentés után a rendszer tölti ki." }
-          - { name: ido, label: "Időpont", widget: string, required: false, readonly: true }
       - name: megkeresendo
         label: "📞 Kit érdemes megkérdezni? (magyar kiadó, tervező, partner)"
         widget: text
@@ -187,30 +211,6 @@ collections:
         required: false
         readonly: true
         hint: "Mentés után pár perccel frissül. Ellenőrizd, hogy a szövegben szerepelnek-e a magyar címek."
-      - name: youtube
-        label: YouTube-videó linkje
-        widget: string
-        required: false
-        hint: "Ha megadod, a videó a cikk tetején jelenik meg (a borítókép helyett)."
-      - name: image
-        label: Borítókép
-        widget: image
-        required: false
-        hint: "Csak olyan képet tölts fel, amit szabad használni (saját fotó, kiadói sajtókép)."
-      - name: imageAlt
-        label: Képaláírás / kép leírása
-        widget: string
-        required: false
-      - name: imageCredit
-        label: Kép forrása
-        widget: string
-        required: false
-        hint: "Megjelenik a kép alatt. Pl.: „Kép: Gémklub sajtóanyag” vagy „Kép: saját”. Wikipédiás / Wikimedia Commons-képnél kötelező a szerző és a licenc, linkkel – így: Kép: Szerző / [Wikimedia Commons](a kép adatlapjának linkje), [CC BY-SA 4.0](a licenc linkje). A [szöveg](link) formából az oldalon kattintható link lesz."
-      - name: imageSuggestion
-        label: "💡 Javasolt kép (csak szerkesztőknek, nem jelenik meg)"
-        widget: text
-        required: false
-        hint: "A hírgyűjtő ide írja, hol található hivatalos sajtókép. Ha rendben van, töltsd le, töltsd fel a Borítókép mezőbe, és töltsd ki a Kép forrása mezőt."
       - name: sources
         label: Források
         label_singular: Forrás
