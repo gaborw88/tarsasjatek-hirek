@@ -5,7 +5,7 @@ image: /images/uploads/DandD logo.jpg
 imageAlt: ""
 imageCredit: "Kép: Dungeons & Dragons"
 imageSuggestion: "Szabálymódosításról szóló hír, hivatalos sajtókép nincs hozzá (a D&D Beyond hibajegyzék-oldalán nincs letölthető kép). Ha kell kép, a Dungeons & Dragons hivatalos logója jöhet szóba a Wizards of the Coast sajtó- vagy arculati oldaláról – javasolt forrásmegjelölés: Kép: Wizards of the Coast. Kép nélkül is rendben van."
-status: "🕒 időzítve – megjelenik: 12. 28. 19:11"
+status: ✅ megjelent
 title: Két hét után gyengítették a D&D túl erősnek bizonyult új varázslatát, a Chilling Fogot
 description: A Wizards of the Coast decemberi hibajegyzéke 23 ponton módosítja a D&D Beyond előfizetőinek szóló Drops-tartalmakat. A legnagyobb vitát a harmadik szintű Chilling Fog varázslat megnyirbálása váltotta ki.
 megkeresendo: ""
