@@ -1,18 +1,19 @@
 ---
 status: 👀 főszerkesztőre vár
+title: 'A Szent Grált keresik és Camelotot védik: Arthur-mondakör ihlette eurojátékot készít a Crafty Games'
+description: Jonny Pac, a Coloma és a Sierra West tervezője Knights of the Round Table címmel készít 2–4 fős stratégiai játékot a Crafty Gamesnek. A megjelenést 2027-re tervezik, ár és kiadási forma még nincs.
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 egyeztetes: []
-megkeresendo: ""
-megkeresesAllapot: ""
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 27. 12:17
 approvedBy: Horányi Zsolt · 2026. 12. 27. 12:17
-chiefApprovedBy: ""
-title: "A Szent Grált keresik és Camelotot védik: Arthur-mondakör ihlette eurojátékot készít a Crafty Games"
-description: Jonny Pac, a Coloma és a Sierra West tervezője Knights of the Round Table címmel készít 2–4 fős stratégiai játékot a Crafty Gamesnek. A megjelenést 2027-re tervezik, ár és kiadási forma még nincs.
+chiefApprovedBy: ''
 date: 2026-12-26T20:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -22,7 +23,7 @@ tags:
   - Bejelentés
   - PAX Unplugged
 jatekok:
-  - "Knights of the Round Table #414192"
+  - 'Knights of the Round Table #414192'
   - Coloma
   - Sierra West
   - Merchants Cove
@@ -31,11 +32,11 @@ magyarCimek: |-
   Coloma: a BGG szerint nincs magyar kiadása (BGG #264982)
   Sierra West: a BGG szerint nincs magyar kiadása (BGG #257066)
   Merchants Cove: a BGG szerint nincs magyar kiadása (BGG #277700)
-youtube: ""
+youtube: ''
 image: /images/uploads/Knights of the Round Table.jpg
-imageAlt: ""
-imageCredit: "Kép: Crafty Games"
-imageSuggestion: "Hivatalos sajtócsomagot nem találtam. A kiadó játékoldala (https://pages.crafty-games.com/knights) mutat képeket a játékról, de a gépi megnyitása nem sikerült, ezért nem tudtam ellenőrizni. A Bleeding Cool képei a Crafty Gamesre hivatkoznak, de hírportálon jelentek meg, ezért nem javaslom őket. Ha kell kép, kérj dobozképet a Crafty Gamestől (javasolt forrásmegjelölés: Kép: Crafty Games). Kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: Crafty Games'
+imageSuggestion: 'Hivatalos sajtócsomagot nem találtam. A kiadó játékoldala (https://pages.crafty-games.com/knights) mutat képeket a játékról, de a gépi megnyitása nem sikerült, ezért nem tudtam ellenőrizni. A Bleeding Cool képei a Crafty Gamesre hivatkoznak, de hírportálon jelentek meg, ezért nem javaslom őket. Ha kell kép, kérj dobozképet a Crafty Gamestől (javasolt forrásmegjelölés: Kép: Crafty Games). Kép nélkül is rendben van.'
 sources:
   - name: Bleeding Cool – Crafty Games Reveals New Tabletop Title Knights of the Round Table
     url: https://bleedingcool.com/games/crafty-games-reveals-new-tabletop-title-knights-of-the-round-table/
