@@ -5,7 +5,7 @@ image: /images/uploads/Fallout Wasteland Warfare New Edition.jpg
 imageAlt: ""
 imageCredit: "Kép: Modiphius Entertainment"
 imageSuggestion: "Hivatalos sajtókép (a második kiadás termékbejelentéséhez tartozó kép a Modiphius sajtóközleményéből): https://modiphius.net/cdn/shop/articles/modiphius-reveals-products-for-second-edition-of-fallout-wasteland-warfare-379360.jpg?v=1772662943 – javasolt forrásmegjelölés: Kép: Modiphius Entertainment"
-status: "🕒 időzítve – megjelenik: 12. 28. 20:11"
+status: ✅ megjelent
 title: "Márciusban érkezik a Fallout: Wasteland Warfare második kiadásának egységkönyve"
 description: A Modiphius 2027 márciusára ígéri a Fallout-miniatűrjáték második kiadásához készült, 80 oldalas Unit Reference kötetet, amely többek között Dogmeat és Preston Garvey szabályait is tartalmazza. Mellette boltokba kerül a kétszemélyes Warbands kezdőcsomag is.
 megkeresendo: ""
