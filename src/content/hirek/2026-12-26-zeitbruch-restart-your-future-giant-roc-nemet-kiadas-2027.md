@@ -1,5 +1,5 @@
 ---
-status: "🕒 időzítve – megjelenik: 12. 28. 17:11"
+status: ✅ megjelent
 title: "Megbukott Kickstarter és sikeres újrakezdés: 2027 tavaszán németül is megjelenik a Restart your Future"
 description: A görög Teetotum Game Studios 2024-ben félbehagyott, majd 2026-ban a Gamefoundon sikerre vitt időutazós stratégiai játéka Zeitbruch címmel a Giant Rocnál jelenik meg német nyelven, várhatóan március végén.
 approved: true
