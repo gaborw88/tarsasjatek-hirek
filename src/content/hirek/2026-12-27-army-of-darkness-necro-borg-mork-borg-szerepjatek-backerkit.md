@@ -1,20 +1,19 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/Army of Darkness.jpg
-imageAlt: ''
-imageCredit: 'Kép: Dynamite Entertainment'
-imageSuggestion: 'A kiadó saját BackerKit-előkampányoldalának képe: https://images.backerkit.com/active_storage/backerkit_production/blob/lu175twqxot4t7ky2c4ve5smk5vn?ixlib=rails-4.3.1&auto=format&cs=srgb (oldal: https://www.backerkit.com/c/projects/dynamite-entertainment/necro-borg-army-of-darkness-roleplaying-game) – javasolt forrásmegjelölés: Kép: Dynamite Entertainment'
-status: ⏳ tervezet
+imageAlt: ""
+imageCredit: "Kép: Dynamite Entertainment"
+imageSuggestion: "A kiadó saját BackerKit-előkampányoldalának képe: https://images.backerkit.com/active_storage/backerkit_production/blob/lu175twqxot4t7ky2c4ve5smk5vn?ixlib=rails-4.3.1&auto=format&cs=srgb (oldal: https://www.backerkit.com/c/projects/dynamite-entertainment/necro-borg-army-of-darkness-roleplaying-game) – javasolt forrásmegjelölés: Kép: Dynamite Entertainment"
+status: 👀 főszerkesztőre vár
 title: Mörk Borg szabályokkal tér vissza a Sötét Sereg. Januárban indul a Necro Borg-szerepjáték kampánya
 description: A Dynamite Entertainment a MÖRK BORG külső kiadói licence alapján készít önálló szerepjátékot az Army of Darkness című filmből. A BackerKit-kampány 2027 januárjában indul, ár és alkotói névsor még nincs.
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 27. 23:02
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 29. 13:09
+approvedBy: Horányi Zsolt · 2026. 12. 29. 13:09
+chiefApprovedBy: ""
 date: 2026-12-27T23:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -39,7 +38,7 @@ sources:
     url: https://www.tabletopsentinel.com/news/horror/army-of-darkness-meets-mork-borg-in-new-necro-borg-rpg
   - name: TTRPG Fans – Army of Darkness is Getting a New RPG Powered by MÖRK BORG
     url: https://ttrpgfans.com/army-of-darkness-necro-borg-rpg/
-  - name: 'BackerKit – Necro Borg: Army of Darkness Roleplaying Game (előkampány-oldal)'
+  - name: "BackerKit – Necro Borg: Army of Darkness Roleplaying Game (előkampány-oldal)"
     url: https://www.backerkit.com/c/projects/dynamite-entertainment/necro-borg-army-of-darkness-roleplaying-game
 approved: true
 chiefApproved: false
