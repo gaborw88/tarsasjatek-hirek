@@ -1,20 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/Threshold.jpg
-imageAlt: ''
-imageCredit: 'Kép: Open Owl Studios'
-imageSuggestion: 'Hivatalos kép a kiadó saját Gamefound-kampányoldalán: https://gamefound.com/en/projects/oomm-games/threshold – javasolt forrásmegjelölés: Kép: Open Owl Studios'
-status: 👀 főszerkesztőre vár
+imageAlt: ""
+imageCredit: "Kép: Open Owl Studios"
+imageSuggestion: "Hivatalos kép a kiadó saját Gamefound-kampányoldalán: https://gamefound.com/en/projects/oomm-games/threshold – javasolt forrásmegjelölés: Kép: Open Owl Studios"
+status: "🕒 időzítve – megjelenik: 12. 29. 11:46"
 title: Csúszik a Threshold – 2027 végére várják az MMO-ihletésű kooperatív kalandjátékot
 description: Az Open Owl Studios Gamefoundon közel 770 ezer dollárt gyűjtött kampányjátéka, a Threshold az eredetileg tervezett 2027 áprilisa helyett az év utolsó negyedévében érkezhet a támogatókhoz. A német kiadás valószínűleg csak 2028-ban.
-megkeresendo: ''
-megkeresesAllapot: ''
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 28. 20:44
+megkeresendo: ""
+megkeresesAllapot: ""
+published: true
+publishedAt: 2026-12-29T10:46:55.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 29. 10:47
 approvedBy: Horányi Zsolt · 2026. 12. 28. 20:44
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 29. 10:47
 date: 2026-12-28T11:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,8 +24,8 @@ tags:
   - Open Owl Studios
   - Késések
 jatekok:
-  - 'Threshold #438440'
-magyarCimek: 'Threshold: a BGG szerint nincs magyar kiadása (BGG #438440)'
+  - "Threshold #438440"
+magyarCimek: "Threshold: a BGG szerint nincs magyar kiadása (BGG #438440)"
 sources:
   - name: Brettspiel-News.de – Threshold soll Ende 2027 an Unterstützende gehen, auf Deutsch wahrscheinlich erst 2028
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16790-threshold-soll-ende-2027-an-unterst-tzende-gehen-auf-deutsch-wahrscheinlich-erst-2028

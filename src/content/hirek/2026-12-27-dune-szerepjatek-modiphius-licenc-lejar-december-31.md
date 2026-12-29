@@ -1,20 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/Dune RPG.jpg
-imageAlt: ''
-imageCredit: 'Kép: Modiphius Entertainment'
-imageSuggestion: 'Hivatalos termékkép (a Modiphius webáruházából, a Fall of the Imperium kampánykönyv borítója): https://modiphius.us/cdn/shop/files/FallOfTheImperiumBook_DUNE_RGB_150_dpi_1.jpg?v=1705929762 – javasolt forrásmegjelölés: Kép: Modiphius Entertainment'
-status: 👀 főszerkesztőre vár
+imageAlt: ""
+imageCredit: "Kép: Modiphius Entertainment"
+imageSuggestion: "Hivatalos termékkép (a Modiphius webáruházából, a Fall of the Imperium kampánykönyv borítója): https://modiphius.us/cdn/shop/files/FallOfTheImperiumBook_DUNE_RGB_150_dpi_1.jpg?v=1705929762 – javasolt forrásmegjelölés: Kép: Modiphius Entertainment"
+status: ✅ megjelent
 title: Véget ér a Dűne-szerepjáték. December 31-én lejár a Modiphius licence
-description: 'A Modiphius 2027. január 1-jétől nem árusíthatja tovább a Dune: Adventures in the Imperium szerepjáték könyveit és PDF-jeit, mert lejár a Dűne-franchise-ra szóló licence. Új kiadóról egyelőre nincs hír.'
-megkeresendo: ''
-megkeresesAllapot: ''
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 28. 23:03
+description: "A Modiphius 2027. január 1-jétől nem árusíthatja tovább a Dune: Adventures in the Imperium szerepjáték könyveit és PDF-jeit, mert lejár a Dűne-franchise-ra szóló licence. Új kiadóról egyelőre nincs hír."
+megkeresendo: ""
+megkeresesAllapot: ""
+published: true
+publishedAt: 2026-12-29T09:46:55.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 29. 10:46
 approvedBy: Horányi Zsolt · 2026. 12. 28. 23:03
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 29. 10:46
 date: 2026-12-27T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,8 +24,8 @@ tags:
   - Modiphius
   - Dűne
 jatekok:
-  - 'Dune: Adventures in the Imperium'
-  - 'Dune: Imperium'
+  - "Dune: Adventures in the Imperium"
+  - "Dune: Imperium"
 magyarCimek: |-
   Dune: Adventures in the Imperium: nem található a BGG-n – nézd meg kézzel
   Dune: Imperium → Dűne: Impérium (Dire Wolf, Reflexshop, 2022; BGG #316554)
