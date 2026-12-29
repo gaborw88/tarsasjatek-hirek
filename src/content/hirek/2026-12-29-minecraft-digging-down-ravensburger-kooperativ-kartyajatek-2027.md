@@ -2,22 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Gyémántvadászat fogyó fáklyákkal: kooperatív Minecraft-kártyajátékot ad ki a Ravensburger"
 description: "A Minecraft: Digging Down kisdobozos, együttműködős kártyajáték, amelyet Jens Merkl tervezett. Németországban már kapható, Észak-Amerikában 2027 elején jelenik meg 14,99 dolláros ajánlott áron."
 date: 2026-12-29T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Ravensburger", "Videójáték-adaptációk"]
-jatekok: ["Minecraft: Digging Down"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Ravensburger
+  - Videójáték-adaptációk
+jatekok:
+  - "Minecraft: Digging Down"
 imageSuggestion: "A Ravensburger hivatalos termékoldalát vagy sajtóanyagát most nem találtam a keresőben (csak webáruházak és hírportálok képei érhetők el, ezek nem használhatók). Érdemes a Ravensburger német termékoldalán (cikkszám: 24946) megnézni a dobozképet, vagy képet kérni a Ravensburger sajtóosztályától – javasolt forrásmegjelölés: Kép: Ravensburger."
 megkeresendo: "Ravensburger magyarországi képviselete (Ravensburger CEE): megjelenik-e a Minecraft: Digging Down magyar nyelvű szabállyal vagy dobozzal Magyarországon, és ha igen, mikor?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 sources:
-  - name: "ICv2 – Ravensburger to Release 'Minecraft' Game"
-    url: "https://icv2.com/articles/news/view/64172/ravensburger-release-minecraft-game"
-  - name: "Co-op Board Games – Ravensburger To Release Minecraft Digging Down Tabletop Game In Early 2027"
-    url: "https://coopboardgames.com/news/ravensburger-to-release-minecraft-digging-down-tabletop-game-in-early-2027/"
+  - name: ICv2 – Ravensburger to Release 'Minecraft' Game
+    url: https://icv2.com/articles/news/view/64172/ravensburger-release-minecraft-game
+  - name: Co-op Board Games – Ravensburger To Release Minecraft Digging Down Tabletop Game In Early 2027
+    url: https://coopboardgames.com/news/ravensburger-to-release-minecraft-digging-down-tabletop-game-in-early-2027/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 10:56
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 Újabb kisdobozos játékkal bővíti Minecraft-kínálatát a Ravensburger. A **Minecraft: Digging Down** egy együttműködős kártyajáték, amelyben a játékosok közösen ereszkednek le egy hatalmas barlangba gyémántok után kutatva – és közben az endermanekkel is le kell számolniuk, mielőtt kialszanak a fáklyáik. A játékot Jens Merkl tervezte.
