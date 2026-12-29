@@ -2036,6 +2036,29 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-18"
   },
+  "Darwin's Journey": {
+    "id": "322289",
+    "nev": "Darwin&#039;s Journey",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2024,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Darwin utazásai"
+    ],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2026-12-29"
+  },
   "DC Heroes Role-Playing Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-18"
@@ -3249,6 +3272,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-28"
+  },
+  "Galileo's Truth #451676": {
+    "id": "451676",
+    "nev": "Galileo&#039;s Truth",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
   },
   "Gambit Castle #483346": {
     "id": "483346",

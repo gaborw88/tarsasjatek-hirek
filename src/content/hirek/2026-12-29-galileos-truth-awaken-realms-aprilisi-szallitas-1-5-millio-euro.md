@@ -30,6 +30,9 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 19:02
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Galileo's Truth: a BGG szerint nincs magyar kiadása (BGG #451676)
+  Darwin's Journey → Darwin utazásai (Gémklub, 2024; BGG #322289, bizonytalan találat – ellenőrizd, jó játék-e)
 ---
 
 A ThunderGryph Games stratégiai játéka, a **Galileo's Truth** 2027 áprilisában juthat el a közösségi finanszírozás támogatóihoz – erről a Brettspiel-News.de számolt be december 29-én a kampány frissítései alapján. A Gamefoundon futott projekt a december 22-i állás szerint, az utólagos (late pledge) befizetésekkel együtt **1 483 261 eurót** gyűjtött **9253 támogatótól**. Az utólagos beszállás lehetősége december 23-án este zárult.
