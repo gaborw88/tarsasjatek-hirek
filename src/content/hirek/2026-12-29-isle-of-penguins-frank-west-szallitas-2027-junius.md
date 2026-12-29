@@ -25,6 +25,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  The Isle of Penguins: a BGG szerint nincs magyar kiadása (BGG #471578)
+  The Isle of Cats → Macskák szigete (Gémklub, 2020; BGG #281259)
 ---
 
 Az eredeti tervek szerint, **2027 júniusában** kezdődhet az **Isle of Penguins** szállítása a támogatóknak. Frank West, a népszerű *The Isle of Cats* tervezője és kiadója, a The City of Games december 9-i kampányfrissítésében azt írta, hogy a gyártás előkészítése jól halad, a következő prototípusokat december 21-e körül várta. Ezeket a Brettspiel-News.de szerint még nem hagyták jóvá gyártásra, így a júniusi dátum egyelőre terv. West a lap szerint eddig minden kampányát határidőre teljesítette.

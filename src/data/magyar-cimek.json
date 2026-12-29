@@ -2382,7 +2382,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-08"
+    "ellenorizve": "2026-12-29"
   },
   "Echobound Adventures": {
     "id": "468198",
@@ -3695,7 +3695,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-12-08"
+    "ellenorizve": "2026-12-29"
   },
   "Hilt": {
     "id": "484019",
@@ -5635,6 +5635,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-15"
   },
+  "Rurik: Dawn of Kiev #228328": {
+    "id": "228328",
+    "nev": "Rurik: Dawn of Kiev",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
+  },
+  "Rurik: Second Edition #460097": {
+    "id": "460097",
+    "nev": "Rurik: Second Edition",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
+  },
   "S.T.A.L.K.E.R. The Board Game #381246": {
     "id": "381246",
     "nev": "S.T.A.L.K.E.R. The Board Game",
@@ -6328,6 +6352,41 @@
     "biztos": true,
     "ellenorizve": "2026-12-02"
   },
+  "The Isle of Cats": {
+    "id": "281259",
+    "nev": "The Isle of Cats",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Macskák szigete"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
+  },
+  "The Isle of Penguins #471578": {
+    "id": "471578",
+    "nev": "The Isle of Penguins",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
+  },
   "The King is Dead": {
     "id": "172996",
     "nev": "The King Is Dead",
@@ -7011,11 +7070,11 @@
   },
   "Warhammer 40,000": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-08"
+    "ellenorizve": "2026-12-29"
   },
   "Warhammer 40,000: Kill Team": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-08"
+    "ellenorizve": "2026-12-29"
   },
   "Warhammer Age of Sigmar": {
     "id": "180241",
@@ -7027,7 +7086,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-08"
+    "ellenorizve": "2026-12-29"
   },
   "Warhammer: The Old World": {
     "id": "411400",
@@ -7098,7 +7157,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-08"
+    "ellenorizve": "2026-12-29"
   },
   "Wilderness #108637": {
     "id": "108637",

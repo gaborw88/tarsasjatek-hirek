@@ -28,6 +28,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Rurik: Second Edition: a BGG szerint nincs magyar kiadása (BGG #460097)
+  Rurik: Dawn of Kiev: a BGG szerint nincs magyar kiadása (BGG #228328)
 ---
 
 Elképzelhető, hogy később érkezik a támogatókhoz a **Rurik: Second Edition**, Stan Kordonskiy 2019-es stratégiai játékának, a *Rurik: Dawn of Kiev*-nek az átdolgozott kiadása. A Fantasia Games Gamefound-kampánya a késői támogatásokkal együtt december 22-ig 4140 támogatótól mintegy 668 ezer eurót gyűjtött, a kampányoldalon pedig továbbra is 2027 februárja szerepel szállítási időpontként.
