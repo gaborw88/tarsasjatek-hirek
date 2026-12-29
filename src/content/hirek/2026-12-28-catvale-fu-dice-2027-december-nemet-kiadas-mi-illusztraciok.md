@@ -5,7 +5,7 @@ image: /images/uploads/Catvale.jpg
 imageAlt: ""
 imageCredit: "Kép: FU Dice."
 imageSuggestion: "Hivatalos kép a kiadó saját oldalán (fejléckép, a megosztási kép is ez): https://fudice.com/wp-content/uploads/2025/10/hero-banner-slide-1.jpg – javasolt forrásmegjelölés: Kép: FU Dice. Dobozkép nem látszik az oldalon; a Kickstarter-kampányoldal képe is használható."
-status: "🕒 időzítve – megjelenik: 12. 29. 12:46"
+status: ✅ megjelent
 title: 2027 végére ígéri a Catvale-t a lengyel FU Dice – lesz német kiadás, a bolti megjelenés bizonytalan
 description: A macskás fantasykalandot fejlesztő egyszemélyes lengyel kiadó Kickstarteren 424 ezer eurót gyűjtött. A támogatók 2027 decemberére kaphatják meg a játékot, de az illusztrációk körüli MI-vita még most is kíséri a projektet.
 megkeresendo: ""
