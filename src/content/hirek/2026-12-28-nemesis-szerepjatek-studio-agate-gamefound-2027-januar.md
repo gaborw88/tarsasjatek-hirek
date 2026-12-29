@@ -8,7 +8,7 @@ image: /images/uploads/Nemesis The Roleplaying game.jpg
 imageAlt: ""
 imageCredit: "Kép: Studio Agate."
 imageSuggestion: "A kiadó saját Gamefound-előoldalának képe (a Studio Agate töltötte fel): https://imgcdn.gamefound.com/og-image-fb/projects/8499/beb3ba7f-6d66-44cf-bcec-593c40dc944c.png – kampányoldal: https://gamefound.com/en/projects/studio-agate/nemesis-ttrpg – javasolt forrásmegjelölés: Kép: Studio Agate. Szerkesztő ellenőrizze a felhasználási jogot."
-status: "🕒 időzítve – megjelenik: 12. 29. 14:46"
+status: ✅ megjelent
 title: Szerepjáték készül a Nemesisből – januárban indulhat a Studio Agate Gamefound-kampánya
 description: A francia Studio Agate egyedül és csapatban is játszható asztali szerepjátékot készít az Awaken Realms sci-fi horror társasjátékából. A Whalers of the Deep Black alcímű játék kampánya a szeptemberi tervhez képest csúszva, 2027 januárjában indulhat.
 megkeresendo: "Delta Vision (a Nemesis társasjáték magyar kiadója): tervezik-e, vagy érdekli-e őket a Nemesis-szerepjáték magyar kiadása?"
