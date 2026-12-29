@@ -1,20 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/Baba is you PartyHouse.jpg
-imageAlt: ''
-imageCredit: 'Kép: Bitewing Games'
-imageSuggestion: 'Hivatalos kép a kiadó Kickstarter-kampányoldalán lehet (https://www.kickstarter.com/projects/bitewinggamesnick/baba-is-you-the-board-game), de az oldalt nem tudtam megnyitni – a szerkesztő onnan választhat kampányképet, javasolt forrásmegjelölés: Kép: Bitewing Games. Hírportálok fejlécképét ne használjuk.'
-status: 👀 főszerkesztőre vár
+imageAlt: ""
+imageCredit: "Kép: Bitewing Games"
+imageSuggestion: "Hivatalos kép a kiadó Kickstarter-kampányoldalán lehet (https://www.kickstarter.com/projects/bitewinggamesnick/baba-is-you-the-board-game), de az oldalt nem tudtam megnyitni – a szerkesztő onnan választhat kampányképet, javasolt forrásmegjelölés: Kép: Bitewing Games. Hírportálok fejlécképét ne használjuk."
+status: ✅ megjelent
 title: Gyártásba került a Baba Is You társasjáték – júniusra várják a támogatóknál
 description: A szabályokat átíró logikai videojáték kétszemélyes táblás változatának nyomdai fájljai elkészültek. A Bitewing Games becslése szerint 2027 júniusában érkezhet a Kickstarter-támogatókhoz.
-megkeresendo: ''
-megkeresesAllapot: ''
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 29. 12:43
+megkeresendo: ""
+megkeresesAllapot: ""
+published: true
+publishedAt: 2026-12-29T21:01:09.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 29. 22:01
 approvedBy: Horányi Zsolt · 2026. 12. 29. 12:43
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 29. 22:01
 date: 2026-12-27T19:45:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,13 +24,13 @@ tags:
   - Bitewing Games
   - Videojáték-adaptáció
 jatekok:
-  - 'Baba Is You: The Board Game #475492'
-  - 'Party House: The Deckbuilding Game'
+  - "Baba Is You: The Board Game #475492"
+  - "Party House: The Deckbuilding Game"
 magyarCimek: |-
   Baba Is You: The Board Game: a BGG szerint nincs magyar kiadása (BGG #475492)
   Party House: The Deckbuilding Game: a BGG szerint nincs magyar kiadása (BGG #475493)
 sources:
-  - name: 'Brettspiel-News.de – Baba Is You: The Board Game soll im Juni 2027 an Unterstützende gehen'
+  - name: "Brettspiel-News.de – Baba Is You: The Board Game soll im Juni 2027 an Unterstützende gehen"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16784-baba-is-you-the-board-game-soll-im-juni-2027-an-unterst-tzende-gehen
   - name: Zatu – Baba Is You Heads to Kickstarter
     url: https://zatu.com/blogs/news/baba-is-you-heads-to-kickstarter
