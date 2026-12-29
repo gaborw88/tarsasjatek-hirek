@@ -5,7 +5,7 @@ image: /images/uploads/Threshold.jpg
 imageAlt: ""
 imageCredit: "Kép: Open Owl Studios"
 imageSuggestion: "Hivatalos kép a kiadó saját Gamefound-kampányoldalán: https://gamefound.com/en/projects/oomm-games/threshold – javasolt forrásmegjelölés: Kép: Open Owl Studios"
-status: "🕒 időzítve – megjelenik: 12. 29. 11:46"
+status: ✅ megjelent
 title: Csúszik a Threshold – 2027 végére várják az MMO-ihletésű kooperatív kalandjátékot
 description: Az Open Owl Studios Gamefoundon közel 770 ezer dollárt gyűjtött kampányjátéka, a Threshold az eredetileg tervezett 2027 áprilisa helyett az év utolsó negyedévében érkezhet a támogatókhoz. A német kiadás valószínűleg csak 2028-ban.
 megkeresendo: ""
