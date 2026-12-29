@@ -32,6 +32,9 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 15:02
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  The Witcher: Legacy: a BGG szerint nincs magyar kiadása (BGG #451233)
+  The Witcher: Old World → The Witcher: Óvilág (CD Projekt RED, Delta Vision Publishing, Go On Board, 2023, 2025; BGG #331106)
 ---
 
 Újabb tartalommal bővül a lengyel **Go On Board** és a **CD Projekt Red** közös társasjátéka, a **The Witcher: Legacy**. A Screen Rant december 27-i beszámolója szerint a kiadó *Somewhere in Time* címmel kiegészítőt jelentett be a játékhoz, amely az alapjátékkal együtt, 2027-ben jelenik meg.

@@ -6517,6 +6517,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-11"
   },
+  "The Witcher: Legacy #451233": {
+    "id": "451233",
+    "nev": "The Witcher: Legacy",
+    "tipus": "boardgame",
+    "ev": 2028,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
+  },
   "The Witcher: Old World": {
     "id": "331106",
     "nev": "The Witcher: Old World",
@@ -6559,6 +6571,49 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "The Witcher: Old World #331106": {
+    "id": "331106",
+    "nev": "The Witcher: Old World",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian deluxe edition 2023",
+        "kiadok": [
+          "CD Projekt RED",
+          "Delta Vision Publishing",
+          "Go On Board"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian deluxe edition 2025",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      },
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "CD Projekt RED",
+          "Delta Vision Publishing",
+          "Go On Board"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "The Witcher: Óvilág"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
   },
   "Things in Rings #408547": {
     "id": "408547",
