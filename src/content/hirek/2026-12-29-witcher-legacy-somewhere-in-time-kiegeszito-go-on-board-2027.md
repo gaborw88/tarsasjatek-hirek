@@ -2,24 +2,36 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Mészárlás Kaer Morhenben: nyomozós kiegészítőt kap a The Witcher: Legacy társasjáték"
 description: "Somewhere in Time címmel kb. 20 dolláros, nagyjából ötórás történetkiegészítőt jelentett be a Go On Board a The Witcher: Legacyhez. A Gamefoundon 14,5 millió dollárt gyűjtött alapjátékkal együtt 2027-ben érkezik."
 date: 2026-12-29T15:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Crowdfunding", "Gamefound", "Go On Board", "CD Projekt Red", "Vaják"]
-jatekok: ["The Witcher: Legacy #451233", "The Witcher: Old World #331106"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Crowdfunding
+  - Gamefound
+  - Go On Board
+  - CD Projekt Red
+  - Vaják
+jatekok:
+  - "The Witcher: Legacy #451233"
+  - "The Witcher: Old World #331106"
 sources:
   - name: "Screen Rant – The Witcher: Somewhere In Time Board Game Expansion Announced For 2027"
-    url: "https://screenrant.com/witcher-legacy-somewhere-in-time-2027-release-date"
+    url: https://screenrant.com/witcher-legacy-somewhere-in-time-2027-release-date
   - name: "CD PROJEKT RED sajtóoldal – The Witcher: Legacy Board Game Campaign Launches On Gamefound"
-    url: "https://press.cdprojektred.com/en/news/1806/the-witcher-legacy-board-game-campaign-launches-on-gamefound"
+    url: https://press.cdprojektred.com/en/news/1806/the-witcher-legacy-board-game-campaign-launches-on-gamefound
   - name: "Screen Rant – The Witcher: Legacy Board Game Officially Lands Summer 2027"
-    url: "https://screenrant.com/witcher-old-world-summer-2027/"
+    url: https://screenrant.com/witcher-old-world-summer-2027/
 imageSuggestion: "Hivatalos sajtókép a CD PROJEKT RED sajtóoldalán, a Gamefound-kampány indulásáról szóló közlemény fejlécképe: https://press.cdn.cdpr.app/news/68d52b1ce70dfaacd9bda6fc9d9db2e7_q90_1024x576.png – javasolt forrásmegjelölés: Kép: CD Projekt Red / Go On Board. (A Somewhere in Time kiegészítőről külön sajtókép nem volt elérhető; a Gamefound-kampányoldal a futás során nem volt megnyitható.)"
 megkeresendo: "Delta Vision (a The Witcher: Old World magyar kiadója): tervezik-e a The Witcher: Legacy és a Somewhere in Time kiegészítő magyar kiadását?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 15:02
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 Újabb tartalommal bővül a lengyel **Go On Board** és a **CD Projekt Red** közös társasjátéka, a **The Witcher: Legacy**. A Screen Rant december 27-i beszámolója szerint a kiadó *Somewhere in Time* címmel kiegészítőt jelentett be a játékhoz, amely az alapjátékkal együtt, 2027-ben jelenik meg.
