@@ -30,6 +30,7 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: "Viva Catrina → VAN MAGYAR KIADÁS (Board Game Flare, 2026), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #447583)"
 ---
 
 Új szereplővel bővült a hazai társasjáték-kiadók köre: a Board Game Flare december 8-án bejelentette, hogy megjelent első saját kiadású társasjátéka, a **Viva Catrina** magyar változata. A játék a kiadó webáruházában rendelhető, ára 11 990 forint. Az előrendelők csomagjainak kiküldését a kiadó a bejelentéskor már megkezdte.

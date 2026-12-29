@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 22:57
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Mordred: a BGG szerint nincs magyar kiadása (BGG #394595)
+  Mordred: Old Enemies: a BGG szerint nincs magyar kiadása (BGG #396150)
 ---
 
 Három évvel a bejelentése után boltokba érkezik a CMON **Mordred** című stratégiai játéka: az ICv2 beszámolója és az Asmodee amerikai webáruháza szerint az alapjáték és az **Old Enemies** kiegészítő 2027. január 22-én jelenik meg. Az alapjáték ajánlott ára 119,99, a kiegészítőé 64,99 dollár.

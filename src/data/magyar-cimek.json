@@ -4765,6 +4765,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-24"
   },
+  "Mordred": {
+    "id": "394595",
+    "nev": "Mordred",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
+  },
+  "Mordred: Old Enemies": {
+    "id": "396150",
+    "nev": "Mordred: Old Enemies",
+    "tipus": "boardgameexpansion",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
+  },
   "Mozquitoz #468235": {
     "id": "468235",
     "nev": "Mozquitoz",
@@ -7105,6 +7129,27 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-25"
+  },
+  "Viva Catrina #447583": {
+    "id": "447583",
+    "nev": "Viva Catrina",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Board Game Flare"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-29"
   },
   "Volley & Charge": {
     "id": "332269",
