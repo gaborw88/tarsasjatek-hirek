@@ -26,6 +26,7 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 10:56
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: "Minecraft: Digging Down: a BGG szerint nincs magyar kiadása (BGG #479445)"
 ---
 
 Újabb kisdobozos játékkal bővíti Minecraft-kínálatát a Ravensburger. A **Minecraft: Digging Down** egy együttműködős kártyajáték, amelyben a játékosok közösen ereszkednek le egy hatalmas barlangba gyémántok után kutatva – és közben az endermanekkel is le kell számolniuk, mielőtt kialszanak a fáklyáik. A játékot Jens Merkl tervezte.
