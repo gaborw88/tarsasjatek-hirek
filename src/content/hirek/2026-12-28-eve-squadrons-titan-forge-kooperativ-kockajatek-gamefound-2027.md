@@ -5,7 +5,7 @@ image: /images/uploads/EVE Squadrons.jpg
 imageAlt: ""
 imageCredit: "Kép: Titan Forge."
 imageSuggestion: "Hivatalos bejelentőkép a kiadó saját oldalán: https://titan-forge.com/wp-content/uploads/2026/09/Frame-48095768-3.png – javasolt forrásmegjelölés: Kép: Titan Forge. (A Gamefound-előnézeti oldal képe is használható, ha a kampány elindul.)"
-status: "🕒 időzítve – megjelenik: 12. 29. 13:46"
+status: ✅ megjelent
 title: "EVE: Squadrons – kooperatív kockajáték jön az EVE Online univerzumából, 2027 elején a Gamefoundon"
 description: "A Titan Forge új, 1–5 fős együttműködős kockajátéka önállóan és az EVE: War for New Eden kiegészítőjeként is játszható. A közösségi finanszírozás 2027 első negyedévében indulhat."
 megkeresendo: ""
