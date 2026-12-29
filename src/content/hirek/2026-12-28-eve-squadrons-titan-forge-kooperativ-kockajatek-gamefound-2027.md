@@ -1,20 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/EVE Squadrons.jpg
-imageAlt: ''
-imageCredit: 'Kép: Titan Forge.'
-imageSuggestion: 'Hivatalos bejelentőkép a kiadó saját oldalán: https://titan-forge.com/wp-content/uploads/2026/09/Frame-48095768-3.png – javasolt forrásmegjelölés: Kép: Titan Forge. (A Gamefound-előnézeti oldal képe is használható, ha a kampány elindul.)'
-status: 👀 főszerkesztőre vár
-title: 'EVE: Squadrons – kooperatív kockajáték jön az EVE Online univerzumából, 2027 elején a Gamefoundon'
-description: 'A Titan Forge új, 1–5 fős együttműködős kockajátéka önállóan és az EVE: War for New Eden kiegészítőjeként is játszható. A közösségi finanszírozás 2027 első negyedévében indulhat.'
-megkeresendo: ''
-megkeresesAllapot: ''
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 28. 22:54
+imageAlt: ""
+imageCredit: "Kép: Titan Forge."
+imageSuggestion: "Hivatalos bejelentőkép a kiadó saját oldalán: https://titan-forge.com/wp-content/uploads/2026/09/Frame-48095768-3.png – javasolt forrásmegjelölés: Kép: Titan Forge. (A Gamefound-előnézeti oldal képe is használható, ha a kampány elindul.)"
+status: "🕒 időzítve – megjelenik: 12. 29. 13:46"
+title: "EVE: Squadrons – kooperatív kockajáték jön az EVE Online univerzumából, 2027 elején a Gamefoundon"
+description: "A Titan Forge új, 1–5 fős együttműködős kockajátéka önállóan és az EVE: War for New Eden kiegészítőjeként is játszható. A közösségi finanszírozás 2027 első negyedévében indulhat."
+megkeresendo: ""
+megkeresesAllapot: ""
+published: true
+publishedAt: 2026-12-29T12:46:55.000Z
+lastEditedBy: Weszprémy Gábor · 2026. 12. 29. 11:59
 approvedBy: Horányi Zsolt · 2026. 12. 28. 22:54
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2026. 12. 29. 11:59
 date: 2026-12-28T15:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,17 +24,17 @@ tags:
   - Titan Forge
   - Videójáték-adaptációk
 jatekok:
-  - 'EVE: Squadrons – The Dice Game #485996'
-  - 'EVE: War for New Eden'
+  - "EVE: Squadrons – The Dice Game #485996"
+  - "EVE: War for New Eden"
 magyarCimek: |-
   EVE: Squadrons – The Dice Game: a BGG szerint nincs magyar kiadása (BGG #485996)
   EVE: War for New Eden: a BGG szerint nincs magyar kiadása (BGG #397685)
 sources:
-  - name: 'Titan Forge – EVE: Squadrons dice game coming to Gamefound!'
+  - name: "Titan Forge – EVE: Squadrons dice game coming to Gamefound!"
     url: https://titan-forge.com/eve-squadrons-dice-game-coming-to-gamefound/
-  - name: 'Backseat Gamer – EVE: Squadrons Brings EVE Online to a Co-op Dice Game'
+  - name: "Backseat Gamer – EVE: Squadrons Brings EVE Online to a Co-op Dice Game"
     url: https://www.backseatgamer.com/news/eve-squadrons-brings-eve-online-to-a-co-op-dice-game
-  - name: 'Gamefound – EVE: Squadrons – The Dice Game by Titan Forge'
+  - name: "Gamefound – EVE: Squadrons – The Dice Game by Titan Forge"
     url: https://gamefound.com/en/projects/titan-forge/eve-squadrons
 approved: true
 chiefApproved: true
