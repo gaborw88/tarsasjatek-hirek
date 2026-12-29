@@ -2,24 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Január 22-én kerül a boltokba a CMON Artúr-mondakörös stratégiai játéka, a Mordred"
-description: "A 2023-ban bejelentett, tündérvilággal összeolvadt Britanniában játszódó Mordred és az ötödik játékost hozó Old Enemies kiegészítő 2027. január 22-én jelenik meg az amerikai kiskereskedelemben."
+status: ⏳ tervezet
+title: Január 22-én kerül a boltokba a CMON Artúr-mondakörös stratégiai játéka, a Mordred
+description: A 2023-ban bejelentett, tündérvilággal összeolvadt Britanniában játszódó Mordred és az ötödik játékost hozó Old Enemies kiegészítő 2027. január 22-én jelenik meg az amerikai kiskereskedelemben.
 date: 2026-12-29T23:10:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "CMON"]
-jatekok: ["Mordred", "Mordred: Old Enemies"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - CMON
+jatekok:
+  - Mordred
+  - "Mordred: Old Enemies"
 imageSuggestion: "Hivatalos sajtókép: https://www.cmon.com/wp-content/uploads/2025/01/Packshot_890x600.png (a CMON termékoldalának termékfotója; az Asmodee USA hivatalos webáruházában a dobozkép: https://store.asmodee.com/cdn/shop/files/MOR001-image0_2000.jpg) – javasolt forrásmegjelölés: Kép: CMON"
 sources:
-  - name: "ICv2 – 'Mordred' Is Coming for Retail"
-    url: "https://icv2.com/articles/news/view/64179/mordred-is-coming-retail"
-  - name: "Asmodee USA – Mordred (termékoldal)"
-    url: "https://store.asmodee.com/products/mordred"
+  - name: ICv2 – 'Mordred' Is Coming for Retail
+    url: https://icv2.com/articles/news/view/64179/mordred-is-coming-retail
+  - name: Asmodee USA – Mordred (termékoldal)
+    url: https://store.asmodee.com/products/mordred
   - name: "Asmodee USA – Mordred: Old Enemies (termékoldal)"
-    url: "https://store.asmodee.com/products/mordred-old-enemies"
-  - name: "CMON – Mordred"
-    url: "https://www.cmon.com/products/mordred/"
+    url: https://store.asmodee.com/products/mordred-old-enemies
+  - name: CMON – Mordred
+    url: https://www.cmon.com/products/mordred/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 22:57
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Három évvel a bejelentése után boltokba érkezik a CMON **Mordred** című stratégiai játéka: az ICv2 beszámolója és az Asmodee amerikai webáruháza szerint az alapjáték és az **Old Enemies** kiegészítő 2027. január 22-én jelenik meg. Az alapjáték ajánlott ára 119,99, a kiegészítőé 64,99 dollár.
