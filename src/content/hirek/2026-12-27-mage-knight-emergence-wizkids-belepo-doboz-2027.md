@@ -1,19 +1,20 @@
 ---
 egyeztetes: []
-youtube: ""
+youtube: ''
 image: /images/uploads/Mage Knight Emergence.jpg
-imageAlt: ""
-imageCredit: "Kép: WizKids"
-imageSuggestion: "Hivatalos termékkép a WizKids webáruházából: https://shop.wizkids.com/cdn/shop/files/mage-knight-emergence-solicit-images-01_1024x1024.jpg?v=1782248222 (a kiadó szerint a képek még nem véglegesek) – javasolt forrásmegjelölés: Kép: WizKids"
+imageAlt: ''
+imageCredit: 'Kép: WizKids'
+imageSuggestion: 'Hivatalos termékkép a WizKids webáruházából: https://shop.wizkids.com/cdn/shop/files/mage-knight-emergence-solicit-images-01_1024x1024.jpg?v=1782248222 (a kiadó szerint a képek még nem véglegesek) – javasolt forrásmegjelölés: Kép: WizKids'
 status: 👀 főszerkesztőre vár
 title: Könnyebb belépő a Mage Knight világába. 2027 második negyedévében érkezik az Emergence
 description: A WizKids önálló, kétszemélyes alapdobozzal próbálja megnyitni Vlaada Chvátil hírhedten összetett kalandjátékát az új játékosok előtt. A szabályok nem változnak, csak a tanulási út lesz fokozatosabb.
-megkeresendo: ""
-megkeresesAllapot: ""
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 29. 12:55
 approvedBy: Horányi Zsolt · 2026. 12. 29. 12:55
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 date: 2026-12-27T19:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -23,18 +24,18 @@ tags:
   - Mage Knight
   - Vlaada Chvátil
 jatekok:
-  - "Mage Knight: Emergence – The Portal to Power #466042"
+  - 'Mage Knight: Emergence – The Portal to Power #466042'
   - Mage Knight Board Game
 magyarCimek: |-
   Mage Knight: Emergence – The Portal to Power: a BGG szerint nincs magyar kiadása (BGG #466042)
   Mage Knight Board Game: a BGG szerint nincs magyar kiadása (BGG #96848)
 sources:
-  - name: "WizKids – Mage Knight: Emergence – The Portal to Power (termékoldal)"
+  - name: 'WizKids – Mage Knight: Emergence – The Portal to Power (termékoldal)'
     url: https://shop.wizkids.com/products/mage-knight-emergence-the-portal-to-power
-  - name: "Brettspiel-News.de – Mage Knight: Emergence soll 2027 den Einstieg erleichtern, die Regeln bleiben gleich"
+  - name: 'Brettspiel-News.de – Mage Knight: Emergence soll 2027 den Einstieg erleichtern, die Regeln bleiben gleich'
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16785-mage-knight-emergence-soll-2027-den-einstieg-erleichtern-die-regeln-bleiben-gleich
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 ---
@@ -51,4 +52,4 @@ A játék egy-két játékosra szól, és két új hőst hoz, Darraz Firerock t�
 
 Nem minden visszajelzés lelkes. A Brettspiel-News.de szerint a régi rajongók egy része a kártyák új betűtípusát kifogásolja, a BoardGameGeeken külön fórumtéma kéri a régi visszaállítását. A kiadó a termékoldalon jelzi, hogy a megjelenési idő és a képek még változhatnak.
 
-A Mage Knight magyar kiadásáról nem tudunk, és az Emergence magyar megjelenéséről sincs hír.
+A Mage Knight magyar kiadását a Delta Vision gondozza, de az Emergence magyar megjelenéséről nincs hír.
