@@ -1,20 +1,19 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/The Isle of Penguins.jpg
-imageAlt: ''
-imageCredit: 'Kép: The City of Games'
-imageSuggestion: 'Hivatalos kép a kiadó saját Kickstarter-kampányoldalán (https://www.kickstarter.com/projects/tcokgame/the-isle-of-penguins) – a futás során az oldal nem volt megnyitható, a szerkesztő ott ellenőrizze a dobozképet. Javasolt forrásmegjelölés: Kép: The City of Games'
-status: ⏳ tervezet
+imageAlt: ""
+imageCredit: "Kép: The City of Games"
+imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán (https://www.kickstarter.com/projects/tcokgame/the-isle-of-penguins) – a futás során az oldal nem volt megnyitható, a szerkesztő ott ellenőrizze a dobozképet. Javasolt forrásmegjelölés: Kép: The City of Games"
+status: 👀 főszerkesztőre vár
 title: Jövő nyáron érkezik az Isle of Penguins, az Isle of Cats gyorsabb „testvérjátéka”
 description: Frank West és a The City of Games 2027 júniusára tervezi a Kickstarteren több mint 400 ezer fontot gyűjtött Isle of Penguins szállítását. A bolti angol kiadás június végén jöhet.
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 29. 07:01
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 29. 14:22
+approvedBy: Horányi Zsolt · 2026. 12. 29. 14:22
+chiefApprovedBy: ""
 date: 2026-12-29T10:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,13 +23,13 @@ tags:
   - The City of Games
   - Frank West
 jatekok:
-  - 'The Isle of Penguins #471578'
+  - "The Isle of Penguins #471578"
   - The Isle of Cats
 magyarCimek: |-
   The Isle of Penguins: a BGG szerint nincs magyar kiadása (BGG #471578)
   The Isle of Cats → Macskák szigete (Gémklub, 2020; BGG #281259)
 sources:
-  - name: 'Brettspiel-News.de – The Isle of Penguins: Frank West verlegt das Puzzle vom Plättchen aufs Floß, Auslieferung für Juni 2027 geplant'
+  - name: "Brettspiel-News.de – The Isle of Penguins: Frank West verlegt das Puzzle vom Plättchen aufs Floß, Auslieferung für Juni 2027 geplant"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16799-the-isle-of-penguins-frank-west-verlegt-das-puzzle-vom-pl-ttchen-aufs-flo-auslieferung-f-r-juni-2027
   - name: BoardGameWire – Million-play analysis inspires streamlined Isle of Cats successor, as game’s sales pass 250,000
     url: https://boardgamewire.com/index.php/2026/06/03/million-play-analysis-inspires-streamlined-isle-of-cats-successor-as-games-sales-pass-250000/
