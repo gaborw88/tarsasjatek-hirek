@@ -1,10 +1,20 @@
 ---
-published: false
-approved: false
-chiefApproved: false
+egyeztetes: []
+youtube: ''
+image: ''
+imageAlt: ''
+imageCredit: ''
+imageSuggestion: 'Iparági hír, termékhez kötött hivatalos sajtóképet nem találtunk (a Bushiroad angol nyelvű bejelentő oldala nem volt megnyitható). Ha kell kép: a Bushiroad hivatalos logója a cég oldaláról (https://en.bushiroad.com/), javasolt forrásmegjelölés: Kép: Bushiroad. Kép nélkül is rendben van.'
 status: ⏳ tervezet
 title: A világ öt legnagyobb kártyajáték-kiadója közé törne a Bushiroad – évente új gyűjtögetős kártyajátékot és globális versenyrendszert ígér
-description: "A japán Bushiroad két és fél év alatt csaknem megduplázná kártyajátékos bevételét: 2027-től minden évben egy új, világszerte egyszerre induló gyűjtögetős kártyajátékot adna ki, és Cardverse néven közös nemzetközi versenyrendszert indít."
+description: A japán Bushiroad két és fél év alatt csaknem megduplázná kártyajátékos bevételét. 2027-től minden évben egy új, világszerte egyszerre induló gyűjtögetős kártyajátékot adna ki, és Cardverse néven közös nemzetközi versenyrendszert indít.
+megkeresendo: ''
+megkeresesAllapot: ''
+published: false
+publishedAt: ''
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 06:58
+approvedBy: ''
+chiefApprovedBy: ''
 date: 2026-12-30T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -16,21 +26,19 @@ jatekok:
   - Palworld Official Card Game
   - Cardfight!! Vanguard
   - Weiß Schwarz
-imageSuggestion: "Iparági hír, termékhez kötött hivatalos sajtóképet nem találtunk (a Bushiroad angol nyelvű bejelentő oldala nem volt megnyitható). Ha kell kép: a Bushiroad hivatalos logója a cég oldaláról (https://en.bushiroad.com/), javasolt forrásmegjelölés: Kép: Bushiroad. Kép nélkül is rendben van."
-megkeresendo: ""
-megkeresesAllapot: ""
+magyarCimek: |-
+  Palworld Official Card Game: a BGG szerint nincs magyar kiadása (BGG #475423)
+  Cardfight!! Vanguard: a BGG szerint nincs magyar kiadása (BGG #96765)
+  Weiß Schwarz: a BGG szerint nincs magyar kiadása (BGG #59576)
 sources:
   - name: ICv2 – Bushiroad Outlines Aggressive TCG Growth Strategy (Milton Griepp)
     url: https://icv2.com/articles/news/view/64173/bushiroad-outlines-aggressive-tcg-growth-strategy
   - name: Cards Realm – Bushiroad targets global TCG top 5 with international expansion
     url: https://cardsrealm.com/en-us/articles/bushiroad-targets-global-tcg-top-5-with-international-expansion
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 06:58
-approvedBy: ""
-chiefApprovedBy: ""
-magyarCimek: |-
-  Palworld Official Card Game: a BGG szerint nincs magyar kiadása (BGG #475423)
-  Cardfight!! Vanguard: a BGG szerint nincs magyar kiadása (BGG #96765)
-  Weiß Schwarz: a BGG szerint nincs magyar kiadása (BGG #59576)
+approved: false
+chiefApproved: false
+azonnal: false
+focim: false
 ---
 
 A japán **Bushiroad** – többek között a Cardfight!! Vanguard és a Weiß Schwarz kiadója – nyilvánosságra hozta a gyűjtögetős kártyajátékokra (TCG) vonatkozó, 2027 januárjától 2029 júniusáig tartó tervét. A cél, hogy nagyjából két és fél év alatt a cég a világ öt legnagyobb kártyajáték-kiadója közé kerüljön.
