@@ -2,20 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Kártyajátékként tér vissza a bazárba az Istanbul – márciusban jön Rüdiger Dorn új változata"
+status: ⏳ tervezet
+title: Kártyajátékként tér vissza a bazárba az Istanbul – márciusban jön Rüdiger Dorn új változata
 description: "A Pegasus Spiele 2027 márciusára ígéri az Istanbul: Das Kartenspielt, a Kennerspiel des Jahres-díjas Istanbul 20–40 perces kártyás változatát. A kiadó ajánlott ára 19,99 euró."
 date: 2026-12-30T13:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Pegasus Spiele", "Rüdiger Dorn", "Kártyajátékok"]
-jatekok: ["Istanbul: Das Kartenspiel", "Istanbul #148949", "Istanbul: The Dice Game #235488", "Istanbul: Choose & Write #379037"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Pegasus Spiele
+  - Rüdiger Dorn
+  - Kártyajátékok
+jatekok:
+  - "Istanbul: Das Kartenspiel"
+  - "Istanbul #148949"
+  - "Istanbul: The Dice Game #235488"
+  - "Istanbul: Choose & Write #379037"
 imageSuggestion: "Hivatalos sajtókép: https://cdn.pegasus.de/public/media/2e/44/97/1798617683/4250231749131.png?ts=1798617683 (dobozkép a Pegasus Spiele termékoldaláról: https://pegasus.de/en/Istanbul-Das-Kartenspiel-deutsch-englisch/55112G) – javasolt forrásmegjelölés: Kép: Pegasus Spiele"
 sources:
-  - name: "Pegasus Spiele – Istanbul – Das Kartenspiel (termékoldal)"
-    url: "https://pegasus.de/en/Istanbul-Das-Kartenspiel-deutsch-englisch/55112G"
-  - name: "Board Game Beat (W. Eric Martin) – Return to Istanbul to Collect More Rubies"
-    url: "https://www.wericmartin.com/return-to-istanbul-to-collect-more-rubies/"
+  - name: Pegasus Spiele – Istanbul – Das Kartenspiel (termékoldal)
+    url: https://pegasus.de/en/Istanbul-Das-Kartenspiel-deutsch-englisch/55112G
+  - name: Board Game Beat (W. Eric Martin) – Return to Istanbul to Collect More Rubies
+    url: https://www.wericmartin.com/return-to-istanbul-to-collect-more-rubies/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 11:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Újabb taggal bővül a 2014-ben Kennerspiel des Jahres-díjat nyert Istanbul családja. A német Pegasus Spiele 2027 márciusára ígéri az **Istanbul: Das Kartenspiel** című kártyajátékot, amelyet ezúttal is az eredeti játék szerzője, [Rüdiger Dorn](/hirek/2026-12-16-the-gang-rivals-kosmos-ubongo-3d-alpaka-tours-2027-februar/) tervezett. A doboz kétnyelvű, német és angol szabállyal érkezik.
