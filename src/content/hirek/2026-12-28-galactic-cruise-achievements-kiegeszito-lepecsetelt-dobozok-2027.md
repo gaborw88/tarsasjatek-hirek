@@ -6,7 +6,7 @@ imageAlt: ''
 imageCredit: 'Kép: Kinson Key Games.'
 imageSuggestion: 'Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/kinsonkeygames/galactic-cruise-achievements-expansion-and-reprint – javasolt forrásmegjelölés: Kép: Kinson Key Games. A német kiadás dobozképe a PD-Verlag termékoldalán lehet (nem tudtam megnyitni).'
 status: 👀 főszerkesztőre vár
-title: Lepecsételt dobozokkal érkezik a Galactic Cruise új kiegészítője – szállítás 2027 elején
+title: Legacy-szerű elemekkel érkezik a Galactic Cruise új kiegészítője – szállítás 2027 elején
 description: A Kinson Key Games Achievements kiegészítője tizenkét mérföldkővel és felnyitható dobozokkal bővíti az űrturizmusról szóló eurojátékot. A konténerek úton vannak, az angol kiadás márciustól érhet Európába.
 megkeresendo: ''
 megkeresesAllapot: ''
@@ -45,7 +45,7 @@ Hamarosan megérkezik a **Galactic Cruise** első nagy, „felbontós” kiegés
 
 ## Tizenkét mérföldkő, tizenhat doboz
 
-A T. K. King, Dennis Northcott és Koltin Thompson tervezte, Ian O'Toole illusztrálta űrturizmus-témájú eurojáték a [Deutscher Spiele Preis 2026](/hirek/2026-11-02-deutscher-spiele-preis-2026-sanctuary/) harmadik helyezettje lett. Az új kiegészítőben tizenkét mérföldkő teljesíthető tetszőleges sorrendben. Aki egyet elér, beírja a nevét és a dátumot, majd kinyit egy lepecsételt dobozt, amelynek tartalma ettől kezdve mindenkire érvényes. A kiadó szerint új pilótafülkék, titkos célok és karakterek rejlenek bennük. A mérföldkövek nehezebb változata további dobozokat nyit. A Brettspiel-News.de összesítése szerint összesen tizenhat doboz van.
+A T. K. King, Dennis Northcott és Koltin Thompson tervezte, Ian O'Toole illusztrálta űrturizmus-témájú eurojáték a [Deutscher Spiele Preis 2026](/hirek/2026-11-02-deutscher-spiele-preis-2026-sanctuary/) harmadik helyezettje lett. Az új kiegészítőben tizenkét mérföldkő teljesíthető tetszőleges sorrendben. Aki egyet elér, beírja a nevét és a dátumot, majd kinyit egy dobozt, amelynek tartalma ettől kezdve mindenkire érvényes. A kiadó szerint új pilótafülkék, titkos célok és karakterek rejlenek bennük. A mérföldkövek nehezebb változata további dobozokat nyit. A Brettspiel-News.de összesítése szerint összesen tizenhat doboz van.
 
 A kiegészítő ennek ellenére **nem legacy-játék,** nincs folytatólagos történet, csak néhány matricát érint a játék, és a doboz teljesen visszaállítható. Egyedül is játszható, a játékosszám 1–4.
 
