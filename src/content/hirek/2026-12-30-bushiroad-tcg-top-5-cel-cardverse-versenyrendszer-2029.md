@@ -1,9 +1,9 @@
 ---
 egyeztetes: []
 youtube: ''
-image: ''
+image: /images/uploads/Bushiroad logo.jpg
 imageAlt: ''
-imageCredit: ''
+imageCredit: 'Kép: Bushiroad'
 imageSuggestion: 'Iparági hír, termékhez kötött hivatalos sajtóképet nem találtunk (a Bushiroad angol nyelvű bejelentő oldala nem volt megnyitható). Ha kell kép: a Bushiroad hivatalos logója a cég oldaláról (https://en.bushiroad.com/), javasolt forrásmegjelölés: Kép: Bushiroad. Kép nélkül is rendben van.'
 status: ⏳ tervezet
 title: A világ öt legnagyobb kártyajáték-kiadója közé törne a Bushiroad – évente új gyűjtögetős kártyajátékot és globális versenyrendszert ígér
@@ -35,7 +35,7 @@ sources:
     url: https://icv2.com/articles/news/view/64173/bushiroad-outlines-aggressive-tcg-growth-strategy
   - name: Cards Realm – Bushiroad targets global TCG top 5 with international expansion
     url: https://cardsrealm.com/en-us/articles/bushiroad-targets-global-tcg-top-5-with-international-expansion
-approved: false
+approved: true
 chiefApproved: false
 azonnal: false
 focim: false
