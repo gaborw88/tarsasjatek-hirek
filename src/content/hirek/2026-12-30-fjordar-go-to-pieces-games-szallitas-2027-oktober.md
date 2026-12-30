@@ -2,20 +2,28 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Öt év után célba ér a norvég polgárháborús Fjordar – 2027 októberére ígérik a szállítást"
-description: "A 2021-ben félbehagyott, majd 2026-ban sikeresen újraindított Fjordar kampány kiadója, a bergeni Go To Pieces Games friss menetrendje szerint 2027 októberében kapják meg a játékot a támogatók; német nyelvi csomag is készül."
+status: ⏳ tervezet
+title: Öt év után célba ér a norvég polgárháborús Fjordar – 2027 októberére ígérik a szállítást
+description: A 2021-ben félbehagyott, majd 2026-ban sikeresen újraindított Fjordar kampány kiadója, a bergeni Go To Pieces Games friss menetrendje szerint 2027 októberében kapják meg a játékot a támogatók; német nyelvi csomag is készül.
 date: 2026-12-30T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Go To Pieces Games", "Fjordar", "Megjelenések"]
-jatekok: ["Fjordar #292707"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Go To Pieces Games
+  - Fjordar
+  - Megjelenések
+jatekok:
+  - "Fjordar #292707"
 imageSuggestion: "A futás során nem találtam megnyitható, hivatalos sajtóképet: a kiadó saját kampányoldala (https://www.kickstarter.com/projects/gotopiecesgames/fjordar2026) nem volt elérhető. A szerkesztő ott ellenőrizze a kiadó által feltöltött doboz- vagy kampányképet – javasolt forrásmegjelölés: Kép: Go To Pieces Games. Kép nélkül is rendben van."
 sources:
-  - name: "Brettspiel-News.de – Fjordar soll im Oktober 2027 an Unterstützende gehen, deutsches Sprachpaket geplant"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16793-fjordar-soll-im-oktober-2027-an-unterst-tzende-gehen-deutsches-sprachpaket-geplant"
-  - name: "Zatu – Fjordar Arrives on Kickstarter"
-    url: "https://zatu.com/blogs/news/fjordar-arrives-on-kickstarter"
+  - name: Brettspiel-News.de – Fjordar soll im Oktober 2027 an Unterstützende gehen, deutsches Sprachpaket geplant
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16793-fjordar-soll-im-oktober-2027-an-unterst-tzende-gehen-deutsches-sprachpaket-geplant
+  - name: Zatu – Fjordar Arrives on Kickstarter
+    url: https://zatu.com/blogs/news/fjordar-arrives-on-kickstarter
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 15:03
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A norvég **Go To Pieces Games** december 14-i állapotjelentése szerint 2027 októberében indulhat a **Fjordar** kiszállítása a támogatóknak. A bergeni kiadó stratégiai játékáért hosszú ideje várnak a rajongók: első közösségi finanszírozási kampánya még 2021-ben elakadt.
