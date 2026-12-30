@@ -1,20 +1,19 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/Bushiroad logo.jpg
-imageAlt: ''
-imageCredit: 'Kép: Bushiroad'
-imageSuggestion: 'Iparági hír, termékhez kötött hivatalos sajtóképet nem találtunk (a Bushiroad angol nyelvű bejelentő oldala nem volt megnyitható). Ha kell kép: a Bushiroad hivatalos logója a cég oldaláról (https://en.bushiroad.com/), javasolt forrásmegjelölés: Kép: Bushiroad. Kép nélkül is rendben van.'
-status: ⏳ tervezet
+imageAlt: ""
+imageCredit: "Kép: Bushiroad"
+imageSuggestion: "Iparági hír, termékhez kötött hivatalos sajtóképet nem találtunk (a Bushiroad angol nyelvű bejelentő oldala nem volt megnyitható). Ha kell kép: a Bushiroad hivatalos logója a cég oldaláról (https://en.bushiroad.com/), javasolt forrásmegjelölés: Kép: Bushiroad. Kép nélkül is rendben van."
+status: 👀 főszerkesztőre vár
 title: A világ öt legnagyobb kártyajáték-kiadója közé törne a Bushiroad – évente új gyűjtögetős kártyajátékot és globális versenyrendszert ígér
 description: A japán Bushiroad két és fél év alatt csaknem megduplázná kártyajátékos bevételét. 2027-től minden évben egy új, világszerte egyszerre induló gyűjtögetős kártyajátékot adna ki, és Cardverse néven közös nemzetközi versenyrendszert indít.
-megkeresendo: ''
-megkeresesAllapot: ''
+megkeresendo: ""
+megkeresesAllapot: ""
 published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 06:58
-approvedBy: ''
-chiefApprovedBy: ''
+lastEditedBy: Horányi Zsolt · 2026. 12. 30. 21:43
+approvedBy: Horányi Zsolt · 2026. 12. 30. 21:43
+chiefApprovedBy: ""
 date: 2026-12-30T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség

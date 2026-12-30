@@ -2,22 +2,34 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Hímzés a játékasztalon: januárban érkezik Alexander Pfister és Jordy Adan kártyajátéka, a Fadenfroh"
-description: "A Pandasaurus Games az osztrák 1 More Time Games-zel közösen január 22-én hozza el Észak-Amerikába a Fadenfroh című, hímzéses témájú kártyajátékot, amelyet a Great Western Trail és a Cartographers tervezője közösen jegyez."
+description: A Pandasaurus Games az osztrák 1 More Time Games-zel közösen január 22-én hozza el Észak-Amerikába a Fadenfroh című, hímzéses témájú kártyajátékot, amelyet a Great Western Trail és a Cartographers tervezője közösen jegyez.
 date: 2026-12-30T23:30:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Pandasaurus Games", "1 More Time Games", "Alexander Pfister", "Kártyajáték"]
-jatekok: ["Fadenfroh", "Great Western Trail", "Cartographers"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Pandasaurus Games
+  - 1 More Time Games
+  - Alexander Pfister
+  - Kártyajáték
+jatekok:
+  - Fadenfroh
+  - Great Western Trail
+  - Cartographers
 sources:
-  - name: "ICv2 – Pandasaurus Stitches Up 'Fadenfroh'"
-    url: "https://icv2.com/articles/news/view/64186/pandasaurus-stitches-up-fadenfroh"
+  - name: ICv2 – Pandasaurus Stitches Up 'Fadenfroh'
+    url: https://icv2.com/articles/news/view/64186/pandasaurus-stitches-up-fadenfroh
   - name: "Backseat Gamer – Fadenfroh: Alexander Pfister's Cosy Embroidery Card Game Is Out"
-    url: "https://www.backseatgamer.com/news/fadenfroh-alexander-pfisters-cosy-embroidery-card-game-is-out"
+    url: https://www.backseatgamer.com/news/fadenfroh-alexander-pfisters-cosy-embroidery-card-game-is-out
 imageSuggestion: "Hivatalos sajtókép most nem található: az Asmodee UK termékoldalán nincs dobozkép, a többi talált kép kereskedői vagy hírportáli. Érdemes a Pandasaurus Games vagy az 1 More Time Games termékoldalán dobozképet keresni, vagy képet kérni a kiadótól (javasolt forrásmegjelölés: Kép: Pandasaurus Games). Kép nélkül is rendben van."
 megkeresendo: "Delta Vision (Alexander Pfister Great Western Trail-jének, azaz A nagy western utazásnak a magyar kiadója): tervezik-e vagy érdekli-e őket a Fadenfroh magyar kiadása?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 22:55
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 Két ismert tervező szokatlan témájú közös munkája érkezik a boltokba az új év elején. A Pandasaurus Games az ICv2 december 30-i beszámolója szerint január 22-én adja ki Észak-Amerikában a Fadenfroh című kártyajátékot, amelyet az osztrák 1 More Time Games kiadóval együttműködve hoz piacra. Az ajánlott fogyasztói ár 29,95 dollár.
