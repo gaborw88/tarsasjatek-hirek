@@ -27,6 +27,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 06:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Palworld Official Card Game: a BGG szerint nincs magyar kiadása (BGG #475423)
+  Cardfight!! Vanguard: a BGG szerint nincs magyar kiadása (BGG #96765)
+  Weiß Schwarz: a BGG szerint nincs magyar kiadása (BGG #59576)
 ---
 
 A japán **Bushiroad** – többek között a Cardfight!! Vanguard és a Weiß Schwarz kiadója – nyilvánosságra hozta a gyűjtögetős kártyajátékokra (TCG) vonatkozó, 2027 januárjától 2029 júniusáig tartó tervét. A cél, hogy nagyjából két és fél év alatt a cég a világ öt legnagyobb kártyajáték-kiadója közé kerüljön.
