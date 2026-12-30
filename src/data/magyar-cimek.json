@@ -1357,6 +1357,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-10"
   },
+  "Cartographers": {
+    "id": "263918",
+    "nev": "Cartographers",
+    "tipus": "boardgame",
+    "ev": 2019,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Reflexshop"
+        ],
+        "ev": 2020,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Kartográfusok"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-30"
+  },
   "Cascadia": {
     "id": "295947",
     "nev": "Cascadia",
@@ -2724,6 +2747,18 @@
     "biztos": false,
     "ellenorizve": "2026-12-16"
   },
+  "Fadenfroh": {
+    "id": "475685",
+    "nev": "Fadenfroh",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-30"
+  },
   "Fairytale #439745": {
     "id": "439745",
     "nev": "Fairytale",
@@ -3474,6 +3509,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-15"
+  },
+  "Great Western Trail": {
+    "id": "193738",
+    "nev": "Great Western Trail",
+    "tipus": "boardgame",
+    "ev": 2016,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing",
+          "eggertspiele"
+        ],
+        "ev": 2017,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "A nagy western utazás"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-30"
   },
   "Great Western Trail: Argentina": {
     "id": "364011",

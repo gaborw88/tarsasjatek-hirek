@@ -30,6 +30,10 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 22:55
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Fadenfroh: a BGG szerint nincs magyar kiadása (BGG #475685)
+  Great Western Trail → A nagy western utazás (Delta Vision Publishing, eggertspiele, 2017; BGG #193738)
+  Cartographers → Kartográfusok (Reflexshop, 2020; BGG #263918)
 ---
 
 Két ismert tervező szokatlan témájú közös munkája érkezik a boltokba az új év elején. A Pandasaurus Games az ICv2 december 30-i beszámolója szerint január 22-én adja ki Észak-Amerikában a Fadenfroh című kártyajátékot, amelyet az osztrák 1 More Time Games kiadóval együttműködve hoz piacra. Az ajánlott fogyasztói ár 29,95 dollár.
