@@ -1,19 +1,20 @@
 ---
 egyeztetes: []
-youtube: ""
+youtube: ''
 image: /images/uploads/Galactic Cruise.jpg
-imageAlt: ""
-imageCredit: "Kép: Kinson Key Games."
-imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/kinsonkeygames/galactic-cruise-achievements-expansion-and-reprint – javasolt forrásmegjelölés: Kép: Kinson Key Games. A német kiadás dobozképe a PD-Verlag termékoldalán lehet (nem tudtam megnyitni)."
+imageAlt: ''
+imageCredit: 'Kép: Kinson Key Games.'
+imageSuggestion: 'Hivatalos kép a kiadó saját Kickstarter-kampányoldalán: https://www.kickstarter.com/projects/kinsonkeygames/galactic-cruise-achievements-expansion-and-reprint – javasolt forrásmegjelölés: Kép: Kinson Key Games. A német kiadás dobozképe a PD-Verlag termékoldalán lehet (nem tudtam megnyitni).'
 status: 👀 főszerkesztőre vár
 title: Lepecsételt dobozokkal érkezik a Galactic Cruise új kiegészítője – szállítás 2027 elején
 description: A Kinson Key Games Achievements kiegészítője tizenkét mérföldkővel és felnyitható dobozokkal bővíti az űrturizmusról szóló eurojátékot. A konténerek úton vannak, az angol kiadás márciustól érhet Európába.
-megkeresendo: ""
-megkeresesAllapot: ""
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 29. 13:28
 approvedBy: Horányi Zsolt · 2026. 12. 29. 13:28
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 date: 2026-12-28T10:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -25,22 +26,22 @@ tags:
   - PD-Verlag
 jatekok:
   - Galactic Cruise
-  - "Galactic Cruise: Achievements #443379"
+  - 'Galactic Cruise: Achievements #443379'
 magyarCimek: |-
   Galactic Cruise: a BGG szerint nincs magyar kiadása (BGG #391137)
   Galactic Cruise: Achievements: a BGG szerint nincs magyar kiadása (BGG #443379)
 sources:
-  - name: "Brettspiel-News.de – Galactic Cruise: Meilensteine soll Anfang 2027 verschlossene Schachteln bringen, ganz ohne Legacy"
+  - name: 'Brettspiel-News.de – Galactic Cruise: Meilensteine soll Anfang 2027 verschlossene Schachteln bringen, ganz ohne Legacy'
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16791-galactic-cruise-meilensteine-soll-anfang-2027-verschlossene-schachteln-bringen-ganz-ohne-legacy
-  - name: "Kickstarter – Galactic Cruise: Achievements Expansion & Reprint (Kinson Key Games)"
+  - name: 'Kickstarter – Galactic Cruise: Achievements Expansion & Reprint (Kinson Key Games)'
     url: https://www.kickstarter.com/projects/kinsonkeygames/galactic-cruise-achievements-expansion-and-reprint
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 ---
 
-Hamarosan megérkezik a **Galactic Cruise** első nagy, „felbontós” kiegészítője. A **Galactic Cruise: Achievements** (németül _Meilensteine_) a 2025 őszi Kickstarter-kampányban 7524 támogatótól közel 770 ezer dollárt gyűjtött, és a kiadó december közepi beszámolója szerint a szállítmányok már úton vannak Európa felé.
+Hamarosan megérkezik a **Galactic Cruise** első nagy, „felbontós” kiegészítője. A **Galactic Cruise: Achievements** a 2025 őszi Kickstarter-kampányban 7524 támogatótól közel 770 ezer dollárt gyűjtött, és a kiadó december közepi beszámolója szerint a szállítmányok már úton vannak Európa felé.
 
 ## Tizenkét mérföldkő, tizenhat doboz
 
