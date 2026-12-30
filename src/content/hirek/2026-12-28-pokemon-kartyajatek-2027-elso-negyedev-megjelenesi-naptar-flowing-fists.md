@@ -1,19 +1,20 @@
 ---
 egyeztetes: []
-youtube: ""
+youtube: ''
 image: /images/uploads/Pokemon Flowing Fists.jpg
-imageAlt: ""
-imageCredit: "Kép: The Pokémon Company International."
-imageSuggestion: "A The Pokémon Company hivatalos bejelentésében (https://www.pokemon.com/us/news/the-pokemon-tcg-mega-evolution-flowing-fists-expansion-arrives-february-6-2027) valószínűleg vannak termékképek a Flowing Fists kiegészítőről; a felhasználási jogot a press.pokemon.com sajtóoldalon érdemes ellenőrizni – javasolt forrásmegjelölés: Kép: The Pokémon Company International. Kép nélkül is rendben van."
+imageAlt: ''
+imageCredit: 'Kép: The Pokémon Company International.'
+imageSuggestion: 'A The Pokémon Company hivatalos bejelentésében (https://www.pokemon.com/us/news/the-pokemon-tcg-mega-evolution-flowing-fists-expansion-arrives-february-6-2027) valószínűleg vannak termékképek a Flowing Fists kiegészítőről; a felhasználási jogot a press.pokemon.com sajtóoldalon érdemes ellenőrizni – javasolt forrásmegjelölés: Kép: The Pokémon Company International. Kép nélkül is rendben van.'
 status: 👀 főszerkesztőre vár
-title: "Ezek jönnek 2027 elején a Pokémon kártyajátékhoz: Flowing Fists, Pokémon-napi csomag és Mega Rayquaza-gyűjtemény"
+title: 'Ezek jönnek 2027 elején a Pokémon kártyajátékhoz: Flowing Fists, Pokémon-napi csomag és Mega Rayquaza-gyűjtemény'
 description: Február 6-án érkezik a Mega Evolution—Flowing Fists kiegészítő, az első negyedévben pedig egy sor ajándékcsomag és fémdoboz is megjelenik az angol nyelvű Pokémon kártyajátékhoz.
-megkeresendo: ""
-megkeresesAllapot: ""
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 29. 13:48
 approvedBy: Horányi Zsolt · 2026. 12. 29. 13:48
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 date: 2026-12-28T23:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -23,7 +24,7 @@ tags:
   - Megjelenések
 jatekok:
   - Pokémon Trading Card Game
-magyarCimek: "Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)"
+magyarCimek: 'Pokémon Trading Card Game: a BGG szerint nincs magyar kiadása (BGG #2165)'
 sources:
   - name: ICv2 – 'Pokémon TCG' 2027 Product Release Calendar
     url: https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar
@@ -34,7 +35,7 @@ sources:
   - name: TCGRadar – Pokémon TCG set release calendar 2027
     url: https://tcgradar.eu/guides/pokemon-tcg-set-release-calendar-2027
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 ---
