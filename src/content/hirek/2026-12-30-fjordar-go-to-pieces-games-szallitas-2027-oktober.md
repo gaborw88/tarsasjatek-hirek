@@ -24,6 +24,7 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 15:03
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: "Fjordar: a BGG szerint nincs magyar kiadása (BGG #292707)"
 ---
 
 A norvég **Go To Pieces Games** december 14-i állapotjelentése szerint 2027 októberében indulhat a **Fjordar** kiszállítása a támogatóknak. A bergeni kiadó stratégiai játékáért hosszú ideje várnak a rajongók: első közösségi finanszírozási kampánya még 2021-ben elakadt.

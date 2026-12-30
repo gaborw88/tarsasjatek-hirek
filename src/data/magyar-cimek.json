@@ -2845,6 +2845,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-09"
   },
+  "Fjordar #292707": {
+    "id": "292707",
+    "nev": "Fjordar",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-30"
+  },
   "Flamebound #484103": {
     "id": "484103",
     "nev": "FlameBound",
