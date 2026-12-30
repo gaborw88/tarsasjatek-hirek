@@ -3884,6 +3884,67 @@
     "biztos": true,
     "ellenorizve": "2026-12-20"
   },
+  "Istanbul #148949": {
+    "id": "148949",
+    "nev": "Istanbul",
+    "tipus": "boardgame",
+    "ev": 2014,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Pegasus Spiele",
+          "Piatnik Distribution"
+        ],
+        "ev": 2016,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-30"
+  },
+  "Istanbul: Choose & Write #379037": {
+    "id": "379037",
+    "nev": "Istanbul: Choose & Write",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-30"
+  },
+  "Istanbul: Das Kartenspiel": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-30"
+  },
+  "Istanbul: The Dice Game #235488": {
+    "id": "235488",
+    "nev": "Istanbul: The Dice Game",
+    "tipus": "boardgame",
+    "ev": 2017,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Piatnik Distribution"
+        ],
+        "ev": 2017,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Istanbul kockajáték"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-30"
+  },
   "It's a Wonderful World": {
     "id": "271324",
     "nev": "It&#039;s a Wonderful World",

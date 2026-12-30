@@ -27,6 +27,11 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 30. 11:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Istanbul: Das Kartenspiel: nem található a BGG-n – nézd meg kézzel
+  Istanbul → VAN MAGYAR KIADÁS (Pegasus Spiele, Piatnik Distribution, 2016), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #148949)
+  Istanbul: The Dice Game → Istanbul kockajáték (Piatnik Distribution, 2017; BGG #235488)
+  Istanbul: Choose & Write: a BGG szerint nincs magyar kiadása (BGG #379037)
 ---
 
 Újabb taggal bővül a 2014-ben Kennerspiel des Jahres-díjat nyert Istanbul családja. A német Pegasus Spiele 2027 márciusára ígéri az **Istanbul: Das Kartenspiel** című kártyajátékot, amelyet ezúttal is az eredeti játék szerzője, [Rüdiger Dorn](/hirek/2026-12-16-the-gang-rivals-kosmos-ubongo-3d-alpaka-tours-2027-februar/) tervezett. A doboz kétnyelvű, német és angol szabállyal érkezik.
