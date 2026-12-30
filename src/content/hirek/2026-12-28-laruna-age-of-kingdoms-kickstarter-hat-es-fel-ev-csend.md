@@ -1,19 +1,20 @@
 ---
 egyeztetes: []
-youtube: ""
-image: ""
-imageAlt: ""
-imageCredit: ""
+youtube: ''
+image: ''
+imageAlt: ''
+imageCredit: ''
 imageSuggestion: A hír egy kudarcba fulladt kampányról szól, ezért a játék promóciós képét nem javaslom (az a játék reklámjának hatna), a kiadó honlapja pedig már nem elérhető. Kép nélkül is rendben van.
 status: 👀 főszerkesztőre vár
-title: "116 ezer dollár, hat és fél év csend. A Laruna: Age of Kingdoms máig nem jutott el a támogatókhoz"
+title: '116 ezer dollár, hat és fél év csend. A Laruna: Age of Kingdoms máig nem jutott el a támogatókhoz'
 description: Az amerikai ODAM Publishing 2018-ban a célösszeg közel négyszeresét gyűjtötte a Kickstarteren egy fantasy-stratégiai játékra, de a játék sosem készült el, a kiadó 2020 júniusa óta hallgat – a BackerKit-bolt viszont ma is árulja.
-megkeresendo: ""
-megkeresesAllapot: ""
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 28. 21:47
 approvedBy: Horányi Zsolt · 2026. 12. 28. 21:47
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 date: 2026-12-28T19:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -22,17 +23,17 @@ tags:
   - Közösségi finanszírozás
   - Kickstarter
 jatekok:
-  - "Laruna: Age of Kingdoms #235094"
-magyarCimek: "Laruna: Age of Kingdoms: a BGG szerint nincs magyar kiadása (BGG #235094)"
+  - 'Laruna: Age of Kingdoms #235094'
+magyarCimek: 'Laruna: Age of Kingdoms: a BGG szerint nincs magyar kiadása (BGG #235094)'
 sources:
-  - name: "Brettspiel-News.de – Daniel Krause: Crowdfunding-Horror: Laruna: Age of Kingdoms – 116.338 Dollar eingesammelt, seit sechseinhalb Jahren Schweigen"
+  - name: 'Brettspiel-News.de – Daniel Krause: Crowdfunding-Horror: Laruna: Age of Kingdoms – 116.338 Dollar eingesammelt, seit sechseinhalb Jahren Schweigen'
     url: https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16778-crowdfunding-horror-laruna-age-of-kingdoms-116-338-dollar-eingesammelt-seit-sechseinhalb-jahren-schw
-  - name: "BackerKit – Laruna: Age of Kingdoms (előrendelési bolt)"
+  - name: 'BackerKit – Laruna: Age of Kingdoms (előrendelési bolt)'
     url: https://laok.backerkit.com/preorders
-  - name: "BackerKit – Laruna: Age of Kingdoms: projektfrissítések"
+  - name: 'BackerKit – Laruna: Age of Kingdoms: projektfrissítések'
     url: https://laok.backerkit.com/hosted_preorders/project_updates
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 ---
