@@ -38,6 +38,18 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 31. 06:57
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Finspan: Lakes & Rivers: a BGG szerint nincs magyar kiadása (BGG #486321)
+  Wingspan: New Bird Bundle 2: a BGG szerint nincs magyar kiadása (BGG #486322)
+  Cavernous: a BGG szerint nincs magyar kiadása (BGG #486329)
+  Wyrmspan Pocket: a BGG szerint nincs magyar kiadása (BGG #486496)
+  Finspan → Mélytáv (Delta Vision Publishing, 2025; BGG #436126)
+  Wingspan → Fesztáv (Delta Vision Publishing, Stonemaier Games, 2019; BGG #266192)
+  Wyrmspan → Reptáv (Delta Vision Publishing, 2024; BGG #410201)
+  Wingspan Pocket: a BGG szerint nincs magyar kiadása (BGG #473508)
+  Scythe → VAN MAGYAR KIADÁS (Delta Vision Publishing, 2017), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #169786)
+  Origin Story → Eredettörténet (Delta Vision Publishing, 2026; BGG #454909)
+  Tideward: a BGG szerint nincs magyar kiadása (BGG #480912)
 ---
 
 A Stonemaier Games [évzáró bejegyzésében](/hirek/2026-12-25-stonemaier-2026-kiserletek-zsebfesztav-400-ezer-peldany/) még csak beharangozta, hogy a következő napokban mutatja be 2027-es terveit – december 30-án Jamey Stegmaier egy élő közvetítésben meg is tette. A bejelentésekről W. Eric Martin számolt be a Board Game Beat oldalon, a megjelenési célidőket pedig a kiadó hírlevél-oldalán található, december 30-án frissített projekttáblázat is rögzíti.

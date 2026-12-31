@@ -937,7 +937,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Bomb Busters": {
     "id": "413246",
@@ -1097,7 +1097,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Café Global #462717": {
     "id": "462717",
@@ -1598,6 +1598,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-28"
   },
+  "Cavernous #486329": {
+    "id": "486329",
+    "nev": "Cavernous",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
   "Chang'an #351849": {
     "id": "351849",
     "nev": "Chang&#039;an",
@@ -1636,7 +1648,7 @@
   },
   "Chocobo's Scout Frenzy": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Civolution #400602": {
     "id": "400602",
@@ -2061,7 +2073,7 @@
   },
   "Cyberpunk TCG": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Daggerheart": {
     "hiba": "nincs találat",
@@ -2880,6 +2892,41 @@
     "biztos": true,
     "ellenorizve": "2026-12-09"
   },
+  "Finspan": {
+    "id": "436126",
+    "nev": "Finspan",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Mélytáv"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
+  "Finspan: Lakes & Rivers #486321": {
+    "id": "486321",
+    "nev": "Finspan: Lakes & Rivers",
+    "tipus": "boardgameexpansion",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
   "Fjordar #292707": {
     "id": "292707",
     "nev": "Fjordar",
@@ -2902,7 +2949,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "FlameBound #484103": {
     "id": "484103",
@@ -3008,7 +3055,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Flamecraft Party #484105": {
     "id": "484105",
@@ -3020,7 +3067,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Flames of War": {
     "id": "462770",
@@ -3234,7 +3281,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Fourth Wing: Formations": {
     "id": "483961",
@@ -3282,7 +3329,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Fromage": {
     "id": "384213",
@@ -3294,7 +3341,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Fruit Fight": {
     "id": "339214",
@@ -3306,7 +3353,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Galactic Cruise": {
     "id": "391137",
@@ -3681,7 +3728,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Harmonies": {
     "id": "414317",
@@ -3825,7 +3872,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Hovercraft": {
     "id": "466896",
@@ -4558,7 +4605,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Magic: The Gathering #463": {
     "id": "463",
@@ -4637,7 +4684,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Magical Athlete: Second Wind #482837": {
     "id": "482837",
@@ -4883,7 +4930,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Moonrakers": {
     "id": "270239",
@@ -4980,7 +5027,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Namiji #275215": {
     "id": "275215",
@@ -5210,6 +5257,29 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-01"
+  },
+  "Origin Story": {
+    "id": "454909",
+    "nev": "Origin Story",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2026,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Eredettörténet"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
   },
   "Origins of Light: A Final Fantasy Board Game #479062": {
     "id": "479062",
@@ -5487,7 +5557,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Pokémon Trading Card Game #2165": {
     "id": "2165",
@@ -5637,7 +5707,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Rage of the Feathered Serpent": {
     "id": "472846",
@@ -5677,7 +5747,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "ReBoot: The Roleplaying Game": {
     "hiba": "nincs találat",
@@ -5990,6 +6060,27 @@
     "biztos": true,
     "ellenorizve": "2026-12-15"
   },
+  "Scythe": {
+    "id": "169786",
+    "nev": "Scythe",
+    "tipus": "boardgame",
+    "ev": 2016,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2017,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
   "Shackleton Base: A Journey to the Moon #408180": {
     "id": "408180",
     "nev": "Shackleton Base: A Journey to the Moon",
@@ -6134,7 +6225,7 @@
   },
   "Starfaring": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Stationfall #316624": {
     "id": "316624",
@@ -6162,7 +6253,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Stormbringer #37800": {
     "id": "37800",
@@ -6331,7 +6422,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Tea & Rum": {
     "id": "462017",
@@ -6636,7 +6727,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "The Old King's Crown #357873": {
     "id": "357873",
@@ -6889,7 +6980,19 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
+  },
+  "Tideward": {
+    "id": "480912",
+    "nev": "Tideward",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
   },
   "Tikal": {
     "id": "54",
@@ -7030,7 +7133,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Tokaido Duo #363183": {
     "id": "363183",
@@ -7119,7 +7222,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Trio": {
     "id": "352515",
@@ -7151,7 +7254,7 @@
   },
   "Tunnels & Trolls": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Turnip28": {
     "id": "382138",
@@ -7448,7 +7551,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-10"
+    "ellenorizve": "2026-12-31"
   },
   "Whistlewood Express": {
     "id": "455984",
@@ -7592,6 +7695,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-25"
   },
+  "Wingspan: New Bird Bundle 2 #486322": {
+    "id": "486322",
+    "nev": "Wingspan: New Bird Bundle 2",
+    "tipus": "boardgameexpansion",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
   "Wonderland's War #227935": {
     "id": "227935",
     "nev": "Wonderland&#039;s War",
@@ -7672,6 +7787,41 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-19"
+  },
+  "Wyrmspan #410201": {
+    "id": "410201",
+    "nev": "Wyrmspan",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Delta Vision Publishing"
+        ],
+        "ev": 2024,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Reptáv"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
+  "Wyrmspan Pocket #486496": {
+    "id": "486496",
+    "nev": "Wyrmspan Pocket",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
   },
   "Yonder": {
     "id": "397005",
