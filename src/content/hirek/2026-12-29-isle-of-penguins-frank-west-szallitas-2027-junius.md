@@ -35,7 +35,7 @@ sources:
   - name: BoardGameWire – Million-play analysis inspires streamlined Isle of Cats successor, as game’s sales pass 250,000
     url: https://boardgamewire.com/index.php/2026/06/03/million-play-analysis-inspires-streamlined-isle-of-cats-successor-as-games-sales-pass-250000/
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 ---
