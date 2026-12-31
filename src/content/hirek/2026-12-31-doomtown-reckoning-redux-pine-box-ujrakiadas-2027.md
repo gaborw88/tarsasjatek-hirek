@@ -2,20 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Tíz év után újra kiadják a Doomtown első kiegészítőjét – 2027-ben jön a Reckoning Redux"
+status: ⏳ tervezet
+title: Tíz év után újra kiadják a Doomtown első kiegészítőjét – 2027-ben jön a Reckoning Redux
 description: "A Pine Box Entertainment 2027-ben újra kiadja a There Comes a Reckoning kiegészítőt a Doomtown: Weird West Edition alapjátékhoz igazítva, átdolgozott lapokkal, 39,99 dolláros áron."
 date: 2026-12-31T11:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Pine Box Entertainment", "Doomtown", "Kártyajátékok", "Kiegészítők"]
-jatekok: ["Doomtown: Reloaded", "Doomtown: Weird West Edition", "Doomtown: Reckoning Redux"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Pine Box Entertainment
+  - Doomtown
+  - Kártyajátékok
+  - Kiegészítők
+jatekok:
+  - "Doomtown: Reloaded"
+  - "Doomtown: Weird West Edition"
+  - "Doomtown: Reckoning Redux"
 imageSuggestion: "Hivatalos kiadói kép: https://pineboxentertainment.com/wp-content/uploads/Reckoning_Redux_Cover.jpg (a Pine Box Entertainment bejelentésének borítóképe; a pontos elérési utat a bejelentés oldalán érdemes ellenőrizni) – javasolt forrásmegjelölés: Kép: Pine Box Entertainment"
 sources:
   - name: "Pine Box Entertainment – Doomtown Reckoning Redux: 2027 Reissue"
-    url: "https://pineboxentertainment.com/2026/12/30/doomtown-reckoning-redux-2027-reissue/"
-  - name: "ICv2 – 'Doomtown' Expansion to Get 'Weird Western' Update"
-    url: "https://icv2.com/articles/news/view/64189/doomtown-expansion-get-weird-western-update"
+    url: https://pineboxentertainment.com/2026/12/30/doomtown-reckoning-redux-2027-reissue/
+  - name: ICv2 – 'Doomtown' Expansion to Get 'Weird Western' Update
+    url: https://icv2.com/articles/news/view/64189/doomtown-expansion-get-weird-western-update
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 31. 10:56
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A Pine Box Entertainment december 30-án jelentette be, hogy 2027-ben újra megjelenteti a természetfeletti vadnyugaton játszódó Doomtown kártyajáték első saját kiegészítőjét. A **Doomtown: Reckoning Redux** a csaknem tíz éve bejelentett *There Comes a Reckoning* átdolgozott változata, amelyet a jelenlegi alapjátékhoz, a **Doomtown: Weird West Edition**-höz igazítottak.
