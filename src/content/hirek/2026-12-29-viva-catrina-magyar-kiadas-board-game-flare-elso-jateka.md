@@ -5,7 +5,7 @@ image: /images/uploads/Viva Catrina.jpg
 imageAlt: ""
 imageCredit: "Kép: Board Game Flare"
 imageSuggestion: "Hivatalos sajtókép: https://boardgameflare.hu/wp-content/uploads/2026/08/Cover_Flate_VivaCatrina_hu.png (a magyar kiadás dobozképe a kiadó termékoldaláról) – javasolt forrásmegjelölés: Kép: Board Game Flare"
-status: "🕒 időzítve – megjelenik: 12. 31. 15:59"
+status: ✅ megjelent
 title: Magyarul is kapható a Viva Catrina – megjelent az új hazai kiadó, a Board Game Flare első játéka
 description: A Halottak napja ünnepére épülő, 2–6 fős lapkalehelyezős családi játék magyar kiadása 11 990 forintért rendelhető a kiadó webáruházában.
 megkeresendo: "Board Game Flare (a Viva Catrina magyar kiadója): kapható lesz-e a játék bolti forgalomban is, és milyen további játékok magyar kiadását tervezik 2027-re?"
