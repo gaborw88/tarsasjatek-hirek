@@ -6191,6 +6191,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-13"
   },
+  "Star Trek Ascendancy: The Final Frontier #419708": {
+    "id": "419708",
+    "nev": "Star Trek Ascendancy: The Final Frontier",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
+  "Star Trek: Ascendancy": {
+    "id": "193949",
+    "nev": "Star Trek: Ascendancy",
+    "tipus": "boardgame",
+    "ev": 2016,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
   "Star Trek: Lower Decks Fluxx": {
     "id": "473859",
     "nev": "Star Trek: Lower Decks Fluxx",

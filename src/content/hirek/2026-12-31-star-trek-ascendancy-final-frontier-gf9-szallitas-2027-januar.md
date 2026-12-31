@@ -27,6 +27,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 31. 23:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Star Trek Ascendancy: The Final Frontier: a BGG szerint nincs magyar kiadása (BGG #419708)
+  Star Trek: Ascendancy: a BGG szerint nincs magyar kiadása (BGG #193949)
 ---
 
 Hosszú várakozás végére kerülhet pont: a Gale Force Nine (GF9) december 4-én a Gamefoundon jelentette be, hogy a **Star Trek Ascendancy: The Final Frontier** teljesen legyártva elhagyta a gyárat. A kiadó szerint a támogatók 2027 januárjában kaphatják meg a csomagjaikat.
