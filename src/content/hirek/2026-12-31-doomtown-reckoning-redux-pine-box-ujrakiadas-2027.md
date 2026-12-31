@@ -27,6 +27,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 31. 10:56
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Doomtown: Reloaded: a BGG szerint nincs magyar kiadása (BGG #156714)
+  Doomtown: Weird West Edition: a BGG szerint nincs magyar kiadása (BGG #353782)
+  Doomtown: Reckoning Redux: nem található a BGG-n – nézd meg kézzel
 ---
 
 A Pine Box Entertainment december 30-án jelentette be, hogy 2027-ben újra megjelenteti a természetfeletti vadnyugaton játszódó Doomtown kártyajáték első saját kiegészítőjét. A **Doomtown: Reckoning Redux** a csaknem tíz éve bejelentett *There Comes a Reckoning* átdolgozott változata, amelyet a jelenlegi alapjátékhoz, a **Doomtown: Weird West Edition**-höz igazítottak.

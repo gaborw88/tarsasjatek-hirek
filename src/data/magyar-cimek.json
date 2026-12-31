@@ -2263,6 +2263,34 @@
     "biztos": true,
     "ellenorizve": "2026-12-24"
   },
+  "Doomtown: Reckoning Redux": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2026-12-31"
+  },
+  "Doomtown: Reloaded": {
+    "id": "156714",
+    "nev": "Doomtown: Reloaded",
+    "tipus": "boardgame",
+    "ev": 2014,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
+  "Doomtown: Weird West Edition": {
+    "id": "353782",
+    "nev": "Doomtown: Weird West Edition",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2026-12-31"
+  },
   "Double Check": {
     "id": "482699",
     "nev": "Double Check",
