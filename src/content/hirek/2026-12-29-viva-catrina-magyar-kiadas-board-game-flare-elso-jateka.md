@@ -38,8 +38,7 @@ sources:
 approved: true
 chiefApproved: true
 azonnal: false
-focim: true
-focimKezdete: 2026-12-31T12:05:00.000Z
+focim: false
 ---
 
 Új szereplővel bővült a hazai társasjáték-kiadók köre. A **Board Game Flare** december 8-án jelentette be, hogy megjelent első saját kiadású társasjátéka, a **Viva Catrina** magyar változata. A játék a kiadó webáruházában rendelhető, ára 11 990 forint. Az előrendelők csomagjainak kiküldését a kiadó a bejelentéskor már megkezdte.
