@@ -5,7 +5,7 @@ image: /images/uploads/The Isle of Penguins.jpg
 imageAlt: ""
 imageCredit: "Kép: The City of Games"
 imageSuggestion: "Hivatalos kép a kiadó saját Kickstarter-kampányoldalán (https://www.kickstarter.com/projects/tcokgame/the-isle-of-penguins) – a futás során az oldal nem volt megnyitható, a szerkesztő ott ellenőrizze a dobozképet. Javasolt forrásmegjelölés: Kép: The City of Games"
-status: "🕒 időzítve – megjelenik: 12. 31. 13:59"
+status: ✅ megjelent
 title: Jövő nyáron érkezik az Isle of Penguins, az Isle of Cats gyorsabb „testvérjátéka”
 description: Frank West és a The City of Games 2027 júniusára tervezi a Kickstarteren több mint 400 ezer fontot gyűjtött Isle of Penguins szállítását. A bolti angol kiadás június végén jöhet.
 megkeresendo: ""
