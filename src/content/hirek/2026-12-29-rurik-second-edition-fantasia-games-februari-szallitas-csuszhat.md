@@ -2,18 +2,19 @@
 egyeztetes: []
 youtube: https://www.youtube.com/watch?v=n5Z-f_STPYU
 image: /images/uploads/Rurik 2nd Edition.jpg
-imageAlt: ""
-imageCredit: "Kép: Fantasia Games"
-imageSuggestion: "Hivatalos kép a kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/fantasia-games/rurik-2nd-edition) – a futás során az oldal nem volt megnyitható, a szerkesztő ott ellenőrizze a doboz- vagy kampányképet. Javasolt forrásmegjelölés: Kép: Fantasia Games"
+imageAlt: ''
+imageCredit: 'Kép: Fantasia Games'
+imageSuggestion: 'Hivatalos kép a kiadó saját Gamefound-kampányoldalán (https://gamefound.com/en/projects/fantasia-games/rurik-2nd-edition) – a futás során az oldal nem volt megnyitható, a szerkesztő ott ellenőrizze a doboz- vagy kampányképet. Javasolt forrásmegjelölés: Kép: Fantasia Games'
 status: 👀 főszerkesztőre vár
-title: "Csúszhat a Rurik: Second Edition – a februári szállítás a kiadó friss állapotjelentése alapján nehezen tartható"
-description: A Fantasia Games Gamefoundon csaknem 670 ezer eurót gyűjtött Rurik-újrakiadására és 2027 februárjára ígérte a szállítást, de decemberben még az illusztrációk mintegy harmada hiányzott. A német kiadást a Frosted Games hozza.
-megkeresendo: ""
-megkeresesAllapot: ""
+title: 'Csúszhat a Rurik: Second Edition – a februári szállítás a kiadó friss állapotjelentése alapján nehezen tartható'
+description: A Fantasia Games Gamefoundon csaknem 670 ezer eurót gyűjtött Rurik-újrakiadására és 2027 februárjára ígérte a szállítást, de decemberben még az illusztrációk mintegy harmada hiányzott.
+megkeresendo: ''
+megkeresesAllapot: ''
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 29. 14:38
 approvedBy: Horányi Zsolt · 2026. 12. 29. 14:38
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 date: 2026-12-29T09:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,15 +25,15 @@ tags:
   - Frosted Games
   - Késések
 jatekok:
-  - "Rurik: Second Edition #460097"
-  - "Rurik: Dawn of Kiev #228328"
+  - 'Rurik: Second Edition #460097'
+  - 'Rurik: Dawn of Kiev #228328'
 magyarCimek: |-
   Rurik: Second Edition: a BGG szerint nincs magyar kiadása (BGG #460097)
   Rurik: Dawn of Kiev: a BGG szerint nincs magyar kiadása (BGG #228328)
 sources:
-  - name: "Brettspiel-News.de – Rurik: Second Edition soll 2027 an Unterstützende gehen, doch der Februar wackelt"
+  - name: 'Brettspiel-News.de – Rurik: Second Edition soll 2027 an Unterstützende gehen, doch der Februar wackelt'
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16798-rurik-second-edition-soll-2027-an-unterst-tzende-gehen-doch-der-februar-wackelt
-  - name: "The Dice Tower – Rurik: Second Edition (játékadatlap)"
+  - name: 'The Dice Tower – Rurik: Second Edition (játékadatlap)'
     url: https://dicetower.com/board-game/460097
   - name: iXBT Games – Fantasia Games анонсировала второе издание настольной игры «Рюрик»
     url: https://ixbt.games/news/2025/08/01/fantasia-games-anonsirovala-vtoroe-izdanie-nastolnoi-igry-ryurik-i-dopolnenie-mify-i-basni.html
