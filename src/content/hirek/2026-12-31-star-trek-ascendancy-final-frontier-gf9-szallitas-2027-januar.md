@@ -2,22 +2,31 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Kigördült a gyárból a Star Trek Ascendancy: The Final Frontier – januárban érkezhet a támogatókhoz"
-description: "Közel egyéves csúszás után elkészült a Gale Force Nine 2,28 millió dollárt gyűjtött Star Trek-stratégiai játéka. A kiadó szerint a támogatók 2027 januárjában kaphatják meg; német kiadás nem készül."
+description: Közel egyéves csúszás után elkészült a Gale Force Nine 2,28 millió dollárt gyűjtött Star Trek-stratégiai játéka. A kiadó szerint a támogatók 2027 januárjában kaphatják meg; német kiadás nem készül.
 date: 2026-12-31T23:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Crowdfunding", "Gale Force Nine", "Star Trek", "Megjelenések"]
-jatekok: ["Star Trek Ascendancy: The Final Frontier #419708", "Star Trek: Ascendancy"]
+author: Szerkesztőség
+tags:
+  - Crowdfunding
+  - Gale Force Nine
+  - Star Trek
+  - Megjelenések
+jatekok:
+  - "Star Trek Ascendancy: The Final Frontier #419708"
+  - "Star Trek: Ascendancy"
 imageSuggestion: "Hivatalos kampánykép a kiadó Gamefound-frissítéséből: https://imgcdn.gamefound.com/og-image-fb/projects/3750/aeed614a-60ba-4508-aa88-2f5b46feae60.webp – javasolt forrásmegjelölés: Kép: Gale Force Nine"
 sources:
   - name: "Brettspiel-News.de – Star Trek Ascendancy: The Final Frontier soll im Januar 2027 an Unterstützende gehen"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16782-star-trek-ascendancy-the-final-frontier-soll-im-januar-2027-an-unterst-tzende-gehen"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16782-star-trek-ascendancy-the-final-frontier-soll-im-januar-2027-an-unterst-tzende-gehen
   - name: "Gamefound – Star Trek Ascendancy: The Final Frontier Leaves the Factory! (Gale Force Nine)"
-    url: "https://gamefound.com/en/projects/gf9/star-trek-ascendancy/updates/49"
-  - name: "The News International – Star Trek Ascendancy shipment expected soon after production delays"
-    url: "https://www.thenews.com.pk/latest/1419895-star-trek-ascendancy-shipment-expected-soon-after-production-delays"
+    url: https://gamefound.com/en/projects/gf9/star-trek-ascendancy/updates/49
+  - name: The News International – Star Trek Ascendancy shipment expected soon after production delays
+    url: https://www.thenews.com.pk/latest/1419895-star-trek-ascendancy-shipment-expected-soon-after-production-delays
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 31. 23:00
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Hosszú várakozás végére kerülhet pont: a Gale Force Nine (GF9) december 4-én a Gamefoundon jelentette be, hogy a **Star Trek Ascendancy: The Final Frontier** teljesen legyártva elhagyta a gyárat. A kiadó szerint a támogatók 2027 januárjában kaphatják meg a csomagjaikat.
