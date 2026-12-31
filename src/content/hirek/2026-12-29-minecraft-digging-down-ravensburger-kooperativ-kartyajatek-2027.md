@@ -5,7 +5,7 @@ image: /images/uploads/Minecraft Digging down.jpg
 imageAlt: ""
 imageCredit: "Kép: Ravensburger."
 imageSuggestion: "A Ravensburger hivatalos termékoldalát vagy sajtóanyagát most nem találtam a keresőben (csak webáruházak és hírportálok képei érhetők el, ezek nem használhatók). Érdemes a Ravensburger német termékoldalán (cikkszám: 24946) megnézni a dobozképet, vagy képet kérni a Ravensburger sajtóosztályától – javasolt forrásmegjelölés: Kép: Ravensburger."
-status: "🕒 időzítve – megjelenik: 12. 31. 14:59"
+status: ✅ megjelent
 title: Gyémántvadászat fogyó fáklyákkal. Kooperatív Minecraft-kártyajátékot ad ki a Ravensburger
 description: "A Minecraft: Digging Down kisdobozos, együttműködős kártyajáték, amelyet Jens Merkl tervezett. Németországban már kapható, Észak-Amerikában 2027 elején jelenik meg 14,99 dolláros ajánlott áron."
 megkeresendo: "Ravensburger magyarországi képviselete (Ravensburger CEE): megjelenik-e a Minecraft: Digging Down magyar nyelvű szabállyal vagy dobozzal Magyarországon, és ha igen, mikor?"
