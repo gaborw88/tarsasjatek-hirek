@@ -38,7 +38,7 @@ sources:
   - name: iXBT Games – Fantasia Games анонсировала второе издание настольной игры «Рюрик»
     url: https://ixbt.games/news/2025/08/01/fantasia-games-anonsirovala-vtoroe-izdanie-nastolnoi-igry-ryurik-i-dopolnenie-mify-i-basni.html
 approved: true
-chiefApproved: false
+chiefApproved: true
 azonnal: false
 focim: false
 ---
