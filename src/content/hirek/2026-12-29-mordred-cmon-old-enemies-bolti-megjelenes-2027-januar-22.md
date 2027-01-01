@@ -5,7 +5,7 @@ image: /images/uploads/Mordred.jpg
 imageAlt: ""
 imageCredit: "Kép: CMON"
 imageSuggestion: "Hivatalos sajtókép: https://www.cmon.com/wp-content/uploads/2025/01/Packshot_890x600.png (a CMON termékoldalának termékfotója; az Asmodee USA hivatalos webáruházában a dobozkép: https://store.asmodee.com/cdn/shop/files/MOR001-image0_2000.jpg) – javasolt forrásmegjelölés: Kép: CMON"
-status: "🕒 időzítve – megjelenik: 01. 01. 23:56"
+status: ✅ megjelent
 title: Január 22-én kerül a boltokba a CMON Artúr-mondakörös stratégiai játéka, a Mordred
 description: A 2023-ban bejelentett, tündérvilággal összeolvadt Britanniában játszódó Mordred és az ötödik játékost hozó Old Enemies kiegészítő 2027. január 22-én jelenik meg az amerikai kiskereskedelemben.
 megkeresendo: ""
