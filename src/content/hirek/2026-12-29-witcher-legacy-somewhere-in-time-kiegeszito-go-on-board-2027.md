@@ -2,20 +2,19 @@
 egyeztetes: []
 youtube: https://www.youtube.com/watch?v=uCpuC2mccPE
 image: /images/uploads/The Witcher Legacy.jpg
-imageAlt: ''
-imageCredit: 'Kép: CD Projekt Red / Go On Board'
-imageSuggestion: 'Hivatalos sajtókép a CD PROJEKT RED sajtóoldalán, a Gamefound-kampány indulásáról szóló közlemény fejlécképe: https://press.cdn.cdpr.app/news/68d52b1ce70dfaacd9bda6fc9d9db2e7_q90_1024x576.png – javasolt forrásmegjelölés: Kép: CD Projekt Red / Go On Board. (A Somewhere in Time kiegészítőről külön sajtókép nem volt elérhető; a Gamefound-kampányoldal a futás során nem volt megnyitható.)'
-status: 👀 főszerkesztőre vár
-title: 'Mészárlás Kaer Morhenben! Nyomozós kiegészítőt kap a The Witcher: Legacy társasjáték'
-description: 'Somewhere in Time címmel kb. 20 dolláros, nagyjából ötórás történetkiegészítőt jelentett be a Go On Board a The Witcher: Legacy társasjátékához. A Gamefoundon 14,5 millió dollárt gyűjtött alapjátékkal együtt. 2027-ben érkezik.'
-megkeresendo: 'Delta Vision (a The Witcher: Old World magyar kiadója): tervezik-e a The Witcher: Legacy és a Somewhere in Time kiegészítő magyar kiadását?'
+imageAlt: ""
+imageCredit: "Kép: CD Projekt Red / Go On Board"
+imageSuggestion: "Hivatalos sajtókép a CD PROJEKT RED sajtóoldalán, a Gamefound-kampány indulásáról szóló közlemény fejlécképe: https://press.cdn.cdpr.app/news/68d52b1ce70dfaacd9bda6fc9d9db2e7_q90_1024x576.png – javasolt forrásmegjelölés: Kép: CD Projekt Red / Go On Board. (A Somewhere in Time kiegészítőről külön sajtókép nem volt elérhető; a Gamefound-kampányoldal a futás során nem volt megnyitható.)"
+status: ✅ megjelent
+title: "Mészárlás Kaer Morhenben! Nyomozós kiegészítőt kap a The Witcher: Legacy társasjáték"
+description: "Somewhere in Time címmel kb. 20 dolláros, nagyjából ötórás történetkiegészítőt jelentett be a Go On Board a The Witcher: Legacy társasjátékához. A Gamefoundon 14,5 millió dollárt gyűjtött alapjátékkal együtt. 2027-ben érkezik."
+megkeresendo: "Delta Vision (a The Witcher: Old World magyar kiadója): tervezik-e a The Witcher: Legacy és a Somewhere in Time kiegészítő magyar kiadását?"
 megkeresesAllapot: ➖ Nem kerestük meg / nem kell
-jelzes: 📞
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 30. 18:46
+published: true
+publishedAt: 2027-01-01T20:56:36.000Z
+lastEditedBy: Weszprémy Gábor · 2027. 01. 01. 21:56
 approvedBy: Horányi Zsolt · 2026. 12. 30. 18:46
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2027. 01. 01. 21:56
 date: 2026-12-29T15:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -27,17 +26,17 @@ tags:
   - CD Projekt Red
   - Vaják
 jatekok:
-  - 'The Witcher: Legacy #451233'
-  - 'The Witcher: Old World #331106'
+  - "The Witcher: Legacy #451233"
+  - "The Witcher: Old World #331106"
 magyarCimek: |-
   The Witcher: Legacy: a BGG szerint nincs magyar kiadása (BGG #451233)
   The Witcher: Old World → The Witcher: Óvilág (CD Projekt RED, Delta Vision Publishing, Go On Board, 2023, 2025; BGG #331106)
 sources:
-  - name: 'Screen Rant – The Witcher: Somewhere In Time Board Game Expansion Announced For 2027'
+  - name: "Screen Rant – The Witcher: Somewhere In Time Board Game Expansion Announced For 2027"
     url: https://screenrant.com/witcher-legacy-somewhere-in-time-2027-release-date
-  - name: 'CD PROJEKT RED sajtóoldal – The Witcher: Legacy Board Game Campaign Launches On Gamefound'
+  - name: "CD PROJEKT RED sajtóoldal – The Witcher: Legacy Board Game Campaign Launches On Gamefound"
     url: https://press.cdprojektred.com/en/news/1806/the-witcher-legacy-board-game-campaign-launches-on-gamefound
-  - name: 'Screen Rant – The Witcher: Legacy Board Game Officially Lands Summer 2027'
+  - name: "Screen Rant – The Witcher: Legacy Board Game Officially Lands Summer 2027"
     url: https://screenrant.com/witcher-old-world-summer-2027/
 approved: true
 chiefApproved: true
