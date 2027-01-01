@@ -31,6 +31,7 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 23:02
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: "Reign of Hades: a BGG szerint nincs magyar kiadása (BGG #395405)"
 ---
 
 Újabb csúszásról számolt be a támogatóinak a **Legend Crafters**, a *Reign of Hades* című kooperatív kampányjáték fejlesztője. A stúdió – amely a honlapja szerint magyar cégként, Legend Crafters Kft. néven működik – a Gamefoundon futó projekt 54. frissítésében maga is elismerte, hogy nem ilyen hírt szeretett volna közölni. A Brettspiel-News.de december 31-i összefoglalója szerint a gyártás legkésőbb 2027 márciusára fejeződik be, a szállítás csak ezt követően indul, pontos dátumot a kiadó nem adott. Az eredeti tervek szerint a játék már 2025 novemberében megérkezett volna a támogatókhoz.
