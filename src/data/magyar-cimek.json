@@ -3491,6 +3491,29 @@
     "biztos": true,
     "ellenorizve": "2026-12-21"
   },
+  "Ganz schön clever": {
+    "id": "244522",
+    "nev": "That&#039;s Pretty Clever!",
+    "tipus": "boardgame",
+    "ev": 2018,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Compaya.hu: Gamer Café Kft."
+        ],
+        "ev": 2019,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Ganz Schön Clever"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
+  },
   "Gaudí #457557": {
     "id": "457557",
     "nev": "Gaudí",
@@ -4482,6 +4505,38 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-17"
   },
+  "Ligretto": {
+    "id": "943",
+    "nev": "Ligretto",
+    "tipus": "boardgame",
+    "ev": 1988,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "East European blue edition",
+        "kiadok": [
+          "Schmidt Spiele"
+        ],
+        "ev": null,
+        "tobbnyelvu": true
+      },
+      {
+        "nev": "East European green edition",
+        "kiadok": [
+          "Schmidt Spiele"
+        ],
+        "ev": null,
+        "tobbnyelvu": true
+      }
+    ],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [
+      "Star Wars Rebels Ligretto",
+      "Wijokapre"
+    ],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
+  },
   "Lords of Vegas": {
     "id": "375769",
     "nev": "Lords of Vegas",
@@ -5238,6 +5293,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-20"
+  },
+  "Noch mal!": {
+    "id": "206931",
+    "nev": "Encore!",
+    "tipus": "boardgame",
+    "ev": 2016,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
   },
   "Nokosu Dice #294693": {
     "id": "294693",
@@ -7535,6 +7602,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-13"
   },
+  "Vancouver": {
+    "id": "483591",
+    "nev": "Vancouver",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
+  },
   "Vantage": {
     "id": "420033",
     "nev": "Vantage",
@@ -7743,6 +7822,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-30"
+  },
+  "Wham Bam Bingo Slam": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2027-01-01"
   },
   "What Do You Meme?": {
     "id": "226610",

@@ -33,6 +33,12 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 19:01
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Ganz schön clever → Ganz Schön Clever (Compaya.hu: Gamer Café Kft., 2019; BGG #244522)
+  Noch mal!: a BGG szerint nincs magyar kiadása (BGG #206931)
+  Vancouver: a BGG szerint nincs magyar kiadása (BGG #483591)
+  Ligretto → VAN MAGYAR KIADÁS (Schmidt Spiele, többnyelvű dobozban), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Star Wars Rebels Ligretto / Wijokapre (BGG #943)
+  Wham Bam Bingo Slam: nem található a BGG-n – nézd meg kézzel
 ---
 
 A német **Schmidt Spiele** két legismertebb dobós-kipipálós (roll & write) játékát is díszkiadásban hozza vissza 2027 elején. A Brettspielbox újév napján közölt tavaszi összesítője szerint januárban érkezik a **Ganz schön clever** (magyarul: _Ganz Schön Clever – Egy okos húzás!_) és az Inka és Markus Brand tervezte **Noch mal!** „Royal” változata, mellettük egy városépítő, egy reakciójáték és egy kártyajáték-klasszikus új kiadása is szerepel a listán.
