@@ -37,6 +37,15 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 15:00
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Plants vs. Zombies: The Board Game: a BGG szerint nincs magyar kiadása (BGG #471020)
+  DreadBall All-Stars: a BGG szerint nincs magyar kiadása (BGG #463476)
+  The Ghost in the Shell Tabletop Roleplaying Game: nem található a BGG-n – nézd meg kézzel
+  Dungeon Saga Origins: a BGG szerint nincs magyar kiadása (BGG #382578)
+  Assassin's Creed - Animus: a BGG szerint nincs magyar kiadása (BGG #445690, bizonytalan találat – ellenőrizd, jó játék-e)
+  Halo: Campaign Evolved: a BGG szerint nincs magyar kiadása (BGG #481925, bizonytalan találat – ellenőrizd, jó játék-e)
+  Worms: The Board Game: a BGG szerint nincs magyar kiadása (BGG #397788)
+  Hellboy Advent Calendar Game: nem található a BGG-n – nézd meg kézzel
 ---
 
 A licencelt játékairól ismert brit **Mantic Games** az év végén összefoglalta, mit hozott 2026 a társasjátékos részlegének, és mire számíthatnak a rajongók 2027-ben. A december 23-án közzétett, az év utolsó napján frissített bejegyzés szerint a cég idén is elsősorban ismert videojátékok és képregények asztali változataira épít.

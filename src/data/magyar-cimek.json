@@ -2340,6 +2340,18 @@
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-17"
   },
+  "DreadBall All-Stars": {
+    "id": "463476",
+    "nev": "DreadBall: All Stars",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
+  },
   "Duel of Meloch": {
     "id": "473061",
     "nev": "Duel of Meloch",
@@ -2469,6 +2481,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-13"
+  },
+  "Dungeon Saga Origins": {
+    "id": "382578",
+    "nev": "Dungeon Saga Origins",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
   },
   "Dungeons & Dragons": {
     "id": "140509",
@@ -3770,6 +3794,18 @@
     "biztos": false,
     "ellenorizve": "2026-12-22"
   },
+  "Halo: Campaign Evolved": {
+    "id": "481925",
+    "nev": "Halo: Campaign Evolved – The Board Game",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2027-01-01"
+  },
   "Hamburg": {
     "id": "314580",
     "nev": "Hamburg",
@@ -3889,6 +3925,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-30"
+  },
+  "Hellboy Advent Calendar Game": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2027-01-01"
   },
   "Helldivers 2: The Board Game": {
     "id": "440991",
@@ -5599,6 +5639,18 @@
     "biztos": true,
     "ellenorizve": "2026-12-24"
   },
+  "Plants vs. Zombies: The Board Game": {
+    "id": "471020",
+    "nev": "Plants vs. Zombies: The Board Game",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
+  },
   "Pocket Paladin #444915": {
     "id": "444915",
     "nev": "Pocket Paladin",
@@ -6746,6 +6798,10 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-16"
+  },
+  "The Ghost in the Shell Tabletop Roleplaying Game": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2027-01-01"
   },
   "The Happiest Cat in the World": {
     "id": "463717",
@@ -7911,6 +7967,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-22"
+  },
+  "Worms: The Board Game": {
+    "id": "397788",
+    "nev": "Worms: The Board Game",
+    "tipus": "boardgame",
+    "ev": 2024,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
   },
   "Wyrmspan": {
     "id": "410201",
