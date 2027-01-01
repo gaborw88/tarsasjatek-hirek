@@ -1,9 +1,9 @@
 ---
 egyeztetes: []
-youtube: ""
+youtube: ''
 image: /images/uploads/Galileo s Truth.jpg
-imageAlt: ""
-imageCredit: "Kép: ThunderGryph Games / Awaken Realms"
+imageAlt: ''
+imageCredit: 'Kép: ThunderGryph Games / Awaken Realms'
 imageSuggestion: "Hivatalos kiadói kép (a ThunderGryph Games nyitóoldalának Galileo's Truth-blokkjából, valószínűleg doboz- vagy termékkép, de a kiadó nem jelöli sajtóképként – ellenőrizendő): https://thundergryph.com/wp-content/uploads/2025/08/galileo_product-1024x1024.png – javasolt forrásmegjelölés: Kép: ThunderGryph Games / Awaken Realms. Alternatíva: a Gamefound-kampányoldal kiadó által feltöltött képei."
 status: 👀 főszerkesztőre vár
 title: Áprilisban érkezhet a Galileo's Truth, a csaknem 1,5 millió eurót gyűjtött Gigli–Brasini-játék
@@ -12,9 +12,10 @@ megkeresendo: "Gémklub (a ThunderGryph Darwin's Journey című játékának, a 
 megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 jelzes: 📞
 published: false
+publishedAt: ''
 lastEditedBy: Horányi Zsolt · 2026. 12. 30. 19:03
 approvedBy: Horányi Zsolt · 2026. 12. 30. 19:03
-chiefApprovedBy: ""
+chiefApprovedBy: ''
 date: 2026-12-29T19:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -50,7 +51,7 @@ A játékot Virginio Gigli és Flaminia Brasini tervezte, a ThunderGryph korább
 
 A projekt egyben az első közös munka a ThunderGryph és az Awaken Realms között. A lengyel kiadó 2026 júniusában vásárolta meg a ThunderGryph Gamest – ez volt az első felvásárlása. A ThunderGryph megtartotta a márkáját, és a fejlesztésre összpontosít, a gyártást, a kézbesítést és a nemzetközi forgalmazást pedig az Awaken Realms intézi. Az Awaken Realms nemrég a [Scoundrels kampányával](/hirek/2026-12-24-scoundrels-endgame-2-7-millio-euro-nemet-kiadas/) is milliós összeget gyűjtött a Gamefoundon.
 
-## Német kiadás is lesz
+## Német kiadás lesz, magyarról nincs hír
 
 A német változatot a PD-Verlag adja ki. A kiadó októberben jelentette be, és az Essen Spiel vásáron már be is mutatta. A német kampánycsomagban német szabálykönyv és játékossegédlet jár, a boltokba 2027-ben kerülhet. A pontos hónapot és az árat még nem közölték.
 
