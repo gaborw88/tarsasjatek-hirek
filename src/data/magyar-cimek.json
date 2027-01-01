@@ -2118,6 +2118,18 @@
     "biztos": false,
     "ellenorizve": "2026-12-29"
   },
+  "Das letzte Paradies": {
+    "id": "355",
+    "nev": "Das letzte Paradies",
+    "tipus": "boardgame",
+    "ev": 1993,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
+  },
   "DC Heroes Role-Playing Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-18"
@@ -6018,6 +6030,30 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-30"
+  },
+  "Saint Petersburg": {
+    "id": "9217",
+    "nev": "Saint Petersburg",
+    "tipus": "boardgame",
+    "ev": 2004,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
+  },
+  "Saint Petersburg (Third Edition) #483187": {
+    "id": "483187",
+    "nev": "Saint Petersburg (Third Edition)",
+    "tipus": "boardgame",
+    "ev": 2026,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-01"
   },
   "Salamandra": {
     "id": "451994",

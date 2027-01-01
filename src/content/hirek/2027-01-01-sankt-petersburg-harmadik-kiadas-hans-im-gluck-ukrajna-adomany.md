@@ -34,6 +34,11 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 10:56
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Saint Petersburg (Third Edition): a BGG szerint nincs magyar kiadása (BGG #483187)
+  Saint Petersburg: a BGG szerint nincs magyar kiadása (BGG #9217)
+  Das letzte Paradies: a BGG szerint nincs magyar kiadása (BGG #355)
+  A More Perfect Union: a BGG szerint nincs magyar kiadása (BGG #468306)
 ---
 
 Huszonkét évvel az első megjelenés után harmadik kiadást kapott a **Saint Petersburg** (németül Sankt Petersburg), a Hans im Glück egyik legismertebb klasszikusa. A németországi boltokba 2026 októberében, az Essen Spiel idejére érkezett meg; W. Eric Martin, a Board Game Beat szerzője december 31-i összefoglalójában a 2026 végén visszatérő régi játékok között emelte ki.
