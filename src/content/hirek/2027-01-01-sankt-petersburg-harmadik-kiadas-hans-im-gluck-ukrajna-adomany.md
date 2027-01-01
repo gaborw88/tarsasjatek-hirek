@@ -2,26 +2,38 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
-title: "Megújult külsővel tér vissza a Saint Petersburg – a Hans im Glück a teljes nyereséget ukrajnai segélyszervezeteknek adja"
-description: "Harmadik kiadást kapott a 2004-es klasszikus, a Saint Petersburg. A német kiadó megtartotta a 18. századi orosz témát, de elhatárolódik az orosz kormány lépéseitől, és a játék teljes nyereségét Ukrajnát segítő szervezeteknek ajánlja fel."
+status: ⏳ tervezet
+title: Megújult külsővel tér vissza a Saint Petersburg – a Hans im Glück a teljes nyereséget ukrajnai segélyszervezeteknek adja
+description: Harmadik kiadást kapott a 2004-es klasszikus, a Saint Petersburg. A német kiadó megtartotta a 18. századi orosz témát, de elhatárolódik az orosz kormány lépéseitől, és a játék teljes nyereségét Ukrajnát segítő szervezeteknek ajánlja fel.
 date: 2027-01-01T12:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Hans im Glück", "Újrakiadás", "Jótékonyság"]
-jatekok: ["Saint Petersburg (Third Edition) #483187", "Saint Petersburg", "Das letzte Paradies", "A More Perfect Union"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Hans im Glück
+  - Újrakiadás
+  - Jótékonyság
+jatekok:
+  - "Saint Petersburg (Third Edition) #483187"
+  - Saint Petersburg
+  - Das letzte Paradies
+  - A More Perfect Union
 megkeresendo: "Piatnik Budapest (a Hans im Glück Carcassonne-jának magyar kiadója): tervezik-e a Saint Petersburg harmadik kiadásának magyar megjelenését, és ha igen, a jótékonysági vállalás a magyar kiadásra is vonatkozna-e?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 imageSuggestion: "Hivatalos dobozkép a német forgalmazó (Asmodee Deutschland) termékoldaláról: https://xr.orbitlabs.de/i/default/HIGD1036/st-petersburg-neuauflage-4015566018815-3dboxl-web.png/st-petersburg-neuauflage-4015566018815-3dboxl-web.png (termékoldal: https://www.asmodee.de/produkte/sankt-petersburg) – javasolt forrásmegjelölés: Kép: Hans im Glück / Asmodee"
 sources:
   - name: "Asmodee Deutschland – Neuauflage: Sankt Petersburg angekündigt"
-    url: "https://www.asmodee.de/news/neuauflage-sankt-petersburg-angekuendigt"
-  - name: "Asmodee Deutschland – Sankt Petersburg (termékoldal)"
-    url: "https://www.asmodee.de/produkte/sankt-petersburg"
-  - name: "Spielwiese – Die neuen Spiele 2026 bei Hans im Glück"
-    url: "https://spielwiese.at/spielenachrichten/die-neuen-spiele-2026-bei-hans-im-glueck-upd"
-  - name: "Board Game Beat (W. Eric Martin) – 2027 Is Coming — Time to Prepare for A More Perfect Union"
-    url: "https://www.wericmartin.com/2027-is-coming-time-to-prepare-for-a-more-perfect-union/"
+    url: https://www.asmodee.de/news/neuauflage-sankt-petersburg-angekuendigt
+  - name: Asmodee Deutschland – Sankt Petersburg (termékoldal)
+    url: https://www.asmodee.de/produkte/sankt-petersburg
+  - name: Spielwiese – Die neuen Spiele 2026 bei Hans im Glück
+    url: https://spielwiese.at/spielenachrichten/die-neuen-spiele-2026-bei-hans-im-glueck-upd
+  - name: Board Game Beat (W. Eric Martin) – 2027 Is Coming — Time to Prepare for A More Perfect Union
+    url: https://www.wericmartin.com/2027-is-coming-time-to-prepare-for-a-more-perfect-union/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 10:56
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 Huszonkét évvel az első megjelenés után harmadik kiadást kapott a **Saint Petersburg** (németül Sankt Petersburg), a Hans im Glück egyik legismertebb klasszikusa. A németországi boltokba 2026 októberében, az Essen Spiel idejére érkezett meg; W. Eric Martin, a Board Game Beat szerzője december 31-i összefoglalójában a 2026 végén visszatérő régi játékok között emelte ki.
