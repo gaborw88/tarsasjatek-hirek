@@ -1,21 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
-image: /images/uploads/pasted-image-1798843382955.png
-imageAlt: ''
-imageCredit: 'Kép: Legend Crafters'
-imageSuggestion: 'Hivatalos kép a kiadó játékoldaláról: https://legend-crafters.com/og/games/reign-of-hades.jpg (a Legend Crafters Reign of Hades oldalának megosztási képe; használat előtt érdemes ellenőrizni, hogy dobozkép-e) – javasolt forrásmegjelölés: Kép: Legend Crafters'
-status: ⏳ tervezet
-title: 'Tovább csúszik a magyar fejlesztésű Reign of Hades: márciusra fejeződhet be a gyártás'
+youtube: ""
+image: /images/uploads/pasted-image-1798843382955.jpg
+imageAlt: ""
+imageCredit: "Kép: Legend Crafters"
+imageSuggestion: "Hivatalos kép a kiadó játékoldaláról: https://legend-crafters.com/og/games/reign-of-hades.jpg (a Legend Crafters Reign of Hades oldalának megosztási képe; használat előtt érdemes ellenőrizni, hogy dobozkép-e) – javasolt forrásmegjelölés: Kép: Legend Crafters"
+status: "🕒 időzítve – megjelenik: 01. 02. 03:56"
+title: "Tovább csúszik a magyar fejlesztésű Reign of Hades: márciusra fejeződhet be a gyártás"
 description: A Legend Crafters kooperatív, olimposzi isteneket a Tartaroszba záró kampányjátéka eredetileg 2025 novemberében jutott volna el a támogatókhoz; a stúdió legfrissebb gyártási beszámolója szerint a nyomtatás 2027 márciusáig tart, a szállítás csak ezután indul.
-megkeresendo: 'Legend Crafters (a Reign of Hades fejlesztője, magyar stúdió): mikorra várható pontosan a szállítás, a webáruházban feltüntetett 2027 első negyedéves időpont még érvényes-e, és tervezik-e magyar nyelvű kiadás megjelentetését?'
+megkeresendo: "Legend Crafters (a Reign of Hades fejlesztője, magyar stúdió): mikorra várható pontosan a szállítás, a webáruházban feltüntetett 2027 első negyedéves időpont még érvényes-e, és tervezik-e magyar nyelvű kiadás megjelentetését?"
 megkeresesAllapot: ➖ Nem kerestük meg / nem kell
-jelzes: 📞
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 23:02
-approvedBy: ''
-chiefApprovedBy: ''
+published: true
+publishedAt: 2027-01-02T02:56:36.000Z
+lastEditedBy: Weszprémy Gábor · 2027. 01. 01. 23:45
+approvedBy: Weszprémy Gábor · 2027. 01. 01. 23:45
+chiefApprovedBy: Weszprémy Gábor · 2027. 01. 01. 23:45
 date: 2027-01-01T23:30:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -25,12 +24,12 @@ tags:
   - Magyar fejlesztés
   - Gamefound
 jatekok:
-  - 'Reign of Hades #395405'
-magyarCimek: 'Reign of Hades: a BGG szerint nincs magyar kiadása (BGG #395405)'
+  - "Reign of Hades #395405"
+magyarCimek: "Reign of Hades: a BGG szerint nincs magyar kiadása (BGG #395405)"
 sources:
-  - name: 'Brettspiel-News.de – Reign of Hades: In der Unterwelt ist der Wurf nur der Anfang'
+  - name: "Brettspiel-News.de – Reign of Hades: In der Unterwelt ist der Wurf nur der Anfang"
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16812-reign-of-hades-in-der-unterwelt-ist-der-wurf-nur-der-anfang
-  - name: 'Gamefound – Reign of Hades by Legend Crafters: Production Update – The Road Ahead'
+  - name: "Gamefound – Reign of Hades by Legend Crafters: Production Update – The Road Ahead"
     url: https://gamefound.com/en/projects/legend-crafters/reign-of-hades/updates/54
   - name: Legend Crafters – Reign of Hades (a játék oldala)
     url: https://legend-crafters.com/games/reign-of-hades/
