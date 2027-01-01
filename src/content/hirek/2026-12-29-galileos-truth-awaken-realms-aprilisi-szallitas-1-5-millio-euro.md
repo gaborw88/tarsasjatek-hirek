@@ -5,7 +5,7 @@ image: /images/uploads/Galileo s Truth.jpg
 imageAlt: ""
 imageCredit: "Kép: ThunderGryph Games / Awaken Realms"
 imageSuggestion: "Hivatalos kiadói kép (a ThunderGryph Games nyitóoldalának Galileo's Truth-blokkjából, valószínűleg doboz- vagy termékkép, de a kiadó nem jelöli sajtóképként – ellenőrizendő): https://thundergryph.com/wp-content/uploads/2025/08/galileo_product-1024x1024.png – javasolt forrásmegjelölés: Kép: ThunderGryph Games / Awaken Realms. Alternatíva: a Gamefound-kampányoldal kiadó által feltöltött képei."
-status: "🕒 időzítve – megjelenik: 01. 01. 22:56"
+status: ✅ megjelent
 title: Áprilisban érkezhet a Galileo's Truth, a csaknem 1,5 millió eurót gyűjtött Gigli–Brasini-játék
 description: A ThunderGryph Games és az Awaken Realms közös Gamefound-projektje 9253 támogatótól közel 1,5 millió eurót gyűjtött. A támogatók 2027 áprilisában kaphatják meg a játékot, német kiadás is készül.
 megkeresendo: "Gémklub (a ThunderGryph Darwin's Journey című játékának, a Darwin utazásainak magyar kiadója a BGG-adatok szerint): tervezik-e a Galileo's Truth magyar kiadását?"
