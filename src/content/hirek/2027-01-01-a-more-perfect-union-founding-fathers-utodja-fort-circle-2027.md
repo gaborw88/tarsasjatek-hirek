@@ -2,20 +2,30 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Újragondolt alkotmányozó gyűlés: A More Perfect Union néven tér vissza a Founding Fathers"
-description: "Jason Matthews és Christian Leonhard 2010-es játéka, a Founding Fathers átdolgozott, 2–6 fős utódja a Fort Circle Gamesnél jelenik meg 2027 második negyedévében, egy történelmi és egy alternatív történelmi forgatókönyvvel."
+description: Jason Matthews és Christian Leonhard 2010-es játéka, a Founding Fathers átdolgozott, 2–6 fős utódja a Fort Circle Gamesnél jelenik meg 2027 második negyedévében, egy történelmi és egy alternatív történelmi forgatókönyvvel.
 date: 2027-01-01T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Fort Circle Games", "Történelmi játékok", "Új kiadások"]
-jatekok: ["Founding Fathers", "A More Perfect Union", "Twilight Struggle"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Fort Circle Games
+  - Történelmi játékok
+  - Új kiadások
+jatekok:
+  - Founding Fathers
+  - A More Perfect Union
+  - Twilight Struggle
 imageSuggestion: "Kiadói termékoldal dobozképe: https://fortcirclestore.com/cdn/shop/files/Perfectunion_1200x1200.jpg (a Fort Circle Games webáruházának A More Perfect Union oldaláról) – javasolt forrásmegjelölés: Kép: Fort Circle Games"
 sources:
   - name: "Board Game Beat – W. Eric Martin: 2027 Is Coming — Time to Prepare for A More Perfect Union"
-    url: "https://www.wericmartin.com/2027-is-coming-time-to-prepare-for-a-more-perfect-union/"
-  - name: "Fort Circle Games – A More Perfect Union (termékoldal)"
-    url: "https://fortcirclestore.com/products/a-more-perfect-union"
+    url: https://www.wericmartin.com/2027-is-coming-time-to-prepare-for-a-more-perfect-union/
+  - name: Fort Circle Games – A More Perfect Union (termékoldal)
+    url: https://fortcirclestore.com/products/a-more-perfect-union
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 07:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Új kiadásban, új címmel és jócskán átdolgozva tér vissza a **Founding Fathers**, az amerikai alkotmány megszületéséről szóló 2010-es társasjáték. A Jolly Roger Games által kiadott eredetit **Christian Leonhard** és **Jason Matthews** – utóbbi a Twilight Struggle egyik szerzőjeként ismert – tervezte, és most ők ketten nyúltak hozzá újra. Az utód **A More Perfect Union** címet kapta, ami az amerikai alkotmány preambulumából származik. W. Eric Martin Board Game Beat oldalának beszámolója szerint a játék az amerikai **Fort Circle Gamesnél** jelenik meg **2027 második negyedévében**.
