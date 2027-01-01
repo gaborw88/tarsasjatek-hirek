@@ -26,6 +26,10 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 01. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Founding Fathers: a BGG szerint nincs magyar kiadása (BGG #37358)
+  A More Perfect Union: a BGG szerint nincs magyar kiadása (BGG #468306)
+  Twilight Struggle → Studená válka 1945-1989 (GMT Games, 2010; BGG #12333)
 ---
 
 Új kiadásban, új címmel és jócskán átdolgozva tér vissza a **Founding Fathers**, az amerikai alkotmány megszületéséről szóló 2010-es társasjáték. A Jolly Roger Games által kiadott eredetit **Christian Leonhard** és **Jason Matthews** – utóbbi a Twilight Struggle egyik szerzőjeként ismert – tervezte, és most ők ketten nyúltak hozzá újra. Az utód **A More Perfect Union** címet kapta, ami az amerikai alkotmány preambulumából származik. W. Eric Martin Board Game Beat oldalának beszámolója szerint a játék az amerikai **Fort Circle Gamesnél** jelenik meg **2027 második negyedévében**.

@@ -40,7 +40,7 @@ magyarCimek: |-
   Catan → Catan: Základní hra (Piatnik Distribution, KOSMOS, 2005, 2011, 2015; BGG #13)
   The White Castle → A fehér várkastély (Reflexshop, 2024; BGG #371942)
   The White Castle: Bōeki: a BGG szerint nincs magyar kiadása (BGG #474947)
-  Vroom: a BGG szerint nincs magyar kiadása (BGG #461381)
+  Vroom → VAN MAGYAR KIADÁS (Gémklub, 2027), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel; a BGG-n szereplő további nevek: Vrooom / Vrumm (BGG #461381)
 megkeresendo: "Piatnik Budapest (az EXIT-sorozat magyar kiadója): mely 2027-es EXIT-részek jönnek magyarul, és mikor?"
 megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 jelzes: 📞
