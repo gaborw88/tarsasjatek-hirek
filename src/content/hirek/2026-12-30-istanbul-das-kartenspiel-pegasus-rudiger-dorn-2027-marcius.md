@@ -1,20 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/Istanbul Cardgame.jpg
-imageAlt: ''
-imageCredit: 'Kép: Pegasus Spiele'
-imageSuggestion: 'Hivatalos sajtókép: https://cdn.pegasus.de/public/media/2e/44/97/1798617683/4250231749131.png?ts=1798617683 (dobozkép a Pegasus Spiele termékoldaláról: https://pegasus.de/en/Istanbul-Das-Kartenspiel-deutsch-englisch/55112G) – javasolt forrásmegjelölés: Kép: Pegasus Spiele'
-status: 👀 főszerkesztőre vár
+imageAlt: ""
+imageCredit: "Kép: Pegasus Spiele"
+imageSuggestion: "Hivatalos sajtókép: https://cdn.pegasus.de/public/media/2e/44/97/1798617683/4250231749131.png?ts=1798617683 (dobozkép a Pegasus Spiele termékoldaláról: https://pegasus.de/en/Istanbul-Das-Kartenspiel-deutsch-englisch/55112G) – javasolt forrásmegjelölés: Kép: Pegasus Spiele"
+status: "🕒 időzítve – megjelenik: 01. 02. 01:56"
 title: Kártyajátékként tér vissza a bazárba az Istanbul – márciusban jön Rüdiger Dorn új változata
-description: 'A Pegasus Spiele 2027 márciusára ígéri az Istanbul: Das Kartenspielt, a Kennerspiel des Jahres-díjas Istanbul 20–40 perces kártyás változatát. A kiadó ajánlott ára 19,99 euró.'
-megkeresendo: ''
-megkeresesAllapot: ''
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 30. 21:52
+description: "A Pegasus Spiele 2027 márciusára ígéri az Istanbul: Das Kartenspielt, a Kennerspiel des Jahres-díjas Istanbul 20–40 perces kártyás változatát. A kiadó ajánlott ára 19,99 euró."
+megkeresendo: ""
+megkeresesAllapot: ""
+published: true
+publishedAt: 2027-01-02T00:56:36.000Z
+lastEditedBy: Weszprémy Gábor · 2027. 01. 01. 22:11
 approvedBy: Horányi Zsolt · 2026. 12. 30. 21:52
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2027. 01. 01. 22:11
 date: 2026-12-30T13:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,10 +24,10 @@ tags:
   - Rüdiger Dorn
   - Kártyajátékok
 jatekok:
-  - 'Istanbul: Das Kartenspiel'
-  - 'Istanbul #148949'
-  - 'Istanbul: The Dice Game #235488'
-  - 'Istanbul: Choose & Write #379037'
+  - "Istanbul: Das Kartenspiel"
+  - "Istanbul #148949"
+  - "Istanbul: The Dice Game #235488"
+  - "Istanbul: Choose & Write #379037"
 magyarCimek: |-
   Istanbul: Das Kartenspiel: nem található a BGG-n – nézd meg kézzel
   Istanbul → VAN MAGYAR KIADÁS (Pegasus Spiele, Piatnik Distribution, 2016), a magyar cím nem azonosítható biztosan – lehet, hogy azonos az eredetivel (BGG #148949)
