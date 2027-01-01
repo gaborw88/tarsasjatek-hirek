@@ -1,20 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
+youtube: ""
 image: /images/uploads/pasted-image-1798664302362.jpg
-imageAlt: ''
-imageCredit: 'Kép: Go To Pieces Games.'
-imageSuggestion: 'A futás során nem találtam megnyitható, hivatalos sajtóképet: a kiadó saját kampányoldala (https://www.kickstarter.com/projects/gotopiecesgames/fjordar2026) nem volt elérhető. A szerkesztő ott ellenőrizze a kiadó által feltöltött doboz- vagy kampányképet – javasolt forrásmegjelölés: Kép: Go To Pieces Games. Kép nélkül is rendben van.'
-status: 👀 főszerkesztőre vár
+imageAlt: ""
+imageCredit: "Kép: Go To Pieces Games."
+imageSuggestion: "A futás során nem találtam megnyitható, hivatalos sajtóképet: a kiadó saját kampányoldala (https://www.kickstarter.com/projects/gotopiecesgames/fjordar2026) nem volt elérhető. A szerkesztő ott ellenőrizze a kiadó által feltöltött doboz- vagy kampányképet – javasolt forrásmegjelölés: Kép: Go To Pieces Games. Kép nélkül is rendben van."
+status: "🕒 időzítve – megjelenik: 01. 02. 02:56"
 title: Öt év után célba ér a norvég polgárháborús Fjordar – 2027 októberére ígérik a szállítást
 description: A 2021-ben félbehagyott, majd 2026-ban sikeresen újraindított Fjordar kampány kiadója, a bergeni Go To Pieces Games friss menetrendje szerint 2027 októberében kapják meg a játékot a támogatók. Német nyelvi csomag is készül.
-megkeresendo: ''
-megkeresesAllapot: ''
-published: false
-publishedAt: ''
-lastEditedBy: Horányi Zsolt · 2026. 12. 30. 21:58
+megkeresendo: ""
+megkeresesAllapot: ""
+published: true
+publishedAt: 2027-01-02T01:56:36.000Z
+lastEditedBy: Weszprémy Gábor · 2027. 01. 01. 22:12
 approvedBy: Horányi Zsolt · 2026. 12. 30. 21:58
-chiefApprovedBy: ''
+chiefApprovedBy: Weszprémy Gábor · 2027. 01. 01. 22:12
 date: 2026-12-30T15:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -24,8 +24,8 @@ tags:
   - Fjordar
   - Megjelenések
 jatekok:
-  - 'Fjordar #292707'
-magyarCimek: 'Fjordar: a BGG szerint nincs magyar kiadása (BGG #292707)'
+  - "Fjordar #292707"
+magyarCimek: "Fjordar: a BGG szerint nincs magyar kiadása (BGG #292707)"
 sources:
   - name: Brettspiel-News.de – Fjordar soll im Oktober 2027 an Unterstützende gehen, deutsches Sprachpaket geplant
     url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16793-fjordar-soll-im-oktober-2027-an-unterst-tzende-gehen-deutsches-sprachpaket-geplant
