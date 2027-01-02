@@ -2,20 +2,36 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Folytatódik a Here Lies: a DVC Games nyolc játékkal készül 2027-re"
-description: "Az amerikai DVC Games 2027-ben kiadja a kooperatív nyomozós Here Lies folytatását, emellett egy szabálykönyv nélküli egyszemélyes játékot, egy titkos jelekre épülő tolvajos partijátékot és több új címet is bejelentett."
+description: Az amerikai DVC Games 2027-ben kiadja a kooperatív nyomozós Here Lies folytatását, emellett egy szabálykönyv nélküli egyszemélyes játékot, egy titkos jelekre épülő tolvajos partijátékot és több új címet is bejelentett.
 date: 2027-01-02T09:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "DVC Games", "Új játékok"]
-jatekok: ["Here Lies", "Here Lies: Volume II", "DUST", "Photo Club", "Thieves' Cant", "Pacts", "Pacts: Legends", "Garden Witch", "Contratto", "Hustle!"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - DVC Games
+  - Új játékok
+jatekok:
+  - Here Lies
+  - "Here Lies: Volume II"
+  - DUST
+  - Photo Club
+  - Thieves' Cant
+  - Pacts
+  - "Pacts: Legends"
+  - Garden Witch
+  - Contratto
+  - Hustle!
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldalán várható: https://dvc.games/products/herelies2 (a futás során nem sikerült megnyitni, a szerkesztő ellenőrizze, van-e rajta dobozkép) – javasolt forrásmegjelölés: Kép: DVC Games"
 sources:
   - name: "Board Game Beat – W. Eric Martin: Here Lies DVC Games' 2027 Line-up"
-    url: "https://www.wericmartin.com/here-lies-dvc-games-2027-line-up/"
+    url: https://www.wericmartin.com/here-lies-dvc-games-2027-line-up/
   - name: "tarsasjatekok.com – Here Lies: Volume II (adatlap)"
-    url: "https://tarsasjatekok.com/tarsasjatek/here-lies-volume-ii-2027"
+    url: https://tarsasjatekok.com/tarsasjatek/here-lies-volume-ii-2027
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 07:01
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 Az amerikai **DVC Games** egyszerre nyolc új játékot mutatott be 2027-re. A névsort W. Eric Martin Board Game Beat oldala közölte újév napján, a legismertebb cím a 2025-ös kooperatív nyomozós játék, a **Here Lies** folytatása.
