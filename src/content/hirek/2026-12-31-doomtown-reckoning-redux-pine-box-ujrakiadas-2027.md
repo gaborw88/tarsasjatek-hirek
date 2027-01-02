@@ -1,20 +1,20 @@
 ---
 egyeztetes: []
-youtube: ''
-image: /images/uploads/pasted-image-1798908612409.png
-imageAlt: ''
-imageCredit: 'Kép: Pine Box Entertainment'
-imageSuggestion: 'Hivatalos kiadói kép: https://pineboxentertainment.com/wp-content/uploads/Reckoning_Redux_Cover.jpg (a Pine Box Entertainment bejelentésének borítóképe; a pontos elérési utat a bejelentés oldalán érdemes ellenőrizni) – javasolt forrásmegjelölés: Kép: Pine Box Entertainment'
-status: ⏳ tervezet
+youtube: ""
+image: /images/uploads/pasted-image-1798908612409.jpg
+imageAlt: ""
+imageCredit: "Kép: Pine Box Entertainment"
+imageSuggestion: "Hivatalos kiadói kép: https://pineboxentertainment.com/wp-content/uploads/Reckoning_Redux_Cover.jpg (a Pine Box Entertainment bejelentésének borítóképe; a pontos elérési utat a bejelentés oldalán érdemes ellenőrizni) – javasolt forrásmegjelölés: Kép: Pine Box Entertainment"
+status: ✅ megjelent
 title: Tíz év után újra kiadják a Doomtown első kiegészítőjét – 2027-ben jön a Reckoning Redux
-description: 'A Pine Box Entertainment 2027-ben újra kiadja a There Comes a Reckoning kiegészítőt a Doomtown: Weird West Edition alapjátékhoz igazítva, átdolgozott lapokkal, 39,99 dolláros áron.'
-megkeresendo: ''
-megkeresesAllapot: ''
-published: false
-publishedAt: ''
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 31. 10:56
-approvedBy: ''
-chiefApprovedBy: ''
+description: "A Pine Box Entertainment 2027-ben újra kiadja a There Comes a Reckoning kiegészítőt a Doomtown: Weird West Edition alapjátékhoz igazítva, átdolgozott lapokkal, 39,99 dolláros áron."
+megkeresendo: ""
+megkeresesAllapot: ""
+published: true
+publishedAt: 2027-01-02T16:50:41.000Z
+lastEditedBy: Weszprémy Gábor · 2027. 01. 02. 17:50
+approvedBy: Weszprémy Gábor · 2027. 01. 02. 17:50
+chiefApprovedBy: Weszprémy Gábor · 2027. 01. 02. 17:50
 date: 2026-12-31T11:00:00+01:00
 type: gyujtott
 author: Szerkesztőség
@@ -25,15 +25,15 @@ tags:
   - Kártyajátékok
   - Kiegészítők
 jatekok:
-  - 'Doomtown: Reloaded'
-  - 'Doomtown: Weird West Edition'
-  - 'Doomtown: Reckoning Redux'
+  - "Doomtown: Reloaded"
+  - "Doomtown: Weird West Edition"
+  - "Doomtown: Reckoning Redux"
 magyarCimek: |-
   Doomtown: Reloaded: a BGG szerint nincs magyar kiadása (BGG #156714)
   Doomtown: Weird West Edition: a BGG szerint nincs magyar kiadása (BGG #353782)
   Doomtown: Reckoning Redux: nem található a BGG-n – nézd meg kézzel
 sources:
-  - name: 'Pine Box Entertainment – Doomtown Reckoning Redux: 2027 Reissue'
+  - name: "Pine Box Entertainment – Doomtown Reckoning Redux: 2027 Reissue"
     url: https://pineboxentertainment.com/2026/12/30/doomtown-reckoning-redux-2027-reissue/
   - name: ICv2 – 'Doomtown' Expansion to Get 'Weird Western' Update
     url: https://icv2.com/articles/news/view/64189/doomtown-expansion-get-weird-western-update
