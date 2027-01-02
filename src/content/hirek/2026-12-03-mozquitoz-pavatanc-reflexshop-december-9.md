@@ -5,7 +5,7 @@ chiefApproved: true
 azonnal: false
 published: true
 publishedAt: 2026-12-04T14:25:59.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 04. 13:29
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 12. 04. 13:29
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 04. 13:29
 title: "Szúnyogcsapkodás és madárvonulás: két kisdobozos játék érkezik a Reflexshoptól december 9-én"

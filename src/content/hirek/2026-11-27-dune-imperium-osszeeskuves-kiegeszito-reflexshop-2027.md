@@ -4,7 +4,7 @@ approved: true
 chiefApproved: true
 published: true
 publishedAt: 2026-11-29T19:05:38.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 11. 29. 20:05
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 11. 29. 20:05
 chiefApprovedBy: Weszprémy Gábor · 2026. 11. 29. 20:05
 title: "Paul császár ellen szövetkeznek a játékosok: magyarul is jön a Dűne: Impérium – Összeesküvés"

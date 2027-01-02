@@ -4,7 +4,7 @@ approved: true
 chiefApproved: true
 published: true
 publishedAt: 2026-11-25T13:46:56.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 11. 25. 14:46
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 11. 25. 14:46
 chiefApprovedBy: Weszprémy Gábor · 2026. 11. 25. 14:46
 title: "Kéklyuk, köd és Mariana-árok: szállítás előtt áll az Endeavor: A mélység felfedezői első kiegészítője"

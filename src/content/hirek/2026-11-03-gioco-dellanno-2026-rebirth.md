@@ -34,7 +34,7 @@ approved: true
 chiefApproved: true
 status: ✅ megjelent
 publishedAt: 2026-11-03T15:00:00.000Z
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 11. 19. 13:49
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 magyarCimek: |-
   Rebirth: a BGG szerint nincs magyar kiadása (BGG #417197)
   Art Society → Műgyűjtők társasága (Gémklub, 2024; BGG #395375)

@@ -5,7 +5,7 @@ chiefApproved: true
 azonnal: false
 published: true
 publishedAt: 2026-12-01T16:14:56.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 01. 16:27
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 12. 01. 16:27
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 01. 16:27
 title: "Színkitalálós partijáték, kutyák és macskák: új 2027-es címek a Reflexshop érkező listáján"

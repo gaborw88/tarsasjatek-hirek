@@ -5,7 +5,7 @@ chiefApproved: true
 azonnal: false
 published: true
 publishedAt: 2026-12-02T21:22:40.000Z
-lastEditedBy: Hírgyűjtő (nyelvi modell) · 2026. 12. 22. 10:00
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 02. 21:25
 title: Az Asmodee-hoz kerül a Bombairtók francia kiadója, a Cocktail Games
@@ -39,9 +39,8 @@ sources:
     url: https://www.inderes.fi/en/releases/cocktail-games-publisher-of-bomb-busters-trio-top-ten-joins-long-time-partner-asmodee
   - name: "Brettspielbox – Brettspiel News: asmodee übernimmt Cocktail Games"
     url: https://brettspielbox.de/brettspiel-news-asmodee-cocktail-games/
-megkeresendo: "Reflexshop – Ádám Attila (attila.adam@reflexshop.hu), a jövőben közvetlenül neki írhatunk"
-megkeresesAllapot: "✅ Válaszolt (beépítve a cikkbe)"
-jelzes: 📞
+megkeresendo: Reflexshop – Ádám Attila (attila.adam@reflexshop.hu), a jövőben közvetlenül neki írhatunk
+megkeresesAllapot: ✅ Válaszolt (beépítve a cikkbe)
 ---
 
 Az Asmodee december 1-jén bejelentette, hogy megvásárolja a francia Cocktail Games kiadót. A stúdió nevéhez fűződik többek között a 2025-ben Spiel des Jahres-díjat nyert kooperatív kábelvágós játék, a Bomb Busters (magyarul: [Bombairtók](https://reflexshop.hu/bombairtok)), valamint a [Trio](https://reflexshop.hu/trio-tarsasjatek) és a [Top Ten](https://reflexshop.hu/top-10) című partijáték. A vételárat a felek nem hozták nyilvánosságra, a céget az alapító családja adta el.

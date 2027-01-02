@@ -4,7 +4,7 @@ approved: true
 chiefApproved: true
 published: true
 publishedAt: 2026-11-25T10:48:04.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 11. 25. 11:48
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 11. 25. 11:48
 chiefApprovedBy: Weszprémy Gábor · 2026. 11. 25. 11:48
 title: "Akril lapkák és 11 új küldetés: magyarul is érkezik a Bombairtók első kiegészítője"

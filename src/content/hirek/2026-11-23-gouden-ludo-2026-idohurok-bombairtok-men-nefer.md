@@ -4,7 +4,7 @@ approved: true
 chiefApproved: true
 published: true
 publishedAt: 2026-11-24T07:24:17.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 11. 24. 08:24
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 11. 24. 08:24
 chiefApprovedBy: Weszprémy Gábor · 2026. 11. 24. 08:24
 title: "Időhurok, Bombairtók és Men-Nefer: kiosztották a flamand játékosok díját, a Gouden Ludót"

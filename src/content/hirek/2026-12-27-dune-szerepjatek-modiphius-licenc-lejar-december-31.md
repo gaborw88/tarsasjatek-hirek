@@ -12,7 +12,7 @@ megkeresendo: ""
 megkeresesAllapot: ""
 published: true
 publishedAt: 2026-12-29T09:46:55.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 29. 10:46
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Horányi Zsolt · 2026. 12. 28. 23:03
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 29. 10:46
 date: 2026-12-27T15:00:00+01:00

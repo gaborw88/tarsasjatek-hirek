@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-19T04:03:27.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 19. 01:28
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Horányi Zsolt · 2026. 12. 18. 14:14
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 19. 01:28
 title: "Apja utolsó ügyét zárja le a játékos: ma éjjel ér véget a Storyfold: Buried Truths kampánya"

@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-21T11:04:05.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 21. 10:35
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Horányi Zsolt · 2026. 12. 20. 22:49
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 21. 10:35
 title: A Flip 7 volt 2026 legtöbbet játszott játéka a BoardGameGeek szerint

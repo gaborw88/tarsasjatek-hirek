@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-18T04:09:07.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 17. 22:25
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Horányi Zsolt · 2026. 12. 16. 19:50
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 17. 22:25
 title: "Már rendelhető magyarul az Endeavor: A mélység felfedezői, a 2025-ös Kennerspiel-győztes"

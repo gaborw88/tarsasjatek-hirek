@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-09T11:31:08.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 09. 11:36
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Horányi Zsolt · 2026. 12. 08. 10:46
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 09. 11:36
 title: "Decemberben érkezik a Juharvölgy krónikája: Parti portékák a Reflexshoptól"

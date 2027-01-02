@@ -5,7 +5,7 @@ chiefApproved: true
 azonnal: false
 published: true
 publishedAt: 2026-11-30T21:32:42.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 11. 30. 22:32
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Weszprémy Gábor · 2026. 11. 30. 22:32
 chiefApprovedBy: Weszprémy Gábor · 2026. 11. 30. 22:32
 title: "Trencadís-mozaik és három pillér: magyarul is megjelent a Gaudí a Reflexshopnál"

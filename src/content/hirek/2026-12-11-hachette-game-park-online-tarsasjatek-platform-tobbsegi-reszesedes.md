@@ -6,7 +6,7 @@ azonnal: false
 egyeztetes: []
 published: true
 publishedAt: 2026-12-14T20:31:44.000Z
-lastEditedBy: Weszprémy Gábor · 2026. 12. 14. 21:31
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 16:57
 approvedBy: Horányi Zsolt · 2026. 12. 12. 12:16
 chiefApprovedBy: Weszprémy Gábor · 2026. 12. 14. 21:31
 title: "Az Asmodee nyomában: online társasjáték-platformot vásárol a Hachette"
