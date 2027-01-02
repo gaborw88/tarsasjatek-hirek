@@ -43,7 +43,7 @@ A legkorábbi konkrét dátum az **Unmatched: Lee vs. Ali** mellett áll: a Refl
 
 ## Decemberben a mélybe
 
-Decemberre ígéri a kiadó az **Endeavor: Deep Sea** magyar változatát, amely a listán *Endeavor: A mélység felfedezői* címen szerepel. Carl de Visser és Jarratt Gray játéka 2025-ben elnyerte a Kennerspiel des Jahres díjat. A játékosok független óceánkutató intézeteket vezetnek: szakembereket toboroznak, merülési helyszíneket kutatnak, tudományos cikkeket publikálnak és tengervédelmi programokat indítanak. A játék 1–4 fővel, 10 éves kortól játszható, és kooperatív, illetve szólómódja is van.
+Decemberre ígéri a kiadó az **Endeavor: Deep Sea** magyar változatát, amely a listán *[Endeavor: A mélység felfedezői](https://reflexshop.hu/endeavor-deep-sea)* címen szerepel. Carl de Visser és Jarratt Gray játéka 2025-ben elnyerte a Kennerspiel des Jahres díjat. A játékosok független óceánkutató intézeteket vezetnek: szakembereket toboroznak, merülési helyszíneket kutatnak, tudományos cikkeket publikálnak és tengervédelmi programokat indítanak. A játék 1–4 fővel, 10 éves kortól játszható, és kooperatív, illetve szólómódja is van.
 
 ## A lista többi része
 

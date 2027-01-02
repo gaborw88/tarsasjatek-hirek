@@ -52,4 +52,4 @@ Szintén 2027-re szerepel a listán a **Kutyanapok** és a **Macskanapok**, vala
 
 ## Csillagos ég Vándortájon
 
-Megjelenési dátum nélkül került fel a listára a **Vándortáj: Az égbolt utazói** kiegészítő. A Corentin Lebrat és Johannes Goupy tervezte, a Catch Up Games által kiadott Faraway (magyarul: Vándortáj) alapjátékát a Reflexshop adja ki itthon. A kiegészítő a kiadó rövid ismertetője szerint új pontozási lehetőségeket hoz a 2024-ben As d'Or-díjat nyert kártyajátékhoz.
+Megjelenési dátum nélkül került fel a listára a **Vándortáj: Az égbolt utazói** kiegészítő. A Corentin Lebrat és Johannes Goupy tervezte, a Catch Up Games által kiadott Faraway (magyarul: [Vándortáj](https://reflexshop.hu/vandortaj)) alapjátékát a Reflexshop adja ki itthon. A kiegészítő a kiadó rövid ismertetője szerint új pontozási lehetőségeket hoz a 2024-ben As d'Or-díjat nyert kártyajátékhoz.

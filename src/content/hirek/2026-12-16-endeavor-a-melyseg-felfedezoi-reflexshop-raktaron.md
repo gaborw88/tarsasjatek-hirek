@@ -36,7 +36,7 @@ sources:
     url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
 ---
 
-Raktáron van a **Reflexshop** webáruházában az **Endeavor: A mélység felfedezői**, az Endeavor: Deep Sea magyar kiadása. A [novemberben még decemberi érkezéssel beharangozott](/hirek/2026-11-13-reflexshop-hamarosan-erkezo-unmatched-lee-vs-ali-endeavor/) játék ára 24 990 forint. A termékoldal szerint a főraktárban és a debreceni átvevőponton van készleten, a két budapesti üzletbe rendelhető.
+Raktáron van a **Reflexshop** webáruházában az **[Endeavor: A mélység felfedezői](https://reflexshop.hu/endeavor-deep-sea)**, az Endeavor: Deep Sea magyar kiadása. A [novemberben még decemberi érkezéssel beharangozott](/hirek/2026-11-13-reflexshop-hamarosan-erkezo-unmatched-lee-vs-ali-endeavor/) játék ára 24 990 forint. A termékoldal szerint a főraktárban és a debreceni átvevőponton van készleten, a két budapesti üzletbe rendelhető.
 
 ## Kutatóintézettel a tenger mélyére
 

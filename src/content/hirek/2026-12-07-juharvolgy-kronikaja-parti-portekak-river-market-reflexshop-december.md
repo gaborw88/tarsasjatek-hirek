@@ -44,7 +44,7 @@ sources:
 
 ## Nyári vásár a folyóparton
 
-A River Market Taylor _Creature Comforts_ sorozatának harmadik darabja, és ugyanabban az erdei világban játszódik, mint a Maple Valley (magyarul: Juharvölgy krónikája: Tavaszi karnevál), amely szintén a Reflexshop gondozásában jelent meg magyarul. Az új játék azonban nem kiegészítő, hanem önállóan játszható: az előzmény nélkül is kipróbálható.
+A River Market Taylor _Creature Comforts_ sorozatának harmadik darabja, és ugyanabban az erdei világban játszódik, mint a Maple Valley (magyarul: [Juharvölgy krónikája: Tavaszi karnevál](https://reflexshop.hu/tavaszi-karneval)), amely szintén a Reflexshop gondozásában jelent meg magyarul. Az új játék azonban nem kiegészítő, hanem önállóan játszható: az előzmény nélkül is kipróbálható.
 
 A játékosok erdei állatkákat irányítanak, akik nyáron egy folyóparti piacon próbálnak szerencsét. A lépéseket egy körforgó (rondel) tábla határozza meg: a figurák körbejárják a piacot, és működtetik azokat az épületeket, amelyeknél megállnak, közben alkalmazottakat vesznek fel, és saját üzleteket nyitnak a vásárban. A játékot 8 éves kortól ajánlják, 1–5 fő játszhatja (szólóban is), egy parti nagyjából 35 perc.
 

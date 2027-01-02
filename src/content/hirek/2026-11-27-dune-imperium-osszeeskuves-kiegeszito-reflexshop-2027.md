@@ -41,7 +41,7 @@ sources:
     url: https://reflexshop.hu/Tarsasjatekok/Hamarosan-erkezo
 ---
 
-Újabb kiegészítőt kap a **Dune: Imperium** (magyarul: *Dűne: Impérium*), és a magyar játékosoknak sem kell sokat várniuk rá. A Dire Wolf angol nyelvű **Conspiracy** kiegészítőjét októberben lehetett először előrendelni, a forgalmazók pedig 2026 utolsó negyedévére jelzik a boltokba kerülését. A Reflexshop „Hamarosan érkező” listáján már szerepel a magyar változat ***Dűne: Impérium – Összeesküvés*** címen, 2027-es megjelenéssel. Árat a magyar kiadó még nem közölt.
+Újabb kiegészítőt kap a **Dune: Imperium** (magyarul: *[Dűne: Impérium](https://reflexshop.hu/dune-imperium-tarsasjatek)*), és a magyar játékosoknak sem kell sokat várniuk rá. A Dire Wolf angol nyelvű **Conspiracy** kiegészítőjét októberben lehetett először előrendelni, a forgalmazók pedig 2026 utolsó negyedévére jelzik a boltokba kerülését. A Reflexshop „Hamarosan érkező” listáján már szerepel a magyar változat ***Dűne: Impérium – Összeesküvés*** címen, 2027-es megjelenéssel. Árat a magyar kiadó még nem közölt.
 
 ## Egy császár a többiek ellen
 

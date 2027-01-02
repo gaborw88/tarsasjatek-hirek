@@ -38,7 +38,7 @@ sources:
     url: https://www.meeplemountain.com/boardgame/endeavor-deep-sea-uncharted-waters/
 ---
 
-Mélyebbre merül a 2025-ös Kennerspiel des Jahres győztese: hamarosan a boltokba kerül az **Endeavor: Deep Sea** (magyarul: *Endeavor: A mélység felfedezői*) első nagy kiegészítője, az **Uncharted Waters**. Carl de Visser és Jarratt Gray játékának bővítését a Burnt Island Games és a Grand Gamers Guild adja ki, közösségi finanszírozással készült, és októberben az esseni vásáron is bemutatták.
+Mélyebbre merül a 2025-ös Kennerspiel des Jahres győztese: hamarosan a boltokba kerül az **Endeavor: Deep Sea** (magyarul: *[Endeavor: A mélység felfedezői](https://reflexshop.hu/endeavor-deep-sea)*) első nagy kiegészítője, az **Uncharted Waters**. Carl de Visser és Jarratt Gray játékának bővítését a Burnt Island Games és a Grand Gamers Guild adja ki, közösségi finanszírozással készült, és októberben az esseni vásáron is bemutatták.
 
 ## Négy új küldetés, új mélységek
 

@@ -38,7 +38,7 @@ sources:
     url: https://tarsasjatekok.com/tarsasjatek/mozquitoz-2025
 ---
 
-A Reflexshop frissített „Hamarosan érkező” listáján két új tétel jelent meg december 9-i várható dátummal: a **Mozquitoz** című gyors partijáték és a **Peacock (magyarul: Pávatánc)** című madaras kártyajáték. Mindkettő kisdobozos, rövid játékidejű darab, így jó eséllyel még a karácsony előtti hetekben a boltokba kerülhet. A dátumok tájékoztató jellegűek, az árat a forgalmazó egyelőre nem tette közzé.
+A Reflexshop frissített „Hamarosan érkező” listáján két új tétel jelent meg december 9-i várható dátummal: a **[Mozquitoz](https://reflexshop.hu/mozquitoz-tarsasjatek)** című gyors partijáték és a **Peacock (magyarul: [Pávatánc](https://reflexshop.hu/pavatanc-tarsasjatek))** című madaras kártyajáték. Mindkettő kisdobozos, rövid játékidejű darab, így jó eséllyel még a karácsony előtti hetekben a boltokba kerülhet. A dátumok tájékoztató jellegűek, az árat a forgalmazó egyelőre nem tette közzé.
 
 ## Mozquitoz: csapj le, mielőtt megcsíp!
 

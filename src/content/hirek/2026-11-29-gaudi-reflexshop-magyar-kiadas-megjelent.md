@@ -34,7 +34,7 @@ sources:
     url: https://tarsasjatekok.com/tarsasjatek/gaudi-2026
 ---
 
-Magyarul is kapható a **Gaudí**, a spanyol Devir idei stratégiai játéka, amely Antoni Gaudí építészetéről szól. A magyar kiadást a **Reflexshop** jelentette meg; a kiadó webáruháza szerint a játék már raktáron van, listaára 12 990 forint (jelenleg 12 490 forintos akciós áron kínálják).
+Magyarul is kapható a **[Gaudí](https://reflexshop.hu/Gaudi)**, a spanyol Devir idei stratégiai játéka, amely Antoni Gaudí építészetéről szól. A magyar kiadást a **Reflexshop** jelentette meg; a kiadó webáruháza szerint a játék már raktáron van, listaára 12 990 forint (jelenleg 12 490 forintos akciós áron kínálják).
 
 ## Mozaik a csillár körül
 

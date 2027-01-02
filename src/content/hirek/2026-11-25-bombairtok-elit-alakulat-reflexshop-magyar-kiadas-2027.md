@@ -37,7 +37,7 @@ sources:
     url: https://www.boardgamebliss.com/products/bomb-busters-pro-kit-deluxe-expansion
 ---
 
-Megjelent a Reflexshop „hamarosan érkező” listáján a **Bombairtók: Elit alakulat**, Hisashi Hayashi nagy sikerű kooperatív kábelvágós játékának, a Bomb Bustersnek (magyarul: Bombairtók) első kiegészítője. A Bombairtók 2025-ben elnyerte a Spiel des Jahres díjat, idén pedig a flamand játékosok díja, a Gouden Ludo hobbijáték-kategóriájában is győzött. A kiegészítő eredeti neve Bomb Busters: The Pro Kit; nemzetközi kiadója a francia Cocktail Games és a német Pegasus Spiele.
+Megjelent a Reflexshop „hamarosan érkező” listáján a **[Bombairtók: Elit alakulat](https://reflexshop.hu/bombairtok-elit-alakulat)**, Hisashi Hayashi nagy sikerű kooperatív kábelvágós játékának, a Bomb Bustersnek (magyarul: [Bombairtók](https://reflexshop.hu/bombairtok)) első kiegészítője. A Bombairtók 2025-ben elnyerte a Spiel des Jahres díjat, idén pedig a flamand játékosok díja, a Gouden Ludo hobbijáték-kategóriájában is győzött. A kiegészítő eredeti neve Bomb Busters: The Pro Kit; nemzetközi kiadója a francia Cocktail Games és a német Pegasus Spiele.
 
 ## Mit tartalmaz a doboz?
 

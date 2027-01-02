@@ -49,7 +49,7 @@ Az Open Owl Studios neve nem ismeretlen portálunk olvasói előtt: [nemrég ír
 
 ## Keményfedeles és német kiadás
 
-A legolcsóbb támogatói csomag 53 kanadai dollár, a keményfedeles változat 84 dollártól kapható, a drágább szintek kockákat, fajelzőket, játszószőnyeget és jegyzetfüzetet adnak hozzá. A legnagyobb, 297 dolláros csomagban a sorozat első része, a **Storyfold: Wildwoods** (magyarul Storyfold: Árnyrengeteg címmel jelent meg) angol nyelvű keményfedeles kiadása is benne van. A szállítási költséget és az adót a kampány után számolják fel. A kiadó 2027 szeptemberére ígéri a szállítást.
+A legolcsóbb támogatói csomag 53 kanadai dollár, a keményfedeles változat 84 dollártól kapható, a drágább szintek kockákat, fajelzőket, játszószőnyeget és jegyzetfüzetet adnak hozzá. A legnagyobb, 297 dolláros csomagban a sorozat első része, a **Storyfold: Wildwoods** (magyarul [Storyfold: Árnyrengeteg](https://reflexshop.hu/storyfold-arnyrengeteg) címmel jelent meg) angol nyelvű keményfedeles kiadása is benne van. A szállítási költséget és az adót a kampány után számolják fel. A kiadó 2027 szeptemberére ígéri a szállítást.
 
 A brettspiel-news.de beszámolója szerint a kampány utolsó napjaiban kiderült, hogy a játék a **Board Game Circus** gondozásában németül is megjelenik. A német változat gyártása az angol után három–hat hónappal kezdődhet. A nyelvet a támogatók a kampány utáni rendelési felületen (pledge manager) választhatják ki. A keményfedeles kiadás csak a kampányban és a pledge managerben rendelhető.
 

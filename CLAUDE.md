@@ -71,6 +71,11 @@ A tulajdonos nem programozó: vele mindig magyarul, egyszerűen, szakzsargon né
   (Gém Klub, Reflexshop, Delta Vision, Compaya, Piatnik stb.), akkor van magyar kiadás: ilyenkor a magyar kiadó oldalán
   keresd meg a címét; ha nem találod, írd a futás végi beszámolóba, hogy a magyar címet a szerkesztőnek kell pótolnia.
   Azonos címmel jelent meg magyarul (nem kell zárójel): Ark Nova, Civolution (Gémklub), Talisman, Ticket to Ride, Azul, Carcassonne, Bohnanza (Piatnik), Viva Catrina (Board Game Flare).
+- **Linkek a magyar kiadásokhoz:** ha egy játéknak van magyar kiadása, a magyar címet az első említésnél linkeld
+  a **magyar kiadó saját termékoldalára**, pl. `Bomb Busters (magyarul: [Bombairtók](https://reflexshop.hu/bombairtok))`.
+  A linket keresésből szerezd (pl. WebSearch `allowed_domains: ["reflexshop.hu"]`), ne rakd össze fejből; ha nem
+  találod, hagyd link nélkül. Csak a kiadó oldalára linkelj (webáruházra, árösszehasonlítóra, partnerprogramos
+  linkre nem), játékonként egyszer; minden kiadót egyformán kezelünk.
 - **Belső linkek – korábbi cikkeink:** írás közben nézd meg, volt-e már cikkünk a hírben szereplő játékról, kiadóról,
   személyről, rendezvényről vagy ügyről (pl. `grep -il "obstgarten\|menzel" src/content/hirek/*.md`, a címekben és a
   szövegben is). Ha igen, a folyószövegben **az adott kifejezést alakítsd linkké** a korábbi cikkre:
@@ -140,7 +145,7 @@ megnézni.
    friss bejelentéseit: új magyar nyelvű kiadások, előrendelések, „hamarosan érkezik” listák, újranyomások,
    magyar fejlesztésű játékok, közösségi finanszírozású (Kickstarter/Gamefound) magyar projektek.
    Rendszeresen figyelendő kiadók és forgalmazók (honlap „újdonságok” / „előrendelés” rovata, blog, hírlevél):
-   - Gémklub, Reflexshop (és saját kiadása), Delta Vision, Pagony (Pagony Játékok), Vagabund Kiadó
+   - Gémklub, Reflexshop (és saját kiadása; sajtókapcsolat: Ádám Attila, attila.adam@reflexshop.hu), Delta Vision, Pagony (Pagony Játékok), Vagabund Kiadó
    - Compaya, Piatnik Budapest, REGIO JÁTÉK, Mindclash Games, MDJ Games (mdjgames.hu), Private Moon Studios (Pierrot kiadója), A-Z Kiadó (játékai a kickstarterek.hu webáruházban), Board Game Flare (boardgameflare.hu, első játéka a Viva Catrina)
    - A lista nem teljes: ha új magyar kiadót vagy forgalmazót találsz (például a Társasjátékok Ünnepe
      kiállítói között, vagy a magyar társasjátékos közösségi oldalakon), vedd fel ide ebbe a listába is.

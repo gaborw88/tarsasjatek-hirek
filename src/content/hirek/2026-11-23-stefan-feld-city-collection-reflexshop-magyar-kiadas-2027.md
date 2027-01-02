@@ -49,7 +49,7 @@ sources:
     url: https://spielfritte.de/heiss-fettig-queen-games-und-stefan-feld-praesentieren-die-stefan-feld-city-collection/
 ---
 
-Komoly stratégiai játékok kedvelőinek szól a Reflexshop legfrissebb bejelentése: a kiadó „hamarosan érkező” listájára felkerült a német Queen Games **Stefan Feld City Collection** sorozatának első négy része, a **Hamburg**, az **Amsterdam**, a **New York City** és a **Marrakesh**. Mind a négy magyar kiadás mellett 2027 szerepel várható megjelenésként; pontosabb dátumot és árat a Reflexshop egyelőre nem közölt, a termékek még nem rendelhetők.
+Komoly stratégiai játékok kedvelőinek szól a Reflexshop legfrissebb bejelentése: a kiadó „hamarosan érkező” listájára felkerült a német Queen Games **Stefan Feld City Collection** sorozatának első négy része, a **Hamburg**, az **Amsterdam**, a **New York City** és a **[Marrakesh](https://reflexshop.hu/marrakesh-tarsasjatek)**. Mind a négy magyar kiadás mellett 2027 szerepel várható megjelenésként; pontosabb dátumot és árat a Reflexshop egyelőre nem közölt, a termékek még nem rendelhetők.
 
 ## Egy tervező, sok város
 
