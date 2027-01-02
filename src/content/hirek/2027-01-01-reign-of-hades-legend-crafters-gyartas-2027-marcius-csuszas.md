@@ -5,7 +5,7 @@ image: /images/uploads/pasted-image-1798843382955.jpg
 imageAlt: ""
 imageCredit: "Kép: Legend Crafters"
 imageSuggestion: "Hivatalos kép a kiadó játékoldaláról: https://legend-crafters.com/og/games/reign-of-hades.jpg (a Legend Crafters Reign of Hades oldalának megosztási képe; használat előtt érdemes ellenőrizni, hogy dobozkép-e) – javasolt forrásmegjelölés: Kép: Legend Crafters"
-status: "🕒 időzítve – megjelenik: 01. 02. 03:56"
+status: ✅ megjelent
 title: "Tovább csúszik a magyar fejlesztésű Reign of Hades: márciusra fejeződhet be a gyártás"
 description: A Legend Crafters kooperatív, olimposzi isteneket a Tartaroszba záró kampányjátéka eredetileg 2025 novemberében jutott volna el a támogatókhoz; a stúdió legfrissebb gyártási beszámolója szerint a nyomtatás 2027 márciusáig tart, a szállítás csak ezután indul.
 megkeresendo: "Legend Crafters (a Reign of Hades fejlesztője, magyar stúdió): mikorra várható pontosan a szállítás, a webáruházban feltüntetett 2027 első negyedéves időpont még érvényes-e, és tervezik-e magyar nyelvű kiadás megjelentetését?"
