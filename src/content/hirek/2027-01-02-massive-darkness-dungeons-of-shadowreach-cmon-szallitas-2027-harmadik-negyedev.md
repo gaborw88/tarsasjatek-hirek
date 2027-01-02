@@ -2,24 +2,33 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Másfél évet csúszik a CMON Massive Darkness-folytatása: 2027 harmadik negyedévére ígérik a Dungeons of Shadowreach-et"
-description: "A 3,7 millió dollárt gyűjtött kooperatív kazamatajáték eredetileg 2026 márciusában érkezett volna a támogatókhoz; a CMON friss állapotjelentése szerint a tömeggyártás még el sem indult."
+description: A 3,7 millió dollárt gyűjtött kooperatív kazamatajáték eredetileg 2026 márciusában érkezett volna a támogatókhoz; a CMON friss állapotjelentése szerint a tömeggyártás még el sem indult.
 date: 2027-01-02T20:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "CMON", "Közösségi finanszírozás", "Csúszás"]
-jatekok: ["Massive Darkness: Dungeons of Shadowreach #436759", "Massive Darkness 2: Hellscape"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - CMON
+  - Közösségi finanszírozás
+  - Csúszás
+jatekok:
+  - "Massive Darkness: Dungeons of Shadowreach #436759"
+  - "Massive Darkness 2: Hellscape"
 imageSuggestion: "Hivatalos sajtókép: https://www.cmon.com/wp-content/uploads/2025/05/Packshot_890x600.png (a CMON termékoldalának termékfotója) – javasolt forrásmegjelölés: Kép: CMON"
 sources:
   - name: "CMON – Project Status (frissítve: 2026. december 2.)"
-    url: "https://www.cmon.com/project-status/"
+    url: https://www.cmon.com/project-status/
   - name: "Brettspiel-News.de – Massive Darkness: Dungeons of Shadowreach würfelt gegen die Uhr, Auslieferung für das 3. Quartal 2027 geplant"
-    url: "https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16818-massive-darkness-dungeons-of-shadowreach-w-rfelt-gegen-die-uhr-auslieferung-f-r-das-3-quartal-2027-g"
-  - name: "Wargamer – Struggling board game firm CMON breaks long silence on delayed crowdfunders"
-    url: "https://www.wargamer.com/board-games/cmon-crowdfunding-statement"
+    url: https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/ankuendigungen/16818-massive-darkness-dungeons-of-shadowreach-w-rfelt-gegen-die-uhr-auslieferung-f-r-das-3-quartal-2027-g
+  - name: Wargamer – Struggling board game firm CMON breaks long silence on delayed crowdfunders
+    url: https://www.wargamer.com/board-games/cmon-crowdfunding-statement
   - name: "CMON – Massive Darkness: Dungeons of Shadowreach (termékoldal)"
-    url: "https://www.cmon.com/products/massive-darkness-dungeons-of-shadowreach/"
+    url: https://www.cmon.com/products/massive-darkness-dungeons-of-shadowreach/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 18:58
+approvedBy: ""
+chiefApprovedBy: ""
 ---
 
 A **CMON** nyilvános projektkövető oldala szerint a **Massive Darkness: Dungeons of Shadowreach** 2027 harmadik negyedévében juthat el a támogatókhoz. A Gamefoundon finanszírozott kooperatív kazamatajáték eredetileg 2026 márciusára volt ígérve, így a csúszás már most másfél év. A kiadó december 2-án frissített állapotjelentése alapján a fejlesztés, a grafika és a figurák modellezése elkészült, a fröccsöntő formák gyártása folyik, a tömeggyártás viszont még nem kezdődött el.
