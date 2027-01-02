@@ -5025,6 +5025,43 @@
     "biztos": true,
     "ellenorizve": "2026-12-30"
   },
+  "Massive Darkness 2: Hellscape": {
+    "id": "315610",
+    "nev": "Massive Darkness 2: Hellscape",
+    "tipus": "boardgame",
+    "ev": 2022,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "CMON Global Limited",
+          "Delta Vision Publishing",
+          "Guillotine Games"
+        ],
+        "ev": 2022,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Massive Darkness 2: Höllenschlund"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
+  },
+  "Massive Darkness: Dungeons of Shadowreach #436759": {
+    "id": "436759",
+    "nev": "Massive Darkness: Dungeons of Shadowreach",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
+  },
   "Men-Nefer": {
     "id": "404431",
     "nev": "Men-Nefer",

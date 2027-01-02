@@ -29,6 +29,9 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 18:58
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Massive Darkness: Dungeons of Shadowreach: a BGG szerint nincs magyar kiadása (BGG #436759)
+  Massive Darkness 2: Hellscape → Massive Darkness 2: Höllenschlund (CMON Global Limited, Delta Vision Publishing, Guillotine Games, 2022; BGG #315610)
 ---
 
 A **CMON** nyilvános projektkövető oldala szerint a **Massive Darkness: Dungeons of Shadowreach** 2027 harmadik negyedévében juthat el a támogatókhoz. A Gamefoundon finanszírozott kooperatív kazamatajáték eredetileg 2026 márciusára volt ígérve, így a csúszás már most másfél év. A kiadó december 2-án frissített állapotjelentése alapján a fejlesztés, a grafika és a figurák modellezése elkészült, a fröccsöntő formák gyártása folyik, a tömeggyártás viszont még nem kezdődött el.
