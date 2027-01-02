@@ -32,6 +32,17 @@ sources:
 lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 07:01
 approvedBy: ""
 chiefApprovedBy: ""
+magyarCimek: |-
+  Here Lies: a BGG szerint nincs magyar kiadása (BGG #428284)
+  Here Lies: Volume II: a BGG szerint nincs magyar kiadása (BGG #472711)
+  DUST: a BGG szerint nincs magyar kiadása (BGG #466974)
+  Photo Club: a BGG szerint nincs magyar kiadása (BGG #472570)
+  Thieves' Cant: a BGG szerint nincs magyar kiadása (BGG #474986, bizonytalan találat – ellenőrizd, jó játék-e)
+  Pacts: a BGG szerint nincs magyar kiadása (BGG #439685)
+  Pacts: Legends: nem található a BGG-n – nézd meg kézzel
+  Garden Witch: nem található a BGG-n – nézd meg kézzel
+  Contratto: a BGG szerint nincs magyar kiadása (BGG #181899, bizonytalan találat – ellenőrizd, jó játék-e)
+  Hustle!: a BGG szerint nincs magyar kiadása (BGG #31978)
 ---
 
 Az amerikai **DVC Games** egyszerre nyolc új játékot mutatott be 2027-re. A névsort W. Eric Martin Board Game Beat oldala közölte újév napján, a legismertebb cím a 2025-ös kooperatív nyomozós játék, a **Here Lies** folytatása.

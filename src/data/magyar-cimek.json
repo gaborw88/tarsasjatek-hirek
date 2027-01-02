@@ -241,12 +241,23 @@
     "nev": "Agent Avenue: Four Seasons",
     "tipus": "boardgameexpansion",
     "ev": 2026,
-    "magyarKiadas": false,
-    "magyarKiadasok": [],
-    "magyarCimJeloltek": [],
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2027,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Kertvárosi kémek: Négy évszak"
+    ],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Agricola": {
     "id": "31260",
@@ -780,7 +791,7 @@
   },
   "Blister Critters": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Blood on the Clocktower": {
     "id": "240980",
@@ -1980,6 +1991,18 @@
     "biztos": true,
     "ellenorizve": "2026-11-19"
   },
+  "Contratto": {
+    "id": "181899",
+    "nev": "Port Royal: Just One More Contract...",
+    "tipus": "boardgameexpansion",
+    "ev": 2015,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2027-01-02"
+  },
   "Cosmere Roleplaying Game": {
     "hiba": "nincs találat",
     "ellenorizve": "2026-12-26"
@@ -2505,6 +2528,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2027-01-01"
+  },
+  "DUST": {
+    "id": "466974",
+    "nev": "DUST",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
   },
   "Dust in the Wind": {
     "id": "473249",
@@ -3514,6 +3549,10 @@
     "biztos": true,
     "ellenorizve": "2027-01-01"
   },
+  "Garden Witch": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2027-01-02"
+  },
   "Gaudí #457557": {
     "id": "457557",
     "nev": "Gaudí",
@@ -3887,7 +3926,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": false,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Hearts of Iron: The Board Game": {
     "id": "254928",
@@ -3977,6 +4016,30 @@
     "biztos": true,
     "ellenorizve": "2026-12-25"
   },
+  "Here Lies": {
+    "id": "428284",
+    "nev": "Here Lies",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
+  },
+  "Here Lies: Volume II": {
+    "id": "472711",
+    "nev": "Here Lies: Volume II",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
+  },
   "Here to Slay: Dungeons": {
     "id": "468361",
     "nev": "Here to Slay Dungeons:  Holographic Promo Card Pack",
@@ -4045,6 +4108,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-21"
+  },
+  "Hustle!": {
+    "id": "31978",
+    "nev": "Hustle",
+    "tipus": "boardgame",
+    "ev": 1930,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
   },
   "Ichor": {
     "id": "420915",
@@ -4249,7 +4324,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Juice Rush": {
     "hiba": "nincs találat",
@@ -4855,7 +4930,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Maple Valley": {
     "id": "361958",
@@ -5174,7 +5249,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Namiji": {
     "id": "275215",
@@ -5500,6 +5575,22 @@
     "biztos": true,
     "ellenorizve": "2026-12-25"
   },
+  "Pacts": {
+    "id": "439685",
+    "nev": "Pacts",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
+  },
+  "Pacts: Legends": {
+    "hiba": "nincs találat",
+    "ellenorizve": "2027-01-02"
+  },
   "Pagan: Fate of Roanoke": {
     "id": "319910",
     "nev": "Pagan: Fate of Roanoke",
@@ -5705,6 +5796,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-24"
+  },
+  "Photo Club": {
+    "id": "472570",
+    "nev": "Photo Club",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
   },
   "Plants vs. Zombies: The Board Game": {
     "id": "471020",
@@ -5934,7 +6037,7 @@
   },
   "ReBoot: The Roleplaying Game": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Rebuilding Chicago #410832": {
     "id": "410832",
@@ -6484,7 +6587,7 @@
   },
   "Stillfleet": {
     "hiba": "nincs találat",
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Stormbringer": {
     "id": "37800",
@@ -6950,7 +7053,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "The Legacy of Don Quixote #484464": {
     "id": "484464",
@@ -6986,7 +7089,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "The Resort #474024": {
     "id": "474024",
@@ -7155,6 +7258,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-12-29"
+  },
+  "Thieves' Cant": {
+    "id": "474986",
+    "nev": "Thieves&#039; Cant",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": false,
+    "ellenorizve": "2027-01-02"
   },
   "Things in Rings #408547": {
     "id": "408547",
@@ -7968,7 +8083,7 @@
     "magyarCimJeloltek": [],
     "egyebNevek": [],
     "biztos": true,
-    "ellenorizve": "2026-12-12"
+    "ellenorizve": "2027-01-02"
   },
   "Wingspan: Americas Expansion #461932": {
     "id": "461932",

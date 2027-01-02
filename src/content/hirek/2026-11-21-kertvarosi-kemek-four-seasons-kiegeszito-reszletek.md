@@ -24,7 +24,7 @@ jatekok:
   - "Agent Avenue: Division M"
 magyarCimek: |-
   Agent Avenue → Kertvárosi kémek (Gémklub, Nerdlab Games, 2025; BGG #422732)
-  Agent Avenue: Four Seasons: a BGG szerint nincs magyar kiadása (BGG #474854)
+  Agent Avenue: Four Seasons → Kertvárosi kémek: Négy évszak (Gémklub, 2027; BGG #474854)
   Agent Avenue: Division M → Kertvárosi kémek: Egerek a szomszédban (Gémklub, 2026; BGG #450196)
 youtube: ""
 image: /images/uploads/pasted-image-1795310106199.jpg
