@@ -5,7 +5,7 @@ image: /images/uploads/Istanbul Cardgame.jpg
 imageAlt: ""
 imageCredit: "Kép: Pegasus Spiele"
 imageSuggestion: "Hivatalos sajtókép: https://cdn.pegasus.de/public/media/2e/44/97/1798617683/4250231749131.png?ts=1798617683 (dobozkép a Pegasus Spiele termékoldaláról: https://pegasus.de/en/Istanbul-Das-Kartenspiel-deutsch-englisch/55112G) – javasolt forrásmegjelölés: Kép: Pegasus Spiele"
-status: "🕒 időzítve – megjelenik: 01. 02. 01:56"
+status: ✅ megjelent
 title: Kártyajátékként tér vissza a bazárba az Istanbul – márciusban jön Rüdiger Dorn új változata
 description: "A Pegasus Spiele 2027 márciusára ígéri az Istanbul: Das Kartenspielt, a Kennerspiel des Jahres-díjas Istanbul 20–40 perces kártyás változatát. A kiadó ajánlott ára 19,99 euró."
 megkeresendo: ""
