@@ -33,6 +33,10 @@ lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 15:01
 approvedBy: ""
 chiefApprovedBy: ""
 jelzes: 📞
+magyarCimek: |-
+  Vintage Revival: a BGG szerint nincs magyar kiadása (BGG #484024)
+  Forest Shuffle → Az erdő (Gémklub, 2023; BGG #391163)
+  Forest Shuffle: Dartmoor → Az erdő: Dartmoor (Gémklub, 2025; BGG #438402)
 ---
 
 A német Lookout Spiele – a nálunk a Gémklub gondozásában megjelent, [nemrég közönségdíjat nyert](/hirek/2026-12-08-az-erdo-norddeutscher-spielepreis-spielemesse-hamburg/) Forest Shuffle (magyarul: Az erdő) kiadója – bemutatta 2027 első felének kínálatát. A legfontosabb újdonság a **Vintage Revival**, Annika Wierichs lapkalerakós játéka, amely a kiadó szerint 2027 júniusától kerül a boltokba.

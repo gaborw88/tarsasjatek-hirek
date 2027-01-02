@@ -3336,6 +3336,52 @@
     "biztos": true,
     "ellenorizve": "2026-12-08"
   },
+  "Forest Shuffle #391163": {
+    "id": "391163",
+    "nev": "Forest Shuffle",
+    "tipus": "boardgame",
+    "ev": 2023,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2023,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Az erdő"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
+  },
+  "Forest Shuffle: Dartmoor": {
+    "id": "438402",
+    "nev": "Forest Shuffle: Dartmoor",
+    "tipus": "boardgame",
+    "ev": 2025,
+    "magyarKiadas": true,
+    "magyarKiadasok": [
+      {
+        "nev": "Hungarian edition",
+        "kiadok": [
+          "Gémklub"
+        ],
+        "ev": 2025,
+        "tobbnyelvu": false
+      }
+    ],
+    "magyarCimJeloltek": [
+      "Az erdő: Dartmoor"
+    ],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
+  },
   "Forest Shuffle: Smoky Mountains": {
     "id": "463296",
     "nev": "Forest Shuffle: Smoky Mountains",
@@ -7761,6 +7807,18 @@
     "egyebNevek": [],
     "biztos": true,
     "ellenorizve": "2026-11-27"
+  },
+  "Vintage Revival #484024": {
+    "id": "484024",
+    "nev": "Vintage Revival",
+    "tipus": "boardgame",
+    "ev": 2027,
+    "magyarKiadas": false,
+    "magyarKiadasok": [],
+    "magyarCimJeloltek": [],
+    "egyebNevek": [],
+    "biztos": true,
+    "ellenorizve": "2027-01-02"
   },
   "Viticulture": {
     "id": "128621",
