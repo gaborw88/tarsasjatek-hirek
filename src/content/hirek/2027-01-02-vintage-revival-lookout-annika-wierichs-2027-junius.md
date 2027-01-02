@@ -2,26 +2,37 @@
 published: false
 approved: false
 chiefApproved: false
-status: "⏳ tervezet"
+status: ⏳ tervezet
 title: "Régi tárgyak új életre keltve: a Vintage Revival a Lookout júniusi újdonsága"
-description: "Az erdő kiadója, a Lookout Spiele 2027 júniusában adja ki Annika Wierichs lapkalerakós játékát, amelyben az 1950–90-es évek gyűjtői tárgyait kell restaurálni vagy alkatrésznek szétszedni. Emellett egy újranyomott promókártyákból álló csomag is érkezik Az erdőhöz."
+description: Az erdő kiadója, a Lookout Spiele 2027 júniusában adja ki Annika Wierichs lapkalerakós játékát, amelyben az 1950–90-es évek gyűjtői tárgyait kell restaurálni vagy alkatrésznek szétszedni. Emellett egy újranyomott promókártyákból álló csomag is érkezik Az erdőhöz.
 date: 2027-01-02T15:00:00+01:00
 type: gyujtott
-author: "Szerkesztőség"
-tags: ["Kiadói hírek", "Lookout Spiele", "Új játékok", "Az erdő"]
-jatekok: ["Vintage Revival #484024", "Forest Shuffle #391163", "Forest Shuffle: Dartmoor"]
+author: Szerkesztőség
+tags:
+  - Kiadói hírek
+  - Lookout Spiele
+  - Új játékok
+  - Az erdő
+jatekok:
+  - "Vintage Revival #484024"
+  - "Forest Shuffle #391163"
+  - "Forest Shuffle: Dartmoor"
 imageSuggestion: "Hivatalos dobozkép a kiadó termékoldaláról: https://www.lookout-spiele.de/upload/en_vintagerevival.html_CoverImage.jpg (termékoldal: https://www.lookout-spiele.de/en/games/vintagerevival.html) – javasolt forrásmegjelölés: Kép: Lookout Spiele"
 megkeresendo: "Gémklub (Az erdő magyar kiadója): tervezik-e a Mischwald: Entdeckungen 2 promócsomag és a Vintage Revival magyar kiadását?"
-megkeresesAllapot: "📞 Javasolt, még nem kerestük meg"
+megkeresesAllapot: 📞 Javasolt, még nem kerestük meg
 sources:
-  - name: "Lookout Spiele – Vintage Revival (termékoldal)"
-    url: "https://www.lookout-spiele.de/en/games/vintagerevival.html"
-  - name: "Lookout Spiele – News from the Lookout"
-    url: "https://www.lookout-spiele.de/en/news.php"
+  - name: Lookout Spiele – Vintage Revival (termékoldal)
+    url: https://www.lookout-spiele.de/en/games/vintagerevival.html
+  - name: Lookout Spiele – News from the Lookout
+    url: https://www.lookout-spiele.de/en/news.php
   - name: "Brettspielbox – Brettspiel Neuheiten – Frühjahr 2027: Lookout Spiele"
-    url: "https://brettspielbox.de/brettspiel-neuheiten-fruehjahr-2027-lookout-spiele/"
+    url: https://brettspielbox.de/brettspiel-neuheiten-fruehjahr-2027-lookout-spiele/
   - name: "Říše her – Vintage Revival: Retro poklady dostanou druhou šanci i v češtině"
-    url: "https://www.riseher.cz/vintage-revival-retro-poklady-dostanou-druhou-sanci-i-v-cestine/"
+    url: https://www.riseher.cz/vintage-revival-retro-poklady-dostanou-druhou-sanci-i-v-cestine/
+lastEditedBy: Hírgyűjtő (nyelvi modell) · 2027. 01. 02. 15:01
+approvedBy: ""
+chiefApprovedBy: ""
+jelzes: 📞
 ---
 
 A német Lookout Spiele – a nálunk a Gémklub gondozásában megjelent, [nemrég közönségdíjat nyert](/hirek/2026-12-08-az-erdo-norddeutscher-spielepreis-spielemesse-hamburg/) Forest Shuffle (magyarul: Az erdő) kiadója – bemutatta 2027 első felének kínálatát. A legfontosabb újdonság a **Vintage Revival**, Annika Wierichs lapkalerakós játéka, amely a kiadó szerint 2027 júniusától kerül a boltokba.
